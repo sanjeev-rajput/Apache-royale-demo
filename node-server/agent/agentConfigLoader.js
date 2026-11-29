@@ -17,6 +17,13 @@ function formatProfile(profile) {
   if (profile.responseGuidelines) {
     sections.push(`Response guidelines:\n${JSON.stringify(profile.responseGuidelines, null, 2)}`);
   }
+  if (profile.teachingResponseGuidelines) {
+    const teachingGuidelines = profile.teachingResponseGuidelines;
+    const formatted = Array.isArray(teachingGuidelines)
+      ? teachingGuidelines.map(item => `- ${item}`).join("\n")
+      : JSON.stringify(teachingGuidelines, null, 2);
+    sections.push(`Teaching response guidelines:\n${formatted}`);
+  }
   if (Array.isArray(profile.qualityGuidelines) && profile.qualityGuidelines.length) {
     sections.push(`Quality guidelines:\n${profile.qualityGuidelines.map(item => `- ${item}`).join("\n")}`);
   }

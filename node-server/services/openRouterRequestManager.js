@@ -8,6 +8,8 @@
  * own limits remain authoritative; a process restart resets this local state.
  */
 
+import { isOpenRouterEnabled } from "./llmConfig.js";
+
 const DEFAULT_DAILY_BUDGET = 40;
 const DEFAULT_TIMEOUT_MS = 60_000;
 const TRANSIENT_COOLDOWN_MS = 60_000;
@@ -126,11 +128,12 @@ export async function requestOpenRouterChatCompletion({
   url = process.env.OPENROUTER_API_URL || "https://openrouter.ai/api/v1/chat/completions",
   timeoutMs = Number(process.env.AI_TIMEOUT_MS || DEFAULT_TIMEOUT_MS),
   title = "Royale-K12-Tutor",
+  signal: requestSignal,
+  callerSignal,
   fetchImpl = globalThis.fetch
 } = {}) {
-  const appEnvironment = String(process.env.APP_ENV || "").trim().toUpperCase();
-  if (appEnvironment !== "LIVE") {
-    throw makeError("OpenRouter requests are disabled unless APP_ENV=LIVE.", "OPENROUTER_WRONG_ENVIRONMENT", {
+  if (!isOpenRouterEnabled()) {
+    throw makeError("OpenRouter requests are disabled because OpenRouter is not the selected LLM provider.", "OPENROUTER_WRONG_ENVIRONMENT", {
       failureType: "configuration", retryable: false
     });
   }
@@ -160,18 +163,25 @@ export async function requestOpenRouterChatCompletion({
         "X-Title": title
       },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(Number.isFinite(timeoutMs) && timeoutMs > 0 ? timeoutMs : DEFAULT_TIMEOUT_MS)
+      signal: requestSignal || AbortSignal.timeout(Number.isFinite(timeoutMs) && timeoutMs > 0 ? timeoutMs : DEFAULT_TIMEOUT_MS)
     });
     raw = await response.text();
   } catch (cause) {
-    consecutiveFailures += 1;
-    if (consecutiveFailures >= MAX_CONSECUTIVE_FAILURES) {
-      activateCircuit("transient_provider_failure", Date.now() + TRANSIENT_COOLDOWN_MS);
+    const cancelledByCaller = callerSignal?.aborted === true;
+    if (!cancelledByCaller) {
+      consecutiveFailures += 1;
+      if (consecutiveFailures >= MAX_CONSECUTIVE_FAILURES) {
+        activateCircuit("transient_provider_failure", Date.now() + TRANSIENT_COOLDOWN_MS);
+      }
     }
-    throw makeError("OpenRouter could not be reached or the request timed out.", "OPENROUTER_NETWORK_ERROR", {
-      failureType: cause?.name === "TimeoutError" || cause?.name === "AbortError" ? "timeout" : "network_error",
-      cause, retryable: false
-    });
+    throw makeError(
+      cancelledByCaller ? "OpenRouter request was cancelled by the caller." : "OpenRouter could not be reached or the request timed out.",
+      cancelledByCaller ? "OPENROUTER_REQUEST_CANCELLED" : "OPENROUTER_NETWORK_ERROR",
+      {
+        failureType: cancelledByCaller ? "cancelled" : cause?.name === "TimeoutError" || cause?.name === "AbortError" ? "timeout" : "network_error",
+        cause, retryable: false
+      }
+    );
   }
 
   let data;

@@ -24,7 +24,7 @@ export async function verifyAdaptiveAssessment(assessment, context) {
     },
     temperature: 0,
     maxTokens: 1200,
-    timeoutMs: Number(process.env.ADAPTIVE_ASSESSMENT_VERIFY_TIMEOUT_MS || 90000)
+    feature: "adaptive_assessment_verification",
   });
 
   if (!verification || !Array.isArray(verification.answers) || verification.answers.length !== assessment.questions.length) {

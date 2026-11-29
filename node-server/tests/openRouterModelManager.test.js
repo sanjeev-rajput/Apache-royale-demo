@@ -1,4 +1,5 @@
 import test from "node:test";
+import { getLlmRequestStatus } from "../services/llmRequestManager.js";
 import assert from "node:assert/strict";
 import {
   getAvailableFreeModels,
@@ -48,7 +49,7 @@ function mockFetch(models) {
 test("LOCAL mode refuses OpenRouter discovery", async () => {
   process.env.APP_ENV = "LOCAL";
   process.env.OPENROUTER_API_KEY = "test-key";
-  await assert.rejects(getAvailableFreeModels({ fetchImpl: mockFetch([]) }), /only when APP_ENV=LIVE/);
+  await assert.rejects(getAvailableFreeModels({ fetchImpl: mockFetch([]) }), /OpenRouter model discovery is unavailable/);
 });
 
 test("selects only zero-priced text models with enough context", async () => {
@@ -63,6 +64,7 @@ test("selects only zero-priced text models with enough context", async () => {
   const found = await getAvailableFreeModels({ fetchImpl });
   assert.deepEqual(found.map(item => item.id), ["free-good"]);
   assert.equal(fetchImpl.calls(), 1);
+  assert.equal(getLlmRequestStatus().totals.byOperation.model_discovery.succeeded, 1);
 });
 
 test("structured requests require response_format support", async () => {

@@ -20,7 +20,7 @@ router.post('/', async (req, res) => {
       messages: conversationHistory,
       temperature: 0.4,
       maxTokens: 700,
-      model: process.env.OPENROUTER_CHAT_MODEL || "google/gemma-4-26b-a4b-it:free"
+      feature: "legacy_llama_chat"
     });
     // Save AI response to history
     conversationHistory.push({ role: 'assistant', content: aiResponse });

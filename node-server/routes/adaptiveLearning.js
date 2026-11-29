@@ -49,7 +49,12 @@ router.post("/sessions/:sessionId/actions", async (req, res) => {
     const result = await performAdaptiveAction(req.params.sessionId, req.body?.action, req.body?.input || {});
     return res.status(200).json({ success: true, ...result });
   } catch (error) {
-    console.error("[Adaptive Learning] Action failed:", error.message);
+    console.error("[Adaptive Learning] Action failed:", {
+      message: error?.message || String(error),
+      code: error?.code || null,
+      cause: error?.cause?.message || null,
+      causeStack: error?.cause?.stack || null
+    });
     const expectedActionError = error.statusCode && error.statusCode < 500;
     return res.status(expectedActionError ? 200 : (error.statusCode || 500)).json({
       success: false,

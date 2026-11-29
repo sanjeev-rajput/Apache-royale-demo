@@ -89,12 +89,8 @@ test("selects only unseen Question Bank IDs for the adaptive session", () => {
 });
 
 
-test("Adaptive Intelligence is disabled by default and only exact true enables it", () => {
-  assert.equal(isAdaptiveIntelligenceEnabled({}), false);
-  assert.equal(isAdaptiveIntelligenceEnabled({ ADAPTIVE_INTELLIGENCE_ENABLED: "" }), false);
-  assert.equal(isAdaptiveIntelligenceEnabled({ ADAPTIVE_INTELLIGENCE_ENABLED: "false" }), false);
-  assert.equal(isAdaptiveIntelligenceEnabled({ ADAPTIVE_INTELLIGENCE_ENABLED: "yes" }), false);
-  assert.equal(isAdaptiveIntelligenceEnabled({ ADAPTIVE_INTELLIGENCE_ENABLED: "TRUE" }), true);
+test("Adaptive Intelligence is controlled by the central configProp file", () => {
+  assert.equal(isAdaptiveIntelligenceEnabled(), true);
 });
 
 

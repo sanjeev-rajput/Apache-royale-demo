@@ -1,6 +1,11 @@
-const REQUIRED_QUESTION_COUNT = 5;
+import { getAdaptiveAssessmentQuestionRange } from "./adaptiveAssessmentQuestionConfig.js";
+import { configProp } from "../../services/configProp.js";
 const REQUIRED_OPTION_COUNT = 4;
 const OPTION_IDS = new Set(["A", "B", "C", "D"]);
+
+function countSentences(value) {
+  return Math.max(1, value.split(/[.!?]+/).map(part => part.trim()).filter(Boolean).length);
+}
 
 function requireText(value, label, maxLength = 1200) {
   if (typeof value !== "string" || !value.trim()) {
@@ -17,7 +22,7 @@ function requireText(value, label, maxLength = 1200) {
  * Validate and normalize the model-produced assessment before it can become
  * an attempt. Correct answers are retained only in the server-side object.
  */
-export function validateAssessmentPayload(payload) {
+export function validateAssessmentPayload(payload, questionRange = getAdaptiveAssessmentQuestionRange()) {
   if (!payload || typeof payload !== "object" || Array.isArray(payload)) {
     throw new Error("Assessment output must be a JSON object.");
   }
@@ -26,8 +31,11 @@ export function validateAssessmentPayload(payload) {
   const instructions = requireText(payload.instructions, "instructions", 500);
 
   if (!Array.isArray(payload.questions) ||
-      payload.questions.length !== REQUIRED_QUESTION_COUNT) {
-    throw new Error(`Assessment must contain exactly ${REQUIRED_QUESTION_COUNT} questions.`);
+      payload.questions.length < questionRange.min ||
+      payload.questions.length > questionRange.max) {
+    throw new Error(questionRange.min === questionRange.max
+      ? `Assessment must contain exactly ${questionRange.min} questions.`
+      : `Assessment must contain between ${questionRange.min} and ${questionRange.max} questions.`);
   }
 
   const seenQuestionIds = new Set();
@@ -46,8 +54,14 @@ export function validateAssessmentPayload(payload) {
     const explanation = requireText(
       question.explanation,
       `Question ${index + 1} explanation`,
-      1000
+      configProp.adaptiveAssessment.explanationMaxCharacters
     );
+    const sentenceCount = countSentences(explanation);
+    if (sentenceCount > configProp.adaptiveAssessment.explanationMaxSentences) {
+      throw new Error(
+        `Question ${index + 1} explanation must contain no more than ${configProp.adaptiveAssessment.explanationMaxSentences} sentences.`
+      );
+    }
 
     if (!Array.isArray(question.options) ||
         question.options.length !== REQUIRED_OPTION_COUNT) {

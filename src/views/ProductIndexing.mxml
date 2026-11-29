@@ -138,11 +138,13 @@
                 if (compName == 'Agentic Learning') {
                     uiComp = new AgenticLearningMain();
                     vg.addElement(uiComp);
+                    mgmtObj.push(uiComp);
                     return;
                 }
                 if (compName == 'AI Adaptive Learning') {
                     uiComp = new AdaptiveLearningMain();
                     vg.addElement(uiComp);
+                    mgmtObj.push(uiComp)
                     return;
                 }
                 // if(compName == 'Auth2.0'){
@@ -204,6 +206,7 @@
                         if(i is CollaborationMain) CollaborationMain(i).disposeMe();
                         if(i is WikiSocketMain) WikiSocketMain(i).disposeMe();
                         if (i is LearningChatbotMain)LearningChatbotMain(i).disposeMe();
+                        if(i is AdaptiveLearningMain) AdaptiveLearningMain(i).disposeMe();
                     }
                     mgmtObj = new Array();
                 }

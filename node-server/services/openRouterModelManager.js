@@ -1,3 +1,7 @@
+import { configProp } from "./configProp.js";
+import { isOpenRouterEnabled } from "./llmConfig.js";
+import { runLlmRequest } from "./llmRequestManager.js";
+
 /**
  * Central OpenRouter free-model discovery and selection.
  *
@@ -48,26 +52,31 @@ function isEligibleFreeModel(model, { requireJson = false, requireImage = false 
   return true;
 }
 
-function environment() {
-  return String(process.env.APP_ENV || "").trim().toUpperCase();
-}
-
 async function refreshCatalogue(fetchImpl = globalThis.fetch) {
-  if (environment() !== "LIVE") {
-    throw new Error("OpenRouter model discovery is available only when APP_ENV=LIVE.");
+  if (!isOpenRouterEnabled()) {
+    throw new Error("OpenRouter model discovery is unavailable because OpenRouter is not the selected LLM provider.");
   }
   const apiKey = process.env.OPENROUTER_API_KEY;
   if (!apiKey) throw new Error("OPENROUTER_API_KEY is not configured.");
   if (typeof fetchImpl !== "function") throw new Error("Fetch is unavailable for OpenRouter model discovery.");
 
   const url = "https://openrouter.ai/api/v1/models?endpoints=%2Fapi%2Fv1%2Fchat%2Fcompletions&sort=most-popular";
-  const response = await fetchImpl(url, {
-    headers: { Authorization: `Bearer ${apiKey}` },
-    signal: AbortSignal.timeout(Number(process.env.AGENT_MODEL_DISCOVERY_TIMEOUT_MS || 12000))
+  const payload = await runLlmRequest({
+    operation: "model_discovery",
+    provider: "openrouter",
+    model: "model-catalogue",
+    feature: "model_selection",
+    timeoutMs: configProp.agentModelDiscovery.timeoutMs
+  }, async ({ signal }) => {
+    const response = await fetchImpl(url, {
+      headers: { Authorization: `Bearer ${apiKey}` },
+      signal
+    });
+    if (!response.ok) throw new Error(`OpenRouter model discovery failed (${response.status}).`);
+    const payload = await response.json();
+    if (!Array.isArray(payload?.data)) throw new Error("OpenRouter model discovery returned an invalid catalogue.");
+    return payload;
   });
-  if (!response.ok) throw new Error(`OpenRouter model discovery failed (${response.status}).`);
-  const payload = await response.json();
-  if (!Array.isArray(payload?.data)) throw new Error("OpenRouter model discovery returned an invalid catalogue.");
   cachedModels = payload.data;
   cacheExpiresAt = Date.now() + CACHE_TTL_MS;
 }
@@ -95,8 +104,7 @@ export async function getAvailableFreeModels({ requireJson = false, requireImage
   return cachedModels
     .filter(model => isEligibleFreeModel(model, { requireJson, requireImage }, now) && !excluded.has(model.id) && !capabilityExcluded.has(model.id))
     .map(model => ({ id: model.id, name: model.name || model.id, contextLength: model.context_length || 0 }))
-    .slice(0, Number.isFinite(Number(process.env.OPENROUTER_MAX_DISCOVERED_MODELS)) && Number(process.env.OPENROUTER_MAX_DISCOVERED_MODELS) > 0
-      ? Math.floor(Number(process.env.OPENROUTER_MAX_DISCOVERED_MODELS)) : 40);
+    .slice(0, configProp.agentModelDiscovery.maxDiscoveredModels);
 }
 
 export async function getSelectedFreeModel({ requireJson = false, requireImage = false, fetchImpl } = {}) {

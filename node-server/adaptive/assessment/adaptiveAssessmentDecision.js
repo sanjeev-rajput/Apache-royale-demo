@@ -1,5 +1,7 @@
+import { configProp } from "../../services/configProp.js";
+
 /** Keep retry policy explicit and bounded to protect latency and model-request budgets. */
-export const MAX_GENERATION_ATTEMPTS = 2;
+export const MAX_GENERATION_ATTEMPTS = configProp.adaptiveAssessment.maxGenerationAttempts;
 
 export function decideAssessment(verification, attemptNumber) {
   if (verification?.accepted === true) return { action: "accept" };

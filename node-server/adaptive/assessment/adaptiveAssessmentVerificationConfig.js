@@ -1,8 +1,6 @@
-/**
- * Independent AI review is optional and never blocks assessment delivery.
- * The default is off so lightweight or slow models do not need a second call.
- */
-export function isAdaptiveAssessmentVerificationEnabled(env = process.env) {
-  const value = String(env.ADAPTIVE_ASSESSMENT_VERIFY || "false").trim().toLowerCase();
-  return ["1", "true", "yes", "on", "enabled"].includes(value);
+import { configProp } from "../../services/configProp.js";
+
+/** Independent assessment verification is controlled in services/configProp.js. */
+export function isAdaptiveAssessmentVerificationEnabled() {
+  return configProp.adaptiveAssessment.verificationEnabled === true;
 }

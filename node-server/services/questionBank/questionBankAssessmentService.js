@@ -1,8 +1,6 @@
 import { questionBankRepository } from './questionBankRepository.js';
 import { questionBankAttemptManager } from './questionBankAttemptManager.js';
 
-const MAX_QUESTION_COUNT = 30;
-
 function badRequest(message, code = 'INVALID_QUESTION_BANK_REQUEST') {
   const error = new Error(message);
   error.statusCode = 400;
@@ -10,17 +8,20 @@ function badRequest(message, code = 'INVALID_QUESTION_BANK_REQUEST') {
   return error;
 }
 
-function normalizeSelection(input = {}) {
+export function normalizeSelection(input = {}) {
   if (!input || typeof input !== 'object' || Array.isArray(input)) {
     throw badRequest('Assessment selection must be an object.');
   }
   const classId = String(input.classId || '').trim();
   const subjectId = String(input.subjectId || '').trim();
   const topicId = String(input.topicId || '').trim();
-  const questionCount = Number(input.questionCount);
   if (!classId || !subjectId || !topicId) throw badRequest('Class, subject and topic are required.');
-  if (!Number.isInteger(questionCount) || questionCount < 1 || questionCount > MAX_QUESTION_COUNT) {
-    throw badRequest(`questionCount must be an integer between 1 and ${MAX_QUESTION_COUNT}.`);
+
+  // Agentic Question Bank honours the count explicitly selected by the learner.
+  // Adaptive Learning has a separate question-count policy and must not override it.
+  const questionCount = Number(input.questionCount);
+  if (!Number.isSafeInteger(questionCount) || questionCount < 1) {
+    throw badRequest('Select a valid number of questions.');
   }
   return { classId, subjectId, topicId, questionCount };
 }
@@ -72,6 +73,7 @@ export async function startQuestionBankAssessment(input) {
 
   return {
     attemptId: attempt.attemptId,
+    questionCount: assessment.questions.length,
     expiresAt: attempt.expiresAt,
     assessment: {
       title: assessment.title,

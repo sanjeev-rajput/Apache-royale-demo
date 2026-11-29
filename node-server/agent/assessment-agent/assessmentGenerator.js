@@ -82,6 +82,7 @@ ${context.assessmentRetryHint ? `\nRETRY CORRECTION:\n${context.assessmentRetryH
     systemPrompt,
     userPayload,
     temperature: 0.2,
+    feature: "agentic_assessment",
     maxTokens: 2200,
     timeoutMs: Number(process.env.ASSESSMENT_AI_TIMEOUT_MS || 90000)
   });

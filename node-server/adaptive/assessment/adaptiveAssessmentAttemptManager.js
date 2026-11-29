@@ -53,6 +53,10 @@ export class AssessmentAttemptManager {
     return this.attempts.get(attemptId) || null;
   }
 
+  delete(attemptId) {
+    return this.attempts.delete(String(attemptId || ""));
+  }
+
   markSubmitted(attemptId, result) {
     const attempt = this.get(attemptId);
     if (!attempt) return null;

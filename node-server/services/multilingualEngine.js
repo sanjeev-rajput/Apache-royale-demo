@@ -39,7 +39,8 @@ export async function processMultilingualMessage({
   const reply = await generateText({
     messages,
     temperature: 0.5,
-    maxTokens: 700
+    maxTokens: 700,
+    feature: "multilingual_translation"
   });
 
   // Save history only after a successful AI response.

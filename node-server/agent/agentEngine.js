@@ -63,7 +63,8 @@ export async function runLearningAgent({ message, history = [], onLlmStatus } = 
         { role: "user", content: learnerMessage }
       ],
       temperature: 0.4,
-      maxTokens: 900
+      maxTokens: 900,
+      feature: "agentic_learning"
     });
     onLlmStatus?.({
       state: "connected",

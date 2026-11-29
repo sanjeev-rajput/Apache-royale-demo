@@ -130,7 +130,8 @@ ${context || "No specific topic or class is selected."}
     messages,
     temperature: 0.4,
     maxTokens: 500,
-    timeoutMs: 60000
+    timeoutMs: 60000,
+    feature: "ai_k12_chat"
   });
 
   const updatedHistory = [
@@ -156,6 +157,7 @@ async function recognizeLearningIntent(message) {
     userPayload: { message },
     temperature: 0,
     maxTokens: 350,
+    feature: "ai_k12_intent_recognition",
     timeoutMs: 30000
   });
 
@@ -202,6 +204,7 @@ function savePendingDiagnostic(conversationKey, state) {
 async function generateConceptCheck({ topic, subtopic, grade, explanation }) {
   const response = await generateStructuredResponse({
     systemPrompt: `You are a K-12 tutor creating one short concept-check question after an explanation.\n\nCreate a question that checks whether the learner understands the central concept, rather than testing memorization or an unrelated detail. Adapt the wording to the supplied grade. The question must be answerable from the explanation and context. Do not include the answer in the question. Return one JSON object only with exactly these string fields: question, expectedAnswer. Keep the question concise and the expected answer brief.`,
+    feature: "ai_k12_concept_check",
     userPayload: {
       topic: topic || subtopic || "",
       subtopic: subtopic || "",
@@ -268,7 +271,7 @@ async function handlePendingMisconceptionAnswer({ conversationKey, conversationI
   }
 
   const result = await analyzeMisconception({
-    generateStructuredResponse,
+    generateStructuredResponse: request => generateStructuredResponse({ ...request, feature: "ai_k12_misconception_diagnostic" }),
     mode: "normalChat",
     grade: pending.grade,
     topic: pending.topic,

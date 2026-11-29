@@ -137,3 +137,21 @@ test("marks model-specific HTTP 404 as eligible for a controlled alternative mod
     error => error.failureType === "model_request_rejected" && error.retryable === true
   );
 });
+
+
+test("caller cancellation does not count as a provider outage or open the circuit", async () => {
+  resetOpenRouterRequestStateForTests();
+  const controller = new AbortController();
+  const result = request(async (_url, options) => {
+    controller.abort();
+    await new Promise(resolve => setImmediate(resolve));
+    if (options.signal.aborted) {
+      const error = new Error("aborted");
+      error.name = "AbortError";
+      throw error;
+    }
+  }, { signal: AbortSignal.any([AbortSignal.timeout(1000), controller.signal]), callerSignal: controller.signal });
+  await assert.rejects(result, error => error.failureType === "cancelled");
+  assert.equal(getOpenRouterRequestStatus().consecutiveFailures, 0);
+  assert.equal(getOpenRouterRequestStatus().circuit.state, "closed");
+});

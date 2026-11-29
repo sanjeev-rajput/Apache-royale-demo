@@ -136,6 +136,39 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
 @media(max-width:620px){.student-landing{padding:24px 15px}.student-benefits,.journey-steps{grid-template-columns:1fr}.student-journey-head{display:block}.student-visual{padding:15px}}
 @media print{.student-landing{background:#fff;padding:15px 0}.student-actions{display:none}}
 
+
+/* Investor proposition additions */
+.mode-card{border:1px solid var(--line);border-radius:14px;padding:17px;background:#fff}
+.mode-card.enabled{border-color:#b9dcd7;background:linear-gradient(180deg,#f0faf8,#fff)}
+.mode-card.disabled{border-color:#dce4ef;background:linear-gradient(180deg,#f5f7fa,#fff)}
+.mode-label{display:inline-flex;border-radius:99px;padding:4px 9px;font-size:10px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;margin-bottom:9px}
+.mode-card.enabled .mode-label{background:var(--tealbg);color:var(--teal)}
+.mode-card.disabled .mode-label{background:#e9eef5;color:#53627a}
+.capability-list{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.capability{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.capability b{display:block;color:var(--navy);font-size:13px;margin-bottom:5px}
+.capability p{font-size:12px;color:var(--muted);margin:0}
+.stage-line{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stage{background:#f4f7fb;border:1px solid var(--line);border-radius:11px;padding:13px}
+.stage b{display:block;font-size:12px;color:var(--navy)}
+.stage span{display:block;font-size:11px;color:var(--muted);margin-top:5px}
+@media(max-width:850px){.capability-list{grid-template-columns:1fr 1fr}.stage-line{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.capability-list,.stage-line{grid-template-columns:1fr}}
+@media print{.mode-card{break-inside:avoid}}
+/* Developer-guidelines tab */
+.architecture-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.architecture-node{border:1px solid var(--line);border-radius:11px;padding:13px;background:#f7f9fc;min-width:0}
+.architecture-node b{display:block;color:var(--navy);font-size:12px;margin-bottom:5px}
+.architecture-node code{display:block;margin:4px 0;overflow-wrap:anywhere}
+.config-card{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}
+.config-card h3{color:var(--navy)}
+.config-card .scope{font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.07em;color:var(--blue)}
+.file-tree{font-size:12px;line-height:1.65}
+.file-tree .folder{color:#9ed1ff}.file-tree .file{color:#e8effa}
+@media(max-width:850px){.architecture-flow{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.architecture-flow{grid-template-columns:1fr}}
+@media print{.architecture-node,.config-card{break-inside:avoid}}
+
 </style>
 </head>
 <body>
@@ -145,10 +178,11 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
   <h1>Learning that adapts.<br>Built to fit your education ecosystem.</h1>
   <p>A configurable adaptive-learning experience that connects curriculum content, educator guidance, assessment evidence and learning resources — designed as an extensible foundation for schools, publishers and education technology providers.</p>
   <div class="hero-meta">
-   <span class="meta-chip">Working proof of concept</span>
+   <span class="meta-chip">Demonstrable working proof of concept</span>
    <span class="meta-chip">Subject-agnostic direction</span>
    <span class="meta-chip">SME-governed educational configuration</span>
    <span class="meta-chip">Integration-oriented architecture</span>
+    <span class="meta-chip">Evidence-based assessment and optional AI teaching response</span>
   </div>
  </div>
 </header>
@@ -235,7 +269,31 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
  </div>
 
  <section class="section">
-  <div class="section-head"><div><div class="eyebrow">The proposition</div><h2>From content delivery to guided learning journeys</h2><p>Institutions retain ownership of curriculum and educational policy. The platform coordinates learning context, evidence, AI-assisted interpretation and resource delivery.</p></div><span class="tag future">POC direction</span></div>
+  <div class="eyebrow">Current learner-facing capabilities</div>
+  <h2>Four clear ways for learners to continue</h2>
+  <p class="intro">After choosing a class, subject and topic, learners retain control over how they continue their learning.</p>
+  <div class="grid two">
+   <article class="tile"><div class="kicker">01 · Explore</div><h3>Explore More Learning Activities</h3><p>Discover topic-related activities from the configured learning catalogue.</p></article>
+   <article class="tile"><div class="kicker">02 · Watch</div><h3>Watch More Learning Videos</h3><p>Continue learning through relevant video resources connected to the selected topic.</p></article>
+   <article class="tile"><div class="kicker">03 · AI Practice</div><h3>Test Your Understanding with AI Practice</h3><p>Attempt a topic-focused AI-generated assessment and review deterministic scoring and question-level feedback.</p></article>
+   <article class="tile"><div class="kicker">04 · Question Bank</div><h3>Practice with the Question Bank</h3><p>Use curated question-bank material as a separate practice path within the Adaptive Learning experience.</p></article>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="eyebrow">Assessment and progress</div>
+  <h2>Feedback that helps learners understand their results</h2>
+  <div class="grid two">
+   <article class="tile"><h3>Question-level assessment feedback</h3><p>Show the learner's answer, correctness, correct answer where appropriate, marks and explanatory feedback.</p></article>
+   <article class="tile"><h3>AI-generated teaching response</h3><p>When Adaptive Intelligence is enabled, the LLM uses assessment evidence and the selected SME instruction profile to generate an additional teaching response.</p></article>
+   <article class="tile"><h3>My Learning Progress</h3><p>Present a session-level progress view after the learner has completed at least three assessments.</p></article>
+   <article class="tile"><h3>Learner choice remains central</h3><p>Learners can review feedback, explore resources, practise again or choose another topic. The experience does not force a fixed learning sequence.</p></article>
+  </div>
+  <p class="small">Assessment marks and correctness are determined by the application. AI-generated teaching responses are an interpretation of available evidence, not an authoritative learner diagnosis.</p>
+ </section>
+
+ <section class="section">
+  <div class="section-head"><div><div class="eyebrow">The proposition</div><h2>From content delivery to g<h2>From content delivery to guided learning journeys</h2><p>Institutions retain ownership of curriculum and educational policy. The platform coordinates learning context, evidence, AI-assisted interpretation and resource delivery.</p></div><span class="tag future">POC direction</span></div>
   <div class="flow">
    <div class="flow-item"><em>01 · CONTEXT</em>Curriculum & topic<span>Subject, grade, topic and available content</span></div>
    <div class="flow-item"><em>02 · EXPERIENCE</em>Learn & practise<span>Explanations, activities, videos and assessments</span></div>
@@ -256,7 +314,61 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
   </div>
  </section>
 
- <section class="section">
+ 
+  <section class="section">
+   <div class="eyebrow">Product differentiation · Why this is more than a chatbot</div>
+   <h2>A coordinated learning capability, not a single AI feature</h2>
+   <p class="intro">The proposition combines curriculum context, educator-defined guidance, learning resources, assessment workflows and a pathway for using evidence to inform what happens next. The value is in how these parts work together.</p>
+   <div class="capability-list">
+    <article class="capability"><b>Curriculum-aware context</b><p>Class, subject and topic give explanations, resources and practice a shared learning context.</p></article>
+    <article class="capability"><b>Educator-governed behaviour</b><p>Educational expectations can be expressed through configuration and reviewed SME guidance rather than scattered subject-specific code.</p></article>
+    <article class="capability"><b>Multiple ways to learn</b><p>Explanations, catalogue activities, videos, AI practice and question-bank practice contribute to a topic-focused experience.</p></article>
+    <article class="capability"><b>Evidence with provenance</b><p>Assessment responses and outcomes can be retained with their source, distinguishing observed evidence from later interpretation.</p></article>
+    <article class="capability"><b>Learner agency</b><p>Recommendations can guide the learner without removing available choices or forcing a fixed sequence.</p></article>
+    <article class="capability"><b>Model flexibility</b><p>A centrally managed AI provider/model choice allows the deployment strategy to evolve over time.</p></article>
+   </div>
+   <div class="quote">The differentiator is not simply that AI can answer a learner. It is the ability to connect learning context, educational guidance, practice evidence and the learner’s next choice.</div>
+  </section>
+  <section class="section">
+   <div class="eyebrow">Configurable intelligence · A deliberate product choice</div>
+   <h2>Adaptive Intelligence can be enabled when the use case and budget justify it</h2>
+   <p class="intro">Evidence-driven adaptive analysis should be optional—not a prerequisite for the core learning experience. This creates a practical adoption path for organisations with different infrastructure, AI budgets and maturity levels.</p>
+   <div class="grid two">
+    <article class="mode-card disabled"><span class="mode-label">Adaptive Intelligence · Off</span><h3>Lightweight learning mode</h3>
+     <ul><li>Keep the core learning experience available.</li><li>Continue using the configured AI capabilities already required by the selected workflow.</li><li>Do not run the additional post-assessment evidence-interpretation step.</li><li>Keep assessment scoring and recorded outcomes independent of AI interpretation.</li></ul>
+     <p class="small">Intended for constrained hardware, lower-cost deployments, early pilots or organisations introducing adaptive analysis later.</p>
+    </article>
+    <article class="mode-card enabled"><span class="mode-label">Adaptive Intelligence · On</span><h3>Evidence-informed learning mode</h3>
+     <ul><li>Use completed assessment evidence to inform a more tailored teaching response.</li><li>Consider responses, outcomes, feedback and the limits of available evidence.</li><li>Use the selected SME-authored profile guidance to shape interpretation and suggested next steps; profile metadata status does not currently block loading.</li><li>Keep recommendations optional and preserve learner choice.</li></ul>
+     <p class="small">Intended where expected educational value justifies additional AI processing and operating cost.</p>
+    </article>
+   </div>
+   <div class="callout"><strong>Implemented as a bounded backend POC control</strong><p>When enabled, the backend makes one post-assessment teaching request after a completed assessment. A submitted attempt cannot be submitted again, preventing the same active attempt from triggering duplicate processing. If the optional request fails, the completed assessment and its history remain available. This switch does not turn off existing AI features.</p></div>
+   <p class="small">Runtime verified in the current POC: both OFF and ON modes work, and completed assessment results remain available. The quality of generated teaching content depends on the selected model and SME profile. This is not a production-certified product setting.</p>
+  </section>
+  <section class="section">
+   <div class="eyebrow">Commercial flexibility · Adoption without a big-bang replacement</div>
+   <h2>A staged route from proof of concept to an adopter-specific solution</h2>
+   <div class="stage-line">
+    <div class="stage"><b>01 · Evaluate</b><span>Demonstrate the current POC with selected topics, resources and assessment flows.</span></div>
+    <div class="stage"><b>02 · Configure</b><span>Align catalogue data, SME guidance, language and assessment policies.</span></div>
+    <div class="stage"><b>03 · Extend</b><span>Introduce optional adaptive intelligence, integrations and persistence according to validated needs.</span></div>
+    <div class="stage"><b>04 · Operationalise</b><span>Complete adopter-specific identity, privacy, security, hosting, monitoring and support work.</span></div>
+   </div>
+   <p class="small">This is a proposed adoption pathway, not a claim that these stages are already packaged, priced or production-certified.</p>
+  </section>
+  <section class="section">
+   <div class="eyebrow">Potential commercial pathways · To be validated</div><h2>One foundation, multiple ways to adopt</h2>
+   <div class="grid two">
+    <div class="tile"><h3>Capability licensing</h3><p>License selected learning capabilities for adaptation to an organisation’s product, subject to ownership, licensing and support agreements.</p></div>
+    <div class="tile"><h3>Platform integration</h3><p>Integrate selected services and learner experiences into an existing publisher or EdTech platform.</p></div>
+    <div class="tile"><h3>Customised institutional solution</h3><p>Configure content, guidance and integration around an institution’s curriculum and operating model.</p></div>
+    <div class="tile"><h3>Progressive capability expansion</h3><p>Begin with core workflows and later evaluate optional adaptive intelligence, analytics and cross-session continuity.</p></div>
+   </div>
+   <p class="small">These are commercial hypotheses for buyer discussions. Pricing, licensing terms, intellectual-property arrangements, service levels and delivery scope have not been established.</p>
+  </section>
+
+<section class="section">
   <div class="eyebrow">Current maturity</div><h2>A working foundation — not an enterprise-ready claim</h2>
   <p class="intro">The supplied source snapshot shows a functioning POC foundation across catalogue configuration, SME instruction profiles, Adaptive assessment and resource delivery. The following capabilities remain at different levels of maturity.</p>
   <div class="tablebox"><table><thead><tr><th>Capability area</th><th>Current position</th><th>Business interpretation</th></tr></thead><tbody>
@@ -268,7 +380,7 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
   </tbody></table></div>
   <div class="callout"><strong>Commercially responsible positioning</strong><p>This is a demonstrable proof of concept and an extensible starting point. Production deployment, enterprise security, integrations, scale, data governance and operational support must be assessed and implemented for each adopter's environment.</p></div>
  </section>
- <div class="audience-note">This view is written for business owners, school leadership, publishers, product leaders and potential technology partners. Use the tabs above for educator and technical detail.</div>
+ <div class="audience-note">This view is written for business owners, school leadership, publishers, product leaders and potential technology partners. Use the tabs above for educator, integration and readiness discussions.</div>
 </section>
 
 <section class="panel" id="view-educators" role="tabpanel" aria-labelledby="tab-educators">
@@ -282,7 +394,7 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
    <tr><td>Teaching and response style</td><td>Specify age-appropriate language, explanation depth, examples and instructional tone.</td><td>SME-owned instruction profiles with response guidelines.</td></tr>
    <tr><td>Content quality</td><td>Set accuracy, clarity, relevance and age-appropriateness expectations.</td><td>Quality guidelines included in AI generation context.</td></tr>
    <tr><td>Assessment design</td><td>Define assessment expectations, question quality and feedback guidance.</td><td>Assessment guidelines supplied to assessment generation.</td></tr>
-   <tr><td>Diagnosis and intervention</td><td>Define how evidence should be interpreted and which learning interventions are suitable.</td><td>Planned extension of SME profile/policy configuration.</td></tr>
+   <tr><td>Diagnosis and intervention</td><td>Define how evidence should be interpreted and which learning interventions are suitable.</td><td>LLM interpretation is guided by SME-authored profiles; persistent diagnosis and intervention workflows remain future scope.</td></tr>
    <tr><td>Recommendation policy</td><td>Review what evidence justifies revision, practice or progression recommendations.</td><td>Highest-priority configuration change: remove hardcoded recommendation threshold.</td></tr>
   </tbody></table></div>
  </section>
@@ -292,7 +404,7 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
    <div class="tile"><h3>Learning catalogues</h3><p>CSV-based catalogues currently include English, Mathematics and EVS examples. Catalogue entries can reference an instruction profile through <code>instructionProfileId</code>.</p></div>
    <div class="tile"><h3>Instruction profiles</h3><p>JSON profiles include SME ownership and lifecycle metadata such as owner, status, version and review notes, alongside response, quality and assessment guidance.</p></div>
    <div class="tile"><h3>Language and conversation settings</h3><p>A separate language configuration holds intent rules, aliases, messages, language behaviour and AI feature settings.</p></div>
-   <div class="tile"><h3>Governance principle</h3><p>AI-inferred or draft educational guidance must not silently become approved policy. SME review and versioning remain important.</p></div>
+   <div class="tile"><h3>Governance principle</h3><p>Profile status (including draft) is descriptive metadata; the current loader uses referenced profiles regardless of status. SME authorship, review notes and version history remain useful governance information, but status is not a runtime loading gate.</p></div>
   </div>
  </section>
  <section class="section">
@@ -314,90 +426,85 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#f0f3
 </section>
 
 <section class="panel" id="view-technology" role="tabpanel" aria-labelledby="tab-technology">
- <div class="eyebrow">Technology view · Architecture & integration</div>
- <h2>A modular capability designed for integration</h2>
- <p class="intro">The current POC uses Apache Royale for its frontend and Node.js for backend orchestration and services. The architecture direction keeps educational configuration separate from application mechanics and AI-provider details.</p>
+ <div class="eyebrow">Technology view · Integration proposition</div>
+ <h2>A modular learning capability that can connect to an existing platform</h2>
+ <p class="intro">The proof of concept uses Apache Royale for the learner experience and Node.js services for application workflows. Its configuration-led approach separates curriculum and educator guidance from the selected AI provider.</p>
  <section class="section">
-  <h2>Conceptual responsibility boundaries</h2>
-  <div class="tablebox"><table><thead><tr><th>Layer</th><th>Responsibility</th><th>Ownership / change pattern</th></tr></thead><tbody>
-   <tr><td>Experience layer</td><td>Adaptive learner interface and presentation of activities, resources and assessments.</td><td>Frontend implementation; integrate into host platform UI as required.</td></tr>
-   <tr><td>Adaptive orchestration</td><td>Session lifecycle, topic context, action handling and coordination of Adaptive workflows.</td><td>Application code; keep isolated from Agentic and AI K12 experiences.</td></tr>
-   <tr><td>Catalogue and resource services</td><td>Resolve available learning content and resource metadata.</td><td>Catalogue data and service logic.</td></tr>
-   <tr><td>Configuration services</td><td>Load catalogue manifests, language settings and SME instruction profiles.</td><td>Configuration-driven; validate schema and lifecycle status.</td></tr>
-   <tr><td>Assessment services</td><td>Generate, validate, verify and score assessments using server-owned records.</td><td>Adaptive-specific assessment path; deterministic score authority.</td></tr>
-   <tr><td>LLM provider layer</td><td>Abstract model/provider selection and generation requests.</td><td>Central provider management; model-agnostic application design.</td></tr>
-  </tbody></table></div>
+  <h2>How the solution fits together</h2>
+  <div class="flow">
+   <div class="flow-item"><em>01 · EXPERIENCE</em>Apache Royale learner interface<span>Topic selection, resources, practice, assessment and progress.</span></div>
+   <div class="flow-item"><em>02 · APPLICATION</em>Learning workflows<span>Adaptive sessions, catalogue access and assessment coordination.</span></div>
+   <div class="flow-item"><em>03 · EDUCATIONAL CONTEXT</em>Curriculum and SME profiles<span>Topics, content references, response and quality guidance.</span></div>
+   <div class="flow-item"><em>04 · AI SERVICES</em>Configurable model provider<span>AI-generated practice and optional evidence-informed teaching responses.</span></div>
+  </div>
  </section>
  <section class="section">
-  <h2>Configuration versus code</h2>
+  <h2>Designed to preserve educational and assessment responsibility</h2>
   <div class="grid two">
-   <div class="tile"><span class="tag done">Configuration / SME</span><h3>Educational variation</h3><ul><li>Curriculum, subject, grade, topic and catalogue metadata.</li><li>Response, quality and assessment guidelines.</li><li>Diagnostic, mastery and recommendation policies as these are introduced.</li><li>Language, intent phrases, aliases and conversation messages.</li></ul></div>
-   <div class="tile"><span class="tag future">Code / engineering</span><h3>Reusable mechanics</h3><ul><li>Load and validate configuration.</li><li>Manage sessions and evidence contracts.</li><li>Call services and models; handle timeouts and failures.</li><li>Enforce schema integrity, permissions and deterministic scoring.</li></ul></div>
+   <article class="tile"><h3>Application-owned evidence</h3><p>The application records learner responses, calculates marks and correctness, and retains assessment history within the active session.</p></article>
+   <article class="tile"><h3>SME-owned educational policy</h3><p>Subject experts define educational expectations, age-appropriate response guidance and quality standards through configurable instruction profiles.</p></article>
+   <article class="tile"><h3>LLM-assisted interpretation</h3><p>The selected LLM interprets the supplied evidence and generates explanations and teaching responses under SME guidance.</p></article>
+   <article class="tile"><h3>Model flexibility</h3><p>The provider/model choice is centrally configurable, allowing adopters to evaluate local or hosted models against their own requirements.</p></article>
   </div>
+  <div class="callout"><strong>Evidence is not diagnosis</strong><p>An incorrect answer is an observed result, not automatic proof of a misconception. The current POC supports session-level evidence and AI-assisted teaching responses; persistent learner diagnosis and cross-session analytics require further design and validation.</p></div>
  </section>
  <section class="section">
-  <h2>Integration approach for an adopting organisation</h2>
+  <h2>Integration considerations for an adopting organisation</h2>
   <div class="roadmap">
-   <div class="phase"><div class="phase-top"><h3>Option A · Integrate capability</h3><span class="tag future">Potential</span></div><p>Adopt selected backend services and the learner experience, then connect them to the organisation's identity, content and platform services.</p></div>
-   <div class="phase"><div class="phase-top"><h3>Option B · Adapt the codebase</h3><span class="tag future">Potential</span></div><p>Use the POC as a reference implementation and adapt frontend, APIs, data contracts and operational controls to the host architecture.</p></div>
-   <div class="phase"><div class="phase-top"><h3>Option C · Use as a product foundation</h3><span class="tag future">Potential</span></div><p>Extend the capability into a more complete solution with enterprise identity, persistence, monitoring, governance and deployment architecture.</p></div>
-   <div class="phase"><div class="phase-top"><h3>Integration work to assess</h3><span class="tag neutral">Per adopter</span></div><p>Authentication, authorisation, content APIs, learner records, privacy, data retention, hosting, security reviews, load and operational support.</p></div>
+   <div class="phase"><div class="phase-top"><h3>Identity and learner context</h3><span class="tag future">Per adopter</span></div><p>Connect the learner experience to the organisation's identity and user-context model.</p></div>
+   <div class="phase"><div class="phase-top"><h3>Curriculum and content</h3><span class="tag future">Per adopter</span></div><p>Map existing curriculum structures, learning resources and question-bank content.</p></div>
+   <div class="phase"><div class="phase-top"><h3>AI provider selection</h3><span class="tag future">Per adopter</span></div><p>Choose an appropriate model and hosting arrangement based on quality, privacy, cost and infrastructure requirements.</p></div>
+   <div class="phase"><div class="phase-top"><h3>Operational readiness</h3><span class="tag future">Per adopter</span></div><p>Assess security, privacy, data retention, monitoring, support and deployment needs.</p></div>
   </div>
-  <p class="small">These are possible adoption patterns, not currently delivered deployment packages or contractual offers. Suitability depends on code review, licensing, security and integration assessment.</p>
+  <p class="small">These are adopter-specific integration activities, not claims that enterprise integrations or production certification are already complete.</p>
  </section>
- <section class="section">
-  <h2>Engineering guardrails</h2>
-  <ul><li>Do not hardcode subject names, topic names or educational thresholds in central Adaptive orchestration.</li><li>Do not allow an LLM to authoritatively set marks, answer keys or learner records.</li><li>Keep non-LLM resource and Question Bank functionality available when an LLM is unavailable.</li><li>Keep Adaptive, Agentic and AI K12 workflows separated unless a deliberate shared-service decision is approved.</li><li>Validate configuration structure and fail safely with useful diagnostics.</li><li>Do not claim a source-level check is equivalent to a full browser, security or load test.</li></ul>
- </section>
- <div class="audience-note">For software architects, engineering teams, integration partners, security reviewers and technical evaluators.</div>
+ <div class="audience-note">For technology partners, product leaders and organisations evaluating integration options.</div>
 </section>
 
 <section class="panel" id="view-roadmap" role="tabpanel" aria-labelledby="tab-roadmap">
- <div class="eyebrow">Roadmap view · Maturity & next steps</div>
- <h2>Build the right foundation before scaling the promise</h2>
- <p class="intro">The roadmap deliberately prioritises educational correctness and configuration governance before adding complex learner analytics or enterprise infrastructure.</p>
+ <div class="eyebrow">Roadmap view · Adoption & readiness</div>
+ <h2>A practical path from working proof of concept to an adopter-ready solution</h2>
+ <p class="intro">The current product demonstrates connected learner workflows. The next steps should be shaped with the adopting organisation, its educators and its technology environment.</p>
  <section class="section">
-  <div class="callout priority"><strong>P0 · Highest priority: make recommendations SME-configurable</strong><p>The current Adaptive <code>recommendationsFor()</code> contains a hardcoded 60% comparison. Move the educational decision into reviewed configuration, test boundary and missing-policy behaviour, and do not assume 60% is pedagogically valid without SME approval.</p></div>
   <div class="roadmap">
-   <div class="phase"><div class="phase-top"><h3>P0 · Recommendation policy</h3><span class="tag gap">Immediate</span></div><p>Remove hardcoded educational threshold and mapping. Resolve policy source and safe fallback.</p><div class="accept"><b>Acceptance:</b> changing the approved configuration changes recommendations without modifying JavaScript.</div></div>
-   <div class="phase"><div class="phase-top"><h3>P1 · Lightweight evidence contract</h3><span class="tag future">Next</span></div><p>Represent assessment and activity evidence in a common session-scoped format while preserving source-specific details.</p><div class="accept"><b>Acceptance:</b> AI and Question Bank evidence can be used consistently without losing provenance.</div></div>
-   <div class="phase"><div class="phase-top"><h3>P2 · SME diagnostic guidance</h3><span class="tag future">Planned</span></div><p>Extend existing profiles where justified; audit and reuse misconception detection; support insufficient evidence.</p><div class="accept"><b>Acceptance:</b> no subject-specific diagnostic branches in the generic engine.</div></div>
-   <div class="phase"><div class="phase-top"><h3>P3 · Evidence-informed suggestions</h3><span class="tag future">Planned</span></div><p>Connect evidence and approved policies to learner-selectable activities, explanations, videos and assessments.</p><div class="accept"><b>Acceptance:</b> recommendations have a clear rationale and do not force a learner path.</div></div>
-   <div class="phase"><div class="phase-top"><h3>P4 · Learning objective metadata</h3><span class="tag purple">Future scale</span></div><p>Add optional objective identifiers and relationships when catalogue owners and SMEs are ready to maintain them.</p><div class="accept"><b>Acceptance:</b> new subjects and topics are primarily data/configuration additions.</div></div>
-   <div class="phase"><div class="phase-top"><h3>P5 · Persistent learner profile</h3><span class="tag neutral">Beyond POC</span></div><p>Consider cross-session progress after identity, storage, privacy, consent and retention are designed.</p><div class="accept"><b>Acceptance:</b> separate product and architecture approval before implementation.</div></div>
+   <div class="phase"><div class="phase-top"><h3>01 · Demonstrate</h3><span class="tag done">Current POC</span></div><p>Show topic selection, learning resources, AI Practice, Question Bank practice, assessment feedback and session progress.</p><div class="accept"><b>Demonstrated:</b> core learner flows and optional Adaptive Intelligence ON/OFF behaviour have been runtime tested.</div></div>
+   <div class="phase"><div class="phase-top"><h3>02 · Align</h3><span class="tag future">Adopter-specific</span></div><p>Map curriculum, catalogue content, language, assessment expectations and SME instruction profiles to the organisation's requirements.</p><div class="accept"><b>Outcome:</b> an agreed educational and content configuration.</div></div>
+   <div class="phase"><div class="phase-top"><h3>03 · Integrate</h3><span class="tag future">Adopter-specific</span></div><p>Connect identity, learner context, content services and the selected AI provider to the host platform.</p><div class="accept"><b>Outcome:</b> an integration plan and validated interfaces.</div></div>
+   <div class="phase"><div class="phase-top"><h3>04 · Operationalise</h3><span class="tag future">Adopter-specific</span></div><p>Complete privacy, security, hosting, monitoring, support and deployment arrangements.</p><div class="accept"><b>Outcome:</b> a deployment plan appropriate to the adopter's environment.</div></div>
   </div>
  </section>
  <section class="section">
-  <h2>Current implementation inventory</h2>
-  <div class="tablebox"><table><thead><tr><th>Capability</th><th>Observed implementation</th><th>Status</th><th>Remaining concern</th></tr></thead><tbody>
-   <tr><td>Catalogue registry</td><td><code>learning-catalogs.json</code> and <code>services/learningCatalog.js</code></td><td><span class="tag done">Present</span></td><td>Broader subject coverage depends on curated catalogue data.</td></tr>
-   <tr><td>SME profiles</td><td><code>profiles/*.json</code> and <code>agent/agentConfigLoader.js</code></td><td><span class="tag done">Present</span></td><td>Extend supported sections carefully and preserve compatibility.</td></tr>
-   <tr><td>Language config</td><td><code>learning-language.json</code> and loader</td><td><span class="tag done">Present</span></td><td>Keep conversation/language behaviour separate from subject pedagogy.</td></tr>
-   <tr><td>Adaptive topic history</td><td>Session topic snapshots</td><td><span class="tag done">Present</span></td><td>Current session scope only.</td></tr>
-   <tr><td>Adaptive assessment</td><td>Independent Adaptive assessment workflow, validation and deterministic evaluation</td><td><span class="tag done">Present</span></td><td>Educational verification quality requires ongoing evaluation.</td></tr>
-   <tr><td>Misconception detector</td><td><code>services/misconceptionDetector.js</code></td><td><span class="tag partial">Exists</span></td><td>Not integrated into Adaptive flow in audited snapshot.</td></tr>
-   <tr><td>Recommendation policy</td><td><code>recommendationsFor()</code></td><td><span class="tag gap">Hardcoded threshold</span></td><td>P0 configuration correction.</td></tr>
-   <tr><td>Persistent analytics</td><td>Not in current POC scope</td><td><span class="tag neutral">Deferred</span></td><td>Identity, database and governance design required.</td></tr>
+  <h2>What is demonstrated today — and what remains future scope</h2>
+  <div class="tablebox"><table><thead><tr><th>Capability</th><th>Current position</th><th>Qualification</th></tr></thead><tbody>
+   <tr><td>Topic-focused learning session</td><td><span class="tag done">Runtime verified</span></td><td>Session state is currently in memory; it is not a persistent learner record.</td></tr>
+   <tr><td>Learning activities and videos</td><td><span class="tag done">Available in POC</span></td><td>Availability depends on configured catalogue content and resource sources.</td></tr>
+   <tr><td>AI Practice and Question Bank</td><td><span class="tag done">Runtime verified</span></td><td>Separate assessment paths are retained within Adaptive Learning.</td></tr>
+   <tr><td>Deterministic scoring and feedback</td><td><span class="tag done">Runtime verified</span></td><td>The application owns correctness and marks; LLM output does not set scores.</td></tr>
+   <tr><td>Optional AI teaching response</td><td><span class="tag done">Runtime verified</span></td><td>Quality depends on the selected model and SME guidance and requires ongoing expert evaluation.</td></tr>
+   <tr><td>My Learning Progress</td><td><span class="tag done">Runtime verified</span></td><td>Session-level progress is shown after three completed assessments.</td></tr>
+   <tr><td>Persistent learner profile and cross-session analytics</td><td><span class="tag neutral">Future scope</span></td><td>Requires separate identity, storage, privacy, consent and retention decisions.</td></tr>
+   <tr><td>Automated diagnosis and intervention lifecycle</td><td><span class="tag neutral">Future scope</span></td><td>Requires SME-defined evidence standards, validation and explicit product design.</td></tr>
   </tbody></table></div>
+  <div class="callout"><strong>Responsible product positioning</strong><p>This is a working proof of concept and an extensible starting point. Enterprise deployment, persistent learner records, integrations, security certification, scale and operational support must be assessed for each adopter.</p></div>
  </section>
  <section class="section">
-  <h2>Readiness and evidence checklist</h2>
+  <h2>Readiness discussion checklist</h2>
   <div class="checklist">
-   <div class="check">POC functionality demonstrated in target environment</div>
-   <div class="check">Recommendation policy reviewed by an SME</div>
-   <div class="check">Subject/profile configuration validated</div>
-   <div class="check">Integration contracts reviewed with adopter</div>
-   <div class="check">Security and privacy assessment completed</div>
-   <div class="check">Load, reliability and recovery tested</div>
-   <div class="check">Deployment and monitoring model agreed</div>
-   <div class="check">Licensing and code ownership reviewed</div>
+   <div class="check">Curriculum and content alignment agreed</div>
+   <div class="check">SME ownership and review process agreed</div>
+   <div class="check">Learner identity and data requirements understood</div>
+   <div class="check">AI provider and hosting choice evaluated</div>
+   <div class="check">Privacy, consent and retention requirements reviewed</div>
+   <div class="check">Integration scope and responsibilities agreed</div>
+   <div class="check">Pilot success measures defined</div>
+   <div class="check">Commercial, licensing and support terms agreed</div>
   </div>
-  <p class="small">This is a readiness checklist, not a statement that these enterprise checks have already been completed.</p>
+  <p class="small">This is a buyer-readiness checklist, not a statement that these enterprise checks have already been completed.</p>
  </section>
- <div class="audience-note">For decision-makers evaluating roadmap, technical risk, investment and readiness for a pilot or integration.</div>
+ <div class="audience-note">For decision-makers evaluating a pilot, integration or product partnership.</div>
 </section>
 </main>
-<footer class="footer">Adaptive Learning · Product & Solution Overview · Prepared as a living POC reference. Current-state statements are based on the supplied configuration and backend source snapshots; proposed capabilities are labelled as future work.</footer>
+<footer class="footer">Adaptive Learning · Product Overview · Buyer and partner discussion. Current-state statements reflect the demonstrated proof of concept and user-reported runtime tests; future capabilities and adopter-specific work are labelled accordingly.</footer>
 <script>
 const tabs=[...document.querySelectorAll('[role="tab"]')];
 const panels=[...document.querySelectorAll('[role="tabpanel"]')];

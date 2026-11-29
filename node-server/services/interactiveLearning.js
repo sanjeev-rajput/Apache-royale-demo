@@ -64,7 +64,8 @@ async function askLlm({ generateStructuredResponse, messages, temperature = 0.3,
     userPayload,
     temperature,
     maxTokens,
-    timeoutMs: 60000
+    timeoutMs: 60000,
+    feature: "interactive_learning"
   });
 }
 

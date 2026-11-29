@@ -1,6 +1,5 @@
-import { generateAssessment } from "./adaptiveAssessmentGenerator.js";
-import { validateAssessmentPayload, toLearnerAssessment } from "./adaptiveAssessmentValidator.js";
-import { verifyAdaptiveAssessment } from "./adaptiveAssessmentVerifier.js";
+import { toLearnerAssessment } from "./adaptiveAssessmentValidator.js";
+import { prepareAdaptiveAssessment } from "./adaptiveAssessmentOrchestrator.js";
 import { adaptiveAssessmentAttemptManager } from "./adaptiveAssessmentAttemptManager.js";
 import { evaluateAnswers } from "./adaptiveAssessmentEvaluator.js";
 import { isAdaptiveAssessmentVerificationEnabled } from "./adaptiveAssessmentVerificationConfig.js";
@@ -21,56 +20,20 @@ function normalizeContext(input = {}) {
   return context;
 }
 
-function verifyInBackground(assessment, context) {
-  // Verification is a diagnostic quality signal only. It must never delay or
-  // prevent delivery of a structurally valid assessment to the learner.
-  void verifyAdaptiveAssessment(assessment, context)
-    .then(result => {
-      if (result.accepted) {
-        console.info(`[Adaptive Assessment Verification] Passed ${result.verifiedCount}/${result.questionCount} questions.`);
-      } else {
-        console.warn("[Adaptive Assessment Verification] Review flagged generated content:", result.failures);
-      }
-    })
-    .catch(error => {
-      console.warn("[Adaptive Assessment Verification] Background check unavailable:", error.message);
-    });
-}
-
 export async function createAdaptiveAssessment(inputContext) {
   const context = normalizeContext(inputContext);
-  let retryHint = "";
-  let lastFailure = null;
+  const assessment = await prepareAdaptiveAssessment(context, {
+    verificationEnabled: isAdaptiveAssessmentVerificationEnabled()
+  });
 
-  // Keep one bounded retry for malformed generated structure. This is
-  // independent of the optional second-model verification setting.
-  for (let attemptNumber = 1; attemptNumber <= 2; attemptNumber++) {
-    let assessment;
-    try {
-      assessment = validateAssessmentPayload(await generateAssessment({ ...context, assessmentRetryHint: retryHint }));
-    } catch (error) {
-      lastFailure = error;
-      console.warn(`[Adaptive Assessment] Generation/structure attempt ${attemptNumber} failed:`, error.message);
-      retryHint = `Correct the structural validation error: ${error.message}. Return all five complete questions and four non-empty options per question.`;
-      continue;
-    }
-
-    const attempt = adaptiveAssessmentAttemptManager.create({ assessment, context });
-    if (isAdaptiveAssessmentVerificationEnabled()) {
-      verifyInBackground(assessment, context);
-    }
-    return {
-      attemptId: attempt.attemptId,
-      expiresAt: attempt.expiresAt,
-      assessment: toLearnerAssessment(assessment)
-    };
-  }
-
-  const error = new Error("AI assessment questions could not be generated in the required question format. Please try again or use the Question Bank.");
-  error.statusCode = 502;
-  error.code = "ADAPTIVE_ASSESSMENT_GENERATION_FAILED";
-  error.cause = lastFailure || undefined;
-  throw error;
+  // Attempts are created only after structural validation and, when enabled,
+  // successful independent semantic verification.
+  const attempt = adaptiveAssessmentAttemptManager.create({ assessment, context });
+  return {
+    attemptId: attempt.attemptId,
+    expiresAt: attempt.expiresAt,
+    assessment: toLearnerAssessment(assessment)
+  };
 }
 
 export function submitAdaptiveAssessment({ attemptId, answers }) {

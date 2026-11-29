@@ -1,7 +1,8 @@
 import { generateStructuredResponse } from "../../services/llmProvider.js";
 import { getConfigPath } from "../../services/configPath.js";
 import fs from "node:fs/promises";
-import { validateAssessmentPayload } from "./adaptiveAssessmentValidator.js";
+import { getAdaptiveAssessmentQuestionRange } from "./adaptiveAssessmentQuestionConfig.js";
+import { configProp } from "../../services/configProp.js";
 
 async function resolveProfileGuidance(context) {
   const profileId = String(context.instructionProfileId || "").trim();
@@ -28,9 +29,60 @@ async function resolveProfileGuidance(context) {
   }
 }
 
+function buildAssessmentJsonSchema(questionCount, explanationMaxCharacters) {
+  const optionSchema = {
+    type: "object",
+    properties: {
+      id: { type: "string", enum: ["A", "B", "C", "D"] },
+      text: { type: "string", minLength: 1, maxLength: 300 }
+    },
+    required: ["id", "text"],
+    additionalProperties: false
+  };
+
+  const questionSchema = {
+    type: "object",
+    properties: {
+      id: { type: "string", minLength: 1, maxLength: 40 },
+      prompt: { type: "string", minLength: 1, maxLength: 1000 },
+      options: {
+        type: "array",
+        minItems: 4,
+        maxItems: 4,
+        items: optionSchema
+      },
+      correctOptionId: { type: "string", enum: ["A", "B", "C", "D"] },
+      explanation: {
+        type: "string",
+        minLength: 1,
+        maxLength: explanationMaxCharacters
+      }
+    },
+    required: ["id", "prompt", "options", "correctOptionId", "explanation"],
+    additionalProperties: false
+  };
+
+  return {
+    type: "object",
+    properties: {
+      title: { type: "string", minLength: 1, maxLength: 160 },
+      instructions: { type: "string", minLength: 1, maxLength: 500 },
+      questions: {
+        type: "array",
+        minItems: questionCount,
+        maxItems: questionCount,
+        items: questionSchema
+      }
+    },
+    required: ["title", "instructions", "questions"],
+    additionalProperties: false
+  };
+}
+
 export async function generateAssessment(context) {
   const profileGuidance = await resolveProfileGuidance(context);
   const language = String(context.language || "English").trim();
+  const questionRange = getAdaptiveAssessmentQuestionRange();
 
   const systemPrompt = `
 You are an assessment-question writer for a K-12 learning platform.
@@ -58,12 +110,15 @@ Return one JSON object with exactly this structure:
 }
 
 Mandatory rules:
-- Produce exactly five questions.
-- Every question must have exactly four distinct options with IDs A, B, C and D.
-- Exactly one option must be correct for each question.
-- Use exactly one correctOptionId from A, B, C or D.
+- Return exactly ${questionRange.min} questions. Do not return fewer or more.
+- For EVERY question, return an options array containing exactly FOUR objects: A, B, C and D, each with a non-empty text value.
+- Never omit an option. Never combine options. Never return fewer than four options.
+- Exactly one option must be correct for each question; correctOptionId must match one of A, B, C or D.
 - Do not reveal the correct answer in the prompt or option wording.
 - Follow the supplied SME profile guidance for educational quality and grade-band expectations.
+- Every explanation must be at most ${configProp.adaptiveAssessment.explanationMaxSentences} sentences AND at most ${configProp.adaptiveAssessment.explanationMaxCharacters} characters including spaces.
+- Prefer ONE short sentence. Do not use multiple clauses separated by semicolons as a way to extend the explanation.
+- Do not repeat the question, answer option, or the same idea in the explanation.
 - Output language: ${language}.
 - Return valid JSON only. No Markdown fences or commentary.
 ${context.assessmentRetryHint ? `\nRETRY CORRECTION:\n${context.assessmentRetryHint}` : ""}
@@ -81,10 +136,16 @@ ${context.assessmentRetryHint ? `\nRETRY CORRECTION:\n${context.assessmentRetryH
   const raw = await generateStructuredResponse({
     systemPrompt,
     userPayload,
-    temperature: 0.2,
-    maxTokens: 2200,
-    timeoutMs: Number(process.env.ASSESSMENT_AI_TIMEOUT_MS || 90000)
+    temperature: context.assessmentRetryHint ? 0.1 : 0.2,
+    maxTokens: Math.min(2200, 400 + (questionRange.max * 300)),
+    // Ollama supports JSON Schema constrained output. Other providers retain
+    // their existing JSON-object mode and receive the same explicit prompt.
+    feature: "adaptive_ai_assessment",
+    jsonSchema: buildAssessmentJsonSchema(
+      questionRange.min,
+      configProp.adaptiveAssessment.explanationMaxCharacters
+    )
   });
 
-  return validateAssessmentPayload(raw);
+  return raw;
 }
