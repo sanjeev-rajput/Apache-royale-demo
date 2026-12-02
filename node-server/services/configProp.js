@@ -25,5 +25,10 @@ export const configProp = Object.freeze({
   agentModelDiscovery: Object.freeze({
     maxDiscoveredModels: 40,
     timeoutMs: 12000
+  }),
+  anonymousUsage: Object.freeze({
+    enabled: true,
+    dailyPromptLimit: 10,
+    timezone: "Asia/Kolkata"
   })
 });

@@ -6,7 +6,7 @@
           itemsHorizontalAlign="itemsCenter"
           itemsVerticalAlign="itemsCenter"
           gap="1"
-          initComplete="initializeAgent()">
+          initComplete="preInit()">
 
     <fx:Script>
         <![CDATA[
@@ -19,6 +19,7 @@
             import views.actionitemviews.learning.AiResponse;
             import org.apache.royale.utils.Timer;
             import org.apache.royale.jewel.VGroup;
+            import com.model.AuthenticationManager;
 
             // Agentic Learning owns its own conversation state.
             private var conversationHistory:Array = [];
@@ -38,8 +39,17 @@
             private var activePracticeParent:Object;
             private var resourceSequence:int = 0;
 
+            private function preInit():void {
+                AuthenticationManager.ensureAuthenticated(
+                    "Agentic Learning",
+                    initializeAgent
+                );
+            }
+
             private function initializeAgent():void
             {
+
+                
                 trace("Agentic Learning initialized.");
                 document.body.classList.add("chatbot-page");
                 addAgentMessage(

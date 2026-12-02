@@ -20,6 +20,7 @@
             import com.util.StringUtil;
             import views.actionitemviews.learning.ImportExportChat;
             import org.apache.royale.utils.callLater;
+            import org.apache.royale.storage.providers.LocalStorageProvider;
             import com.event.DsEvent;
             import com.unhurdle.spectrum.BarLoader;
             
@@ -28,10 +29,17 @@
             private var httpService:ServiceLoader;
             private var thinkingLabel:BarLoader;
             private var sUrl:String = Config.apiBaseUrl;
+            private var requestInProgress:Boolean = false;
 
-            // One conversation ID is reused for the lifetime of this chatbot.
-            // Node owns the actual conversation state.
+            // conversationId identifies one chat conversation on the Node side.
+            // anonymousUserId identifies this browser for daily free-prompt limits.
             private var conversationId:String = "";
+            private var anonymousUserId:String = "";
+            private static const ANONYMOUS_ID_STORAGE_KEY:String = "ai-k12-anonymous-id-v1";
+            private static const DAILY_LIMIT_DATE_STORAGE_KEY:String = "ai-k12-daily-limit-date-v1";
+            private var dailyLimitReached:Boolean = false;
+            private var dailyLimitMessageShown:Boolean = false;
+            private var localStorage:LocalStorageProvider = new LocalStorageProvider();
 
             // Ordered transcript: chat messages and learning-module cards.
             private var transcriptEntries:Array = [];
@@ -44,6 +52,9 @@
 
             private function sendMessage():void
             {
+                if (requestInProgress)
+                    return;
+
                 var message:String = questionInput.text;
 
                 if (!message ||
@@ -52,10 +63,88 @@
                     return;
                 }
 
+                // A local lock prevents another chat prompt POST. Before
+                // rejecting a retry, ask Node for a lightweight status check
+                // so a newly granted exemption can take effect immediately.
+                if (refreshDailyLimitState())
+                {
+                    checkUsageStatusBeforeRetry();
+                    return;
+                }
+
                 questionInput.text = "";
                 addChatMessage("You", message);
-
                 sendToChat(message);
+            }
+
+            // --------------------------------------------------
+            // Daily usage status recheck (only used while locally locked)
+            // --------------------------------------------------
+
+            private function checkUsageStatusBeforeRetry():void
+            {
+                if (requestInProgress)
+                    return;
+
+                requestInProgress = true;
+                questionInput.disabled = true;
+                askButton.disabled = true;
+                showThinkingIndicator();
+                try
+                {
+                    httpService = new ServiceLoader();
+                    httpService.reqMethod = "GET";
+                    var statusUrl:String = sUrl + "chat/usage-status?anonymousId=" + getAnonymousUserId();
+                    httpService.loadJData(
+                        statusUrl,
+                        usageStatusLoadEventHandler,
+                        ServiceLoader.DATA_TYPE_JSON,
+                        usageStatusErrorEventHandler,
+                        false
+                    );
+                }
+                catch (err:Error)
+                {
+                    trace("Usage status check failed: " + err.message);
+                    addChatMessage("Tutor", "Unable to verify your prompt access right now. Please try again.");
+                    finishRequest();
+                }
+            }
+
+            private function usageStatusLoadEventHandler(d:Object):void
+            {
+                if (d != null && d.allowed === true)
+                {
+                    clearDailyLimitLock();
+                    finishRequest();
+                    // The original text is still in the input; now submit it.
+                    sendMessage();
+                    return;
+                }
+
+                applyDailyLimitUi();
+                finishRequest();
+            }
+
+            private function usageStatusErrorEventHandler(event:Event):void
+            {
+                addChatMessage("Tutor", "Unable to verify your prompt access right now. Please try again.");
+                trace("Usage status request failed: " + event.toString());
+                finishRequest();
+            }
+
+            private function clearDailyLimitLock():void
+            {
+                dailyLimitReached = false;
+                dailyLimitMessageShown = false;
+                try
+                {
+                    localStorage.setItem(DAILY_LIMIT_DATE_STORAGE_KEY, "");
+                }
+                catch (storageWriteError:Error)
+                {
+                    trace("Daily limit state clear failed: " + storageWriteError.message);
+                }
             }
 
             // --------------------------------------------------
@@ -64,6 +153,10 @@
 
             private function sendToChat(message:String):void
             {
+                if (requestInProgress)
+                    return;
+
+                requestInProgress = true;
                 questionInput.disabled = true;
                 askButton.disabled = true;
                 showThinkingIndicator();
@@ -74,9 +167,12 @@
 
                     // ServiceLoader.loadJData() accepts five parameters.
                     // POST data is supplied through reqData.
+                    // The anonymous ID is generated/retrieved only when Ask is used.
+                    // It remains stable across conversations and browser reloads.
                     var requestData:Object = {
                         conversationId: conversationId,
-                        message: message
+                        message: message,
+                        anonymousId: getAnonymousUserId()
                     };
                     httpService.reqData = JSON.stringify(requestData);
                     var requestUrl:String = sUrl + "chat";
@@ -138,6 +234,16 @@
                     {
                         addActivity(item);
                     }
+                }
+
+                // The successful response for the 10th accepted prompt tells
+                // the browser that no more prompts remain. Lock immediately,
+                // without sending an 11th request just to discover the limit.
+                if (d.usage != null && d.usage.remaining != null &&
+                    int(d.usage.remaining) <= 0)
+                {
+                    markDailyLimitReached(String(d.usage.date));
+                    applyDailyLimitUi();
                 }
 
                 finishRequest();
@@ -298,9 +404,11 @@
                     }
                 }
 
-                // A restored transcript is visual history, not a restored server session.
-                conversationId = "chat-" + String(new Date().time) + "-" +
-                    String(int(Math.random() * 1000000));
+                // A cleared/imported transcript starts a new chat conversation.
+                // The anonymousUserId is deliberately untouched, so the daily
+                // prompt allowance does not reset.
+                conversationId = createConversationId();
+                trace("Learning chatbot conversation reset: " + conversationId);
             }
 
             // --------------------------------------------------
@@ -378,7 +486,10 @@
 
             private function finishRequest():void
             {
+                requestInProgress = false;
                 hideThinkingIndicator();
+                // Keep the input available; a locally locked browser checks
+                // the server's current exemption/usage status before retrying.
                 questionInput.disabled = false;
                 askButton.disabled = false;
                 questionInput.focus();
@@ -388,13 +499,68 @@
                 event:Event
             ):void
             {
-                addChatMessage(
-                    "Tutor",
-                    "Unable to connect to the learning service. " +
-                    "Please try again."
-                );
+                var status:int = 0;
+                var responseText:String = "";
+                var response:Object = null;
 
-                trace(event.toString());
+                // HTTPService is the event target supplied by ServiceLoader.
+                try
+                {
+                    var responseSource:Object = event.target;
+                    if (responseSource != null)
+                    {
+                        status = int(responseSource["status"]);
+                        responseText = String(responseSource["data"] || "");
+                    }
+                }
+                catch (responseReadError:Error)
+                {
+                    trace("Unable to read chat error response: " + responseReadError.message);
+                }
+
+                if (responseText != "")
+                {
+                    try { response = JSON.parse(responseText); }
+                    catch (parseError:Error) { response = null; }
+                }
+
+                var remainingPrompts:int = -1;
+                if (response != null && response.usage != null &&
+                    response.usage.remaining != null)
+                {
+                    remainingPrompts = int(response.usage.remaining);
+                }
+
+                if ((status == 429) ||
+                    (response != null && String(response.code) == "DAILY_LIMIT_REACHED") ||
+                    remainingPrompts == 0)
+                {
+                    if (response != null && response.error != null &&
+                        String(response.error) != "" && status != 429)
+                    {
+                        addChatMessage("Tutor", String(response.error));
+                    }
+                    var serverDate:String = getIndiaDateKey();
+                    if (response != null && response.usage != null && response.usage.date != null)
+                        serverDate = String(response.usage.date);
+                    else if (response != null && response.date != null)
+                        serverDate = String(response.date);
+                    markDailyLimitReached(serverDate);
+                    applyDailyLimitUi();
+                }
+                else if (response != null && response.error != null && String(response.error) != "")
+                {
+                    addChatMessage("Tutor", String(response.error));
+                }
+                else
+                {
+                    addChatMessage(
+                        "Tutor",
+                        "Unable to connect to the learning service. Please try again."
+                    );
+                }
+
+                trace("Chat request failed. HTTP status: " + status + " " + event.toString());
                 finishRequest();
             }
 
@@ -410,17 +576,140 @@
             private function initializeChat():void
             {
                 document.body.classList.add("chatbot-page");
-                // Keep one stable ID for this browser-side chat session.
-                conversationId =
-                    "chat-" +
-                    String(new Date().time) +
-                    "-" +
-                    String(int(Math.random() * 1000000));
 
-                trace(
-                    "Learning chatbot conversationId: " +
-                    conversationId
-                );
+                // Each new page/chat gets its own conversation context.
+                // The separate anonymous ID is created lazily on the first Ask.
+                conversationId = createConversationId();
+                trace("Learning chatbot conversationId: " + conversationId);
+
+                // Restore a previously confirmed daily-limit lock after reload.
+                // A retry while locked rechecks server-side exemptions dynamically.
+                if (refreshDailyLimitState())
+                    applyDailyLimitUi();
+            }
+
+            // Uses a fixed UTC+05:30 offset so the daily lock follows the
+            // server's Asia/Kolkata calendar day regardless of browser locale.
+            private function getIndiaDateKey():String
+            {
+                var indiaNow:Date = new Date(new Date().time + 330 * 60 * 1000);
+                var year:String = String(indiaNow.getUTCFullYear());
+                var month:String = String(indiaNow.getUTCMonth() + 1);
+                var day:String = String(indiaNow.getUTCDate());
+                if (month.length < 2) month = "0" + month;
+                if (day.length < 2) day = "0" + day;
+                return year + "-" + month + "-" + day;
+            }
+
+            // Returns true while a server-confirmed lock is valid for today.
+            private function refreshDailyLimitState():Boolean
+            {
+                var storedDate:String = "";
+                try
+                {
+                    storedDate = String(localStorage.getItem(DAILY_LIMIT_DATE_STORAGE_KEY) || "");
+                }
+                catch (storageReadError:Error)
+                {
+                    trace("Daily limit state read failed: " + storageReadError.message);
+                }
+
+                dailyLimitReached = storedDate == getIndiaDateKey();
+                if (!dailyLimitReached)
+                {
+                    dailyLimitMessageShown = false;
+                    try
+                    {
+                        localStorage.setItem(DAILY_LIMIT_DATE_STORAGE_KEY, "");
+                    }
+                    catch (storageWriteError:Error)
+                    {
+                        trace("Daily limit state reset failed: " + storageWriteError.message);
+                    }
+                }
+                return dailyLimitReached;
+            }
+
+            private function markDailyLimitReached(serverDate:String):void
+            {
+                var dateToStore:String = serverDate;
+                if (!/^\d{4}-\d{2}-\d{2}$/.test(dateToStore))
+                    dateToStore = getIndiaDateKey();
+
+                dailyLimitReached = dateToStore == getIndiaDateKey();
+                if (dailyLimitReached)
+                {
+                    try
+                    {
+                        localStorage.setItem(DAILY_LIMIT_DATE_STORAGE_KEY, dateToStore);
+                    }
+                    catch (storageWriteError:Error)
+                    {
+                        trace("Daily limit state write failed: " + storageWriteError.message);
+                    }
+                }
+            }
+
+            private function applyDailyLimitUi():void
+            {
+                dailyLimitReached = true;
+                // Leave controls enabled so a still-open tab can resume after
+                // midnight. sendMessage() blocks all requests while today's
+                // local lock is active.
+                if (!dailyLimitMessageShown)
+                {
+                    addChatMessage(
+                        "Tutor",
+                        "⚠️ **You've used all 10 free prompts for today. Your free prompts will be available again tomorrow.⚠️ **"
+                    );
+                    dailyLimitMessageShown = true;
+                }
+            }
+
+            private function createConversationId():String
+            {
+                return "chat-" + String(new Date().time) + "-" +
+                    String(int(Math.random() * 1000000000));
+            }
+
+            // Called only when a prompt is submitted. The same browser ID is
+            // reused across prompts, cleared chats, and browser reloads.
+            private function getAnonymousUserId():String
+            {
+                if (anonymousUserId != null && anonymousUserId.length > 0)
+                    return anonymousUserId;
+
+                try
+                {
+                    anonymousUserId = String(
+                        localStorage.getItem(ANONYMOUS_ID_STORAGE_KEY) || ""
+                    );
+                }
+                catch (storageReadError:Error)
+                {
+                    trace("Anonymous ID storage read failed: " + storageReadError.message);
+                }
+
+                if (!/^[A-Za-z0-9_-]{20,80}$/.test(anonymousUserId))
+                {
+                    anonymousUserId = "ak12-" + String(new Date().time) + "-" +
+                        String(int(Math.random() * 1000000000)) + "-" +
+                        String(int(Math.random() * 1000000000));
+
+                    try
+                    {
+                        localStorage.setItem(ANONYMOUS_ID_STORAGE_KEY, anonymousUserId);
+                    }
+                    catch (storageWriteError:Error)
+                    {
+                        trace("Anonymous ID storage write failed: " + storageWriteError.message);
+                    }
+                }
+
+                if (anonymousIdLabel != null)
+                    anonymousIdLabel.text = "Your access ID: " + anonymousUserId;
+
+                return anonymousUserId;
             }
 
             private function multiLingualSelection(event:Event):void {
@@ -449,6 +738,7 @@
         <sp:Button text="Clear" click="restoreTranscript([])" className="clear-conversation-btn"/>
         <j:Spacer/>
         <j:Label id="selectedLang" className="language-label"/>
+        <j:Label id="anonymousIdLabel" text="Access ID appears after your first question" className="language-label"/>
     </j:HGroup>
     <j:VGroup id="resultsContainer" height="100%" width="100%" gap="1">
         <j:Label text="Learning Chatbot"/>

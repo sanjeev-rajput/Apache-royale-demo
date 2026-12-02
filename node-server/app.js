@@ -16,6 +16,7 @@ import agentRoutes from './routes/agent.js';
 import assessmentRoutes from './routes/assessment.js';
 import questionBankRoutes from './routes/questionBank.js';
 import adaptiveLearningRoutes from './routes/adaptiveLearning.js';
+import authRoutes from './routes/auth.js';
 import { questionBankRepository } from './services/questionBank/questionBankRepository.js';
 
 const app = express();
@@ -24,9 +25,11 @@ app.use(cors({
   origin: [
     'http://localhost:5500',
     'http://127.0.0.1:5500',
+    'http://127.0.0.1:5501',
     'https://sanjeev-rajput.github.io',
     'http://localhost:8501'
-  ]
+  ],
+  credentials: true
 }));
 
 const __filename = fileURLToPath(import.meta.url);
@@ -96,5 +99,6 @@ app.use('/api/chat', chatRoutes);
 app.use('/api/multilingual', multilingualRoutes);
 app.use('/api/agent', agentRoutes);
 app.use('/api/adaptive-learning', adaptiveLearningRoutes);
+app.use('/api/auth', authRoutes);
 
 export default app;

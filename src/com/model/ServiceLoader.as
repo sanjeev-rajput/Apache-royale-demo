@@ -88,7 +88,12 @@ package com.model{
 
         private function errorEventHandler(event:Event):void{
            DsPreloader.instance.remvoePreloader("serviceLoader");
-           AppAlert.show(AppAlert.ERROR, "errorEventHandler ERROR!!! <br>" + event.target)
+           // HTTP 400/429 are expected API responses (for example, invalid
+           // anonymous identity or exhausted daily allowance). Let the caller
+           // display the server's JSON message instead of a generic alert.
+           if (_service.status != 400 && _service.status != 429) {
+               AppAlert.show(AppAlert.ERROR, "errorEventHandler ERROR!!! <br>" + event.target);
+           }
            if(_errorCallback !=null)_errorCallback(event);
         }
 

@@ -1,121 +1,338 @@
 package views.actionitemviews.googleauth
 {
+    import org.apache.royale.events.EventDispatcher;
+    import com.model.Config;
 
-    import org.apache.royale.storage.LocalStorage;
-
-    public class GoogleAuthController{
-
+    /**
+     * Google OAuth authorization-code controller.
+     *
+     * Google returns a one-time authorization code. This controller sends
+     * that code to the Node.js authentication endpoint. The backend performs
+     * the Google code exchange, verifies the identity and creates the
+     * application session cookie.
+     */
+    public class GoogleAuthController extends EventDispatcher
+    {
         private var clientId:String = "325321481422-922iubijkj20tscc4ghhgqkibglglbvf.apps.googleusercontent.com";
-        private var redirectUri:String = "https://sanjeev-rajput.github.io/Apache-royale-demo/";
-        private var scopes:String = "profile email openid";
-        
-        private static var instance:GoogleAuthController;
-        private var isLoggedIn:Boolean = false;
-        private var gAuth:LocalStorage;
-        private var userDetails:Object;
 
-        public static const LOGIN_COMPLETE:String = "loginComplete";
-        public static const LOGIN_REQUIRED:String = "loginRequired";
+        private var codeClient:Object;
+        private var sdkLoading:Boolean = false;
+        private var sdkReady:Boolean = false;
+        private var authRequest:Object;
+        private var sessionRequest:Object;
 
-        private function GoogleAuthController(){
-            if(instance){
-                throw new Error("Singleton class. Use getInstance() to get the single instance of this class.");
-            }
-            gAuth = new LocalStorage();
+        public static const AUTH_CODE_RECEIVED:String = "googleAuthCodeReceived";
+        public static const AUTH_LOGIN_SUCCESS:String = "googleAuthLoginSuccess";
+        public static const AUTH_ERROR:String = "googleAuthError";
+        public static const AUTH_READY:String = "googleAuthReady";
+        public static const AUTH_SESSION_CHECK_COMPLETE:String = "googleAuthSessionCheckComplete";
+
+        public function GoogleAuthController()
+        {
+            super();
         }
 
-        public static function getInstance():GoogleAuthController{
-            if(!instance){
-                instance = new GoogleAuthController();
-            }
-            return instance;
+        /**
+         * Start loading Google Identity Services after the view has attached
+         * its event listeners.
+         */
+        public function initialize():void
+        {
+            loadGoogleIdentityServices();
         }
 
-        // -----------------------------------------------------
-        // Trigger Google login
-        // -----------------------------------------------------
-        public function login():void{
-            var authUrl:String =
-                "https://accounts.google.com/o/oauth2/v2/auth" +
-                "?response_type=token" +
-                "&client_id=" + encodeURIComponent(clientId) +
-                "&redirect_uri=" + encodeURIComponent(redirectUri) +
-                "&scope=" + encodeURIComponent(scopes) +
-                "&prompt=select_account";
-            window.location = authUrl as Location
-            gAuth.setItem("sanjeev", "12345")
-        }
+        private function loadGoogleIdentityServices():void
+        {
+            if (sdkReady || sdkLoading)
+                return;
 
-        /** Parse access_token from URL when user returns */
-        public function extractAccessTokenFromUrl():String{
-            var hash:String = window.location.hash;
-            
-            if (hash && hash.indexOf("access_token") != -1)
+            sdkLoading = true;
+
+            try
             {
-                var parts:Array = hash.substring(1).split("&");
-                for each (var p:String in parts)
+                var browserWindow:Object = window;
+                var browserDocument:Object = document;
+
+                if (browserWindow["google"] != null &&
+                    browserWindow["google"].accounts != null &&
+                    browserWindow["google"].accounts.oauth2 != null)
                 {
-                    var kv:Array = p.split("=");
-                    if (kv[0] == "access_token") return kv[1];
+                    onGoogleSdkLoaded();
+                    return;
                 }
+
+                var script:Object = browserDocument.createElement("script");
+                script.src = "https://accounts.google.com/gsi/client";
+                script.async = true;
+                script.defer = true;
+                script.onload = onGoogleSdkLoaded;
+                script.onerror = onGoogleSdkError;
+                browserDocument.head.appendChild(script);
             }
-            return null;
+            catch (error:Error)
+            {
+                sdkLoading = false;
+                dispatchAuthError("Unable to load Google sign-in. Please check your internet connection.");
+            }
         }
 
-        /** Make API call using the OAuth token 
-        public function getUserProfile(token:String, callback:Function):void{
-            var script:String = 
-            "function(token) {" +
-            " return fetch('https://www.googleapis.com/oauth2/v3/userinfo', {" +
-            "   headers: { Authorization: 'Bearer ' + token }" +
-            " }).then(r=>r.json());" +
-            "}";
+        private function onGoogleSdkLoaded(event:Object = null):void
+        {
+            sdkLoading = false;
 
-            ExternalInterface.call(script, token, function(data:Object):void {
-                callback(data);
+            try
+            {
+                var browserWindow:Object = window;
+                var google:Object = browserWindow["google"];
+
+                if (google == null || google.accounts == null || google.accounts.oauth2 == null)
+                    throw new Error("Google Identity Services did not initialise.");
+
+                codeClient = google.accounts.oauth2.initCodeClient({
+                    client_id: clientId,
+                    scope: "openid email profile",
+                    ux_mode: "popup",
+                    callback: onGoogleCodeResponse,
+                    error_callback: onGooglePopupError
+                });
+
+                sdkReady = true;
+                dispatchEvent({ type: AUTH_READY });
+            }
+            catch (error:Error)
+            {
+                dispatchAuthError("Google sign-in could not be initialised. Please try again later.");
+            }
+        }
+
+        private function onGoogleSdkError(event:Object = null):void
+        {
+            sdkLoading = false;
+            sdkReady = false;
+            dispatchAuthError("Google sign-in could not be loaded. Please check your internet connection.");
+        }
+
+        /**
+         * Restores an existing application session using the HttpOnly cookie.
+         * This request must include credentials so the browser sends the cookie.
+         */
+        public function checkSession():void
+        {
+            try
+            {
+                var browserWindow:Object = window;
+                var xhrClass:Class = browserWindow["XMLHttpRequest"] as Class;
+                sessionRequest = new xhrClass();
+                sessionRequest.open("GET", Config.apiBaseUrl + "auth/session", true);
+                sessionRequest.withCredentials = true;
+                sessionRequest.timeout = 15000;
+                sessionRequest.onreadystatechange = onSessionCheckResponse;
+                sessionRequest.onerror = onSessionCheckError;
+                sessionRequest.ontimeout = onSessionCheckError;
+                sessionRequest.send();
+            }
+            catch (error:Error)
+            {
+                sessionRequest = null;
+                // A thrown request setup error means the session status is unknown.
+                dispatchSessionCheckComplete(false, null, false);
+            }
+        }
+
+        private function onSessionCheckResponse(event:Object = null):void
+        {
+            if (sessionRequest == null || sessionRequest.readyState != 4)
+                return;
+
+            var status:int = int(sessionRequest.status);
+            var response:Object;
+            try
+            {
+                response = JSON.parse(String(sessionRequest.responseText || "{}"));
+            }
+            catch (parseError:Error)
+            {
+                sessionRequest = null;
+                dispatchSessionCheckComplete(false, null, false);
+                return;
+            }
+
+            sessionRequest = null;
+
+            // The backend confirms no session with HTTP 200, success=true,
+            // authenticated=false. Any other response is not a verified result.
+            var available:Boolean = status == 200 &&
+                response != null &&
+                response["success"] === true &&
+                (response["authenticated"] === true ||
+                 response["authenticated"] === false);
+
+            var authenticated:Boolean = available &&
+                response["authenticated"] === true &&
+                response["user"] != null;
+            var user:Object = authenticated ? response["user"] : null;
+
+            if (authenticated)
+            {
+                dispatchEvent({
+                    type: AUTH_LOGIN_SUCCESS,
+                    user: user
+                });
+            }
+            else if (available && response["authenticated"] === true)
+            {
+                available = false;
+            }
+
+            dispatchSessionCheckComplete(authenticated, user, available);
+        }
+
+        private function onSessionCheckError(event:Object = null):void
+        {
+            sessionRequest = null;
+            // Network errors/timeouts leave the session status unknown.
+            dispatchSessionCheckComplete(false, null, false);
+        }
+
+        private function dispatchSessionCheckComplete(
+            authenticated:Boolean, user:Object, available:Boolean):void
+        {
+            dispatchEvent({
+                type: AUTH_SESSION_CHECK_COMPLETE,
+                authenticated: authenticated,
+                user: user,
+                available: available
             });
-        }*/
+        }
 
-        // -----------------------------------------------------
-        // Load token from localStorage
-        // -----------------------------------------------------
-        public function checkExistingLogin():Boolean{
-            var tokenStr:Object = gAuth.getItem("sanjeev");
-
-            if (!tokenStr || tokenStr == "null")
+        /** Must be called directly from the learner's button click. */
+        public function login():void
+        {
+            if (!sdkReady || codeClient == null)
             {
-                console.log("no login token found");
-                isLoggedIn = false;
+                loadGoogleIdentityServices();
+                dispatchAuthError("Google sign-in is still loading. Please try again in a moment.");
+                return;
             }
 
-            try {
-                console.log("login token found", tokenStr);
-                isLoggedIn = true;
-                setLoginDetails(tokenStr);
-            }
-            catch (e:Error)
+            try
             {
-                console.log("no login token found"+e.message, "Error!!!");
-                isLoggedIn = false;
-                
+                codeClient.requestCode();
             }
-            return isLoggedIn;
+            catch (error:Error)
+            {
+                dispatchAuthError("Unable to open the Google sign-in window. Please try again.");
+            }
         }
 
-        public function getLoginDetails():Object{
-            return userDetails;
+        private function onGoogleCodeResponse(response:Object):void
+        {
+            if (response == null || response["code"] == null || String(response["code"]).length == 0)
+            {
+                dispatchAuthError("Google did not return an authorization code.");
+                return;
+            }
+
+            dispatchEvent({ type: AUTH_CODE_RECEIVED });
+            verifyAuthorizationCode(String(response["code"]));
         }
 
-        private function setLoginDetails(info:Object):void{
-            userDetails = info;
+        /**
+         * Sends the one-time Google authorization code to our backend.
+         * The browser is instructed to accept the backend's HttpOnly session
+         * cookie using withCredentials=true.
+         */
+        public function verifyAuthorizationCode(code:String):void
+        {
+            if (code == null || code.length == 0)
+            {
+                dispatchAuthError("Google did not return a valid authorization code.");
+                return;
+            }
+
+            try
+            {
+                var browserWindow:Object = window;
+                var xhrClass:Class = browserWindow["XMLHttpRequest"] as Class;
+                authRequest = new xhrClass();
+
+                authRequest.open("POST", Config.apiBaseUrl + "auth/google", true);
+                authRequest.withCredentials = true;
+                authRequest.timeout = 30000;
+                authRequest.setRequestHeader("Content-Type", "application/json");
+
+                authRequest.onreadystatechange = onBackendAuthResponse;
+                authRequest.onerror = onBackendAuthNetworkError;
+                authRequest.ontimeout = onBackendAuthTimeout;
+
+                authRequest.send(JSON.stringify({ code: code }));
+            }
+            catch (error:Error)
+            {
+                authRequest = null;
+                dispatchAuthError("Unable to contact the authentication service. Please check the server connection.");
+            }
         }
 
-        // -----------------------------------------------------
-        // Clear tokens
-        // -----------------------------------------------------
-        public function logout():void{
-            isLoggedIn = false;
-            gAuth.removeItem("sanjeev");
+        private function onBackendAuthResponse(event:Object = null):void
+        {
+            if (authRequest == null || authRequest.readyState != 4)
+                return;
+
+            var status:int = int(authRequest.status);
+            var response:Object;
+
+            try
+            {
+                response = JSON.parse(String(authRequest.responseText || "{}"));
+            }
+            catch (parseError:Error)
+            {
+                authRequest = null;
+                dispatchAuthError("The authentication server returned an unreadable response.");
+                return;
+            }
+
+            authRequest = null;
+
+            if (status >= 200 && status < 300 &&
+                response != null &&
+                response["authenticated"] === true)
+            {
+                dispatchEvent({
+                    type: AUTH_LOGIN_SUCCESS,
+                    user: response["user"]
+                });
+                return;
+            }
+
+            var message:String = "Google sign-in could not be verified. Please try again.";
+            if (response != null && response["error"] != null)
+                message = String(response["error"]);
+
+            dispatchAuthError(message);
+        }
+
+        private function onBackendAuthNetworkError(event:Object = null):void
+        {
+            authRequest = null;
+            dispatchAuthError("Cannot reach the authentication server. Check that Node.js is running and the API URL is correct.");
+        }
+
+        private function onBackendAuthTimeout(event:Object = null):void
+        {
+            authRequest = null;
+            dispatchAuthError("The authentication server took too long to respond. Please try again.");
+        }
+
+        private function onGooglePopupError(error:Object):void
+        {
+            dispatchAuthError("Google sign-in was cancelled or could not be completed.");
+        }
+
+        private function dispatchAuthError(message:String):void
+        {
+            dispatchEvent({ type: AUTH_ERROR, message: message });
         }
     }
 }

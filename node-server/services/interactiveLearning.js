@@ -48,7 +48,7 @@ function parseJson(text) {
   return JSON.parse(cleaned);
 }
 
-async function askLlm({ generateStructuredResponse, messages, temperature = 0.3, maxTokens = 350 }) {
+async function askLlm({ generateStructuredResponse, messages, temperature = 0.3, maxTokens = 350, jsonSchema }) {
   if (typeof generateStructuredResponse !== "function") {
     throw new Error("No structured-response provider was supplied to interactive practice.");
   }
@@ -64,6 +64,7 @@ async function askLlm({ generateStructuredResponse, messages, temperature = 0.3,
     userPayload,
     temperature,
     maxTokens,
+    jsonSchema,
     timeoutMs: 60000,
     feature: "interactive_learning"
   });
@@ -96,42 +97,111 @@ function validateDeterministicAnswer(question, options, answer, explanation, top
   };
 }
 
+const PRACTICE_QUESTION_SCHEMA = {
+  type: "object",
+  properties: {
+    question: { type: "string" },
+    options: {
+      type: "array",
+      items: { type: "string" },
+      minItems: 3,
+      maxItems: 3
+    },
+    answer: { type: "string" },
+    explanation: { type: "string" }
+  },
+  required: ["question", "options", "answer", "explanation"],
+  additionalProperties: false
+};
+
+function validatePracticeQuestion(result) {
+  const question = typeof result?.question === "string" ? result.question.trim() : "";
+  const options = Array.isArray(result?.options)
+    ? result.options.map(value => typeof value === "string" ? value.trim() : "")
+    : [];
+  const answer = typeof result?.answer === "string" ? result.answer.trim() : "";
+  const explanation = typeof result?.explanation === "string" ? result.explanation.trim() : "";
+
+  if (!question) return { valid: false, reason: "question must be a non-empty string" };
+  if (options.length !== 3 || options.some(option => !option)) {
+    return { valid: false, reason: "options must contain exactly three non-empty strings" };
+  }
+  if (new Set(options.map(normalize)).size !== 3) {
+    return { valid: false, reason: "all three options must be different" };
+  }
+  if (!answer || !options.some(option => normalize(option) === normalize(answer))) {
+    return { valid: false, reason: "answer must exactly match one of the three options" };
+  }
+  if (!explanation) return { valid: false, reason: "explanation must be a non-empty string" };
+  return { valid: true, question, options, answer, explanation };
+}
+
 async function generateQuestion(session, config) {
-  const result = await askLlm({
-    ...config,
-    temperature: 0.5,
-    maxTokens: 400,
-    messages: [
-      {
-        role: "system",
-        content: `Create exactly one multiple-choice practice question for a school student. Return JSON only with keys question, options, answer, explanation. options must be an array of exactly 3 short choices with only one correct answer. answer must exactly match the correct option. Ensure the answer and explanation are factually correct. Avoid ambiguous questions, multiple valid answers, and questions whose answer is included in the wording. Use simple, age-appropriate language and avoid concepts beyond the student's class. Topic: ${session.topic}. Class: ${session.grade}. Question number: ${session.asked + 1} of ${MAX_QUESTIONS}.`
-      },
+  const systemPrompt = `You are generating a school practice quiz question. Return exactly one JSON object matching the supplied JSON schema.
+
+Rules:
+- Generate exactly ONE multiple-choice question for ${session.grade} about ${session.topic}.
+- Provide exactly THREE options, no more and no fewer.
+- Every option must be a non-empty string and all three options must be different.
+- The answer field must be exactly the text of one option, copied character-for-character.
+- Provide a short, factually correct explanation.
+- Do not include A/B/C labels in the option strings; the application adds those labels.
+- Use simple, age-appropriate language and avoid concepts beyond the student's class.
+- Avoid ambiguous questions, multiple correct answers, and repeating earlier questions.
+- Return JSON only. No Markdown, code fences, introduction, or extra properties.
+- This is question ${session.asked + 1} of ${MAX_QUESTIONS}.`;
+
+  let validationError = "";
+  let validated;
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    const messages = [
+      { role: "system", content: systemPrompt },
       ...(session.previousQuestions.length
         ? [{ role: "user", content: `Do not repeat these earlier questions: ${JSON.stringify(session.previousQuestions)}` }]
+        : []),
+      ...(validationError
+        ? [{ role: "user", content: `Your previous response did not pass validation: ${validationError}. Generate a new question and obey the schema exactly. In particular, return exactly three distinct options and make answer exactly equal to one option.` }]
         : [])
-    ]
-  });
+    ];
 
-  const question = String(result.question || "").trim();
-  const options = Array.isArray(result.options)
-    ? result.options.map(value => String(value).trim()).filter(Boolean).slice(0, 3)
-    : [];
-  let answer = String(result.answer || "").trim();
-  let explanation = String(result.explanation || "").trim();
-  if (!question || options.length !== 3 || !answer || !options.some(option => normalize(option) === normalize(answer))) {
-    throw new Error("AI provider returned an invalid practice question");
+    try {
+      const result = await askLlm({
+        ...config,
+        temperature: attempt === 1 ? 0.2 : 0,
+        maxTokens: 700,
+        jsonSchema: PRACTICE_QUESTION_SCHEMA,
+        messages
+      });
+      const check = validatePracticeQuestion(result);
+      if (check.valid) {
+        validated = check;
+        break;
+      }
+      validationError = check.reason;
+    } catch (error) {
+      validationError = error.message || "the response was not valid JSON";
+      console.warn(`[Interactive practice] Question generation attempt ${attempt} failed: ${validationError}`);
+    }
   }
 
-  const validated = validateDeterministicAnswer(question, options, answer, explanation, session.topic);
-  answer = validated.answer;
-  const finalOptions = validated.options;
-  explanation = validated.explanation;
+  if (!validated) {
+    const error = new Error(`AI provider could not generate a valid practice question after 2 attempts (${validationError}).`);
+    error.code = "INVALID_PRACTICE_QUESTION";
+    throw error;
+  }
 
-  session.currentQuestion = { question, options: finalOptions, answer, explanation };
+  let { question, options, answer, explanation } = validated;
+  const deterministic = validateDeterministicAnswer(question, options, answer, explanation, session.topic);
+  answer = deterministic.answer;
+  options = deterministic.options;
+  explanation = deterministic.explanation;
+
+  // Commit quiz progress only after the question has passed validation.
+  session.currentQuestion = { question, options, answer, explanation };
   session.asked += 1;
   session.previousQuestions.push(question);
 
-  return `**Question ${session.asked} — ${session.topic} (${session.grade})**\n\n${question}\n\n${finalOptions.map((option, index) => `${String.fromCharCode(65 + index)}. ${option}`).join("\n")}\n\nReply with A, B, C, or your answer.`;
+  return `**Question ${session.asked} — ${session.topic} (${session.grade})**\n\n${question}\n\n${options.map((option, index) => `${String.fromCharCode(65 + index)}. ${option}`).join("\n")}\n\nReply with A, B, C, or your answer.`;
 }
 
 function yesOrNo(message) {
@@ -258,8 +328,21 @@ export async function handlePracticeMessage({
         sessions.delete(id);
         return { handled: true, reply: finalScore(existing, true), intent: "practice_end" };
       }
-      existing.awaitingContinue = false;
-      return { handled: true, reply: await generateQuestion(existing, config), intent: "practice_question" };
+      try {
+        const reply = await generateQuestion(existing, config);
+        existing.awaitingContinue = false;
+        return { handled: true, reply, intent: "practice_question" };
+      } catch (error) {
+        // Keep the session in the continuation state so the learner can retry
+        // without losing their score or the questions already completed.
+        existing.awaitingContinue = true;
+        console.error("Interactive practice question generation failed:", error.message);
+        return {
+          handled: true,
+          reply: "I had trouble preparing the next question. Your quiz progress is saved. Please type **Yes** to try again, or **No** to finish.",
+          intent: "practice_question_retry"
+        };
+      }
     }
     return {
       handled: true,

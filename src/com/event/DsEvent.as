@@ -12,6 +12,10 @@ package com.event {
         public static const HISTORIC_DATA:String = "historicStockDataEvent";
         public static const OPEN_MULTILINGUAL_TUTOR_EVENT:String = "openMultilingualTutorEvent";
         public static const CLOSE_MULTILINGUAL_TUTOR_EVENT:String = "closeMultilingualTutorEvent";
+        // Application-wide authentication state changes (verified login/session restoration).
+        public static const AUTH_STATE_CHANGED:String = "authStateChanged";
+        // UI-only notifications relayed by AuthenticationManager to the login view.
+        public static const AUTH_UI_EVENT:String = "authUiEvent";
         private static var _instance:DsEvent = null;
         private function DsEvent(forcer : SingletonEnforcer):void{ }
 

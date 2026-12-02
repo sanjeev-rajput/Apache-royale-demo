@@ -122,7 +122,7 @@
         ]]>
     </fx:Script>
 
-    <j:HGroup width="100%" gap="20" className="stockControls" itemsHorizontalAlign="itemsCenter">
+    <j:HGroup width="100%" gap="10" className="stockControls" itemsHorizontalAlign="itemsCenter">
         <sp:Radio id="gridV" radioName="viewType" text="Grid" checked="true" disabled="{_actionStat}" click="layoutEventHandler(event)"/>
         <sp:Radio id="tileV" radioName="viewType" text="Tile" disabled="{_actionStat}" click="layoutEventHandler(event)"/>
 

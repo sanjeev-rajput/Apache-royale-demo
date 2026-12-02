@@ -12,7 +12,6 @@ package com.model {
 
     private static var _productJson:Object;
 
-    // 🚫 Prevent instantiation
     public function Config() {
       throw new Error("Config is a static class and cannot be instantiated.");
     }
@@ -67,5 +66,6 @@ package com.model {
     public static function set productJson(value:Object):void {
       _productJson = value;
     }
+
   }
 }

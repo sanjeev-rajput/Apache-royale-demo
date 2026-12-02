@@ -12,6 +12,7 @@ import {
 } from "../services/learningLanguageConfig.js";
 import { analyzeMisconception } from "../services/misconceptionDetector.js";
 import { generateText, generateStructuredResponse, getLlmConfig } from "../services/llmProvider.js";
+import { reserveAnonymousPrompt, getAnonymousUsageStatus } from "../services/usage/anonymousUsageService.js";
 
 
 const router = express.Router();
@@ -335,18 +336,92 @@ async function handlePendingMisconceptionAnswer({ conversationKey, conversationI
 
 
 
+
+// Attach the authoritative prompt balance to every response after a prompt
+// has been reserved. The Royale client uses remaining=0 to lock locally, so
+// the learner does not need to send an 11th request to discover the limit.
+function sendUsageResponse(res, body, usage, statusCode = 200) {
+  const payload = body && typeof body === "object" && !Array.isArray(body)
+    ? body
+    : { reply: String(body ?? "") };
+  return res.status(statusCode).json({
+    ...payload,
+    usage: {
+      limit: usage.limit,
+      used: usage.used,
+      remaining: usage.remaining,
+      date: usage.date
+    }
+  });
+}
+
+// GET /api/chat/usage-status?anonymousId=...
+// Rechecks the live exemption file when the browser has a cached daily-limit lock.
+router.get("/usage-status", async (req, res) => {
+  res.set("Cache-Control", "no-store");
+  try {
+    const status = await getAnonymousUsageStatus({ anonymousId: req.query?.anonymousId });
+    if (!status.allowed && status.reason === "ANONYMOUS_ID_REQUIRED") {
+      return res.status(400).json({ allowed: false, code: status.reason, error: "A valid anonymousId is required." });
+    }
+    return res.json({
+      allowed: Boolean(status.allowed),
+      exempt: Boolean(status.exempt),
+      disabled: Boolean(status.disabled),
+      code: status.reason || null,
+      limit: status.limit ?? null,
+      used: status.used ?? null,
+      remaining: status.remaining ?? null,
+      date: status.date ?? null
+    });
+  } catch (error) {
+    console.error("Anonymous usage status check failed:", error.message);
+    return res.status(503).json({ allowed: false, error: "Unable to verify prompt access right now.", code: error.code || "ANONYMOUS_USAGE_UNAVAILABLE" });
+  }
+});
+
 // POST /api/chat
 router.post("/", async (req, res) => {
+  let usage = null;
   try {
     const message = String(
       req.body?.message || req.body?.prompt || ""
     ).trim();
 
     const conversationId = req.body?.conversationId;
+    const anonymousId = req.body?.anonymousId;
 
     if (!message) {
       return res.status(400).json({
         error: "Message is required"
+      });
+    }
+
+    // Validate/reserve the browser's daily allowance before any AI processing.
+    // anonymousId is stable across chats; conversationId remains chat-specific.
+    try {
+      usage = await reserveAnonymousPrompt({ anonymousId });
+    } catch (usageError) {
+      console.error("Anonymous usage check failed:", usageError.message);
+      return res.status(503).json({
+        error: "Anonymous usage service is unavailable. Please try again later.",
+        code: usageError.code || "ANONYMOUS_USAGE_UNAVAILABLE"
+      });
+    }
+
+    if (!usage.allowed) {
+      const status = usage.reason === "DAILY_LIMIT_REACHED" ? 429 : 400;
+      return res.status(status).json({
+        error: usage.reason === "DAILY_LIMIT_REACHED"
+          ? "Daily prompt limit reached. Please try again tomorrow."
+          : "A valid anonymousId is required.",
+        code: usage.reason,
+        ...(usage.limit != null ? {
+          limit: usage.limit,
+          used: usage.used,
+          remaining: usage.remaining,
+          date: usage.date
+        } : {})
       });
     }
 
@@ -360,7 +435,7 @@ router.post("/", async (req, res) => {
           conversationId,
           message
         });
-        if (diagnosticReply) return res.json(diagnosticReply);
+        if (diagnosticReply) return sendUsageResponse(res, diagnosticReply, usage);
       } catch (error) {
         console.error("Misconception diagnostic failed:", error.message);
         pendingMisconceptionChecks.delete(conversationKey);
@@ -384,7 +459,7 @@ router.post("/", async (req, res) => {
         pendingAiExplanations.delete(conversationKey);
 
         if (!AI_ENABLED) {
-          return res.json({
+          return sendUsageResponse(res, {
             conversationId,
             reply: "AI explanations are currently unavailable because the AI service is disabled. You can still explore activities in the learning catalog.",
             intent: "ai_fallback_unavailable",
@@ -394,7 +469,7 @@ router.post("/", async (req, res) => {
             waitingForGrade: false,
             results: [],
             llm: { enabled: false, mode: "not_used" }
-          });
+          }, usage);
         }
 
         try {
@@ -406,7 +481,7 @@ router.post("/", async (req, res) => {
             grade: pendingExplanation.grade || ""
           });
 
-          return res.json({
+          return sendUsageResponse(res, {
             conversationId,
             reply: `**AI-generated explanation: ${pendingExplanation.topic}**\n\n${explanation}${AI_ACCURACY_NOTICE}`,
             intent: "ai_fallback_explanation",
@@ -423,22 +498,22 @@ router.post("/", async (req, res) => {
               explanationModel: AI_MODEL,
               mode: "consented_ai_fallback"
             }
-          });
+          }, usage);
         } catch (error) {
           console.error("AI fallback explanation failed:", error.message);
-          return res.status(502).json({
+          return sendUsageResponse(res, {
             conversationId,
             reply: "Sorry, I couldn't generate the explanation right now. Please try again.",
             intent: "ai_fallback_error",
             topic: pendingExplanation.topic,
             results: []
-          });
+          }, usage, 502);
         }
       }
 
       if (consent === "no") {
         pendingAiExplanations.delete(conversationKey);
-        return res.json({
+        return sendUsageResponse(res, {
           conversationId,
           reply: getConversationMessage("aiFallbackDeclined"),
           intent: "ai_fallback_declined",
@@ -448,7 +523,7 @@ router.post("/", async (req, res) => {
           waitingForGrade: false,
           results: [],
           llm: { enabled: AI_ENABLED, mode: "ai_fallback_declined" }
-        });
+        }, usage);
       }
 
       // A different message cancels the pending offer and is processed normally.
@@ -465,7 +540,7 @@ router.post("/", async (req, res) => {
           generateStructuredResponse
         });
         if (practiceResult?.handled) {
-          return res.json({
+          return sendUsageResponse(res, {
             conversationId,
             reply: practiceResult.reply,
             intent: practiceResult.intent,
@@ -482,13 +557,13 @@ router.post("/", async (req, res) => {
               explanationModel: AI_MODEL,
               mode: "provider_interactive_practice"
             }
-          });
+          }, usage);
         }
       } catch (error) {
         console.error("Interactive practice failed:", error.message);
-        return res.status(502).json({
+        return sendUsageResponse(res, {
           error: "Unable to generate or evaluate the practice question. Please try again."
-        });
+        }, usage, 502);
       }
     }
 
@@ -527,7 +602,7 @@ router.post("/", async (req, res) => {
     });
 
     if (result.status !== 200) {
-      return res.status(result.status).json(result.body);
+      return sendUsageResponse(res, result.body, usage, result.status);
     }
 
     const body = { ...result.body };
@@ -555,7 +630,7 @@ router.post("/", async (req, res) => {
       body.intent = "ai_fallback_offer";
       body.waitingForGrade = false;
 
-      return res.json({
+      return sendUsageResponse(res, {
         ...body,
         llm: {
           enabled: AI_ENABLED,
@@ -565,7 +640,7 @@ router.post("/", async (req, res) => {
           explanationModel: null,
           mode: "awaiting_ai_fallback_consent"
         }
-      });
+      }, usage);
     }
 
     // Use the configured AI provider for educational explanations, not for catalog routing.
@@ -618,7 +693,7 @@ router.post("/", async (req, res) => {
       }
     }
 
-    return res.json({
+    return sendUsageResponse(res, {
       ...body,
       llm: {
         enabled: AI_ENABLED,
@@ -634,9 +709,15 @@ router.post("/", async (req, res) => {
             ? "provider_intent_and_catalog"
             : AI_ENABLED ? "provider_intent" : "not_used"
       }
-    });
+    }, usage);
   } catch (error) {
     console.error("Chat route error:", error);
+
+    if (usage) {
+      return sendUsageResponse(res, {
+        error: "Unable to process chat request"
+      }, usage, 500);
+    }
 
     return res.status(500).json({
       error: "Unable to process chat request"

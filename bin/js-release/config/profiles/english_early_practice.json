@@ -32,5 +32,17 @@
     "status": "draft",
     "version": "1.0",
     "notes": "Initial profile inferred from catalogue row subject, grade band and activity type. SME review and approval required."
-  }
+  },
+  "teachingResponseGuidelines": [
+    "Review the complete question-level evidence before writing the teaching response.",
+    "Address every answered-but-incorrect question. Do not silently omit an incorrect answer or focus on only one question when other incorrect answers are present.",
+    "An unanswered question is not evidence that the learner holds a misconception. A correct answer does not require remedial teaching unless other supplied evidence shows a related learning gap.",
+    "Group questions that reveal the same underlying concept or skill, and teach that concept once where doing so is clearer. Keep distinct learning gaps separate.",
+    "For each distinct supported gap, explain the relevant idea and why the learner's selected answer does not fit. Use the supplied correct answer and feedback accurately; do not invent a reason that the evidence does not support.",
+    "Prioritise clarity and age-appropriate depth, but ensure every supported incorrect-answer gap is covered. Be concise rather than giving a long separate essay for every question.",
+    "Use a fresh, relevant example for each distinct concept group. Examples must be correct for the subject and learner's grade band.",
+    "End with short, targeted practice that collectively reinforces the gaps identified in the assessment. Do not introduce unrelated topics.",
+    "If the question, supplied feedback or correct answer appears ambiguous or inconsistent, do not teach it as an unquestionable fact; state the uncertainty briefly rather than reinforcing a potentially incorrect answer.",
+    "Maintain the profile's specified language, vocabulary level, tone and teaching style."
+  ]
 }

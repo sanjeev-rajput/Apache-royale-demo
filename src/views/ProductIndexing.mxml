@@ -30,10 +30,13 @@
             import views.actionitemviews.multilingual.MultilingualTutorMain;
             import views.actionitemviews.agentic.AgenticLearningMain;
             import views.actionitemviews.adaptive.AdaptiveLearningMain;
+            import views.actionitemviews.googleauth.GoogleAuthLogin;
+            import com.model.AuthenticationManager;
+            
             private var mgmtObj:Array = new Array();
             private var learningChatbot:LearningChatbotMain;
             private var multilingualTutor:MultilingualTutorMain;
-                        
+            private var googleAuth:GoogleAuthLogin;
             private function initComplete():void {
                 var t:Toast = new Toast();
                 t.flavor = Toast.SUCCESS;
@@ -48,9 +51,28 @@
                 DsEvent.instance.addEventListener(DsEvent.UI_COMPONENT_EVENT, addUiComponent);
                 DsEvent.instance.addEventListener(DsEvent.OPEN_MULTILINGUAL_TUTOR_EVENT,openMultilingualTutor);
                 DsEvent.instance.addEventListener(DsEvent.CLOSE_MULTILINGUAL_TUTOR_EVENT,closeMultilingualTutor);
+                DsEvent.instance.addEventListener(DsEvent.AUTH_STATE_CHANGED, authStateChangedHandler);
+                // Restore the backend session immediately at application startup.
+                // This does not display the login UI or load the Google SDK.
+                AuthenticationManager.initialize();
 
+                initAuth();
             }
 
+            private function initAuth():void {
+                // The component publishes authentication changes through DsEvent,
+                // matching the application's existing singleton event-bus pattern.
+                googleAuth = new GoogleAuthLogin();
+                
+            }
+
+            private function authStateChangedHandler(obj:Object):void {
+               if(obj.data.status == AuthenticationManager.STATE_AUTHENTICATED && obj.data.user.picture){
+                    userAvatar.visible = true;
+                    userAvatar.src = obj.data.user.picture;
+               }
+            }
+            
             private function ifameEventHandler(obj:Object):void {
                 if(obj.type == DsEvent.IFRAMEOPENED){
                     footerUi.visible = false;
@@ -70,6 +92,7 @@
             private function addUiComponent(obj:Object):void{
                 clearUi();
                 var compName:String = obj.data.title;
+                AuthenticationManager.notifyNavigation(compName);
                 title.html = compName;
                 var uiComp:Group;
                 if(compName == 'Basic Drawing'){
@@ -147,11 +170,12 @@
                     mgmtObj.push(uiComp)
                     return;
                 }
-                // if(compName == 'Auth2.0'){
-                //     uiComp = new GoogleAuthLogin();
-                //     vg.addElement(uiComp);
-                //     return;
-                // }
+                if(compName == 'Auth2.0'){
+                     uiComp = googleAuth;
+                     GoogleAuthLogin(uiComp).returningComp = obj
+                     vg.addElement(uiComp);
+                     return;
+                }
                 if(compName == 'Chart'){
                     return;
                 }
@@ -220,7 +244,11 @@
         itemsVerticalAlign="itemsCenter" itemsHorizontalAlign="itemsSpaceAround" height="40">
             <views:TopMenuL  width="50" style="bottom:50px"/>
             <j:Label html="Use &#8226;&#8226;&#8226; icon to access menu" id="title" />
-            <views:TopMenuR width="50"/>
+            <j:HGroup itemsVerticalAlign="itemsCenter">
+                <views:TopMenuR width="50"/>
+                <html:Img id="userAvatar" visible="false" initComplete="event.target.element.referrerPolicy='no-referrer'" 
+                height="20" width="20" class="google-pic-circle-img"/>
+            </j:HGroup>
         </j:HGroup>
         <j:FooterBar percentWidth="100" x="0" localId="footerUi" className="footerBarText">
             <j:HGroup localId="pgNationCtr" itemsHorizontalAlign="itemsSpaceAround" itemsVerticalAlign="itemsCenter" 
