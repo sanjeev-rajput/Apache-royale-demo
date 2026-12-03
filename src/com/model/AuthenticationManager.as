@@ -24,6 +24,7 @@ package com.model
         private static var _pendingRequests:Array = [];
         private static var _loginRequested:Boolean = false;
         private static var _googleSdkInitializationRequested:Boolean = false;
+        private static var _logoutInProgress:Boolean = false;
 
         public function AuthenticationManager()
         {
@@ -62,6 +63,14 @@ package com.model
             _controller.addEventListener(
                 GoogleAuthController.AUTH_SESSION_CHECK_COMPLETE,
                 onSessionCheckComplete
+            );
+            _controller.addEventListener(
+                GoogleAuthController.AUTH_LOGOUT_SUCCESS,
+                onGoogleLogoutSuccess
+            );
+            _controller.addEventListener(
+                GoogleAuthController.AUTH_LOGOUT_ERROR,
+                onGoogleLogoutError
             );
 
             // Restore the existing HttpOnly-cookie session immediately.
@@ -143,6 +152,55 @@ package com.model
 
             _googleSdkInitializationRequested = true;
             _controller.initialize();
+        }
+
+        /**
+         * Signs the learner out through the backend.
+         * AuthConfig is cleared only after the server confirms cookie removal.
+         */
+        public static function logout():void
+        {
+            if (!_initialized)
+                initialize();
+
+            if (_controller == null || _logoutInProgress)
+                return;
+
+            _logoutInProgress = true;
+            _controller.logout();
+        }
+
+        private static function onGoogleLogoutSuccess(event:Object):void
+        {
+            _logoutInProgress = false;
+            _loginRequested = false;
+            _pendingRequests = [];
+
+            AuthConfig.clearAuthenticatedUser();
+            _state = STATE_UNAUTHENTICATED;
+
+            DsEvent.instance.dispatch(DsEvent.AUTH_STATE_CHANGED, {
+                status: STATE_UNAUTHENTICATED,
+                authenticated: false,
+                available: true,
+                user: null
+            });
+
+            DsEvent.instance.dispatch(DsEvent.AUTH_UI_EVENT, {
+                action: "logout_success"
+            });
+        }
+
+        private static function onGoogleLogoutError(event:Object):void
+        {
+            _logoutInProgress = false;
+
+            // Keep the existing authenticated state: the backend did not
+            // confirm that its session cookie was cleared.
+            DsEvent.instance.dispatch(DsEvent.AUTH_UI_EVENT, {
+                action: "logout_error",
+                message: event != null ? event.message : "Sign-out could not be confirmed."
+            });
         }
 
         /** Must be called directly from the learner's Google login button click. */

@@ -1,11 +1,27 @@
 <j:VGroup xmlns:fx="http://ns.adobe.com/mxml/2009"
         xmlns:j="library://ns.apache.org/royale/jewel"
-        xmlns:sp="library://ns.unhurdle.com/spectrum" xmlns:html="library://ns.apache.org/royale/html"
+        xmlns:js="library://ns.apache.org/royale/basic"
+        xmlns:sp="library://ns.unhurdle.com/spectrum"
+        xmlns:html="library://ns.apache.org/royale/html"
         width="100%"
         height="100%"
+        gap="10"
         itemsHorizontalAlign="itemsCenter"
         itemsVerticalAlign="itemsCenter"
+        currentState="loading"
         initComplete="initLogin()">
+
+    <j:states>
+        <js:State name="loading"/>
+        <js:State name="login"/>
+        <js:State name="loggedIn"/>
+        <js:State name="unavailable"/>
+    </j:states>
+
+    <j:beads>
+        <js:SimpleStatesImpl/>
+        <js:ContainerDataBinding />
+    </j:beads>
 
     <fx:Script>
         <![CDATA[
@@ -15,16 +31,28 @@
 
             private var googleSdkReady:Boolean = false;
             private var _listenersRegistered:Boolean = false;
-            private var isAuthenticated:Boolean = false;
             private var _uiCompName:String;
-            
+
+            // Bindable view-model values remain available while includeIn
+            // creates and removes state-specific display controls.
+            [Bindable]
+            private var authenticatedUserName:String = "Google account";
+
+            [Bindable]
+            private var authenticatedUserEmail:String = "";
+
+            [Bindable]
+            private var authenticatedUserPicture:String = "";
+
+            [Bindable]
+            private var hasAuthenticatedUserPicture:Boolean = false;
+
             public function set returningComp(uiCompName:Object):void
             {
-                if (uiCompName != null &&
-                    uiCompName.data != null &&
-                    uiCompName.data.returningUiTitle != null)
+                if (uiCompName != null && uiCompName.data != null && uiCompName.data.returningUiTitle != null)
                     _uiCompName = String(uiCompName.data.returningUiTitle);
             }
+
             private function initLogin():void
             {
                 if (!_listenersRegistered)
@@ -36,28 +64,52 @@
                         DsEvent.AUTH_STATE_CHANGED, onAuthStateChanged);
                 }
 
-                // If ProductIndexing already restored the session, render the
-                // profile immediately without waiting for the login UI to load.
+                // A restored backend session can be rendered immediately.
                 if (AuthConfig.isLoggedIn)
                 {
                     displayAuthenticatedUser(AuthConfig.loggedInUser);
                     return;
                 }
 
-                statusLabel.text = AuthenticationManager.isChecking
-                    ? "Checking your existing sign-in..."
-                    : "Preparing Google sign-in...";
+                if (AuthenticationManager.isChecking)
+                {
+                    currentState = "loading";
+                    statusLabel.text = "Checking your existing sign-in...";
+                }
+                else if (AuthenticationManager.state == AuthenticationManager.STATE_UNAVAILABLE)
+                {
+                    currentState = "unavailable";
+                    statusLabel.text = "Unable to verify your existing sign-in. You can try signing in again.";
+                }
+                else
+                {
+                    currentState = "login";
+                    statusLabel.text = "Preparing Google sign-in...";
+                }
 
-                // Loads Google Identity Services only when sign-in is needed.
-                // The backend session check already ran at application startup.
+                // The backend session check runs at application startup.
+                // Google Identity Services is loaded only when this UI is shown.
                 AuthenticationManager.prepareLogin();
             }
 
             private function login():void
             {
                 statusLabel.text = "Opening Google sign-in...";
-                loginBtn.disabled = true;
+
+                // includeIn creates only the controls belonging to the
+                // active state. Do not access controls from the other state.
+                if (currentState == "login")
+                    loginBtn.disabled = true;
+                else if (currentState == "unavailable")
+                    unavailableLoginBtn.disabled = true;
+
                 AuthenticationManager.login();
+            }
+
+            private function logout():void
+            {
+                statusLabel.text = "Signing out...";
+                AuthenticationManager.logout();
             }
 
             private function onAuthUiEvent(event:Object):void
@@ -71,15 +123,25 @@
                     : "";
 
                 if (action == "ready")
-                    onGoogleAuthReady(event);
+                    onGoogleAuthReady();
                 else if (action == "code_received")
-                    onGoogleAuthCodeReceived(event);
+                    onGoogleAuthCodeReceived();
                 else if (action == "error")
-                    onGoogleAuthError({
-                        message: data["message"]
-                    });
+                    onGoogleAuthError(data["message"]);
                 else if (action == "login_success")
                     displayAuthenticatedUser(data["user"], true);
+                else if (action == "logout_success")
+                {
+                    currentState = "login";
+                    statusLabel.text = "You have signed out.";
+                    loginBtn.disabled = !googleSdkReady;
+                }
+                else if (action == "logout_error")
+                {
+                    statusLabel.text = data["message"] != null
+                        ? String(data["message"])
+                        : "Sign-out could not be confirmed.";
+                }
             }
 
             private function onAuthStateChanged(event:Object):void
@@ -89,14 +151,24 @@
                     return;
 
                 if (data["status"] == AuthenticationManager.STATE_AUTHENTICATED)
+                {
                     displayAuthenticatedUser(data["user"]);
+                }
                 else if (data["status"] == AuthenticationManager.STATE_UNAUTHENTICATED)
-                    showLoginRequired("Sign in with your Google account.");
+                {
+                    currentState = "login";
+                    loginBtn.disabled = !googleSdkReady;
+                    statusLabel.text = "Sign in with your Google account.";
+                }
                 else if (data["status"] == AuthenticationManager.STATE_UNAVAILABLE)
-                    showLoginRequired("Unable to verify your existing sign-in. You can try signing in again.");
+                {
+                    currentState = "unavailable";
+                    unavailableLoginBtn.disabled = !googleSdkReady;
+                    statusLabel.text = "Unable to verify your existing sign-in. You can try signing in again.";
+                }
             }
 
-            private function onGoogleAuthReady(event:Object):void
+            private function onGoogleAuthReady():void
             {
                 googleSdkReady = true;
 
@@ -104,35 +176,28 @@
                     return;
 
                 if (AuthenticationManager.state == AuthenticationManager.STATE_UNAUTHENTICATED)
-                    showLoginRequired();
+                {
+                    currentState = "login";
+                    loginBtn.disabled = false;
+                    statusLabel.text = "Sign in with your Google account.";
+                }
                 else if (AuthenticationManager.state == AuthenticationManager.STATE_UNAVAILABLE)
-                    showLoginRequired("Unable to verify your existing sign-in. You can try signing in again.");
+                {
+                    currentState = "unavailable";
+                    unavailableLoginBtn.disabled = false;
+                    statusLabel.text = "Unable to verify your existing sign-in. You can try signing in again.";
+                }
                 else
                 {
+                    currentState = "loading";
                     statusLabel.text = "Checking your existing sign-in...";
-                    loginBtn.disabled = true;
                 }
             }
 
-            private function onGoogleAuthCodeReceived(event:Object):void
+            private function onGoogleAuthCodeReceived():void
             {
+                currentState = "loading";
                 statusLabel.text = "Google sign-in received. Verifying your account...";
-                loginBtn.disabled = true;
-            }
-
-            private function showLoginRequired(message:String = null):void
-            {
-                isAuthenticated = false;
-                loginRequiredLabel.visible = true;
-                loginInstructionLabel.visible = true;
-                loginBtn.visible = true;
-                loginBtn.disabled = !googleSdkReady;
-                userAvatar.visible = false;
-                userNameLabel.visible = false;
-                userEmailLabel.visible = false;
-                statusLabel.text = message != null && message.length > 0
-                    ? message
-                    : "Sign in with your Google account.";
             }
 
             private function displayAuthenticatedUser(
@@ -143,8 +208,6 @@
 
                 if (user == null)
                     return;
-
-                isAuthenticated = true;
 
                 var displayName:String = "";
                 var email:String = "";
@@ -157,23 +220,21 @@
                 if (user["picture"] != null)
                     picture = String(user["picture"]);
 
-                loginRequiredLabel.visible = false;
-                loginInstructionLabel.visible = false;
-                loginBtn.visible = false;
-
-                statusLabel.text = "Already logged in";
-                userNameLabel.text = displayName.length > 0
+                // Update bindable view-model data, not controls created by
+                // includeIn. The controls may not exist until the state
+                // transition has completed.
+                authenticatedUserName = displayName.length > 0
                     ? displayName
                     : "Google account";
-                userEmailLabel.text = email;
-                userNameLabel.visible = true;
-                userAvatar.visible = picture.length > 0;
-                if (picture.length > 0)
-                    userAvatar.src = picture;
-                userEmailLabel.visible = email.length > 0;
+                authenticatedUserEmail = email;
+                authenticatedUserPicture = picture;
+                hasAuthenticatedUserPicture = picture.length > 0;
 
-                // Only a fresh login while this view is open should navigate
-                // back. Merely rendering a session restored at startup must not.
+                currentState = "loggedIn";
+                statusLabel.text = "Already logged in";
+
+                // Only a fresh login while this view is open navigates back.
+                // Startup session restoration only changes the displayed state.
                 if (returnToComponent && _uiCompName != null &&
                     _uiCompName.length > 0)
                 {
@@ -184,43 +245,96 @@
                 }
             }
 
-            private function onGoogleAuthError(event:Object):void
+            private function onGoogleAuthError(message:Object):void
             {
-                if (isAuthenticated)
-                    return;
-
-                statusLabel.text = event.message != null
-                    ? String(event.message)
+                var errorMessage:String = message != null
+                    ? String(message)
                     : "Google sign-in could not be completed.";
 
-                // Google login can be retried once the Google SDK is ready.
-                loginBtn.disabled = !googleSdkReady;
+                statusLabel.text = errorMessage;
+
+                if (currentState == "loggedIn")
+                    return;
+
+                if (googleSdkReady)
+                {
+                    currentState = "login";
+                    loginBtn.disabled = false;
+                }
+                else
+                {
+                    currentState = "unavailable";
+                    unavailableLoginBtn.disabled = true;
+                }
             }
         ]]>
     </fx:Script>
 
-    <j:VGroup id="loginPanel" itemsHorizontalAlign="itemsCenter" gap="10" className="googleAuthLoginContainer">
-        <html:Img id="userAvatar" visible="false" initComplete="event.target.element.referrerPolicy='no-referrer'" class="google-pic-circle-img"/>
-        <sp:Label id="loginRequiredLabel"
-                 text="Login required"
-                 visible="true"/>
-        <sp:Label text="Please sign in with your Google account to continue."
-                 id="loginInstructionLabel"/>
-        <sp:Label id="userNameLabel"
-                 text=""
-                 visible="false"/>
-        <sp:Label id="userEmailLabel"
-                 text=""
-                 visible="false"/>
-        <sp:Button id="loginBtn"
-                  text="Login with Google"
-                  width="220"
-                  height="44"
-                  disabled="true"
-                  icon="img/google-icon.svg"
-                  click="login()"/>
-        <sp:Label id="statusLabel"
-                 text="Preparing Google sign-in..."
-                 width="360"/>
+    <!-- Initial session restoration / OAuth verification state. -->
+    <j:VGroup includeIn="loading"
+              itemsHorizontalAlign="itemsCenter"
+              gap="10"
+              className="googleAuthLoginContainer">
+        <sp:Label text="Please wait..." />
     </j:VGroup>
+
+    <!-- Signed-out state. -->
+    <j:VGroup includeIn="login"
+              itemsHorizontalAlign="itemsCenter"
+              gap="10"
+              className="googleAuthLoginContainer">
+        <sp:Label id="loginRequiredLabel"
+                  text="Login required"/>
+        <sp:Label text="Please sign in with your Google account to continue."
+                  id="loginInstructionLabel"/>
+        <sp:Button id="loginBtn"
+                   text="Login with Google"
+                   width="220"
+                   height="44"
+                   disabled="true"
+                   icon="img/google-icon.svg"
+                   click="login()"/>
+    </j:VGroup>
+
+    <!-- Authenticated state. Keep the existing profile image element,
+         CSS class and referrerPolicy behaviour. -->
+    <j:VGroup includeIn="loggedIn"
+              itemsHorizontalAlign="itemsCenter"
+              gap="10"
+              className="googleAuthLoginContainer">
+        <html:Img id="userAvatar"
+                  visible="{hasAuthenticatedUserPicture}"
+                  src="{authenticatedUserPicture}"
+                  initComplete="event.target.element.referrerPolicy='no-referrer'"
+                  class="google-pic-circle-img"/>
+        <sp:Label id="userNameLabel"
+                  text="{authenticatedUserName}"/>
+        <sp:Label id="userEmailLabel"
+                  text="{authenticatedUserEmail}"/>
+        <sp:Button id="logoutBtn"
+                   text="Logout"
+                   width="220"
+                   height="44"
+                   click="logout()"/>
+    </j:VGroup>
+
+    <!-- Authentication service unavailable state. A sign-in attempt is
+         still possible once Google Identity Services has loaded. -->
+    <j:VGroup includeIn="unavailable"
+              itemsHorizontalAlign="itemsCenter"
+              gap="10"
+              className="googleAuthLoginContainer">
+        <sp:Label text="Authentication temporarily unavailable"/>
+        <sp:Label text="You can still try signing in with Google."/>
+        <sp:Button id="unavailableLoginBtn"
+                   text="Try Google sign-in"
+                   width="220"
+                   height="44"
+                   disabled="true"
+                   icon="img/google-icon.svg"
+                   click="login()"/>
+    </j:VGroup>
+
+    <!-- Shared status/error feedback for all view states. -->
+    <sp:Label id="statusLabel" text="Checking your existing sign-in..."/>
 </j:VGroup>

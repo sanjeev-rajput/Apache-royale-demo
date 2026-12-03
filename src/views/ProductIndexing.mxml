@@ -32,6 +32,7 @@
             import views.actionitemviews.adaptive.AdaptiveLearningMain;
             import views.actionitemviews.googleauth.GoogleAuthLogin;
             import com.model.AuthenticationManager;
+            import com.event.DsEvent;
             
             private var mgmtObj:Array = new Array();
             private var learningChatbot:LearningChatbotMain;
@@ -70,6 +71,10 @@
                if(obj.data.status == AuthenticationManager.STATE_AUTHENTICATED && obj.data.user.picture){
                     userAvatar.visible = true;
                     userAvatar.src = obj.data.user.picture;
+               }
+               if(obj.data.status == AuthenticationManager.STATE_UNAUTHENTICATED){
+                    userAvatar.visible = false;
+                    userAvatar.src = null;
                }
             }
             
@@ -247,7 +252,8 @@
             <j:HGroup itemsVerticalAlign="itemsCenter">
                 <views:TopMenuR width="50"/>
                 <html:Img id="userAvatar" visible="false" initComplete="event.target.element.referrerPolicy='no-referrer'" 
-                height="20" width="20" class="google-pic-circle-img"/>
+                height="20" width="20" class="google-pic-circle-img"
+                click="DsEvent.instance.dispatch(DsEvent.UI_COMPONENT_EVENT, {title: 'Auth2.0'})"/>
             </j:HGroup>
         </j:HGroup>
         <j:FooterBar percentWidth="100" x="0" localId="footerUi" className="footerBarText">

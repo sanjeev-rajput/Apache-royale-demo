@@ -7,13 +7,21 @@
           itemsHorizontalAlign="itemsStretch"
           itemsVerticalAlign="itemsStretch"
           gap="1"
-          initComplete="initializeAdaptiveLearning()">
+          initComplete="preInit()">
 
     <fx:Script>
         <![CDATA[
             import views.actionitemviews.adaptive.AdaptiveLearningMainController;
+            import com.model.AuthenticationManager;
 
             private var controller:AdaptiveLearningMainController;
+
+            private function preInit():void {
+                AuthenticationManager.ensureAuthenticated(
+                    "Agentic Learning",
+                    initializeAdaptiveLearning
+                );
+            }
 
             private function initializeAdaptiveLearning():void
             {

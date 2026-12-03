@@ -20,12 +20,15 @@ package views.actionitemviews.googleauth
         private var sdkReady:Boolean = false;
         private var authRequest:Object;
         private var sessionRequest:Object;
+        private var logoutRequest:Object;
 
         public static const AUTH_CODE_RECEIVED:String = "googleAuthCodeReceived";
         public static const AUTH_LOGIN_SUCCESS:String = "googleAuthLoginSuccess";
         public static const AUTH_ERROR:String = "googleAuthError";
         public static const AUTH_READY:String = "googleAuthReady";
         public static const AUTH_SESSION_CHECK_COMPLETE:String = "googleAuthSessionCheckComplete";
+        public static const AUTH_LOGOUT_SUCCESS:String = "googleAuthLogoutSuccess";
+        public static const AUTH_LOGOUT_ERROR:String = "googleAuthLogoutError";
 
         public function GoogleAuthController()
         {
@@ -203,6 +206,94 @@ package views.actionitemviews.googleauth
                 user: user,
                 available: available
             });
+        }
+
+        /**
+         * Ends the backend session by asking the server to clear its HttpOnly cookie.
+         * Local authentication state is changed by AuthenticationManager only
+         * after this request has been confirmed successful.
+         */
+        public function logout():void
+        {
+            if (logoutRequest != null)
+                return;
+
+            try
+            {
+                var browserWindow:Object = window;
+                var xhrClass:Class = browserWindow["XMLHttpRequest"] as Class;
+                logoutRequest = new xhrClass();
+
+                logoutRequest.open("POST", Config.apiBaseUrl + "auth/logout", true);
+                logoutRequest.withCredentials = true;
+                logoutRequest.timeout = 15000;
+                logoutRequest.setRequestHeader("Content-Type", "application/json");
+
+                logoutRequest.onreadystatechange = onBackendLogoutResponse;
+                logoutRequest.onerror = onBackendLogoutError;
+                logoutRequest.ontimeout = onBackendLogoutTimeout;
+
+                logoutRequest.send("{}");
+            }
+            catch (error:Error)
+            {
+                logoutRequest = null;
+                dispatchLogoutError("Unable to contact the authentication service. Your session has not been confirmed as closed.");
+            }
+        }
+
+        private function onBackendLogoutResponse(event:Object = null):void
+        {
+            if (logoutRequest == null || logoutRequest.readyState != 4)
+                return;
+
+            var status:int = int(logoutRequest.status);
+            var response:Object;
+
+            try
+            {
+                response = JSON.parse(String(logoutRequest.responseText || "{}"));
+            }
+            catch (parseError:Error)
+            {
+                logoutRequest = null;
+                dispatchLogoutError("The authentication server returned an unreadable logout response.");
+                return;
+            }
+
+            logoutRequest = null;
+
+            if (status >= 200 && status < 300 &&
+                response != null &&
+                response["success"] === true &&
+                response["authenticated"] === false)
+            {
+                dispatchEvent({ type: AUTH_LOGOUT_SUCCESS });
+                return;
+            }
+
+            var message:String = "The server could not confirm that you have been signed out.";
+            if (response != null && response["error"] != null)
+                message = String(response["error"]);
+
+            dispatchLogoutError(message);
+        }
+
+        private function onBackendLogoutError(event:Object = null):void
+        {
+            logoutRequest = null;
+            dispatchLogoutError("Cannot reach the authentication server. Your session has not been confirmed as closed.");
+        }
+
+        private function onBackendLogoutTimeout(event:Object = null):void
+        {
+            logoutRequest = null;
+            dispatchLogoutError("The authentication server timed out. Your session has not been confirmed as closed.");
+        }
+
+        private function dispatchLogoutError(message:String):void
+        {
+            dispatchEvent({ type: AUTH_LOGOUT_ERROR, message: message });
         }
 
         /** Must be called directly from the learner's button click. */
