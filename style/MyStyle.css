@@ -742,3 +742,18 @@ button.spectrum-Button.clear-conversation-btn .spectrum-Button-label {
     object-fit: contain;
     margin: 4px 0 12px 34px;
 }
+.Adaptive-sessonbutton {
+    text-align: center;
+    align-content: center;
+}
+.googleAuthLoginContainer {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  padding: 50px;
+}
+.google-pic-circle-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+   cursor: pointer;
+}
