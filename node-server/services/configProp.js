@@ -26,6 +26,9 @@ export const configProp = Object.freeze({
     maxDiscoveredModels: 40,
     timeoutMs: 12000
   }),
+  questionBank: Object.freeze({
+    ncertEnabled: true
+  }),
   anonymousUsage: Object.freeze({
     enabled: true,
     dailyPromptLimit: 10,

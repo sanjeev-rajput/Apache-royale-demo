@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.681Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Straight Lines"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Straight Lines/Straight Lines.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-1",
+      "sourceRow": 2,
+      "question": "What is the slope of the line through (1,2) and (3,6)?",
+      "options": [
+        "2",
+        "1/2",
+        "4",
+        "−2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Slope=(6−2)/(3−1)=2.",
+        "correct": "Slope=(6−2)/(3−1)=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. What is the slope of the line through (1,2) and (3,6)?",
+      "options": [
+        "−2",
+        "2",
+        "4",
+        "1/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Slope=(6−2)/(3−1)=2.",
+        "correct": "Slope=(6−2)/(3−1)=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? What is the slope of the line through (1,2) and (3,6)?",
+      "options": [
+        "2",
+        "−2",
+        "4",
+        "1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Slope=(6−2)/(3−1)=2.",
+        "correct": "Slope=(6−2)/(3−1)=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. What is the slope of the line through (1,2) and (3,6)?",
+      "options": [
+        "1/2",
+        "−2",
+        "2",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Slope=(6−2)/(3−1)=2.",
+        "correct": "Slope=(6−2)/(3−1)=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. What is the slope of the line through (1,2) and (3,6)?",
+      "options": [
+        "4",
+        "2",
+        "−2",
+        "1/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Slope=(6−2)/(3−1)=2.",
+        "correct": "Slope=(6−2)/(3−1)=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? What is the slope of the line through (1,2) and (3,6)?",
+      "options": [
+        "1/2",
+        "−2",
+        "2",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Slope=(6−2)/(3−1)=2.",
+        "correct": "Slope=(6−2)/(3−1)=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-7",
+      "sourceRow": 8,
+      "question": "What is the slope of a horizontal line?",
+      "options": [
+        "Undefined",
+        "1",
+        "−1",
+        "0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A horizontal line has no change in y.",
+        "correct": "A horizontal line has no change in y."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. What is the slope of a horizontal line?",
+      "options": [
+        "0",
+        "Undefined",
+        "1",
+        "−1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A horizontal line has no change in y.",
+        "correct": "A horizontal line has no change in y."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? What is the slope of a horizontal line?",
+      "options": [
+        "−1",
+        "1",
+        "0",
+        "Undefined"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A horizontal line has no change in y.",
+        "correct": "A horizontal line has no change in y."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. What is the slope of a horizontal line?",
+      "options": [
+        "Undefined",
+        "1",
+        "0",
+        "−1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A horizontal line has no change in y.",
+        "correct": "A horizontal line has no change in y."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. What is the slope of a horizontal line?",
+      "options": [
+        "0",
+        "Undefined",
+        "−1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A horizontal line has no change in y.",
+        "correct": "A horizontal line has no change in y."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? What is the slope of a horizontal line?",
+      "options": [
+        "−1",
+        "1",
+        "Undefined",
+        "0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A horizontal line has no change in y.",
+        "correct": "A horizontal line has no change in y."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-13",
+      "sourceRow": 14,
+      "question": "Which is the slope-intercept form of a straight line?",
+      "options": [
+        "xy=c",
+        "x²+y²=r²",
+        "y=ax²+bx+c",
+        "y=mx+c"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "m is the slope and c is the y-intercept.",
+        "correct": "m is the slope and c is the y-intercept."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. Which is the slope-intercept form of a straight line?",
+      "options": [
+        "y=ax²+bx+c",
+        "xy=c",
+        "x²+y²=r²",
+        "y=mx+c"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "m is the slope and c is the y-intercept.",
+        "correct": "m is the slope and c is the y-intercept."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? Which is the slope-intercept form of a straight line?",
+      "options": [
+        "xy=c",
+        "x²+y²=r²",
+        "y=ax²+bx+c",
+        "y=mx+c"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "m is the slope and c is the y-intercept.",
+        "correct": "m is the slope and c is the y-intercept."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. Which is the slope-intercept form of a straight line?",
+      "options": [
+        "y=ax²+bx+c",
+        "xy=c",
+        "x²+y²=r²",
+        "y=mx+c"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "m is the slope and c is the y-intercept.",
+        "correct": "m is the slope and c is the y-intercept."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. Which is the slope-intercept form of a straight line?",
+      "options": [
+        "y=mx+c",
+        "y=ax²+bx+c",
+        "xy=c",
+        "x²+y²=r²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "m is the slope and c is the y-intercept.",
+        "correct": "m is the slope and c is the y-intercept."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? Which is the slope-intercept form of a straight line?",
+      "options": [
+        "xy=c",
+        "x²+y²=r²",
+        "y=ax²+bx+c",
+        "y=mx+c"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "m is the slope and c is the y-intercept.",
+        "correct": "m is the slope and c is the y-intercept."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-19",
+      "sourceRow": 20,
+      "question": "What is the y-intercept of y=3x−4?",
+      "options": [
+        "4",
+        "−3",
+        "−4",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The y-intercept is the constant term when x=0.",
+        "correct": "The y-intercept is the constant term when x=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. What is the y-intercept of y=3x−4?",
+      "options": [
+        "4",
+        "−3",
+        "3",
+        "−4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The y-intercept is the constant term when x=0.",
+        "correct": "The y-intercept is the constant term when x=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? What is the y-intercept of y=3x−4?",
+      "options": [
+        "4",
+        "−4",
+        "−3",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The y-intercept is the constant term when x=0.",
+        "correct": "The y-intercept is the constant term when x=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. What is the y-intercept of y=3x−4?",
+      "options": [
+        "−4",
+        "4",
+        "3",
+        "−3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The y-intercept is the constant term when x=0.",
+        "correct": "The y-intercept is the constant term when x=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. What is the y-intercept of y=3x−4?",
+      "options": [
+        "−4",
+        "−3",
+        "3",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The y-intercept is the constant term when x=0.",
+        "correct": "The y-intercept is the constant term when x=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? What is the y-intercept of y=3x−4?",
+      "options": [
+        "−3",
+        "3",
+        "−4",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The y-intercept is the constant term when x=0.",
+        "correct": "The y-intercept is the constant term when x=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-25",
+      "sourceRow": 26,
+      "question": "What is the slope of a line perpendicular to a line of slope 2?",
+      "options": [
+        "−1/2",
+        "1/2",
+        "−2",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For non-vertical perpendicular lines, slopes multiply to −1.",
+        "correct": "For non-vertical perpendicular lines, slopes multiply to −1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. What is the slope of a line perpendicular to a line of slope 2?",
+      "options": [
+        "1/2",
+        "−1/2",
+        "2",
+        "−2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For non-vertical perpendicular lines, slopes multiply to −1.",
+        "correct": "For non-vertical perpendicular lines, slopes multiply to −1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? What is the slope of a line perpendicular to a line of slope 2?",
+      "options": [
+        "−1/2",
+        "2",
+        "−2",
+        "1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For non-vertical perpendicular lines, slopes multiply to −1.",
+        "correct": "For non-vertical perpendicular lines, slopes multiply to −1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. What is the slope of a line perpendicular to a line of slope 2?",
+      "options": [
+        "1/2",
+        "−1/2",
+        "2",
+        "−2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For non-vertical perpendicular lines, slopes multiply to −1.",
+        "correct": "For non-vertical perpendicular lines, slopes multiply to −1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. What is the slope of a line perpendicular to a line of slope 2?",
+      "options": [
+        "2",
+        "1/2",
+        "−2",
+        "−1/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For non-vertical perpendicular lines, slopes multiply to −1.",
+        "correct": "For non-vertical perpendicular lines, slopes multiply to −1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? What is the slope of a line perpendicular to a line of slope 2?",
+      "options": [
+        "−1/2",
+        "1/2",
+        "2",
+        "−2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For non-vertical perpendicular lines, slopes multiply to −1.",
+        "correct": "For non-vertical perpendicular lines, slopes multiply to −1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-31",
+      "sourceRow": 32,
+      "question": "Which equation represents a vertical line through x=5?",
+      "options": [
+        "y=5",
+        "x+y=5",
+        "y=5x",
+        "x=5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Every point on the vertical line has x-coordinate 5.",
+        "correct": "Every point on the vertical line has x-coordinate 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. Which equation represents a vertical line through x=5?",
+      "options": [
+        "x=5",
+        "y=5x",
+        "y=5",
+        "x+y=5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Every point on the vertical line has x-coordinate 5.",
+        "correct": "Every point on the vertical line has x-coordinate 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? Which equation represents a vertical line through x=5?",
+      "options": [
+        "y=5x",
+        "y=5",
+        "x=5",
+        "x+y=5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Every point on the vertical line has x-coordinate 5.",
+        "correct": "Every point on the vertical line has x-coordinate 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. Which equation represents a vertical line through x=5?",
+      "options": [
+        "y=5",
+        "x=5",
+        "x+y=5",
+        "y=5x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Every point on the vertical line has x-coordinate 5.",
+        "correct": "Every point on the vertical line has x-coordinate 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. Which equation represents a vertical line through x=5?",
+      "options": [
+        "x=5",
+        "y=5x",
+        "x+y=5",
+        "y=5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Every point on the vertical line has x-coordinate 5.",
+        "correct": "Every point on the vertical line has x-coordinate 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? Which equation represents a vertical line through x=5?",
+      "options": [
+        "x=5",
+        "y=5",
+        "y=5x",
+        "x+y=5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Every point on the vertical line has x-coordinate 5.",
+        "correct": "Every point on the vertical line has x-coordinate 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-37",
+      "sourceRow": 38,
+      "question": "Find the distance between (0,0) and (3,4).",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance=√(3²+4²)=5.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. Find the distance between (0,0) and (3,4).",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance=√(3²+4²)=5.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? Find the distance between (0,0) and (3,4).",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance=√(3²+4²)=5.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. Find the distance between (0,0) and (3,4).",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance=√(3²+4²)=5.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. Find the distance between (0,0) and (3,4).",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Distance=√(3²+4²)=5.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? Find the distance between (0,0) and (3,4).",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance=√(3²+4²)=5.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-43",
+      "sourceRow": 44,
+      "question": "What is the midpoint of (2,4) and (6,8)?",
+      "options": [
+        "(3,4)",
+        "(4,6)",
+        "(8,12)",
+        "(2,2)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Average the x-coordinates and y-coordinates.",
+        "correct": "Average the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. What is the midpoint of (2,4) and (6,8)?",
+      "options": [
+        "(8,12)",
+        "(2,2)",
+        "(4,6)",
+        "(3,4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Average the x-coordinates and y-coordinates.",
+        "correct": "Average the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? What is the midpoint of (2,4) and (6,8)?",
+      "options": [
+        "(8,12)",
+        "(2,2)",
+        "(3,4)",
+        "(4,6)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Average the x-coordinates and y-coordinates.",
+        "correct": "Average the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. What is the midpoint of (2,4) and (6,8)?",
+      "options": [
+        "(8,12)",
+        "(2,2)",
+        "(4,6)",
+        "(3,4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Average the x-coordinates and y-coordinates.",
+        "correct": "Average the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. What is the midpoint of (2,4) and (6,8)?",
+      "options": [
+        "(2,2)",
+        "(3,4)",
+        "(8,12)",
+        "(4,6)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Average the x-coordinates and y-coordinates.",
+        "correct": "Average the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? What is the midpoint of (2,4) and (6,8)?",
+      "options": [
+        "(2,2)",
+        "(8,12)",
+        "(3,4)",
+        "(4,6)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Average the x-coordinates and y-coordinates.",
+        "correct": "Average the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-49",
+      "sourceRow": 50,
+      "question": "Which line has slope 1 and y-intercept 2?",
+      "options": [
+        "y=x+2",
+        "y=2x+1",
+        "y=−x+2",
+        "y=x−2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The slope-intercept form is y=mx+c.",
+        "correct": "The slope-intercept form is y=mx+c."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. Which line has slope 1 and y-intercept 2?",
+      "options": [
+        "y=x−2",
+        "y=x+2",
+        "y=2x+1",
+        "y=−x+2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The slope-intercept form is y=mx+c.",
+        "correct": "The slope-intercept form is y=mx+c."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? Which line has slope 1 and y-intercept 2?",
+      "options": [
+        "y=x+2",
+        "y=x−2",
+        "y=−x+2",
+        "y=2x+1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The slope-intercept form is y=mx+c.",
+        "correct": "The slope-intercept form is y=mx+c."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. Which line has slope 1 and y-intercept 2?",
+      "options": [
+        "y=−x+2",
+        "y=x−2",
+        "y=x+2",
+        "y=2x+1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The slope-intercept form is y=mx+c.",
+        "correct": "The slope-intercept form is y=mx+c."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. Which line has slope 1 and y-intercept 2?",
+      "options": [
+        "y=x+2",
+        "y=2x+1",
+        "y=x−2",
+        "y=−x+2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The slope-intercept form is y=mx+c.",
+        "correct": "The slope-intercept form is y=mx+c."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? Which line has slope 1 and y-intercept 2?",
+      "options": [
+        "y=x−2",
+        "y=x+2",
+        "y=−x+2",
+        "y=2x+1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The slope-intercept form is y=mx+c.",
+        "correct": "The slope-intercept form is y=mx+c."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-55",
+      "sourceRow": 56,
+      "question": "What is the slope of 2x+3y−6=0?",
+      "options": [
+        "3/2",
+        "−3/2",
+        "−2/3",
+        "2/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rearranging gives y=−(2/3)x+2.",
+        "correct": "Rearranging gives y=−(2/3)x+2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. What is the slope of 2x+3y−6=0?",
+      "options": [
+        "3/2",
+        "−2/3",
+        "2/3",
+        "−3/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rearranging gives y=−(2/3)x+2.",
+        "correct": "Rearranging gives y=−(2/3)x+2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? What is the slope of 2x+3y−6=0?",
+      "options": [
+        "3/2",
+        "−2/3",
+        "−3/2",
+        "2/3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rearranging gives y=−(2/3)x+2.",
+        "correct": "Rearranging gives y=−(2/3)x+2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. What is the slope of 2x+3y−6=0?",
+      "options": [
+        "−3/2",
+        "−2/3",
+        "2/3",
+        "3/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rearranging gives y=−(2/3)x+2.",
+        "correct": "Rearranging gives y=−(2/3)x+2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. What is the slope of 2x+3y−6=0?",
+      "options": [
+        "−3/2",
+        "2/3",
+        "3/2",
+        "−2/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rearranging gives y=−(2/3)x+2.",
+        "correct": "Rearranging gives y=−(2/3)x+2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-straight-lines-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? What is the slope of 2x+3y−6=0?",
+      "options": [
+        "2/3",
+        "−3/2",
+        "−2/3",
+        "3/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rearranging gives y=−(2/3)x+2.",
+        "correct": "Rearranging gives y=−(2/3)x+2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Straight Lines"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

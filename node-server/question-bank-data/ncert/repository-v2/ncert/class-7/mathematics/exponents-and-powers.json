@@ -1,0 +1,2800 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.258Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Exponents and Powers"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Exponents and Powers/Exponents and Powers.xlsx",
+    "sheet": "Exponents and Powers"
+  },
+  "questionType": "MCQ",
+  "questionCount": 107,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-1",
+      "sourceRow": 2,
+      "question": "What is 2⁴?",
+      "options": [
+        "8",
+        "16",
+        "12",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 16. 2⁴ = 2 × 2 × 2 × 2 = 16.",
+        "correct": "Correct! 2⁴ = 2 × 2 × 2 × 2 = 16."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Powers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-2",
+      "sourceRow": 3,
+      "question": "In 7³, what is the base?",
+      "options": [
+        "7",
+        "21",
+        "343",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7. The base is the number being multiplied repeatedly.",
+        "correct": "Correct! The base is the number being multiplied repeatedly."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Base and exponent"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-3",
+      "sourceRow": 4,
+      "question": "In 5², what is the exponent?",
+      "options": [
+        "5",
+        "25",
+        "10",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2. The exponent indicates the number of equal factors.",
+        "correct": "Correct! The exponent indicates the number of equal factors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Base and exponent"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-4",
+      "sourceRow": 5,
+      "question": "Express 3 × 3 × 3 × 3 using an exponent.",
+      "options": [
+        "3⁴",
+        "3³",
+        "12³",
+        "4³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3⁴. There are four factors of 3.",
+        "correct": "Correct! There are four factors of 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Repeated multiplication"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-5",
+      "sourceRow": 6,
+      "question": "What is 10³?",
+      "options": [
+        "100",
+        "1000",
+        "10,000",
+        "30"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1000. 10 × 10 × 10 = 1000.",
+        "correct": "Correct! 10 × 10 × 10 = 1000."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Powers of 10"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-6",
+      "sourceRow": 7,
+      "question": "Simplify 2³ × 2².",
+      "options": [
+        "2⁵",
+        "2",
+        "2⁶",
+        "4⁵"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2⁵. For the same base, add exponents: 3 + 2 = 5.",
+        "correct": "Correct! For the same base, add exponents: 3 + 2 = 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Laws of exponents"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-7",
+      "sourceRow": 8,
+      "question": "Simplify 5⁴ ÷ 5².",
+      "options": [
+        "5",
+        "5⁶",
+        "5⁸",
+        "5²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5². For division with the same base, subtract exponents: 4 − 2 = 2.",
+        "correct": "Correct! For division with the same base, subtract exponents: 4 − 2 = 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Laws of exponents"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-8",
+      "sourceRow": 9,
+      "question": "What is 9⁰ for non-zero base 9?",
+      "options": [
+        "−1",
+        "0",
+        "9",
+        "1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1. Any non-zero number raised to the power zero equals 1.",
+        "correct": "Correct! Any non-zero number raised to the power zero equals 1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-9",
+      "sourceRow": 10,
+      "question": "Write 4,500,000 in standard form.",
+      "options": [
+        "0.45 × 10⁶",
+        "4.5 × 10⁶",
+        "4.5 × 10⁵",
+        "45 × 10⁶"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4.5 × 10⁶. Move the decimal six places to the left.",
+        "correct": "Correct! Move the decimal six places to the left."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-10",
+      "sourceRow": 11,
+      "question": "Which is greater: 2⁵ or 5²?",
+      "options": [
+        "5²",
+        "They are equal",
+        "Cannot be compared",
+        "2⁵"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2⁵. 2⁵ = 32 and 5² = 25.",
+        "correct": "Correct! 2⁵ = 32 and 5² = 25."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Comparing powers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-11",
+      "sourceRow": 12,
+      "question": "What is 3² + 2³?",
+      "options": [
+        "13",
+        "36",
+        "17",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 17. 3² + 2³ = 9 + 8 = 17.",
+        "correct": "Correct! 3² + 2³ = 9 + 8 = 17."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-12",
+      "sourceRow": 13,
+      "question": "How many zeros are in 10⁵?",
+      "options": [
+        "5",
+        "10",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5. 10⁵ is 100,000, which has five zeros.",
+        "correct": "Correct! 10⁵ is 100,000, which has five zeros."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Powers of 10"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-13",
+      "sourceRow": 14,
+      "question": "Evaluate 3^2.",
+      "options": [
+        "6",
+        "12",
+        "3",
+        "9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9. Multiply 3 by itself 2 times.",
+        "correct": "Correct! Multiply 3 by itself 2 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-14",
+      "sourceRow": 15,
+      "question": "Evaluate 4^4.",
+      "options": [
+        "16",
+        "260",
+        "256",
+        "64"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 256. Multiply 4 by itself 4 times.",
+        "correct": "Correct! Multiply 4 by itself 4 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-15",
+      "sourceRow": 16,
+      "question": "Evaluate 3^3.",
+      "options": [
+        "27",
+        "30",
+        "Choice 1",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 27. Multiply 3 by itself 3 times.",
+        "correct": "Correct! Multiply 3 by itself 3 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-16",
+      "sourceRow": 17,
+      "question": "Evaluate 7^3.",
+      "options": [
+        "343",
+        "350",
+        "21",
+        "49"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 343. Multiply 7 by itself 3 times.",
+        "correct": "Correct! Multiply 7 by itself 3 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-17",
+      "sourceRow": 18,
+      "question": "Evaluate 9^5.",
+      "options": [
+        "59058",
+        "6561",
+        "45",
+        "59049"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 59049. Multiply 9 by itself 5 times.",
+        "correct": "Correct! Multiply 9 by itself 5 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-18",
+      "sourceRow": 19,
+      "question": "Evaluate 5^3.",
+      "options": [
+        "130",
+        "25",
+        "125",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 125. Multiply 5 by itself 3 times.",
+        "correct": "Correct! Multiply 5 by itself 3 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-19",
+      "sourceRow": 20,
+      "question": "Evaluate 9^3.",
+      "options": [
+        "27",
+        "729",
+        "81",
+        "738"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 729. Multiply 9 by itself 3 times.",
+        "correct": "Correct! Multiply 9 by itself 3 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-20",
+      "sourceRow": 21,
+      "question": "Evaluate 9^2.",
+      "options": [
+        "18",
+        "81",
+        "90",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 81. Multiply 9 by itself 2 times.",
+        "correct": "Correct! Multiply 9 by itself 2 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-21",
+      "sourceRow": 22,
+      "question": "Evaluate 2^3.",
+      "options": [
+        "4",
+        "8",
+        "10",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. Multiply 2 by itself 3 times.",
+        "correct": "Correct! Multiply 2 by itself 3 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-22",
+      "sourceRow": 23,
+      "question": "Evaluate 3^5.",
+      "options": [
+        "246",
+        "81",
+        "15",
+        "243"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 243. Multiply 3 by itself 5 times.",
+        "correct": "Correct! Multiply 3 by itself 5 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-23",
+      "sourceRow": 24,
+      "question": "Evaluate 8^2.",
+      "options": [
+        "16",
+        "64",
+        "8",
+        "72"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 64. Multiply 8 by itself 2 times.",
+        "correct": "Correct! Multiply 8 by itself 2 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-24",
+      "sourceRow": 25,
+      "question": "Evaluate 6^2.",
+      "options": [
+        "36",
+        "6",
+        "42",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 36. Multiply 6 by itself 2 times.",
+        "correct": "Correct! Multiply 6 by itself 2 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-25",
+      "sourceRow": 26,
+      "question": "Evaluate 8^3.",
+      "options": [
+        "64",
+        "512",
+        "520",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 512. Multiply 8 by itself 3 times.",
+        "correct": "Correct! Multiply 8 by itself 3 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-26",
+      "sourceRow": 27,
+      "question": "Evaluate 2^5.",
+      "options": [
+        "10",
+        "32",
+        "34",
+        "16"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 32. Multiply 2 by itself 5 times.",
+        "correct": "Correct! Multiply 2 by itself 5 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-27",
+      "sourceRow": 28,
+      "question": "Evaluate 5^2.",
+      "options": [
+        "30",
+        "10",
+        "5",
+        "25"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 25. Multiply 5 by itself 2 times.",
+        "correct": "Correct! Multiply 5 by itself 2 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-28",
+      "sourceRow": 29,
+      "question": "Evaluate 6^4.",
+      "options": [
+        "216",
+        "24",
+        "1302",
+        "1296"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1296. Multiply 6 by itself 4 times.",
+        "correct": "Correct! Multiply 6 by itself 4 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-29",
+      "sourceRow": 30,
+      "question": "Evaluate 4^5.",
+      "options": [
+        "1024",
+        "20",
+        "1028",
+        "256"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1024. Multiply 4 by itself 5 times.",
+        "correct": "Correct! Multiply 4 by itself 5 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-30",
+      "sourceRow": 31,
+      "question": "Evaluate 3^4.",
+      "options": [
+        "27",
+        "81",
+        "12",
+        "84"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 81. Multiply 3 by itself 4 times.",
+        "correct": "Correct! Multiply 3 by itself 4 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-31",
+      "sourceRow": 32,
+      "question": "Evaluate 8^5.",
+      "options": [
+        "4096",
+        "32776",
+        "32768",
+        "40"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 32768. Multiply 8 by itself 5 times.",
+        "correct": "Correct! Multiply 8 by itself 5 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-32",
+      "sourceRow": 33,
+      "question": "Evaluate 5^5.",
+      "options": [
+        "625",
+        "3125",
+        "3130",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3125. Multiply 5 by itself 5 times.",
+        "correct": "Correct! Multiply 5 by itself 5 times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Evaluating powers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-33",
+      "sourceRow": 34,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-34",
+      "sourceRow": 35,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-35",
+      "sourceRow": 36,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-36",
+      "sourceRow": 37,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-37",
+      "sourceRow": 38,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-38",
+      "sourceRow": 39,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-39",
+      "sourceRow": 40,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-40",
+      "sourceRow": 41,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-41",
+      "sourceRow": 42,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-42",
+      "sourceRow": 43,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-43",
+      "sourceRow": 44,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-44",
+      "sourceRow": 45,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-45",
+      "sourceRow": 46,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-46",
+      "sourceRow": 47,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-47",
+      "sourceRow": 48,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-48",
+      "sourceRow": 49,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-49",
+      "sourceRow": 50,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-50",
+      "sourceRow": 51,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-51",
+      "sourceRow": 52,
+      "question": "Express 4 × 4 × 4 × 4 in exponential form.",
+      "options": [
+        "4³",
+        "4^4",
+        "4⁴",
+        "4²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-52",
+      "sourceRow": 53,
+      "question": "Express 2 × 2 × 2 × 2 in exponential form.",
+      "options": [
+        "2⁴",
+        "2³",
+        "4^2",
+        "2²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-53",
+      "sourceRow": 54,
+      "question": "How many times is the base 4 used in the expanded form of 4^4?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-54",
+      "sourceRow": 55,
+      "question": "How many times is the base 6 used in the expanded form of 6^2?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-55",
+      "sourceRow": 56,
+      "question": "How many times is the base 3 used in the expanded form of 3^4?",
+      "options": [
+        "3",
+        "5",
+        "3",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-56",
+      "sourceRow": 57,
+      "question": "How many times is the base 5 used in the expanded form of 5^2?",
+      "options": [
+        "5",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-57",
+      "sourceRow": 58,
+      "question": "Evaluate 6^3.",
+      "options": [
+        "18",
+        "36",
+        "217",
+        "216"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-58",
+      "sourceRow": 59,
+      "question": "How many times is the base 2 used in the expanded form of 2^4?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-59",
+      "sourceRow": 60,
+      "question": "How many times is the base 4 used in the expanded form of 4^2?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-60",
+      "sourceRow": 61,
+      "question": "How many times is the base 6 used in the expanded form of 6^4?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-61",
+      "sourceRow": 62,
+      "question": "How many times is the base 3 used in the expanded form of 3^2?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-62",
+      "sourceRow": 63,
+      "question": "Evaluate 4^3.",
+      "options": [
+        "64",
+        "65",
+        "16",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-63",
+      "sourceRow": 64,
+      "question": "How many times is the base 5 used in the expanded form of 5^4?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-64",
+      "sourceRow": 65,
+      "question": "Evaluate 6^5.",
+      "options": [
+        "1296",
+        "30",
+        "7776",
+        "7777"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-65",
+      "sourceRow": 66,
+      "question": "How many times is the base 2 used in the expanded form of 2^2?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-66",
+      "sourceRow": 67,
+      "question": "A square tile has side length 3 cm. What is the value of 3 raised to the power 5?",
+      "options": [
+        "242",
+        "243",
+        "15",
+        "246"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-67",
+      "sourceRow": 68,
+      "question": "In the product 4 × 4 × 4 × 4 × 4, how many equal factors of 4 are multiplied?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-68",
+      "sourceRow": 69,
+      "question": "A square tile has side length 5 cm. What is the value of 5 raised to the power 6?",
+      "options": [
+        "15630",
+        "30",
+        "15624",
+        "15625"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-69",
+      "sourceRow": 70,
+      "question": "In the product 6 × 6 × 6 × 6 × 6, how many equal factors of 6 are multiplied?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-70",
+      "sourceRow": 71,
+      "question": "A square tile has side length 7 cm. What is the value of 7 raised to the power 2?",
+      "options": [
+        "56",
+        "14",
+        "48",
+        "49"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-71",
+      "sourceRow": 72,
+      "question": "In the product 8 × 8 × 8 × 8 × 8, how many equal factors of 8 are multiplied?",
+      "options": [
+        "5",
+        "8",
+        "4",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-72",
+      "sourceRow": 73,
+      "question": "A square tile has side length 2 cm. What is the value of 2 raised to the power 3?",
+      "options": [
+        "10",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-73",
+      "sourceRow": 74,
+      "question": "In the product 3 × 3 × 3 × 3 × 3, how many equal factors of 3 are multiplied?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-74",
+      "sourceRow": 75,
+      "question": "A square tile has side length 4 cm. What is the value of 4 raised to the power 4?",
+      "options": [
+        "260",
+        "16",
+        "255",
+        "256"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-75",
+      "sourceRow": 76,
+      "question": "In the product 5 × 5 × 5 × 5 × 5, how many equal factors of 5 are multiplied?",
+      "options": [
+        "5",
+        "5",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-76",
+      "sourceRow": 77,
+      "question": "A square tile has side length 6 cm. What is the value of 6 raised to the power 5?",
+      "options": [
+        "30",
+        "7776",
+        "7782",
+        "7775"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-77",
+      "sourceRow": 78,
+      "question": "In the product 7 × 7 × 7 × 7 × 7, how many equal factors of 7 are multiplied?",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-78",
+      "sourceRow": 79,
+      "question": "A square tile has side length 8 cm. What is the value of 8 raised to the power 6?",
+      "options": [
+        "262144",
+        "262143",
+        "262152",
+        "48"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-79",
+      "sourceRow": 80,
+      "question": "In the product 2 × 2 × 2 × 2 × 2, how many equal factors of 2 are multiplied?",
+      "options": [
+        "6",
+        "4",
+        "2",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-80",
+      "sourceRow": 81,
+      "question": "A square tile has side length 3 cm. What is the value of 3 raised to the power 2?",
+      "options": [
+        "12",
+        "6",
+        "9",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-81",
+      "sourceRow": 82,
+      "question": "A square tile has side length 5 cm. What is the value of 5 raised to the power 3?",
+      "options": [
+        "15",
+        "130",
+        "125",
+        "124"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-82",
+      "sourceRow": 83,
+      "question": "A square tile has side length 7 cm. What is the value of 7 raised to the power 4?",
+      "options": [
+        "28",
+        "2400",
+        "2408",
+        "2401"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-83",
+      "sourceRow": 84,
+      "question": "A square tile has side length 2 cm. What is the value of 2 raised to the power 5?",
+      "options": [
+        "10",
+        "31",
+        "34",
+        "32"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-84",
+      "sourceRow": 85,
+      "question": "A square tile has side length 4 cm. What is the value of 4 raised to the power 6?",
+      "options": [
+        "4100",
+        "4096",
+        "4095",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-85",
+      "sourceRow": 86,
+      "question": "A square tile has side length 6 cm. What is the value of 6 raised to the power 2?",
+      "options": [
+        "42",
+        "36",
+        "35",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-86",
+      "sourceRow": 87,
+      "question": "A square tile has side length 8 cm. What is the value of 8 raised to the power 3?",
+      "options": [
+        "512",
+        "520",
+        "511",
+        "24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-87",
+      "sourceRow": 88,
+      "question": "A square tile has side length 3 cm. What is the value of 3 raised to the power 4?",
+      "options": [
+        "84",
+        "12",
+        "80",
+        "81"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-88",
+      "sourceRow": 89,
+      "question": "A square tile has side length 5 cm. What is the value of 5 raised to the power 5?",
+      "options": [
+        "3124",
+        "25",
+        "3130",
+        "3125"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-89",
+      "sourceRow": 90,
+      "question": "A square tile has side length 7 cm. What is the value of 7 raised to the power 6?",
+      "options": [
+        "117656",
+        "42",
+        "117649",
+        "117648"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-90",
+      "sourceRow": 91,
+      "question": "A square tile has side length 2 cm. What is the value of 2 raised to the power 2?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-91",
+      "sourceRow": 92,
+      "question": "A square tile has side length 4 cm. What is the value of 4 raised to the power 3?",
+      "options": [
+        "63",
+        "64",
+        "12",
+        "68"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-92",
+      "sourceRow": 93,
+      "question": "A square tile has side length 6 cm. What is the value of 6 raised to the power 4?",
+      "options": [
+        "1302",
+        "24",
+        "1295",
+        "1296"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-93",
+      "sourceRow": 94,
+      "question": "A square tile has side length 8 cm. What is the value of 8 raised to the power 5?",
+      "options": [
+        "32767",
+        "40",
+        "32768",
+        "32776"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-94",
+      "sourceRow": 95,
+      "question": "A square tile has side length 3 cm. What is the value of 3 raised to the power 6?",
+      "options": [
+        "732",
+        "18",
+        "728",
+        "729"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-95",
+      "sourceRow": 96,
+      "question": "A square tile has side length 5 cm. What is the value of 5 raised to the power 2?",
+      "options": [
+        "30",
+        "10",
+        "24",
+        "25"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-96",
+      "sourceRow": 97,
+      "question": "A square tile has side length 7 cm. What is the value of 7 raised to the power 3?",
+      "options": [
+        "21",
+        "343",
+        "350",
+        "342"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-97",
+      "sourceRow": 98,
+      "question": "A square tile has side length 2 cm. What is the value of 2 raised to the power 4?",
+      "options": [
+        "18",
+        "8",
+        "16",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-98",
+      "sourceRow": 99,
+      "question": "A square tile has side length 4 cm. What is the value of 4 raised to the power 5?",
+      "options": [
+        "20",
+        "1028",
+        "1024",
+        "1023"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-99",
+      "sourceRow": 100,
+      "question": "A square tile has side length 6 cm. What is the value of 6 raised to the power 6?",
+      "options": [
+        "36",
+        "46655",
+        "46662",
+        "46656"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-100",
+      "sourceRow": 101,
+      "question": "A square tile has side length 8 cm. What is the value of 8 raised to the power 2?",
+      "options": [
+        "16",
+        "63",
+        "72",
+        "64"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-101",
+      "sourceRow": 102,
+      "question": "A square tile has side length 3 cm. What is the value of 3 raised to the power 3?",
+      "options": [
+        "9",
+        "26",
+        "30",
+        "27"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-102",
+      "sourceRow": 103,
+      "question": "A square tile has side length 5 cm. What is the value of 5 raised to the power 4?",
+      "options": [
+        "630",
+        "625",
+        "624",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-103",
+      "sourceRow": 104,
+      "question": "A square tile has side length 7 cm. What is the value of 7 raised to the power 5?",
+      "options": [
+        "16807",
+        "16814",
+        "16806",
+        "35"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-104",
+      "sourceRow": 105,
+      "question": "A square tile has side length 2 cm. What is the value of 2 raised to the power 6?",
+      "options": [
+        "66",
+        "12",
+        "63",
+        "64"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-105",
+      "sourceRow": 106,
+      "question": "A square tile has side length 4 cm. What is the value of 4 raised to the power 2?",
+      "options": [
+        "20",
+        "8",
+        "15",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-106",
+      "sourceRow": 107,
+      "question": "A square tile has side length 6 cm. What is the value of 6 raised to the power 3?",
+      "options": [
+        "215",
+        "18",
+        "222",
+        "216"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-exponents-and-powers-107",
+      "sourceRow": 108,
+      "question": "A square tile has side length 8 cm. What is the value of 8 raised to the power 4?",
+      "options": [
+        "4104",
+        "32",
+        "4096",
+        "4095"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "exponents and powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

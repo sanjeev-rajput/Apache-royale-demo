@@ -357,6 +357,7 @@
                     var aiPanel:AiAssessmentPanel = activePracticePanel as AiAssessmentPanel;
                     aiPanel.removeEventListener("assessmentDeclined", handleAssessmentDeclined);
                     aiPanel.removeEventListener("questionBankSelected", handleQuestionBankSelected);
+                    aiPanel.removeEventListener("ncertQuestionBankSelected", handleNcertQuestionBankSelected);
                     if (activePracticeParent is VGroup)
                         VGroup(activePracticeParent).removeElement(aiPanel);
                     else
@@ -386,6 +387,7 @@
                 panel.assessmentContext = latestAssessmentContext;
                 panel.addEventListener("assessmentDeclined", handleAssessmentDeclined);
                 panel.addEventListener("questionBankSelected", handleQuestionBankSelected);
+                panel.addEventListener("ncertQuestionBankSelected", handleNcertQuestionBankSelected);
                 activePracticePanel = panel;
                 activePracticeParent = target;
                 if (target != null)
@@ -404,6 +406,21 @@
                 var target:VGroup = activePracticeParent as VGroup;
                 removeActivePracticePanel();
                 var panel:QbAssessmentPanel = new QbAssessmentPanel();
+                panel.addEventListener("qbPracticeCompleted", handleQbPracticeCompleted);
+                activePracticePanel = panel;
+                activePracticeParent = target;
+                if (target != null)
+                    target.addElement(panel);
+                else
+                    resultsContainer.addElement(panel);
+            }
+
+            private function handleNcertQuestionBankSelected(event:Event):void
+            {
+                var target:VGroup = activePracticeParent as VGroup;
+                removeActivePracticePanel();
+                var panel:QbAssessmentPanel = new QbAssessmentPanel();
+                panel.provider = "ncert";
                 panel.addEventListener("qbPracticeCompleted", handleQbPracticeCompleted);
                 activePracticePanel = panel;
                 activePracticeParent = target;

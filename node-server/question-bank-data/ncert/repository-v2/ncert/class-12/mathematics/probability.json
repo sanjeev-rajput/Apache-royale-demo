@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.448Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Probability"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Probability/Probability.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-probability-1",
+      "sourceRow": 2,
+      "question": "For events A and B with P(B)>0, conditional probability P(A|B) is…",
+      "options": [
+        "P(B)/P(A)",
+        "P(A)+P(B)",
+        "P(A∩B)/P(B)",
+        "P(A)P(B) always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Conditional probability restricts the sample space to B.",
+        "correct": "Conditional probability restricts the sample space to B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. For events A and B with P(B)>0, conditional probability P(A|B) is…",
+      "options": [
+        "P(A)+P(B)",
+        "P(A∩B)/P(B)",
+        "P(B)/P(A)",
+        "P(A)P(B) always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Conditional probability restricts the sample space to B.",
+        "correct": "Conditional probability restricts the sample space to B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? For events A and B with P(B)>0, conditional probability P(A|B) is…",
+      "options": [
+        "P(A)P(B) always",
+        "P(A∩B)/P(B)",
+        "P(B)/P(A)",
+        "P(A)+P(B)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Conditional probability restricts the sample space to B.",
+        "correct": "Conditional probability restricts the sample space to B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. For events A and B with P(B)>0, conditional probability P(A|B) is…",
+      "options": [
+        "P(A)P(B) always",
+        "P(A)+P(B)",
+        "P(B)/P(A)",
+        "P(A∩B)/P(B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Conditional probability restricts the sample space to B.",
+        "correct": "Conditional probability restricts the sample space to B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. For events A and B with P(B)>0, conditional probability P(A|B) is…",
+      "options": [
+        "P(A)+P(B)",
+        "P(B)/P(A)",
+        "P(A∩B)/P(B)",
+        "P(A)P(B) always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Conditional probability restricts the sample space to B.",
+        "correct": "Conditional probability restricts the sample space to B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? For events A and B with P(B)>0, conditional probability P(A|B) is…",
+      "options": [
+        "P(B)/P(A)",
+        "P(A∩B)/P(B)",
+        "P(A)P(B) always",
+        "P(A)+P(B)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Conditional probability restricts the sample space to B.",
+        "correct": "Conditional probability restricts the sample space to B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-7",
+      "sourceRow": 8,
+      "question": "Events A and B are independent if…",
+      "options": [
+        "A∩B is empty",
+        "P(A)=P(B) always",
+        "P(A∩B)=P(A)+P(B)",
+        "P(A∩B)=P(A)P(B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Independence means occurrence of one does not change the probability of the other.",
+        "correct": "Independence means occurrence of one does not change the probability of the other."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. Events A and B are independent if…",
+      "options": [
+        "P(A)=P(B) always",
+        "A∩B is empty",
+        "P(A∩B)=P(A)P(B)",
+        "P(A∩B)=P(A)+P(B)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Independence means occurrence of one does not change the probability of the other.",
+        "correct": "Independence means occurrence of one does not change the probability of the other."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? Events A and B are independent if…",
+      "options": [
+        "P(A∩B)=P(A)P(B)",
+        "P(A)=P(B) always",
+        "P(A∩B)=P(A)+P(B)",
+        "A∩B is empty"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Independence means occurrence of one does not change the probability of the other.",
+        "correct": "Independence means occurrence of one does not change the probability of the other."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. Events A and B are independent if…",
+      "options": [
+        "P(A)=P(B) always",
+        "A∩B is empty",
+        "P(A∩B)=P(A)P(B)",
+        "P(A∩B)=P(A)+P(B)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Independence means occurrence of one does not change the probability of the other.",
+        "correct": "Independence means occurrence of one does not change the probability of the other."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. Events A and B are independent if…",
+      "options": [
+        "A∩B is empty",
+        "P(A∩B)=P(A)+P(B)",
+        "P(A)=P(B) always",
+        "P(A∩B)=P(A)P(B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Independence means occurrence of one does not change the probability of the other.",
+        "correct": "Independence means occurrence of one does not change the probability of the other."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? Events A and B are independent if…",
+      "options": [
+        "P(A∩B)=P(A)+P(B)",
+        "A∩B is empty",
+        "P(A)=P(B) always",
+        "P(A∩B)=P(A)P(B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Independence means occurrence of one does not change the probability of the other.",
+        "correct": "Independence means occurrence of one does not change the probability of the other."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-13",
+      "sourceRow": 14,
+      "question": "For mutually exclusive events A and B…",
+      "options": [
+        "P(A∩B)=0",
+        "P(A∪B)=0 always",
+        "P(A∩B)=1",
+        "P(A)=P(B)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Mutually exclusive events cannot occur together.",
+        "correct": "Mutually exclusive events cannot occur together."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. For mutually exclusive events A and B…",
+      "options": [
+        "P(A∩B)=0",
+        "P(A)=P(B)",
+        "P(A∩B)=1",
+        "P(A∪B)=0 always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Mutually exclusive events cannot occur together.",
+        "correct": "Mutually exclusive events cannot occur together."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? For mutually exclusive events A and B…",
+      "options": [
+        "P(A∪B)=0 always",
+        "P(A∩B)=1",
+        "P(A∩B)=0",
+        "P(A)=P(B)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Mutually exclusive events cannot occur together.",
+        "correct": "Mutually exclusive events cannot occur together."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. For mutually exclusive events A and B…",
+      "options": [
+        "P(A)=P(B)",
+        "P(A∪B)=0 always",
+        "P(A∩B)=0",
+        "P(A∩B)=1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Mutually exclusive events cannot occur together.",
+        "correct": "Mutually exclusive events cannot occur together."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. For mutually exclusive events A and B…",
+      "options": [
+        "P(A∩B)=0",
+        "P(A∪B)=0 always",
+        "P(A∩B)=1",
+        "P(A)=P(B)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Mutually exclusive events cannot occur together.",
+        "correct": "Mutually exclusive events cannot occur together."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? For mutually exclusive events A and B…",
+      "options": [
+        "P(A)=P(B)",
+        "P(A∩B)=0",
+        "P(A∪B)=0 always",
+        "P(A∩B)=1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Mutually exclusive events cannot occur together.",
+        "correct": "Mutually exclusive events cannot occur together."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-19",
+      "sourceRow": 20,
+      "question": "Bayes' theorem is used to find…",
+      "options": [
+        "posterior probabilities from prior probabilities and evidence",
+        "the number of outcomes only",
+        "derivatives of probability functions",
+        "the mean of any data set"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Bayes' theorem reverses conditional probabilities.",
+        "correct": "Bayes' theorem reverses conditional probabilities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. Bayes' theorem is used to find…",
+      "options": [
+        "the mean of any data set",
+        "posterior probabilities from prior probabilities and evidence",
+        "derivatives of probability functions",
+        "the number of outcomes only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Bayes' theorem reverses conditional probabilities.",
+        "correct": "Bayes' theorem reverses conditional probabilities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? Bayes' theorem is used to find…",
+      "options": [
+        "posterior probabilities from prior probabilities and evidence",
+        "the number of outcomes only",
+        "derivatives of probability functions",
+        "the mean of any data set"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Bayes' theorem reverses conditional probabilities.",
+        "correct": "Bayes' theorem reverses conditional probabilities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. Bayes' theorem is used to find…",
+      "options": [
+        "derivatives of probability functions",
+        "the number of outcomes only",
+        "posterior probabilities from prior probabilities and evidence",
+        "the mean of any data set"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Bayes' theorem reverses conditional probabilities.",
+        "correct": "Bayes' theorem reverses conditional probabilities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. Bayes' theorem is used to find…",
+      "options": [
+        "the number of outcomes only",
+        "derivatives of probability functions",
+        "the mean of any data set",
+        "posterior probabilities from prior probabilities and evidence"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Bayes' theorem reverses conditional probabilities.",
+        "correct": "Bayes' theorem reverses conditional probabilities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? Bayes' theorem is used to find…",
+      "options": [
+        "posterior probabilities from prior probabilities and evidence",
+        "the mean of any data set",
+        "the number of outcomes only",
+        "derivatives of probability functions"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Bayes' theorem reverses conditional probabilities.",
+        "correct": "Bayes' theorem reverses conditional probabilities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-25",
+      "sourceRow": 26,
+      "question": "If P(A)=0.4 and P(B)=0.5 and A,B are independent, P(A∩B) is…",
+      "options": [
+        "0.1",
+        "0.4",
+        "0.2",
+        "0.9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For independent events multiply probabilities: 0.4×0.5=0.2.",
+        "correct": "For independent events multiply probabilities: 0.4×0.5=0.2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. If P(A)=0.4 and P(B)=0.5 and A,B are independent, P(A∩B) is…",
+      "options": [
+        "0.1",
+        "0.9",
+        "0.4",
+        "0.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For independent events multiply probabilities: 0.4×0.5=0.2.",
+        "correct": "For independent events multiply probabilities: 0.4×0.5=0.2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? If P(A)=0.4 and P(B)=0.5 and A,B are independent, P(A∩B) is…",
+      "options": [
+        "0.9",
+        "0.4",
+        "0.2",
+        "0.1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For independent events multiply probabilities: 0.4×0.5=0.2.",
+        "correct": "For independent events multiply probabilities: 0.4×0.5=0.2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. If P(A)=0.4 and P(B)=0.5 and A,B are independent, P(A∩B) is…",
+      "options": [
+        "0.9",
+        "0.1",
+        "0.2",
+        "0.4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For independent events multiply probabilities: 0.4×0.5=0.2.",
+        "correct": "For independent events multiply probabilities: 0.4×0.5=0.2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. If P(A)=0.4 and P(B)=0.5 and A,B are independent, P(A∩B) is…",
+      "options": [
+        "0.9",
+        "0.1",
+        "0.2",
+        "0.4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For independent events multiply probabilities: 0.4×0.5=0.2.",
+        "correct": "For independent events multiply probabilities: 0.4×0.5=0.2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? If P(A)=0.4 and P(B)=0.5 and A,B are independent, P(A∩B) is…",
+      "options": [
+        "0.4",
+        "0.1",
+        "0.2",
+        "0.9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For independent events multiply probabilities: 0.4×0.5=0.2.",
+        "correct": "For independent events multiply probabilities: 0.4×0.5=0.2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-31",
+      "sourceRow": 32,
+      "question": "The probability of the complement of A is…",
+      "options": [
+        "P(A)−1",
+        "1−P(A)",
+        "P(A)²",
+        "1/P(A)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "An event and its complement partition the sample space.",
+        "correct": "An event and its complement partition the sample space."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. The probability of the complement of A is…",
+      "options": [
+        "1/P(A)",
+        "P(A)−1",
+        "P(A)²",
+        "1−P(A)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "An event and its complement partition the sample space.",
+        "correct": "An event and its complement partition the sample space."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The probability of the complement of A is…",
+      "options": [
+        "1−P(A)",
+        "P(A)²",
+        "1/P(A)",
+        "P(A)−1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An event and its complement partition the sample space.",
+        "correct": "An event and its complement partition the sample space."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. The probability of the complement of A is…",
+      "options": [
+        "1−P(A)",
+        "1/P(A)",
+        "P(A)²",
+        "P(A)−1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An event and its complement partition the sample space.",
+        "correct": "An event and its complement partition the sample space."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. The probability of the complement of A is…",
+      "options": [
+        "1−P(A)",
+        "P(A)²",
+        "P(A)−1",
+        "1/P(A)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An event and its complement partition the sample space.",
+        "correct": "An event and its complement partition the sample space."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The probability of the complement of A is…",
+      "options": [
+        "P(A)²",
+        "1−P(A)",
+        "1/P(A)",
+        "P(A)−1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "An event and its complement partition the sample space.",
+        "correct": "An event and its complement partition the sample space."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-37",
+      "sourceRow": 38,
+      "question": "For a discrete random variable X, its probability distribution must satisfy…",
+      "options": [
+        "sum equals 0",
+        "all probabilities are equal",
+        "sum of all probabilities equals 1",
+        "each probability exceeds 1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The probabilities over all possible values sum to one.",
+        "correct": "The probabilities over all possible values sum to one."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. For a discrete random variable X, its probability distribution must satisfy…",
+      "options": [
+        "sum of all probabilities equals 1",
+        "sum equals 0",
+        "all probabilities are equal",
+        "each probability exceeds 1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The probabilities over all possible values sum to one.",
+        "correct": "The probabilities over all possible values sum to one."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? For a discrete random variable X, its probability distribution must satisfy…",
+      "options": [
+        "all probabilities are equal",
+        "sum of all probabilities equals 1",
+        "sum equals 0",
+        "each probability exceeds 1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The probabilities over all possible values sum to one.",
+        "correct": "The probabilities over all possible values sum to one."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. For a discrete random variable X, its probability distribution must satisfy…",
+      "options": [
+        "sum of all probabilities equals 1",
+        "sum equals 0",
+        "each probability exceeds 1",
+        "all probabilities are equal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The probabilities over all possible values sum to one.",
+        "correct": "The probabilities over all possible values sum to one."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. For a discrete random variable X, its probability distribution must satisfy…",
+      "options": [
+        "all probabilities are equal",
+        "sum of all probabilities equals 1",
+        "sum equals 0",
+        "each probability exceeds 1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The probabilities over all possible values sum to one.",
+        "correct": "The probabilities over all possible values sum to one."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? For a discrete random variable X, its probability distribution must satisfy…",
+      "options": [
+        "each probability exceeds 1",
+        "sum equals 0",
+        "sum of all probabilities equals 1",
+        "all probabilities are equal"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The probabilities over all possible values sum to one.",
+        "correct": "The probabilities over all possible values sum to one."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-43",
+      "sourceRow": 44,
+      "question": "The expected value of a discrete random variable is…",
+      "options": [
+        "Σxᵢ only",
+        "product of all xᵢ",
+        "Σ xᵢpᵢ",
+        "Σpᵢ/xᵢ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Expectation is the probability-weighted sum of values.",
+        "correct": "Expectation is the probability-weighted sum of values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. The expected value of a discrete random variable is…",
+      "options": [
+        "Σxᵢ only",
+        "product of all xᵢ",
+        "Σ xᵢpᵢ",
+        "Σpᵢ/xᵢ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Expectation is the probability-weighted sum of values.",
+        "correct": "Expectation is the probability-weighted sum of values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? The expected value of a discrete random variable is…",
+      "options": [
+        "Σ xᵢpᵢ",
+        "product of all xᵢ",
+        "Σpᵢ/xᵢ",
+        "Σxᵢ only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Expectation is the probability-weighted sum of values.",
+        "correct": "Expectation is the probability-weighted sum of values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. The expected value of a discrete random variable is…",
+      "options": [
+        "Σ xᵢpᵢ",
+        "Σpᵢ/xᵢ",
+        "product of all xᵢ",
+        "Σxᵢ only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Expectation is the probability-weighted sum of values.",
+        "correct": "Expectation is the probability-weighted sum of values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. The expected value of a discrete random variable is…",
+      "options": [
+        "Σxᵢ only",
+        "product of all xᵢ",
+        "Σ xᵢpᵢ",
+        "Σpᵢ/xᵢ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Expectation is the probability-weighted sum of values.",
+        "correct": "Expectation is the probability-weighted sum of values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? The expected value of a discrete random variable is…",
+      "options": [
+        "product of all xᵢ",
+        "Σ xᵢpᵢ",
+        "Σxᵢ only",
+        "Σpᵢ/xᵢ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Expectation is the probability-weighted sum of values.",
+        "correct": "Expectation is the probability-weighted sum of values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-49",
+      "sourceRow": 50,
+      "question": "The variance of X is…",
+      "options": [
+        "E(X)+1",
+        "E(X)²−E(X²)",
+        "E(X²)+E(X)",
+        "E(X²)−[E(X)]²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Variance is the mean squared deviation from the mean.",
+        "correct": "Variance is the mean squared deviation from the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. The variance of X is…",
+      "options": [
+        "E(X)²−E(X²)",
+        "E(X²)−[E(X)]²",
+        "E(X)+1",
+        "E(X²)+E(X)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Variance is the mean squared deviation from the mean.",
+        "correct": "Variance is the mean squared deviation from the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? The variance of X is…",
+      "options": [
+        "E(X)²−E(X²)",
+        "E(X)+1",
+        "E(X²)+E(X)",
+        "E(X²)−[E(X)]²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Variance is the mean squared deviation from the mean.",
+        "correct": "Variance is the mean squared deviation from the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. The variance of X is…",
+      "options": [
+        "E(X)+1",
+        "E(X²)+E(X)",
+        "E(X²)−[E(X)]²",
+        "E(X)²−E(X²)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Variance is the mean squared deviation from the mean.",
+        "correct": "Variance is the mean squared deviation from the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. The variance of X is…",
+      "options": [
+        "E(X)+1",
+        "E(X)²−E(X²)",
+        "E(X²)+E(X)",
+        "E(X²)−[E(X)]²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Variance is the mean squared deviation from the mean.",
+        "correct": "Variance is the mean squared deviation from the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? The variance of X is…",
+      "options": [
+        "E(X)²−E(X²)",
+        "E(X²)−[E(X)]²",
+        "E(X²)+E(X)",
+        "E(X)+1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Variance is the mean squared deviation from the mean.",
+        "correct": "Variance is the mean squared deviation from the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-55",
+      "sourceRow": 56,
+      "question": "If A and B are independent, then A and Bᶜ are…",
+      "options": [
+        "also independent",
+        "necessarily dependent",
+        "mutually exclusive",
+        "identical"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Independence is preserved under taking complements.",
+        "correct": "Independence is preserved under taking complements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. If A and B are independent, then A and Bᶜ are…",
+      "options": [
+        "necessarily dependent",
+        "identical",
+        "also independent",
+        "mutually exclusive"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Independence is preserved under taking complements.",
+        "correct": "Independence is preserved under taking complements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? If A and B are independent, then A and Bᶜ are…",
+      "options": [
+        "mutually exclusive",
+        "also independent",
+        "identical",
+        "necessarily dependent"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Independence is preserved under taking complements.",
+        "correct": "Independence is preserved under taking complements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. If A and B are independent, then A and Bᶜ are…",
+      "options": [
+        "necessarily dependent",
+        "mutually exclusive",
+        "identical",
+        "also independent"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Independence is preserved under taking complements.",
+        "correct": "Independence is preserved under taking complements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. If A and B are independent, then A and Bᶜ are…",
+      "options": [
+        "mutually exclusive",
+        "identical",
+        "necessarily dependent",
+        "also independent"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Independence is preserved under taking complements.",
+        "correct": "Independence is preserved under taking complements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-probability-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? If A and B are independent, then A and Bᶜ are…",
+      "options": [
+        "mutually exclusive",
+        "necessarily dependent",
+        "identical",
+        "also independent"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Independence is preserved under taking complements.",
+        "correct": "Independence is preserved under taking complements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.543Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Exponents and Powers"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Exponents and Powers/Exponents and Powers.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-1",
+      "sourceRow": 2,
+      "question": "Evaluate 2⁵.",
+      "options": [
+        "10",
+        "16",
+        "25",
+        "32"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Multiply 2 by itself five times.",
+        "correct": "2⁵ = 32."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-2",
+      "sourceRow": 3,
+      "question": "Simplify 3² × 3⁴.",
+      "options": [
+        "3⁶",
+        "3⁸",
+        "9⁶",
+        "3²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "When bases are equal, add the exponents.",
+        "correct": "3² × 3⁴ = 3⁶."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-3",
+      "sourceRow": 4,
+      "question": "Simplify 7⁵ ÷ 7².",
+      "options": [
+        "7²",
+        "7³",
+        "7⁷",
+        "7¹⁰"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "When dividing equal bases, subtract the exponents.",
+        "correct": "7⁵ ÷ 7² = 7³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-4",
+      "sourceRow": 5,
+      "question": "What is (2³)²?",
+      "options": [
+        "2⁵",
+        "2⁶",
+        "2⁸",
+        "2⁹"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Multiply the exponents when raising a power to a power.",
+        "correct": "(2³)² = 2⁶."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Power of a power"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-5",
+      "sourceRow": 6,
+      "question": "Express 0.00056 in standard form.",
+      "options": [
+        "5.6 × 10⁻⁴",
+        "56 × 10⁻⁴",
+        "5.6 × 10⁴",
+        "0.56 × 10⁻³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Move the decimal four places to the right to obtain 5.6.",
+        "correct": "The number is 5.6 × 10⁻⁴."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-6",
+      "sourceRow": 7,
+      "question": "Evaluate 10⁰.",
+      "options": [
+        "0",
+        "1",
+        "10",
+        "Undefined"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Any non-zero number raised to power zero equals 1.",
+        "correct": "10⁰ = 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-7",
+      "sourceRow": 8,
+      "question": "Which is equal to 1/2⁴?",
+      "options": [
+        "2⁴",
+        "2⁻⁴",
+        "-2⁴",
+        "4⁻²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A negative exponent means the reciprocal of the positive power.",
+        "correct": "1/2⁴ = 2⁻⁴."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Negative exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-8",
+      "sourceRow": 9,
+      "question": "Simplify (5² × 5³) ÷ 5⁴.",
+      "options": [
+        "5",
+        "5²",
+        "5³",
+        "5⁹"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Add exponents in the numerator and subtract the denominator exponent.",
+        "correct": "5^(2+3−4) = 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Laws of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-9",
+      "sourceRow": 10,
+      "question": "The distance from Earth to a satellite is 36,000,000 m. Express it in standard form.",
+      "options": [
+        "3.6 × 10⁶ m",
+        "3.6 × 10⁷ m",
+        "36 × 10⁷ m",
+        "0.36 × 10⁸ m"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Place the decimal after the first non-zero digit and count seven places.",
+        "correct": "36,000,000 = 3.6 × 10⁷."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form in context"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-10",
+      "sourceRow": 11,
+      "question": "Which is the greatest number?",
+      "options": [
+        "2⁶",
+        "4³",
+        "8²",
+        "16²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Evaluate each expression rather than comparing bases alone.",
+        "correct": "2⁶ = 64, 4³ = 64, 8² = 64, while 16² = 256."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing powers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-11",
+      "sourceRow": 12,
+      "question": "Simplify 2³ × 2^2.",
+      "options": [
+        "2³",
+        "2^6",
+        "2^5",
+        "2^2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-12",
+      "sourceRow": 13,
+      "question": "Simplify 3³ × 3^3.",
+      "options": [
+        "3^3",
+        "3³",
+        "3^6",
+        "3^9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-13",
+      "sourceRow": 14,
+      "question": "Simplify 4³ × 4^4.",
+      "options": [
+        "4^4",
+        "4^7",
+        "4^12",
+        "4³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-14",
+      "sourceRow": 15,
+      "question": "Simplify 5³ × 5^5.",
+      "options": [
+        "5^15",
+        "5³",
+        "5^5",
+        "5^8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-15",
+      "sourceRow": 16,
+      "question": "Simplify 6³ × 6^2.",
+      "options": [
+        "6^6",
+        "6^2",
+        "6³",
+        "6^5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-16",
+      "sourceRow": 17,
+      "question": "Simplify 2³ × 2^3.",
+      "options": [
+        "2^9",
+        "2³",
+        "2^6",
+        "2^3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-17",
+      "sourceRow": 18,
+      "question": "Simplify 3³ × 3^4.",
+      "options": [
+        "3^7",
+        "3³",
+        "3^4",
+        "3^12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-18",
+      "sourceRow": 19,
+      "question": "Simplify 4³ × 4^5.",
+      "options": [
+        "4³",
+        "4^15",
+        "4^5",
+        "4^8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-19",
+      "sourceRow": 20,
+      "question": "Simplify 5³ × 5^2.",
+      "options": [
+        "5^2",
+        "5^6",
+        "5^5",
+        "5³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-20",
+      "sourceRow": 21,
+      "question": "Simplify 6³ × 6^3.",
+      "options": [
+        "6^6",
+        "6^3",
+        "6³",
+        "6^9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-21",
+      "sourceRow": 22,
+      "question": "Simplify 2³ × 2^4.",
+      "options": [
+        "2^4",
+        "2³",
+        "2^7",
+        "2^12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, add exponents when multiplying."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-22",
+      "sourceRow": 23,
+      "question": "Simplify 2^4 ÷ 2^1.",
+      "options": [
+        "2^4",
+        "2^-3",
+        "2^5",
+        "2^3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-23",
+      "sourceRow": 24,
+      "question": "Simplify 3^5 ÷ 3^2.",
+      "options": [
+        "3^7",
+        "3^3",
+        "3^-3",
+        "3^10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-24",
+      "sourceRow": 25,
+      "question": "Simplify 4^6 ÷ 4^3.",
+      "options": [
+        "4^-3",
+        "4^18",
+        "4^3",
+        "4^9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-25",
+      "sourceRow": 26,
+      "question": "Simplify 5^7 ÷ 5^1.",
+      "options": [
+        "5^6",
+        "5^-6",
+        "5^8",
+        "5^7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-26",
+      "sourceRow": 27,
+      "question": "Simplify 6^4 ÷ 6^2.",
+      "options": [
+        "6^2",
+        "6^-2",
+        "6^6",
+        "6^8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-27",
+      "sourceRow": 28,
+      "question": "Simplify 7^5 ÷ 7^3.",
+      "options": [
+        "7^15",
+        "7^-2",
+        "7^8",
+        "7^2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-28",
+      "sourceRow": 29,
+      "question": "Simplify 2^6 ÷ 2^1.",
+      "options": [
+        "2^-5",
+        "2^6",
+        "2^5",
+        "2^7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-29",
+      "sourceRow": 30,
+      "question": "Simplify 3^7 ÷ 3^2.",
+      "options": [
+        "3^-5",
+        "3^5",
+        "3^9",
+        "3^14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-30",
+      "sourceRow": 31,
+      "question": "Simplify 4^4 ÷ 4^3.",
+      "options": [
+        "4^1",
+        "4^-1",
+        "4^12",
+        "4^7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-31",
+      "sourceRow": 32,
+      "question": "Simplify 5^5 ÷ 5^1.",
+      "options": [
+        "5^6",
+        "5^4",
+        "5^-4",
+        "5^5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-32",
+      "sourceRow": 33,
+      "question": "Simplify 6^6 ÷ 6^2.",
+      "options": [
+        "6^8",
+        "6^12",
+        "6^-4",
+        "6^4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For the same base, subtract the exponents when dividing."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quotient law of exponents"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-33",
+      "sourceRow": 34,
+      "question": "Simplify (2^2)².",
+      "options": [
+        "2^2",
+        "All of these",
+        "2^4",
+        "None of these"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the exponents."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Power of a power"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-34",
+      "sourceRow": 35,
+      "question": "Express 300,000 in standard form.",
+      "options": [
+        "3 × 10^4",
+        "3 × 10^6",
+        "3 × 10^5",
+        "4 × 10^5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-35",
+      "sourceRow": 36,
+      "question": "Express 400,000 in standard form.",
+      "options": [
+        "4 × 10^5",
+        "4 × 10^4",
+        "5 × 10^5",
+        "4 × 10^6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-36",
+      "sourceRow": 37,
+      "question": "Express 500,000 in standard form.",
+      "options": [
+        "5 × 10^6",
+        "5 × 10^4",
+        "5 × 10^5",
+        "6 × 10^5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-37",
+      "sourceRow": 38,
+      "question": "Express 600,000 in standard form.",
+      "options": [
+        "7 × 10^5",
+        "6 × 10^4",
+        "6 × 10^5",
+        "6 × 10^6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-38",
+      "sourceRow": 39,
+      "question": "Express 700,000 in standard form.",
+      "options": [
+        "7 × 10^5",
+        "8 × 10^5",
+        "7 × 10^6",
+        "7 × 10^4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-39",
+      "sourceRow": 40,
+      "question": "Express 800,000 in standard form.",
+      "options": [
+        "8 × 10^5",
+        "8 × 10^6",
+        "9 × 10^5",
+        "8 × 10^4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-40",
+      "sourceRow": 41,
+      "question": "Express 900,000 in standard form.",
+      "options": [
+        "9 × 10^5",
+        "9 × 10^4",
+        "9 × 10^6",
+        "10 × 10^5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-41",
+      "sourceRow": 42,
+      "question": "Express 3,000,000 in standard form.",
+      "options": [
+        "4 × 10^6",
+        "3 × 10^7",
+        "3 × 10^6",
+        "3 × 10^5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-42",
+      "sourceRow": 43,
+      "question": "Express 4,000,000 in standard form.",
+      "options": [
+        "4 × 10^7",
+        "4 × 10^6",
+        "5 × 10^6",
+        "4 × 10^5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-43",
+      "sourceRow": 44,
+      "question": "Express 5,000,000 in standard form.",
+      "options": [
+        "6 × 10^6",
+        "5 × 10^5",
+        "5 × 10^6",
+        "5 × 10^7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-44",
+      "sourceRow": 45,
+      "question": "Express 6,000,000 in standard form.",
+      "options": [
+        "7 × 10^6",
+        "6 × 10^5",
+        "6 × 10^7",
+        "6 × 10^6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a coefficient from 1 up to but not including 10 multiplied by a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-45",
+      "sourceRow": 46,
+      "question": "Write 400000 in standard form.",
+      "options": [
+        "40 × 10⁵",
+        "4 × 10⁵",
+        "4 × 10⁶",
+        "4 × 10⁴"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-46",
+      "sourceRow": 47,
+      "question": "Write 500000 in standard form.",
+      "options": [
+        "5 × 10⁶",
+        "50 × 10⁵",
+        "5 × 10⁴",
+        "5 × 10⁵"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-47",
+      "sourceRow": 48,
+      "question": "Write 600000 in standard form.",
+      "options": [
+        "60 × 10⁵",
+        "6 × 10⁶",
+        "6 × 10⁵",
+        "6 × 10⁴"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-48",
+      "sourceRow": 49,
+      "question": "Write 700000 in standard form.",
+      "options": [
+        "70 × 10⁵",
+        "7 × 10⁶",
+        "7 × 10⁴",
+        "7 × 10⁵"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-49",
+      "sourceRow": 50,
+      "question": "Write 800000 in standard form.",
+      "options": [
+        "80 × 10⁵",
+        "8 × 10⁵",
+        "8 × 10⁶",
+        "8 × 10⁴"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-50",
+      "sourceRow": 51,
+      "question": "Write 900000 in standard form.",
+      "options": [
+        "9 × 10⁶",
+        "9 × 10⁴",
+        "9 × 10⁵",
+        "90 × 10⁵"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-51",
+      "sourceRow": 52,
+      "question": "Write 1000000 in standard form.",
+      "options": [
+        "10 × 10⁵",
+        "10 × 10⁴",
+        "10 × 10⁶",
+        "100 × 10⁵"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-52",
+      "sourceRow": 53,
+      "question": "Write 1100000 in standard form.",
+      "options": [
+        "11 × 10⁶",
+        "110 × 10⁵",
+        "11 × 10⁴",
+        "11 × 10⁵"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-53",
+      "sourceRow": 54,
+      "question": "Write 1200000 in standard form.",
+      "options": [
+        "120 × 10⁵",
+        "12 × 10⁶",
+        "12 × 10⁴",
+        "12 × 10⁵"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-54",
+      "sourceRow": 55,
+      "question": "Write 1300000 in standard form.",
+      "options": [
+        "130 × 10⁵",
+        "13 × 10⁵",
+        "13 × 10⁶",
+        "13 × 10⁴"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Write the number as a value from 1 up to but not including 10 times a power of 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Standard form"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-55",
+      "sourceRow": 56,
+      "question": "What is the value of 8⁰?",
+      "options": [
+        "0",
+        "64",
+        "1",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-56",
+      "sourceRow": 57,
+      "question": "What is the value of 9⁰?",
+      "options": [
+        "1",
+        "9",
+        "0",
+        "81"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-57",
+      "sourceRow": 58,
+      "question": "What is the value of 10⁰?",
+      "options": [
+        "10",
+        "1",
+        "0",
+        "100"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-58",
+      "sourceRow": 59,
+      "question": "What is the value of 11⁰?",
+      "options": [
+        "1",
+        "121",
+        "0",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-59",
+      "sourceRow": 60,
+      "question": "What is the value of 12⁰?",
+      "options": [
+        "12",
+        "144",
+        "1",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-60",
+      "sourceRow": 61,
+      "question": "What is the value of 13⁰?",
+      "options": [
+        "1",
+        "0",
+        "13",
+        "169"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-61",
+      "sourceRow": 62,
+      "question": "What is the value of 14⁰?",
+      "options": [
+        "1",
+        "196",
+        "0",
+        "14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-62",
+      "sourceRow": 63,
+      "question": "What is the value of 15⁰?",
+      "options": [
+        "0",
+        "225",
+        "1",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-63",
+      "sourceRow": 64,
+      "question": "What is the value of 16⁰?",
+      "options": [
+        "16",
+        "1",
+        "256",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-64",
+      "sourceRow": 65,
+      "question": "What is the value of 17⁰?",
+      "options": [
+        "289",
+        "1",
+        "0",
+        "17"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-exponents-and-powers-65",
+      "sourceRow": 66,
+      "question": "What is the value of 18⁰?",
+      "options": [
+        "0",
+        "1",
+        "18",
+        "324"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Any non-zero number raised to the zero power is 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zero exponent"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

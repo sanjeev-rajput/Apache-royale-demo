@@ -1,0 +1,4204 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.473Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Triangle and its Properties"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Triangle and its Properties/Triangle and its Properties.xlsx",
+    "sheet": "Triangle and its Properties"
+  },
+  "questionType": "MCQ",
+  "questionCount": 161,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-1",
+      "sourceRow": 2,
+      "question": "The sum of the interior angles of a triangle is:",
+      "options": [
+        "360°",
+        "270°",
+        "180°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 180°. The three interior angles of any triangle sum to 180°.",
+        "correct": "Correct! The three interior angles of any triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-2",
+      "sourceRow": 3,
+      "question": "A triangle with all three sides equal is:",
+      "options": [
+        "Right-angled",
+        "Scalene",
+        "Equilateral",
+        "Isosceles"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Equilateral. An equilateral triangle has three equal sides.",
+        "correct": "Correct! An equilateral triangle has three equal sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of triangles by sides"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-3",
+      "sourceRow": 4,
+      "question": "A triangle with one angle equal to 90° is:",
+      "options": [
+        "Right-angled",
+        "Acute",
+        "Equilateral",
+        "Obtuse"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Right-angled. A right-angled triangle contains one right angle.",
+        "correct": "Correct! A right-angled triangle contains one right angle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of triangles by angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-4",
+      "sourceRow": 5,
+      "question": "Two angles of a triangle are 50° and 60°. Find the third angle.",
+      "options": [
+        "60°",
+        "80°",
+        "70°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 70°. 180° − 50° − 60° = 70°.",
+        "correct": "Correct! 180° − 50° − 60° = 70°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-5",
+      "sourceRow": 6,
+      "question": "Can 2 cm, 3 cm and 6 cm be the sides of a triangle?",
+      "options": [
+        "Yes",
+        "No",
+        "Only if it is right-angled",
+        "Cannot be determined"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. The sum of the two shorter sides, 2 + 3, is less than 6.",
+        "correct": "Correct! The sum of the two shorter sides, 2 + 3, is less than 6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-6",
+      "sourceRow": 7,
+      "question": "In an isosceles triangle, the two base angles are 45° each. Find the vertex angle.",
+      "options": [
+        "60°",
+        "45°",
+        "135°",
+        "90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 90°. 180° − 45° − 45° = 90°.",
+        "correct": "Correct! 180° − 45° − 45° = 90°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Isosceles triangle properties"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-7",
+      "sourceRow": 8,
+      "question": "Which is the longest side of a right-angled triangle?",
+      "options": [
+        "Hypotenuse",
+        "Base",
+        "Perpendicular",
+        "Median"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Hypotenuse. The side opposite the right angle is the hypotenuse.",
+        "correct": "Correct! The side opposite the right angle is the hypotenuse."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Right triangle"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-8",
+      "sourceRow": 9,
+      "question": "An exterior angle of a triangle equals:",
+      "options": [
+        "The sum of the two opposite interior angles",
+        "The sum of all three interior angles",
+        "One-half of the adjacent interior angle",
+        "Always 90°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is The sum of the two opposite interior angles. An exterior angle equals the sum of its two remote interior angles.",
+        "correct": "Correct! An exterior angle equals the sum of its two remote interior angles."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Exterior angle property"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-9",
+      "sourceRow": 10,
+      "question": "A triangle has angles 90°, 35° and 55°. It is:",
+      "options": [
+        "Equilateral",
+        "Right-angled",
+        "Acute-angled",
+        "Obtuse-angled"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Right-angled. It has one angle of 90°.",
+        "correct": "Correct! It has one angle of 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Classification by angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-10",
+      "sourceRow": 11,
+      "question": "Which set can form a triangle?",
+      "options": [
+        "1 cm, 2 cm, 4 cm",
+        "4 cm, 5 cm, 6 cm",
+        "2 cm, 3 cm, 5 cm",
+        "3 cm, 3 cm, 7 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4 cm, 5 cm, 6 cm. Each pair of sides in 4, 5, 6 has a sum greater than the remaining side.",
+        "correct": "Correct! Each pair of sides in 4, 5, 6 has a sum greater than the remaining side."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-11",
+      "sourceRow": 12,
+      "question": "The side opposite the largest angle in a triangle is:",
+      "options": [
+        "Always equal to another side",
+        "The shortest side",
+        "Always half the perimeter",
+        "The longest side"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is The longest side. Larger angles lie opposite longer sides.",
+        "correct": "Correct! Larger angles lie opposite longer sides."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Side-angle relationship"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-12",
+      "sourceRow": 13,
+      "question": "A triangle with all angles less than 90° is:",
+      "options": [
+        "Straight-angled",
+        "Obtuse-angled",
+        "Acute-angled",
+        "Right-angled"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Acute-angled. All three angles are acute.",
+        "correct": "Correct! All three angles are acute."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Classification by angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-13",
+      "sourceRow": 14,
+      "question": "Two angles of a triangle are 43° and 74°. Find the third angle.",
+      "options": [
+        "63°",
+        "31°",
+        "73°",
+        "117°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 63°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-14",
+      "sourceRow": 15,
+      "question": "Two angles of a triangle are 46° and 74°. Find the third angle.",
+      "options": [
+        "60°",
+        "28°",
+        "70°",
+        "120°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 60°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-15",
+      "sourceRow": 16,
+      "question": "Two angles of a triangle are 74° and 65°. Find the third angle.",
+      "options": [
+        "9°",
+        "41°",
+        "51°",
+        "139°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 41°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-16",
+      "sourceRow": 17,
+      "question": "Two angles of a triangle are 37° and 30°. Find the third angle.",
+      "options": [
+        "113°",
+        "7°",
+        "67°",
+        "123°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 113°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-17",
+      "sourceRow": 18,
+      "question": "Two angles of a triangle are 44° and 27°. Find the third angle.",
+      "options": [
+        "119°",
+        "109°",
+        "71°",
+        "17°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 109°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-18",
+      "sourceRow": 19,
+      "question": "Two angles of a triangle are 69° and 36°. Find the third angle.",
+      "options": [
+        "85°",
+        "75°",
+        "105°",
+        "33°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 75°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-19",
+      "sourceRow": 20,
+      "question": "Two angles of a triangle are 52° and 70°. Find the third angle.",
+      "options": [
+        "18°",
+        "122°",
+        "58°",
+        "68°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 58°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-20",
+      "sourceRow": 21,
+      "question": "Two angles of a triangle are 56° and 27°. Find the third angle.",
+      "options": [
+        "97°",
+        "107°",
+        "29°",
+        "83°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 97°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-21",
+      "sourceRow": 22,
+      "question": "Two angles of a triangle are 31° and 28°. Find the third angle.",
+      "options": [
+        "121°",
+        "59°",
+        "131°",
+        "3°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 121°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-22",
+      "sourceRow": 23,
+      "question": "Two angles of a triangle are 45° and 28°. Find the third angle.",
+      "options": [
+        "17°",
+        "107°",
+        "117°",
+        "73°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 107°. The interior angles of a triangle sum to 180°.",
+        "correct": "Correct! The interior angles of a triangle sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-23",
+      "sourceRow": 24,
+      "question": "Can lengths 5 cm, 6 cm and 8 cm form a triangle?",
+      "options": [
+        "Yes",
+        "Only a right triangle",
+        "Only an equilateral triangle",
+        "No"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-24",
+      "sourceRow": 25,
+      "question": "Can lengths 8 cm, 7 cm and 5 cm form a triangle?",
+      "options": [
+        "Only an equilateral triangle",
+        "No",
+        "Only a right triangle",
+        "Yes"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-25",
+      "sourceRow": 26,
+      "question": "Can lengths 5 cm, 3 cm and 6 cm form a triangle?",
+      "options": [
+        "Yes",
+        "Only a right triangle",
+        "No",
+        "Only an equilateral triangle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-26",
+      "sourceRow": 27,
+      "question": "Can lengths 6 cm, 7 cm and 5 cm form a triangle?",
+      "options": [
+        "No",
+        "Yes",
+        "Only an equilateral triangle",
+        "Only a right triangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-27",
+      "sourceRow": 28,
+      "question": "Can lengths 8 cm, 8 cm and 8 cm form a triangle?",
+      "options": [
+        "No",
+        "Yes",
+        "Only an equilateral triangle",
+        "Only a right triangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-28",
+      "sourceRow": 29,
+      "question": "Can lengths 6 cm, 3 cm and 8 cm form a triangle?",
+      "options": [
+        "Only an equilateral triangle",
+        "No",
+        "Yes",
+        "Only a right triangle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-29",
+      "sourceRow": 30,
+      "question": "Can lengths 6 cm, 6 cm and 4 cm form a triangle?",
+      "options": [
+        "No",
+        "Yes",
+        "Only a right triangle",
+        "Only an equilateral triangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-30",
+      "sourceRow": 31,
+      "question": "Can lengths 6 cm, 4 cm and 5 cm form a triangle?",
+      "options": [
+        "Yes",
+        "Only a right triangle",
+        "No",
+        "Only an equilateral triangle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-31",
+      "sourceRow": 32,
+      "question": "Can lengths 4 cm, 5 cm and 4 cm form a triangle?",
+      "options": [
+        "Only a right triangle",
+        "Yes",
+        "Only an equilateral triangle",
+        "No"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-32",
+      "sourceRow": 33,
+      "question": "Can lengths 8 cm, 6 cm and 4 cm form a triangle?",
+      "options": [
+        "Only an equilateral triangle",
+        "Yes",
+        "No",
+        "Only a right triangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Yes. The sum of any two side lengths must be greater than the third.",
+        "correct": "Correct! The sum of any two side lengths must be greater than the third."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle inequality"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-33",
+      "sourceRow": 34,
+      "question": "Two angles of a triangle measure 33° and 40°. Find the third angle.",
+      "options": [
+        "107°",
+        "140°",
+        "73°",
+        "147°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-34",
+      "sourceRow": 35,
+      "question": "Two angles of a triangle measure 36° and 45°. Find the third angle.",
+      "options": [
+        "81°",
+        "99°",
+        "144°",
+        "135°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-35",
+      "sourceRow": 36,
+      "question": "Two angles of a triangle measure 39° and 50°. Find the third angle.",
+      "options": [
+        "130°",
+        "91°",
+        "89°",
+        "141°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-36",
+      "sourceRow": 37,
+      "question": "Two angles of a triangle measure 42° and 55°. Find the third angle.",
+      "options": [
+        "97°",
+        "83°",
+        "138°",
+        "125°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-37",
+      "sourceRow": 38,
+      "question": "Two angles of a triangle measure 45° and 60°. Find the third angle.",
+      "options": [
+        "120°",
+        "105°",
+        "135°",
+        "75°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-38",
+      "sourceRow": 39,
+      "question": "Two angles of a triangle measure 48° and 65°. Find the third angle.",
+      "options": [
+        "67°",
+        "115°",
+        "113°",
+        "132°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-39",
+      "sourceRow": 40,
+      "question": "Two angles of a triangle measure 51° and 70°. Find the third angle.",
+      "options": [
+        "110°",
+        "59°",
+        "129°",
+        "121°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-40",
+      "sourceRow": 41,
+      "question": "Two angles of a triangle measure 54° and 75°. Find the third angle.",
+      "options": [
+        "105°",
+        "51°",
+        "129°",
+        "126°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-41",
+      "sourceRow": 42,
+      "question": "Two angles of a triangle measure 57° and 35°. Find the third angle.",
+      "options": [
+        "123°",
+        "92°",
+        "88°",
+        "145°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-42",
+      "sourceRow": 43,
+      "question": "Two angles of a triangle measure 60° and 40°. Find the third angle.",
+      "options": [
+        "80°",
+        "140°",
+        "100°",
+        "120°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-43",
+      "sourceRow": 44,
+      "question": "Two angles of a triangle measure 63° and 45°. Find the third angle.",
+      "options": [
+        "108°",
+        "72°",
+        "117°",
+        "135°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-44",
+      "sourceRow": 45,
+      "question": "Two angles of a triangle measure 66° and 50°. Find the third angle.",
+      "options": [
+        "130°",
+        "64°",
+        "116°",
+        "114°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-45",
+      "sourceRow": 46,
+      "question": "Two angles of a triangle measure 69° and 55°. Find the third angle.",
+      "options": [
+        "56°",
+        "124°",
+        "125°",
+        "111°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-46",
+      "sourceRow": 47,
+      "question": "Two angles of a triangle measure 72° and 60°. Find the third angle.",
+      "options": [
+        "120°",
+        "132°",
+        "108°",
+        "48°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-47",
+      "sourceRow": 48,
+      "question": "Two angles of a triangle measure 75° and 65°. Find the third angle.",
+      "options": [
+        "40°",
+        "115°",
+        "140°",
+        "105°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-48",
+      "sourceRow": 49,
+      "question": "Two angles of a triangle measure 78° and 70°. Find the third angle.",
+      "options": [
+        "110°",
+        "148°",
+        "32°",
+        "102°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-49",
+      "sourceRow": 50,
+      "question": "Two angles of a triangle measure 31° and 75°. Find the third angle.",
+      "options": [
+        "106°",
+        "74°",
+        "149°",
+        "105°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-50",
+      "sourceRow": 51,
+      "question": "Two angles of a triangle measure 34° and 35°. Find the third angle.",
+      "options": [
+        "145°",
+        "69°",
+        "146°",
+        "111°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-51",
+      "sourceRow": 52,
+      "question": "Two angles of a triangle measure 37° and 40°. Find the third angle.",
+      "options": [
+        "140°",
+        "77°",
+        "103°",
+        "143°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-52",
+      "sourceRow": 53,
+      "question": "Two angles of a triangle measure 40° and 45°. Find the third angle.",
+      "options": [
+        "135°",
+        "95°",
+        "140°",
+        "85°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-53",
+      "sourceRow": 54,
+      "question": "Two angles of a triangle measure 43° and 50°. Find the third angle.",
+      "options": [
+        "93°",
+        "130°",
+        "137°",
+        "87°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-54",
+      "sourceRow": 55,
+      "question": "Two angles of a triangle measure 46° and 55°. Find the third angle.",
+      "options": [
+        "134°",
+        "101°",
+        "79°",
+        "125°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-55",
+      "sourceRow": 56,
+      "question": "Two angles of a triangle measure 49° and 60°. Find the third angle.",
+      "options": [
+        "120°",
+        "109°",
+        "71°",
+        "131°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-56",
+      "sourceRow": 57,
+      "question": "Two angles of a triangle measure 52° and 65°. Find the third angle.",
+      "options": [
+        "117°",
+        "63°",
+        "128°",
+        "115°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-57",
+      "sourceRow": 58,
+      "question": "Two angles of a triangle measure 55° and 70°. Find the third angle.",
+      "options": [
+        "110°",
+        "55°",
+        "125°",
+        "125°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-58",
+      "sourceRow": 59,
+      "question": "Two angles of a triangle measure 58° and 75°. Find the third angle.",
+      "options": [
+        "47°",
+        "133°",
+        "105°",
+        "122°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-59",
+      "sourceRow": 60,
+      "question": "Two angles of a triangle measure 61° and 35°. Find the third angle.",
+      "options": [
+        "145°",
+        "96°",
+        "119°",
+        "84°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-60",
+      "sourceRow": 61,
+      "question": "Two angles of a triangle measure 64° and 40°. Find the third angle.",
+      "options": [
+        "140°",
+        "104°",
+        "76°",
+        "116°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-61",
+      "sourceRow": 62,
+      "question": "Two angles of a triangle measure 67° and 45°. Find the third angle.",
+      "options": [
+        "135°",
+        "112°",
+        "68°",
+        "113°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-62",
+      "sourceRow": 63,
+      "question": "Two angles of a triangle measure 70° and 50°. Find the third angle.",
+      "options": [
+        "120°",
+        "130°",
+        "110°",
+        "60°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-63",
+      "sourceRow": 64,
+      "question": "Two angles of a triangle measure 73° and 55°. Find the third angle.",
+      "options": [
+        "107°",
+        "128°",
+        "52°",
+        "125°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-64",
+      "sourceRow": 65,
+      "question": "Two angles of a triangle measure 76° and 60°. Find the third angle.",
+      "options": [
+        "120°",
+        "136°",
+        "44°",
+        "104°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-65",
+      "sourceRow": 66,
+      "question": "Two angles of a triangle measure 79° and 65°. Find the third angle.",
+      "options": [
+        "36°",
+        "115°",
+        "101°",
+        "144°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-66",
+      "sourceRow": 67,
+      "question": "Two angles of a triangle measure 32° and 70°. Find the third angle.",
+      "options": [
+        "102°",
+        "110°",
+        "148°",
+        "78°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-67",
+      "sourceRow": 68,
+      "question": "Two angles of a triangle measure 35° and 75°. Find the third angle.",
+      "options": [
+        "145°",
+        "110°",
+        "70°",
+        "105°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-68",
+      "sourceRow": 69,
+      "question": "Two angles of a triangle measure 38° and 35°. Find the third angle.",
+      "options": [
+        "145°",
+        "73°",
+        "107°",
+        "142°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-69",
+      "sourceRow": 70,
+      "question": "Two angles of a triangle measure 41° and 40°. Find the third angle.",
+      "options": [
+        "99°",
+        "81°",
+        "139°",
+        "140°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-70",
+      "sourceRow": 71,
+      "question": "Two angles of a triangle measure 44° and 45°. Find the third angle.",
+      "options": [
+        "135°",
+        "91°",
+        "89°",
+        "136°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-71",
+      "sourceRow": 72,
+      "question": "Two angles of a triangle measure 47° and 50°. Find the third angle.",
+      "options": [
+        "97°",
+        "83°",
+        "133°",
+        "130°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-72",
+      "sourceRow": 73,
+      "question": "Two angles of a triangle measure 50° and 55°. Find the third angle.",
+      "options": [
+        "125°",
+        "105°",
+        "130°",
+        "75°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "properties of triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-73",
+      "sourceRow": 74,
+      "question": "Two interior angles of a triangle are 31° and 37°. Calculate the third angle.",
+      "options": [
+        "143°",
+        "68°",
+        "112°",
+        "149°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-74",
+      "sourceRow": 75,
+      "question": "Two interior angles of a triangle are 34° and 42°. Calculate the third angle.",
+      "options": [
+        "138°",
+        "104°",
+        "146°",
+        "76°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-75",
+      "sourceRow": 76,
+      "question": "Two interior angles of a triangle are 37° and 47°. Calculate the third angle.",
+      "options": [
+        "133°",
+        "143°",
+        "84°",
+        "96°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-76",
+      "sourceRow": 77,
+      "question": "Two interior angles of a triangle are 40° and 52°. Calculate the third angle.",
+      "options": [
+        "92°",
+        "128°",
+        "140°",
+        "88°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-77",
+      "sourceRow": 78,
+      "question": "Two interior angles of a triangle are 43° and 57°. Calculate the third angle.",
+      "options": [
+        "123°",
+        "137°",
+        "80°",
+        "100°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-78",
+      "sourceRow": 79,
+      "question": "Two interior angles of a triangle are 46° and 62°. Calculate the third angle.",
+      "options": [
+        "118°",
+        "108°",
+        "72°",
+        "134°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-79",
+      "sourceRow": 80,
+      "question": "Two interior angles of a triangle are 49° and 67°. Calculate the third angle.",
+      "options": [
+        "131°",
+        "64°",
+        "113°",
+        "116°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-80",
+      "sourceRow": 81,
+      "question": "Two interior angles of a triangle are 52° and 72°. Calculate the third angle.",
+      "options": [
+        "108°",
+        "56°",
+        "124°",
+        "128°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-81",
+      "sourceRow": 82,
+      "question": "Two interior angles of a triangle are 55° and 77°. Calculate the third angle.",
+      "options": [
+        "132°",
+        "103°",
+        "48°",
+        "125°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-82",
+      "sourceRow": 83,
+      "question": "Two interior angles of a triangle are 58° and 82°. Calculate the third angle.",
+      "options": [
+        "40°",
+        "122°",
+        "98°",
+        "140°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-83",
+      "sourceRow": 84,
+      "question": "Two interior angles of a triangle are 61° and 87°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "32°",
+        "119°",
+        "93°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-84",
+      "sourceRow": 85,
+      "question": "Two interior angles of a triangle are 64° and 92°. Calculate the third angle.",
+      "options": [
+        "88°",
+        "116°",
+        "156°",
+        "24°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-85",
+      "sourceRow": 86,
+      "question": "Two interior angles of a triangle are 67° and 32°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "99°",
+        "81°",
+        "113°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-86",
+      "sourceRow": 87,
+      "question": "Two interior angles of a triangle are 70° and 37°. Calculate the third angle.",
+      "options": [
+        "143°",
+        "110°",
+        "73°",
+        "107°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-87",
+      "sourceRow": 88,
+      "question": "Two interior angles of a triangle are 73° and 42°. Calculate the third angle.",
+      "options": [
+        "138°",
+        "65°",
+        "115°",
+        "107°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-88",
+      "sourceRow": 89,
+      "question": "Two interior angles of a triangle are 76° and 47°. Calculate the third angle.",
+      "options": [
+        "123°",
+        "133°",
+        "57°",
+        "104°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-89",
+      "sourceRow": 90,
+      "question": "Two interior angles of a triangle are 79° and 52°. Calculate the third angle.",
+      "options": [
+        "49°",
+        "101°",
+        "128°",
+        "131°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-90",
+      "sourceRow": 91,
+      "question": "Two interior angles of a triangle are 82° and 57°. Calculate the third angle.",
+      "options": [
+        "139°",
+        "41°",
+        "98°",
+        "123°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-91",
+      "sourceRow": 92,
+      "question": "Two interior angles of a triangle are 85° and 62°. Calculate the third angle.",
+      "options": [
+        "118°",
+        "95°",
+        "147°",
+        "33°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-92",
+      "sourceRow": 93,
+      "question": "Two interior angles of a triangle are 88° and 67°. Calculate the third angle.",
+      "options": [
+        "25°",
+        "155°",
+        "113°",
+        "92°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-93",
+      "sourceRow": 94,
+      "question": "Two interior angles of a triangle are 29° and 72°. Calculate the third angle.",
+      "options": [
+        "108°",
+        "151°",
+        "79°",
+        "101°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-94",
+      "sourceRow": 95,
+      "question": "Two interior angles of a triangle are 32° and 77°. Calculate the third angle.",
+      "options": [
+        "103°",
+        "148°",
+        "71°",
+        "109°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-95",
+      "sourceRow": 96,
+      "question": "Two interior angles of a triangle are 35° and 82°. Calculate the third angle.",
+      "options": [
+        "98°",
+        "117°",
+        "63°",
+        "145°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-96",
+      "sourceRow": 97,
+      "question": "Two interior angles of a triangle are 38° and 87°. Calculate the third angle.",
+      "options": [
+        "142°",
+        "55°",
+        "93°",
+        "125°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-97",
+      "sourceRow": 98,
+      "question": "Two interior angles of a triangle are 41° and 92°. Calculate the third angle.",
+      "options": [
+        "88°",
+        "47°",
+        "133°",
+        "139°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-98",
+      "sourceRow": 99,
+      "question": "Two interior angles of a triangle are 44° and 32°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "104°",
+        "136°",
+        "76°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-99",
+      "sourceRow": 100,
+      "question": "Two interior angles of a triangle are 47° and 37°. Calculate the third angle.",
+      "options": [
+        "143°",
+        "133°",
+        "84°",
+        "96°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-100",
+      "sourceRow": 101,
+      "question": "Two interior angles of a triangle are 50° and 42°. Calculate the third angle.",
+      "options": [
+        "92°",
+        "138°",
+        "130°",
+        "88°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-101",
+      "sourceRow": 102,
+      "question": "Two interior angles of a triangle are 53° and 47°. Calculate the third angle.",
+      "options": [
+        "133°",
+        "127°",
+        "80°",
+        "100°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-102",
+      "sourceRow": 103,
+      "question": "Two interior angles of a triangle are 56° and 52°. Calculate the third angle.",
+      "options": [
+        "128°",
+        "108°",
+        "72°",
+        "124°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-103",
+      "sourceRow": 104,
+      "question": "Two interior angles of a triangle are 59° and 57°. Calculate the third angle.",
+      "options": [
+        "121°",
+        "64°",
+        "123°",
+        "116°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-104",
+      "sourceRow": 105,
+      "question": "Two interior angles of a triangle are 62° and 62°. Calculate the third angle.",
+      "options": [
+        "118°",
+        "56°",
+        "124°",
+        "118°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-105",
+      "sourceRow": 106,
+      "question": "Two interior angles of a triangle are 65° and 67°. Calculate the third angle.",
+      "options": [
+        "132°",
+        "113°",
+        "48°",
+        "115°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-106",
+      "sourceRow": 107,
+      "question": "Two interior angles of a triangle are 68° and 72°. Calculate the third angle.",
+      "options": [
+        "40°",
+        "112°",
+        "108°",
+        "140°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-107",
+      "sourceRow": 108,
+      "question": "Two interior angles of a triangle are 71° and 77°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "32°",
+        "109°",
+        "103°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-108",
+      "sourceRow": 109,
+      "question": "Two interior angles of a triangle are 74° and 82°. Calculate the third angle.",
+      "options": [
+        "98°",
+        "106°",
+        "156°",
+        "24°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-109",
+      "sourceRow": 110,
+      "question": "Two interior angles of a triangle are 77° and 87°. Calculate the third angle.",
+      "options": [
+        "16°",
+        "164°",
+        "93°",
+        "103°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-110",
+      "sourceRow": 111,
+      "question": "Two interior angles of a triangle are 80° and 92°. Calculate the third angle.",
+      "options": [
+        "88°",
+        "100°",
+        "8°",
+        "172°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-111",
+      "sourceRow": 112,
+      "question": "Two interior angles of a triangle are 83° and 32°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "65°",
+        "115°",
+        "97°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-112",
+      "sourceRow": 113,
+      "question": "Two interior angles of a triangle are 86° and 37°. Calculate the third angle.",
+      "options": [
+        "123°",
+        "143°",
+        "57°",
+        "94°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-113",
+      "sourceRow": 114,
+      "question": "Two interior angles of a triangle are 89° and 42°. Calculate the third angle.",
+      "options": [
+        "49°",
+        "91°",
+        "138°",
+        "131°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-114",
+      "sourceRow": 115,
+      "question": "Two interior angles of a triangle are 30° and 47°. Calculate the third angle.",
+      "options": [
+        "133°",
+        "77°",
+        "103°",
+        "150°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-115",
+      "sourceRow": 116,
+      "question": "Two interior angles of a triangle are 33° and 52°. Calculate the third angle.",
+      "options": [
+        "128°",
+        "95°",
+        "147°",
+        "85°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-116",
+      "sourceRow": 117,
+      "question": "Two interior angles of a triangle are 36° and 57°. Calculate the third angle.",
+      "options": [
+        "123°",
+        "144°",
+        "93°",
+        "87°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-117",
+      "sourceRow": 118,
+      "question": "Two interior angles of a triangle are 39° and 62°. Calculate the third angle.",
+      "options": [
+        "118°",
+        "141°",
+        "79°",
+        "101°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-118",
+      "sourceRow": 119,
+      "question": "Two interior angles of a triangle are 42° and 67°. Calculate the third angle.",
+      "options": [
+        "113°",
+        "138°",
+        "71°",
+        "109°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-119",
+      "sourceRow": 120,
+      "question": "Two interior angles of a triangle are 45° and 72°. Calculate the third angle.",
+      "options": [
+        "108°",
+        "117°",
+        "63°",
+        "135°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-120",
+      "sourceRow": 121,
+      "question": "Two interior angles of a triangle are 48° and 77°. Calculate the third angle.",
+      "options": [
+        "132°",
+        "55°",
+        "103°",
+        "125°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-121",
+      "sourceRow": 122,
+      "question": "Two interior angles of a triangle are 51° and 82°. Calculate the third angle.",
+      "options": [
+        "98°",
+        "47°",
+        "133°",
+        "129°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-122",
+      "sourceRow": 123,
+      "question": "Two interior angles of a triangle are 54° and 87°. Calculate the third angle.",
+      "options": [
+        "141°",
+        "93°",
+        "39°",
+        "126°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-123",
+      "sourceRow": 124,
+      "question": "Two interior angles of a triangle are 57° and 92°. Calculate the third angle.",
+      "options": [
+        "31°",
+        "123°",
+        "88°",
+        "149°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-124",
+      "sourceRow": 125,
+      "question": "Two interior angles of a triangle are 60° and 32°. Calculate the third angle.",
+      "options": [
+        "92°",
+        "148°",
+        "120°",
+        "88°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-125",
+      "sourceRow": 126,
+      "question": "Two interior angles of a triangle are 63° and 37°. Calculate the third angle.",
+      "options": [
+        "143°",
+        "117°",
+        "80°",
+        "100°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-126",
+      "sourceRow": 127,
+      "question": "Two interior angles of a triangle are 66° and 42°. Calculate the third angle.",
+      "options": [
+        "138°",
+        "108°",
+        "72°",
+        "114°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-127",
+      "sourceRow": 128,
+      "question": "Two interior angles of a triangle are 69° and 47°. Calculate the third angle.",
+      "options": [
+        "111°",
+        "64°",
+        "133°",
+        "116°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-128",
+      "sourceRow": 129,
+      "question": "Two interior angles of a triangle are 72° and 52°. Calculate the third angle.",
+      "options": [
+        "128°",
+        "56°",
+        "124°",
+        "108°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-129",
+      "sourceRow": 130,
+      "question": "Two interior angles of a triangle are 75° and 57°. Calculate the third angle.",
+      "options": [
+        "132°",
+        "123°",
+        "48°",
+        "105°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-130",
+      "sourceRow": 131,
+      "question": "Two interior angles of a triangle are 78° and 62°. Calculate the third angle.",
+      "options": [
+        "40°",
+        "102°",
+        "118°",
+        "140°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-131",
+      "sourceRow": 132,
+      "question": "Two interior angles of a triangle are 81° and 67°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "32°",
+        "99°",
+        "113°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-132",
+      "sourceRow": 133,
+      "question": "Two interior angles of a triangle are 84° and 72°. Calculate the third angle.",
+      "options": [
+        "108°",
+        "96°",
+        "156°",
+        "24°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-133",
+      "sourceRow": 134,
+      "question": "Two interior angles of a triangle are 87° and 77°. Calculate the third angle.",
+      "options": [
+        "16°",
+        "164°",
+        "103°",
+        "93°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-134",
+      "sourceRow": 135,
+      "question": "Two interior angles of a triangle are 28° and 82°. Calculate the third angle.",
+      "options": [
+        "98°",
+        "152°",
+        "70°",
+        "110°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-135",
+      "sourceRow": 136,
+      "question": "Two interior angles of a triangle are 31° and 87°. Calculate the third angle.",
+      "options": [
+        "93°",
+        "149°",
+        "62°",
+        "118°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-136",
+      "sourceRow": 137,
+      "question": "Two interior angles of a triangle are 34° and 92°. Calculate the third angle.",
+      "options": [
+        "88°",
+        "126°",
+        "54°",
+        "146°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-137",
+      "sourceRow": 138,
+      "question": "Two interior angles of a triangle are 37° and 32°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "143°",
+        "69°",
+        "111°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-138",
+      "sourceRow": 139,
+      "question": "Two interior angles of a triangle are 40° and 37°. Calculate the third angle.",
+      "options": [
+        "143°",
+        "77°",
+        "103°",
+        "140°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-139",
+      "sourceRow": 140,
+      "question": "Two interior angles of a triangle are 43° and 42°. Calculate the third angle.",
+      "options": [
+        "138°",
+        "95°",
+        "137°",
+        "85°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-140",
+      "sourceRow": 141,
+      "question": "Two interior angles of a triangle are 46° and 47°. Calculate the third angle.",
+      "options": [
+        "133°",
+        "134°",
+        "93°",
+        "87°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-141",
+      "sourceRow": 142,
+      "question": "Two interior angles of a triangle are 49° and 52°. Calculate the third angle.",
+      "options": [
+        "128°",
+        "131°",
+        "79°",
+        "101°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-142",
+      "sourceRow": 143,
+      "question": "Two interior angles of a triangle are 52° and 57°. Calculate the third angle.",
+      "options": [
+        "123°",
+        "128°",
+        "71°",
+        "109°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-143",
+      "sourceRow": 144,
+      "question": "Two interior angles of a triangle are 55° and 62°. Calculate the third angle.",
+      "options": [
+        "118°",
+        "117°",
+        "63°",
+        "125°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-144",
+      "sourceRow": 145,
+      "question": "Two interior angles of a triangle are 58° and 67°. Calculate the third angle.",
+      "options": [
+        "122°",
+        "55°",
+        "113°",
+        "125°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-145",
+      "sourceRow": 146,
+      "question": "Two interior angles of a triangle are 61° and 72°. Calculate the third angle.",
+      "options": [
+        "108°",
+        "47°",
+        "133°",
+        "119°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-146",
+      "sourceRow": 147,
+      "question": "Two interior angles of a triangle are 64° and 77°. Calculate the third angle.",
+      "options": [
+        "141°",
+        "103°",
+        "39°",
+        "116°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-147",
+      "sourceRow": 148,
+      "question": "Two interior angles of a triangle are 67° and 82°. Calculate the third angle.",
+      "options": [
+        "31°",
+        "113°",
+        "98°",
+        "149°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-148",
+      "sourceRow": 149,
+      "question": "Two interior angles of a triangle are 70° and 87°. Calculate the third angle.",
+      "options": [
+        "157°",
+        "23°",
+        "110°",
+        "93°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-149",
+      "sourceRow": 150,
+      "question": "Two interior angles of a triangle are 73° and 92°. Calculate the third angle.",
+      "options": [
+        "88°",
+        "107°",
+        "165°",
+        "15°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-150",
+      "sourceRow": 151,
+      "question": "Two interior angles of a triangle are 76° and 32°. Calculate the third angle.",
+      "options": [
+        "148°",
+        "108°",
+        "72°",
+        "104°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-151",
+      "sourceRow": 152,
+      "question": "Two interior angles of a triangle are 79° and 37°. Calculate the third angle.",
+      "options": [
+        "101°",
+        "64°",
+        "143°",
+        "116°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-152",
+      "sourceRow": 153,
+      "question": "Two interior angles of a triangle are 82° and 42°. Calculate the third angle.",
+      "options": [
+        "138°",
+        "56°",
+        "124°",
+        "98°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-153",
+      "sourceRow": 154,
+      "question": "Two interior angles of a triangle are 85° and 47°. Calculate the third angle.",
+      "options": [
+        "132°",
+        "133°",
+        "48°",
+        "95°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-154",
+      "sourceRow": 155,
+      "question": "Two interior angles of a triangle are 88° and 52°. Calculate the third angle.",
+      "options": [
+        "40°",
+        "92°",
+        "128°",
+        "140°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-155",
+      "sourceRow": 156,
+      "question": "Two interior angles of a triangle are 29° and 57°. Calculate the third angle.",
+      "options": [
+        "94°",
+        "151°",
+        "123°",
+        "86°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-156",
+      "sourceRow": 157,
+      "question": "Two interior angles of a triangle are 32° and 62°. Calculate the third angle.",
+      "options": [
+        "118°",
+        "86°",
+        "148°",
+        "94°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-157",
+      "sourceRow": 158,
+      "question": "Two interior angles of a triangle are 35° and 67°. Calculate the third angle.",
+      "options": [
+        "113°",
+        "145°",
+        "102°",
+        "78°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-158",
+      "sourceRow": 159,
+      "question": "Two interior angles of a triangle are 38° and 72°. Calculate the third angle.",
+      "options": [
+        "108°",
+        "142°",
+        "70°",
+        "110°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-159",
+      "sourceRow": 160,
+      "question": "Two interior angles of a triangle are 41° and 77°. Calculate the third angle.",
+      "options": [
+        "103°",
+        "139°",
+        "62°",
+        "118°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-160",
+      "sourceRow": 161,
+      "question": "Two interior angles of a triangle are 44° and 82°. Calculate the third angle.",
+      "options": [
+        "98°",
+        "126°",
+        "54°",
+        "136°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-triangle-and-its-properties-161",
+      "sourceRow": 162,
+      "question": "Two interior angles of a triangle are 47° and 87°. Calculate the third angle.",
+      "options": [
+        "133°",
+        "46°",
+        "93°",
+        "134°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle angle and side properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

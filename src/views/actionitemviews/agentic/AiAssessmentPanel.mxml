@@ -72,6 +72,11 @@
                 dispatchEvent(new Event("questionBankSelected"));
             }
 
+            private function chooseNcertQuestionPractice():void
+            {
+                dispatchEvent(new Event("ncertQuestionBankSelected"));
+            }
+
             private function addText(value:String):void
             {
                 var label:HTMLText = new HTMLText();
@@ -143,6 +148,7 @@
                 practiceModeActions.visible = true;
                 aiPracticeButton.visible = true;
                 questionBankButton.visible = true;
+                ncertQuestionBankButton.visible = true;
             }
 
             private function showQuestionBankOnly(message:String):void
@@ -150,13 +156,14 @@
                 requestInProgress = false;
                 preparedAssessment = null;
                 attemptId = null;
-                invitationPrompt.text = "AI-generated practice is unavailable right now. You can continue with Question Bank Practice.";
+                invitationPrompt.text = "AI-generated practice is unavailable right now. You can continue with either question bank.";
                 invitationPrompt.visible = true;
                 yesButton.visible = false;
                 noButton.visible = false;
                 practiceModeActions.visible = true;
                 aiPracticeButton.visible = false;
                 questionBankButton.visible = true;
+                ncertQuestionBankButton.visible = true;
                 assessmentContent.visible = true;
                 submitButton.visible = false;
                 clearAssessmentContent();
@@ -168,7 +175,7 @@
             {
                 if (preparedAssessment == null)
                 {
-                    showQuestionBankOnly("The prepared AI assessment is no longer available. Please use Question Bank Practice.");
+                    showQuestionBankOnly("The prepared AI assessment is no longer available. Please use one of the question-bank options.");
                     return;
                 }
 
@@ -416,6 +423,7 @@
         <j:HGroup id="practiceModeActions" width="100%" gap="2" visible="false">
             <sp:Button id="aiPracticeButton" text="AI-Generated Practice" click="chooseAiPractice()"/>
             <sp:Button id="questionBankButton" text="Question Bank Practice" click="chooseQuestionBankPractice()"/>
+            <sp:Button id="ncertQuestionBankButton" text="NCERT Question Practice" click="chooseNcertQuestionPractice()"/>
         </j:HGroup>
         <j:VGroup id="assessmentContent"
                   width="95%"

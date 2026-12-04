@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { configProp } from '../configProp.js';
 
 const DEFAULT_DATA_DIR = path.resolve(process.cwd(), 'question-bank-data', 'repository-v2');
 
@@ -80,7 +81,10 @@ export class QuestionBankRepository {
             if (eligibleCount === 0) continue;
             topics.push({
               topicId,
-              topicName: normalizeText(document.classification?.topic) || topicId,
+              topicName: [
+                normalizeText(document.classification?.category),
+                normalizeText(document.classification?.topic) || topicId
+              ].filter(Boolean).join(' — '),
               questionType: document.questionType || 'MCQ',
               questionCount: eligibleCount
             });
@@ -131,3 +135,15 @@ export class QuestionBankRepository {
 }
 
 export const questionBankRepository = new QuestionBankRepository();
+
+const DEFAULT_NCERT_DATA_DIR = path.resolve(
+  process.cwd(), 'question-bank-data', 'ncert', 'repository-v2'
+);
+
+export const ncertQuestionBankRepository = new QuestionBankRepository({
+  dataDir: process.env.NCERT_QUESTION_BANK_DATA_DIR || DEFAULT_NCERT_DATA_DIR
+});
+
+export function isNcertQuestionBankEnabled() {
+  return configProp.questionBank.ncertEnabled === true;
+}

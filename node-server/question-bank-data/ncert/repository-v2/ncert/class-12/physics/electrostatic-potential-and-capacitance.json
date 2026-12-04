@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.615Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Physics",
+    "topic": "Electrostatic Potential and Capacitance"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Physics/Electrostatic Potential and Capacitance/Electrostatic Potential and Capacitance.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-1",
+      "sourceRow": 2,
+      "question": "Electric potential is…",
+      "options": [
+        "charge per unit area",
+        "force per unit charge",
+        "energy per unit time",
+        "potential energy per unit positive test charge"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Potential is work or potential energy per unit charge.",
+        "correct": "Potential is work or potential energy per unit charge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-2",
+      "sourceRow": 3,
+      "question": "Select the physically correct statement. Electric potential is…",
+      "options": [
+        "charge per unit area",
+        "force per unit charge",
+        "energy per unit time",
+        "potential energy per unit positive test charge"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Potential is work or potential energy per unit charge.",
+        "correct": "Potential is work or potential energy per unit charge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? Electric potential is…",
+      "options": [
+        "energy per unit time",
+        "potential energy per unit positive test charge",
+        "force per unit charge",
+        "charge per unit area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Potential is work or potential energy per unit charge.",
+        "correct": "Potential is work or potential energy per unit charge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-4",
+      "sourceRow": 5,
+      "question": "Identify the correct principle or relationship. Electric potential is…",
+      "options": [
+        "charge per unit area",
+        "potential energy per unit positive test charge",
+        "energy per unit time",
+        "force per unit charge"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Potential is work or potential energy per unit charge.",
+        "correct": "Potential is work or potential energy per unit charge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate explanation. Electric potential is…",
+      "options": [
+        "force per unit charge",
+        "energy per unit time",
+        "potential energy per unit positive test charge",
+        "charge per unit area"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Potential is work or potential energy per unit charge.",
+        "correct": "Potential is work or potential energy per unit charge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? Electric potential is…",
+      "options": [
+        "potential energy per unit positive test charge",
+        "charge per unit area",
+        "energy per unit time",
+        "force per unit charge"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Potential is work or potential energy per unit charge.",
+        "correct": "Potential is work or potential energy per unit charge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-7",
+      "sourceRow": 8,
+      "question": "The SI unit of electric potential is…",
+      "options": [
+        "tesla",
+        "coulomb",
+        "volt",
+        "farad"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "One volt equals one joule per coulomb.",
+        "correct": "One volt equals one joule per coulomb."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-8",
+      "sourceRow": 9,
+      "question": "Select the physically correct statement. The SI unit of electric potential is…",
+      "options": [
+        "volt",
+        "tesla",
+        "coulomb",
+        "farad"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "One volt equals one joule per coulomb.",
+        "correct": "One volt equals one joule per coulomb."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? The SI unit of electric potential is…",
+      "options": [
+        "coulomb",
+        "volt",
+        "tesla",
+        "farad"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "One volt equals one joule per coulomb.",
+        "correct": "One volt equals one joule per coulomb."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-10",
+      "sourceRow": 11,
+      "question": "Identify the correct principle or relationship. The SI unit of electric potential is…",
+      "options": [
+        "coulomb",
+        "tesla",
+        "farad",
+        "volt"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "One volt equals one joule per coulomb.",
+        "correct": "One volt equals one joule per coulomb."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate explanation. The SI unit of electric potential is…",
+      "options": [
+        "tesla",
+        "coulomb",
+        "farad",
+        "volt"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "One volt equals one joule per coulomb.",
+        "correct": "One volt equals one joule per coulomb."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? The SI unit of electric potential is…",
+      "options": [
+        "volt",
+        "tesla",
+        "coulomb",
+        "farad"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "One volt equals one joule per coulomb.",
+        "correct": "One volt equals one joule per coulomb."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-13",
+      "sourceRow": 14,
+      "question": "The potential due to a point charge q at distance r is…",
+      "options": [
+        "(1/4πε₀)q/r",
+        "qε₀r",
+        "qr/4πε₀",
+        "(1/4πε₀)q/r²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Point-charge potential varies inversely with distance.",
+        "correct": "Point-charge potential varies inversely with distance."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-14",
+      "sourceRow": 15,
+      "question": "Select the physically correct statement. The potential due to a point charge q at distance r is…",
+      "options": [
+        "qε₀r",
+        "qr/4πε₀",
+        "(1/4πε₀)q/r",
+        "(1/4πε₀)q/r²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Point-charge potential varies inversely with distance.",
+        "correct": "Point-charge potential varies inversely with distance."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The potential due to a point charge q at distance r is…",
+      "options": [
+        "(1/4πε₀)q/r²",
+        "(1/4πε₀)q/r",
+        "qε₀r",
+        "qr/4πε₀"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Point-charge potential varies inversely with distance.",
+        "correct": "Point-charge potential varies inversely with distance."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-16",
+      "sourceRow": 17,
+      "question": "Identify the correct principle or relationship. The potential due to a point charge q at distance r is…",
+      "options": [
+        "qε₀r",
+        "qr/4πε₀",
+        "(1/4πε₀)q/r",
+        "(1/4πε₀)q/r²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Point-charge potential varies inversely with distance.",
+        "correct": "Point-charge potential varies inversely with distance."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate explanation. The potential due to a point charge q at distance r is…",
+      "options": [
+        "(1/4πε₀)q/r",
+        "qr/4πε₀",
+        "(1/4πε₀)q/r²",
+        "qε₀r"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Point-charge potential varies inversely with distance.",
+        "correct": "Point-charge potential varies inversely with distance."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The potential due to a point charge q at distance r is…",
+      "options": [
+        "qε₀r",
+        "(1/4πε₀)q/r²",
+        "(1/4πε₀)q/r",
+        "qr/4πε₀"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Point-charge potential varies inversely with distance.",
+        "correct": "Point-charge potential varies inversely with distance."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-19",
+      "sourceRow": 20,
+      "question": "The electric field is related to potential by…",
+      "options": [
+        "E=Vr",
+        "E=dV/dr always",
+        "E=V/r²",
+        "E=−dV/dr along the field direction"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The electric field points in the direction of decreasing potential.",
+        "correct": "The electric field points in the direction of decreasing potential."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-20",
+      "sourceRow": 21,
+      "question": "Select the physically correct statement. The electric field is related to potential by…",
+      "options": [
+        "E=dV/dr always",
+        "E=−dV/dr along the field direction",
+        "E=Vr",
+        "E=V/r²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The electric field points in the direction of decreasing potential.",
+        "correct": "The electric field points in the direction of decreasing potential."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? The electric field is related to potential by…",
+      "options": [
+        "E=V/r²",
+        "E=−dV/dr along the field direction",
+        "E=dV/dr always",
+        "E=Vr"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The electric field points in the direction of decreasing potential.",
+        "correct": "The electric field points in the direction of decreasing potential."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-22",
+      "sourceRow": 23,
+      "question": "Identify the correct principle or relationship. The electric field is related to potential by…",
+      "options": [
+        "E=V/r²",
+        "E=Vr",
+        "E=−dV/dr along the field direction",
+        "E=dV/dr always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The electric field points in the direction of decreasing potential.",
+        "correct": "The electric field points in the direction of decreasing potential."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate explanation. The electric field is related to potential by…",
+      "options": [
+        "E=V/r²",
+        "E=−dV/dr along the field direction",
+        "E=dV/dr always",
+        "E=Vr"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The electric field points in the direction of decreasing potential.",
+        "correct": "The electric field points in the direction of decreasing potential."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? The electric field is related to potential by…",
+      "options": [
+        "E=Vr",
+        "E=V/r²",
+        "E=dV/dr always",
+        "E=−dV/dr along the field direction"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The electric field points in the direction of decreasing potential.",
+        "correct": "The electric field points in the direction of decreasing potential."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-25",
+      "sourceRow": 26,
+      "question": "An equipotential surface has…",
+      "options": [
+        "constant electric field magnitude always",
+        "constant potential at every point",
+        "zero charge everywhere",
+        "infinite potential"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "All points on an equipotential surface share the same potential.",
+        "correct": "All points on an equipotential surface share the same potential."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-26",
+      "sourceRow": 27,
+      "question": "Select the physically correct statement. An equipotential surface has…",
+      "options": [
+        "constant potential at every point",
+        "constant electric field magnitude always",
+        "zero charge everywhere",
+        "infinite potential"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "All points on an equipotential surface share the same potential.",
+        "correct": "All points on an equipotential surface share the same potential."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? An equipotential surface has…",
+      "options": [
+        "zero charge everywhere",
+        "constant electric field magnitude always",
+        "infinite potential",
+        "constant potential at every point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "All points on an equipotential surface share the same potential.",
+        "correct": "All points on an equipotential surface share the same potential."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-28",
+      "sourceRow": 29,
+      "question": "Identify the correct principle or relationship. An equipotential surface has…",
+      "options": [
+        "infinite potential",
+        "constant potential at every point",
+        "zero charge everywhere",
+        "constant electric field magnitude always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "All points on an equipotential surface share the same potential.",
+        "correct": "All points on an equipotential surface share the same potential."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate explanation. An equipotential surface has…",
+      "options": [
+        "zero charge everywhere",
+        "infinite potential",
+        "constant electric field magnitude always",
+        "constant potential at every point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "All points on an equipotential surface share the same potential.",
+        "correct": "All points on an equipotential surface share the same potential."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? An equipotential surface has…",
+      "options": [
+        "infinite potential",
+        "constant electric field magnitude always",
+        "constant potential at every point",
+        "zero charge everywhere"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "All points on an equipotential surface share the same potential.",
+        "correct": "All points on an equipotential surface share the same potential."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-31",
+      "sourceRow": 32,
+      "question": "The capacitance of a parallel-plate capacitor in vacuum is…",
+      "options": [
+        "ε₀Ad",
+        "A/(ε₀d)",
+        "ε₀A/d",
+        "ε₀d/A"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Capacitance is proportional to plate area and inversely proportional to separation.",
+        "correct": "Capacitance is proportional to plate area and inversely proportional to separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-32",
+      "sourceRow": 33,
+      "question": "Select the physically correct statement. The capacitance of a parallel-plate capacitor in vacuum is…",
+      "options": [
+        "A/(ε₀d)",
+        "ε₀Ad",
+        "ε₀d/A",
+        "ε₀A/d"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Capacitance is proportional to plate area and inversely proportional to separation.",
+        "correct": "Capacitance is proportional to plate area and inversely proportional to separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The capacitance of a parallel-plate capacitor in vacuum is…",
+      "options": [
+        "ε₀Ad",
+        "ε₀d/A",
+        "A/(ε₀d)",
+        "ε₀A/d"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Capacitance is proportional to plate area and inversely proportional to separation.",
+        "correct": "Capacitance is proportional to plate area and inversely proportional to separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-34",
+      "sourceRow": 35,
+      "question": "Identify the correct principle or relationship. The capacitance of a parallel-plate capacitor in vacuum is…",
+      "options": [
+        "ε₀A/d",
+        "A/(ε₀d)",
+        "ε₀d/A",
+        "ε₀Ad"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Capacitance is proportional to plate area and inversely proportional to separation.",
+        "correct": "Capacitance is proportional to plate area and inversely proportional to separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate explanation. The capacitance of a parallel-plate capacitor in vacuum is…",
+      "options": [
+        "A/(ε₀d)",
+        "ε₀Ad",
+        "ε₀d/A",
+        "ε₀A/d"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Capacitance is proportional to plate area and inversely proportional to separation.",
+        "correct": "Capacitance is proportional to plate area and inversely proportional to separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The capacitance of a parallel-plate capacitor in vacuum is…",
+      "options": [
+        "A/(ε₀d)",
+        "ε₀A/d",
+        "ε₀d/A",
+        "ε₀Ad"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Capacitance is proportional to plate area and inversely proportional to separation.",
+        "correct": "Capacitance is proportional to plate area and inversely proportional to separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-37",
+      "sourceRow": 38,
+      "question": "Capacitors in parallel have equivalent capacitance…",
+      "options": [
+        "1/C₁+1/C₂",
+        "the smallest capacitance",
+        "C₁+C₂+…",
+        "C₁C₂/(C₁+C₂)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Parallel capacitors share voltage and their capacitances add.",
+        "correct": "Parallel capacitors share voltage and their capacitances add."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-38",
+      "sourceRow": 39,
+      "question": "Select the physically correct statement. Capacitors in parallel have equivalent capacitance…",
+      "options": [
+        "the smallest capacitance",
+        "C₁+C₂+…",
+        "1/C₁+1/C₂",
+        "C₁C₂/(C₁+C₂)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Parallel capacitors share voltage and their capacitances add.",
+        "correct": "Parallel capacitors share voltage and their capacitances add."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? Capacitors in parallel have equivalent capacitance…",
+      "options": [
+        "C₁C₂/(C₁+C₂)",
+        "the smallest capacitance",
+        "1/C₁+1/C₂",
+        "C₁+C₂+…"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Parallel capacitors share voltage and their capacitances add.",
+        "correct": "Parallel capacitors share voltage and their capacitances add."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-40",
+      "sourceRow": 41,
+      "question": "Identify the correct principle or relationship. Capacitors in parallel have equivalent capacitance…",
+      "options": [
+        "C₁C₂/(C₁+C₂)",
+        "1/C₁+1/C₂",
+        "the smallest capacitance",
+        "C₁+C₂+…"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Parallel capacitors share voltage and their capacitances add.",
+        "correct": "Parallel capacitors share voltage and their capacitances add."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate explanation. Capacitors in parallel have equivalent capacitance…",
+      "options": [
+        "the smallest capacitance",
+        "C₁C₂/(C₁+C₂)",
+        "1/C₁+1/C₂",
+        "C₁+C₂+…"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Parallel capacitors share voltage and their capacitances add.",
+        "correct": "Parallel capacitors share voltage and their capacitances add."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? Capacitors in parallel have equivalent capacitance…",
+      "options": [
+        "C₁C₂/(C₁+C₂)",
+        "1/C₁+1/C₂",
+        "C₁+C₂+…",
+        "the smallest capacitance"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Parallel capacitors share voltage and their capacitances add.",
+        "correct": "Parallel capacitors share voltage and their capacitances add."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-43",
+      "sourceRow": 44,
+      "question": "Capacitors in series satisfy…",
+      "options": [
+        "Ceq is the largest capacitance",
+        "1/Ceq=1/C₁+1/C₂+…",
+        "Ceq=C₁C₂",
+        "Ceq=C₁+C₂"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The reciprocal capacitances add in series.",
+        "correct": "The reciprocal capacitances add in series."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-44",
+      "sourceRow": 45,
+      "question": "Select the physically correct statement. Capacitors in series satisfy…",
+      "options": [
+        "Ceq=C₁C₂",
+        "Ceq=C₁+C₂",
+        "Ceq is the largest capacitance",
+        "1/Ceq=1/C₁+1/C₂+…"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The reciprocal capacitances add in series.",
+        "correct": "The reciprocal capacitances add in series."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? Capacitors in series satisfy…",
+      "options": [
+        "Ceq=C₁C₂",
+        "Ceq is the largest capacitance",
+        "Ceq=C₁+C₂",
+        "1/Ceq=1/C₁+1/C₂+…"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The reciprocal capacitances add in series.",
+        "correct": "The reciprocal capacitances add in series."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-46",
+      "sourceRow": 47,
+      "question": "Identify the correct principle or relationship. Capacitors in series satisfy…",
+      "options": [
+        "Ceq=C₁C₂",
+        "1/Ceq=1/C₁+1/C₂+…",
+        "Ceq=C₁+C₂",
+        "Ceq is the largest capacitance"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The reciprocal capacitances add in series.",
+        "correct": "The reciprocal capacitances add in series."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate explanation. Capacitors in series satisfy…",
+      "options": [
+        "Ceq=C₁+C₂",
+        "1/Ceq=1/C₁+1/C₂+…",
+        "Ceq is the largest capacitance",
+        "Ceq=C₁C₂"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The reciprocal capacitances add in series.",
+        "correct": "The reciprocal capacitances add in series."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? Capacitors in series satisfy…",
+      "options": [
+        "Ceq is the largest capacitance",
+        "Ceq=C₁C₂",
+        "Ceq=C₁+C₂",
+        "1/Ceq=1/C₁+1/C₂+…"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The reciprocal capacitances add in series.",
+        "correct": "The reciprocal capacitances add in series."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-49",
+      "sourceRow": 50,
+      "question": "The energy stored in a capacitor is…",
+      "options": [
+        "½CV²",
+        "CV²",
+        "2CV²",
+        "C/V²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Stored energy is one-half capacitance times voltage squared.",
+        "correct": "Stored energy is one-half capacitance times voltage squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-50",
+      "sourceRow": 51,
+      "question": "Select the physically correct statement. The energy stored in a capacitor is…",
+      "options": [
+        "2CV²",
+        "C/V²",
+        "½CV²",
+        "CV²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Stored energy is one-half capacitance times voltage squared.",
+        "correct": "Stored energy is one-half capacitance times voltage squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? The energy stored in a capacitor is…",
+      "options": [
+        "½CV²",
+        "CV²",
+        "C/V²",
+        "2CV²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Stored energy is one-half capacitance times voltage squared.",
+        "correct": "Stored energy is one-half capacitance times voltage squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-52",
+      "sourceRow": 53,
+      "question": "Identify the correct principle or relationship. The energy stored in a capacitor is…",
+      "options": [
+        "½CV²",
+        "C/V²",
+        "2CV²",
+        "CV²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Stored energy is one-half capacitance times voltage squared.",
+        "correct": "Stored energy is one-half capacitance times voltage squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate explanation. The energy stored in a capacitor is…",
+      "options": [
+        "½CV²",
+        "CV²",
+        "2CV²",
+        "C/V²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Stored energy is one-half capacitance times voltage squared.",
+        "correct": "Stored energy is one-half capacitance times voltage squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? The energy stored in a capacitor is…",
+      "options": [
+        "2CV²",
+        "½CV²",
+        "CV²",
+        "C/V²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Stored energy is one-half capacitance times voltage squared.",
+        "correct": "Stored energy is one-half capacitance times voltage squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-55",
+      "sourceRow": 56,
+      "question": "A dielectric inserted fully between capacitor plates generally…",
+      "options": [
+        "reduces capacitance to zero",
+        "has no effect",
+        "reverses the charge",
+        "increases capacitance"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The dielectric increases the permittivity and capacitance.",
+        "correct": "The dielectric increases the permittivity and capacitance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-56",
+      "sourceRow": 57,
+      "question": "Select the physically correct statement. A dielectric inserted fully between capacitor plates generally…",
+      "options": [
+        "has no effect",
+        "reduces capacitance to zero",
+        "increases capacitance",
+        "reverses the charge"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The dielectric increases the permittivity and capacitance.",
+        "correct": "The dielectric increases the permittivity and capacitance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? A dielectric inserted fully between capacitor plates generally…",
+      "options": [
+        "has no effect",
+        "reverses the charge",
+        "increases capacitance",
+        "reduces capacitance to zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The dielectric increases the permittivity and capacitance.",
+        "correct": "The dielectric increases the permittivity and capacitance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-58",
+      "sourceRow": 59,
+      "question": "Identify the correct principle or relationship. A dielectric inserted fully between capacitor plates generally…",
+      "options": [
+        "reverses the charge",
+        "reduces capacitance to zero",
+        "increases capacitance",
+        "has no effect"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The dielectric increases the permittivity and capacitance.",
+        "correct": "The dielectric increases the permittivity and capacitance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate explanation. A dielectric inserted fully between capacitor plates generally…",
+      "options": [
+        "reverses the charge",
+        "has no effect",
+        "reduces capacitance to zero",
+        "increases capacitance"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The dielectric increases the permittivity and capacitance.",
+        "correct": "The dielectric increases the permittivity and capacitance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electrostatic-potential-and-capacitance-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? A dielectric inserted fully between capacitor plates generally…",
+      "options": [
+        "has no effect",
+        "reduces capacitance to zero",
+        "increases capacitance",
+        "reverses the charge"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The dielectric increases the permittivity and capacitance.",
+        "correct": "The dielectric increases the permittivity and capacitance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electrostatic Potential and Capacitance"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

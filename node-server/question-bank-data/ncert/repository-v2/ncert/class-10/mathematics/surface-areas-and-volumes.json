@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:03.727Z",
+  "classification": {
+    "class": "Class 10",
+    "subject": "Mathematics",
+    "topic": "Surface Areas and Volumes"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 10/Mathematics/Surface Areas and Volumes/Surface Areas and Volumes.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-1",
+      "sourceRow": 2,
+      "question": "The volume of a cylinder of radius r and height h is:",
+      "options": [
+        "4πr²",
+        "πr²h",
+        "πrl",
+        "2πrh"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cylinder volume is base area × height = πr²h."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-2",
+      "sourceRow": 3,
+      "question": "Choose the correct result for this mathematical prompt: The volume of a cylinder of radius r and height h is:",
+      "options": [
+        "πrl",
+        "2πrh",
+        "πr²h",
+        "4πr²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cylinder volume is base area × height = πr²h."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-3",
+      "sourceRow": 4,
+      "question": "Solve the following and select the correct answer: The volume of a cylinder of radius r and height h is:",
+      "options": [
+        "4πr²",
+        "πr²h",
+        "πrl",
+        "2πrh"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cylinder volume is base area × height = πr²h."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-4",
+      "sourceRow": 5,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The volume of a cylinder of radius r and height h is:",
+      "options": [
+        "πrl",
+        "2πrh",
+        "πr²h",
+        "4πr²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cylinder volume is base area × height = πr²h."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-5",
+      "sourceRow": 6,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The volume of a cylinder of radius r and height h is:",
+      "options": [
+        "4πr²",
+        "πr²h",
+        "2πrh",
+        "πrl"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cylinder volume is base area × height = πr²h."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-6",
+      "sourceRow": 7,
+      "question": "Select the correct mathematical conclusion: The volume of a cylinder of radius r and height h is:",
+      "options": [
+        "2πrh",
+        "πrl",
+        "πr²h",
+        "4πr²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cylinder volume is base area × height = πr²h."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-7",
+      "sourceRow": 8,
+      "question": "The curved surface area of a cone is:",
+      "options": [
+        "πr²",
+        "4πr²",
+        "2πrh",
+        "πrl"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cone curved surface area is πrl, where l is slant height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-8",
+      "sourceRow": 9,
+      "question": "Choose the correct result for this mathematical prompt: The curved surface area of a cone is:",
+      "options": [
+        "πr²",
+        "2πrh",
+        "πrl",
+        "4πr²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cone curved surface area is πrl, where l is slant height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-9",
+      "sourceRow": 10,
+      "question": "Solve the following and select the correct answer: The curved surface area of a cone is:",
+      "options": [
+        "4πr²",
+        "2πrh",
+        "πr²",
+        "πrl"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cone curved surface area is πrl, where l is slant height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-10",
+      "sourceRow": 11,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The curved surface area of a cone is:",
+      "options": [
+        "4πr²",
+        "πr²",
+        "πrl",
+        "2πrh"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cone curved surface area is πrl, where l is slant height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-11",
+      "sourceRow": 12,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The curved surface area of a cone is:",
+      "options": [
+        "4πr²",
+        "2πrh",
+        "πrl",
+        "πr²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cone curved surface area is πrl, where l is slant height."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-12",
+      "sourceRow": 13,
+      "question": "Select the correct mathematical conclusion: The curved surface area of a cone is:",
+      "options": [
+        "2πrh",
+        "πrl",
+        "4πr²",
+        "πr²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cone curved surface area is πrl, where l is slant height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-13",
+      "sourceRow": 14,
+      "question": "The volume of a sphere of radius r is:",
+      "options": [
+        "(2/3)πr³",
+        "πr²h",
+        "4πr²",
+        "(4/3)πr³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume is (4/3)πr³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-14",
+      "sourceRow": 15,
+      "question": "Choose the correct result for this mathematical prompt: The volume of a sphere of radius r is:",
+      "options": [
+        "(2/3)πr³",
+        "4πr²",
+        "πr²h",
+        "(4/3)πr³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume is (4/3)πr³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-15",
+      "sourceRow": 16,
+      "question": "Solve the following and select the correct answer: The volume of a sphere of radius r is:",
+      "options": [
+        "(2/3)πr³",
+        "πr²h",
+        "4πr²",
+        "(4/3)πr³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume is (4/3)πr³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-16",
+      "sourceRow": 17,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The volume of a sphere of radius r is:",
+      "options": [
+        "(4/3)πr³",
+        "(2/3)πr³",
+        "4πr²",
+        "πr²h"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume is (4/3)πr³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-17",
+      "sourceRow": 18,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The volume of a sphere of radius r is:",
+      "options": [
+        "πr²h",
+        "(4/3)πr³",
+        "4πr²",
+        "(2/3)πr³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume is (4/3)πr³."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-18",
+      "sourceRow": 19,
+      "question": "Select the correct mathematical conclusion: The volume of a sphere of radius r is:",
+      "options": [
+        "πr²h",
+        "4πr²",
+        "(2/3)πr³",
+        "(4/3)πr³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume is (4/3)πr³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-19",
+      "sourceRow": 20,
+      "question": "The total surface area of a cube of side a is:",
+      "options": [
+        "6a²",
+        "a³",
+        "4a²",
+        "a²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A cube has six square faces, each of area a²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-20",
+      "sourceRow": 21,
+      "question": "Choose the correct result for this mathematical prompt: The total surface area of a cube of side a is:",
+      "options": [
+        "a³",
+        "6a²",
+        "4a²",
+        "a²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A cube has six square faces, each of area a²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-21",
+      "sourceRow": 22,
+      "question": "Solve the following and select the correct answer: The total surface area of a cube of side a is:",
+      "options": [
+        "6a²",
+        "a³",
+        "4a²",
+        "a²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A cube has six square faces, each of area a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-22",
+      "sourceRow": 23,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The total surface area of a cube of side a is:",
+      "options": [
+        "a²",
+        "6a²",
+        "a³",
+        "4a²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A cube has six square faces, each of area a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-23",
+      "sourceRow": 24,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The total surface area of a cube of side a is:",
+      "options": [
+        "6a²",
+        "4a²",
+        "a²",
+        "a³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A cube has six square faces, each of area a²."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-24",
+      "sourceRow": 25,
+      "question": "Select the correct mathematical conclusion: The total surface area of a cube of side a is:",
+      "options": [
+        "a²",
+        "6a²",
+        "4a²",
+        "a³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A cube has six square faces, each of area a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-25",
+      "sourceRow": 26,
+      "question": "The volume of a cuboid of dimensions l, b and h is:",
+      "options": [
+        "lb",
+        "lbh",
+        "2(lb+bh+hl)",
+        "l+b+h"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cuboid volume is length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cuboid"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-26",
+      "sourceRow": 27,
+      "question": "Choose the correct result for this mathematical prompt: The volume of a cuboid of dimensions l, b and h is:",
+      "options": [
+        "lbh",
+        "l+b+h",
+        "2(lb+bh+hl)",
+        "lb"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cuboid volume is length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cuboid"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-27",
+      "sourceRow": 28,
+      "question": "Solve the following and select the correct answer: The volume of a cuboid of dimensions l, b and h is:",
+      "options": [
+        "2(lb+bh+hl)",
+        "lbh",
+        "lb",
+        "l+b+h"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cuboid volume is length × breadth × height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cuboid"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-28",
+      "sourceRow": 29,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The volume of a cuboid of dimensions l, b and h is:",
+      "options": [
+        "lbh",
+        "l+b+h",
+        "lb",
+        "2(lb+bh+hl)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cuboid volume is length × breadth × height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cuboid"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-29",
+      "sourceRow": 30,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The volume of a cuboid of dimensions l, b and h is:",
+      "options": [
+        "lb",
+        "2(lb+bh+hl)",
+        "lbh",
+        "l+b+h"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cuboid volume is length × breadth × height."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cuboid"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-30",
+      "sourceRow": 31,
+      "question": "Select the correct mathematical conclusion: The volume of a cuboid of dimensions l, b and h is:",
+      "options": [
+        "l+b+h",
+        "lb",
+        "2(lb+bh+hl)",
+        "lbh"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Cuboid volume is length × breadth × height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cuboid"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-31",
+      "sourceRow": 32,
+      "question": "The slant height of a right circular cone is related by:",
+      "options": [
+        "l=2πr",
+        "l=r+h",
+        "l²=r²−h²",
+        "l²=r²+h²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The radius, height and slant height form a right triangle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone geometry"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-32",
+      "sourceRow": 33,
+      "question": "Choose the correct result for this mathematical prompt: The slant height of a right circular cone is related by:",
+      "options": [
+        "l=r+h",
+        "l=2πr",
+        "l²=r²−h²",
+        "l²=r²+h²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The radius, height and slant height form a right triangle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone geometry"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-33",
+      "sourceRow": 34,
+      "question": "Solve the following and select the correct answer: The slant height of a right circular cone is related by:",
+      "options": [
+        "l²=r²+h²",
+        "l=2πr",
+        "l=r+h",
+        "l²=r²−h²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The radius, height and slant height form a right triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone geometry"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-34",
+      "sourceRow": 35,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The slant height of a right circular cone is related by:",
+      "options": [
+        "l²=r²−h²",
+        "l²=r²+h²",
+        "l=2πr",
+        "l=r+h"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The radius, height and slant height form a right triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone geometry"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-35",
+      "sourceRow": 36,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The slant height of a right circular cone is related by:",
+      "options": [
+        "l²=r²+h²",
+        "l²=r²−h²",
+        "l=r+h",
+        "l=2πr"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The radius, height and slant height form a right triangle."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone geometry"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-36",
+      "sourceRow": 37,
+      "question": "Select the correct mathematical conclusion: The slant height of a right circular cone is related by:",
+      "options": [
+        "l=r+h",
+        "l=2πr",
+        "l²=r²−h²",
+        "l²=r²+h²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The radius, height and slant height form a right triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cone geometry"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-37",
+      "sourceRow": 38,
+      "question": "If the radius of a sphere doubles, its volume becomes:",
+      "options": [
+        "4 times",
+        "8 times",
+        "2 times",
+        "6 times"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume varies with the cube of the radius."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-38",
+      "sourceRow": 39,
+      "question": "Choose the correct result for this mathematical prompt: If the radius of a sphere doubles, its volume becomes:",
+      "options": [
+        "4 times",
+        "8 times",
+        "6 times",
+        "2 times"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume varies with the cube of the radius."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-39",
+      "sourceRow": 40,
+      "question": "Solve the following and select the correct answer: If the radius of a sphere doubles, its volume becomes:",
+      "options": [
+        "4 times",
+        "6 times",
+        "2 times",
+        "8 times"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume varies with the cube of the radius."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-40",
+      "sourceRow": 41,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If the radius of a sphere doubles, its volume becomes:",
+      "options": [
+        "6 times",
+        "4 times",
+        "2 times",
+        "8 times"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume varies with the cube of the radius."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-41",
+      "sourceRow": 42,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If the radius of a sphere doubles, its volume becomes:",
+      "options": [
+        "8 times",
+        "6 times",
+        "4 times",
+        "2 times"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume varies with the cube of the radius."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-42",
+      "sourceRow": 43,
+      "question": "Select the correct mathematical conclusion: If the radius of a sphere doubles, its volume becomes:",
+      "options": [
+        "2 times",
+        "6 times",
+        "8 times",
+        "4 times"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Sphere volume varies with the cube of the radius."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-43",
+      "sourceRow": 44,
+      "question": "The volume of a hemisphere is:",
+      "options": [
+        "(2/3)πr³",
+        "πr²",
+        "2πr²",
+        "(4/3)πr³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A hemisphere is half a sphere, so its volume is (2/3)πr³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Hemisphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-44",
+      "sourceRow": 45,
+      "question": "Choose the correct result for this mathematical prompt: The volume of a hemisphere is:",
+      "options": [
+        "(2/3)πr³",
+        "πr²",
+        "2πr²",
+        "(4/3)πr³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A hemisphere is half a sphere, so its volume is (2/3)πr³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Hemisphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-45",
+      "sourceRow": 46,
+      "question": "Solve the following and select the correct answer: The volume of a hemisphere is:",
+      "options": [
+        "πr²",
+        "(2/3)πr³",
+        "(4/3)πr³",
+        "2πr²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A hemisphere is half a sphere, so its volume is (2/3)πr³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Hemisphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-46",
+      "sourceRow": 47,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The volume of a hemisphere is:",
+      "options": [
+        "2πr²",
+        "πr²",
+        "(2/3)πr³",
+        "(4/3)πr³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A hemisphere is half a sphere, so its volume is (2/3)πr³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Hemisphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-47",
+      "sourceRow": 48,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The volume of a hemisphere is:",
+      "options": [
+        "(2/3)πr³",
+        "2πr²",
+        "(4/3)πr³",
+        "πr²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A hemisphere is half a sphere, so its volume is (2/3)πr³."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Hemisphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-48",
+      "sourceRow": 49,
+      "question": "Select the correct mathematical conclusion: The volume of a hemisphere is:",
+      "options": [
+        "πr²",
+        "2πr²",
+        "(2/3)πr³",
+        "(4/3)πr³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A hemisphere is half a sphere, so its volume is (2/3)πr³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Hemisphere"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-49",
+      "sourceRow": 50,
+      "question": "When a solid is melted and recast without loss, its:",
+      "options": [
+        "Volume remains the same",
+        "Shape remains the same",
+        "Surface area remains fixed",
+        "Height remains fixed"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Recasting conserves volume if no material is lost."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recasting"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-50",
+      "sourceRow": 51,
+      "question": "Choose the correct result for this mathematical prompt: When a solid is melted and recast without loss, its:",
+      "options": [
+        "Height remains fixed",
+        "Surface area remains fixed",
+        "Volume remains the same",
+        "Shape remains the same"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Recasting conserves volume if no material is lost."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recasting"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-51",
+      "sourceRow": 52,
+      "question": "Solve the following and select the correct answer: When a solid is melted and recast without loss, its:",
+      "options": [
+        "Height remains fixed",
+        "Shape remains the same",
+        "Surface area remains fixed",
+        "Volume remains the same"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Recasting conserves volume if no material is lost."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recasting"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-52",
+      "sourceRow": 53,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? When a solid is melted and recast without loss, its:",
+      "options": [
+        "Surface area remains fixed",
+        "Volume remains the same",
+        "Height remains fixed",
+        "Shape remains the same"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Recasting conserves volume if no material is lost."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recasting"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-53",
+      "sourceRow": 54,
+      "question": "A learner is checking this result. Which answer is mathematically valid? When a solid is melted and recast without loss, its:",
+      "options": [
+        "Height remains fixed",
+        "Surface area remains fixed",
+        "Volume remains the same",
+        "Shape remains the same"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Recasting conserves volume if no material is lost."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recasting"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-54",
+      "sourceRow": 55,
+      "question": "Select the correct mathematical conclusion: When a solid is melted and recast without loss, its:",
+      "options": [
+        "Height remains fixed",
+        "Surface area remains fixed",
+        "Shape remains the same",
+        "Volume remains the same"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Recasting conserves volume if no material is lost."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recasting"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-55",
+      "sourceRow": 56,
+      "question": "The total surface area of a cylinder is:",
+      "options": [
+        "2πr(r+h)",
+        "2πrh",
+        "πr²h",
+        "πrl"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "TSA is two circular ends plus curved area: 2πr²+2πrh."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-56",
+      "sourceRow": 57,
+      "question": "Choose the correct result for this mathematical prompt: The total surface area of a cylinder is:",
+      "options": [
+        "πr²h",
+        "2πrh",
+        "2πr(r+h)",
+        "πrl"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "TSA is two circular ends plus curved area: 2πr²+2πrh."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-57",
+      "sourceRow": 58,
+      "question": "Solve the following and select the correct answer: The total surface area of a cylinder is:",
+      "options": [
+        "πrl",
+        "2πrh",
+        "2πr(r+h)",
+        "πr²h"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "TSA is two circular ends plus curved area: 2πr²+2πrh."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-58",
+      "sourceRow": 59,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The total surface area of a cylinder is:",
+      "options": [
+        "2πr(r+h)",
+        "πr²h",
+        "2πrh",
+        "πrl"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "TSA is two circular ends plus curved area: 2πr²+2πrh."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-59",
+      "sourceRow": 60,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The total surface area of a cylinder is:",
+      "options": [
+        "2πr(r+h)",
+        "πrl",
+        "πr²h",
+        "2πrh"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "TSA is two circular ends plus curved area: 2πr²+2πrh."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-surface-areas-and-volumes-60",
+      "sourceRow": 61,
+      "question": "Select the correct mathematical conclusion: The total surface area of a cylinder is:",
+      "options": [
+        "πr²h",
+        "πrl",
+        "2πrh",
+        "2πr(r+h)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "TSA is two circular ends plus curved area: 2πr²+2πrh."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cylinder"
+      ],
+      "resource": "Class 10 Mathematics – Surface Areas and Volumes",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    }
+  ]
+}

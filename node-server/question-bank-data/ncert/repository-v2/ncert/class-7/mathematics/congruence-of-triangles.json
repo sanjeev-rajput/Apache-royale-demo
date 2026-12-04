@@ -1,0 +1,2618 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.215Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Congruence of Triangles"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Congruence of Triangles/Congruence of Triangles.xlsx",
+    "sheet": "Congruence of Triangles"
+  },
+  "questionType": "MCQ",
+  "questionCount": 100,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-1",
+      "sourceRow": 2,
+      "question": "Congruent figures have:",
+      "options": [
+        "Same perimeter only",
+        "Same shape only",
+        "Same area only",
+        "The same shape and the same size"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is The same shape and the same size. Congruent figures match exactly in shape and size.",
+        "correct": "Correct! Congruent figures match exactly in shape and size."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Congruence"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-2",
+      "sourceRow": 3,
+      "question": "Which criterion uses three pairs of equal corresponding sides?",
+      "options": [
+        "RHS",
+        "SAS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. SSS stands for side-side-side.",
+        "correct": "Correct! SSS stands for side-side-side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "SSS congruence"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-3",
+      "sourceRow": 4,
+      "question": "Which criterion uses two sides and the included angle?",
+      "options": [
+        "ASA",
+        "AAA",
+        "SSS",
+        "SAS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SAS. SAS compares two sides and the angle between them.",
+        "correct": "Correct! SAS compares two sides and the angle between them."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "SAS congruence"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-4",
+      "sourceRow": 5,
+      "question": "For two right triangles, equality of hypotenuse and one corresponding side gives:",
+      "options": [
+        "SSS only",
+        "RHS congruence",
+        "ASA only",
+        "AAA similarity"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is RHS congruence. RHS applies to right-angled triangles.",
+        "correct": "Correct! RHS applies to right-angled triangles."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "RHS congruence"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-5",
+      "sourceRow": 6,
+      "question": "If ΔABC is congruent to ΔPQR, which side corresponds to AB?",
+      "options": [
+        "QR",
+        "PQ",
+        "RP only",
+        "PR"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is PQ. The order of letters gives A↔P, B↔Q and C↔R.",
+        "correct": "Correct! The order of letters gives A↔P, B↔Q and C↔R."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Corresponding parts"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-6",
+      "sourceRow": 7,
+      "question": "If two triangles are congruent, their corresponding angles are:",
+      "options": [
+        "Complementary",
+        "Equal",
+        "Supplementary",
+        "Always 90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Equal. Corresponding parts of congruent triangles are equal.",
+        "correct": "Correct! Corresponding parts of congruent triangles are equal."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "CPCT"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-7",
+      "sourceRow": 8,
+      "question": "Which information is sufficient to prove two triangles congruent?",
+      "options": [
+        "Three angles equal only",
+        "Three corresponding sides equal",
+        "Perimeters equal only",
+        "Areas equal only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Three corresponding sides equal. SSS is a valid triangle congruence criterion.",
+        "correct": "Correct! SSS is a valid triangle congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Congruence criteria"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-8",
+      "sourceRow": 9,
+      "question": "If two sides and the included angle of one triangle match those of another, the triangles are:",
+      "options": [
+        "Only similar",
+        "Congruent by AAA",
+        "Not necessarily related",
+        "Congruent by SAS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Congruent by SAS. The SAS criterion establishes congruence.",
+        "correct": "Correct! The SAS criterion establishes congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "SAS congruence"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-9",
+      "sourceRow": 10,
+      "question": "AAA equality guarantees that two triangles are:",
+      "options": [
+        "Always congruent",
+        "Always equal in area",
+        "Right-angled",
+        "Similar, but not necessarily congruent"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Similar, but not necessarily congruent. Equal corresponding angles determine shape but not necessarily size.",
+        "correct": "Correct! Equal corresponding angles determine shape but not necessarily size."
+      },
+      "difficulty": "Difficult",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Congruence and similarity"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-10",
+      "sourceRow": 11,
+      "question": "If ΔABC ≅ ΔDEF, the vertex corresponding to C is:",
+      "options": [
+        "A",
+        "F",
+        "D",
+        "E"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is F. The third letter in each ordered name corresponds.",
+        "correct": "Correct! The third letter in each ordered name corresponds."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Correspondence of vertices"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-11",
+      "sourceRow": 12,
+      "question": "Two right triangles have equal hypotenuse and one equal corresponding leg. Which criterion applies?",
+      "options": [
+        "SSA",
+        "AAA",
+        "RHS",
+        "ASA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is RHS. Right angle, hypotenuse and one side establish RHS congruence.",
+        "correct": "Correct! Right angle, hypotenuse and one side establish RHS congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "RHS congruence"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-12",
+      "sourceRow": 13,
+      "question": "If two triangles are congruent, their perimeters are:",
+      "options": [
+        "Always different",
+        "Equal",
+        "In the ratio 2:1",
+        "Both zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Equal. Corresponding side lengths are equal, so perimeters are equal.",
+        "correct": "Correct! Corresponding side lengths are equal, so perimeters are equal."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Properties of congruent triangles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-13",
+      "sourceRow": 14,
+      "question": "If triangle HKZ is congruent to triangle DNU, which vertex corresponds to K?",
+      "options": [
+        "H",
+        "D",
+        "U",
+        "N"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is N. The order of the triangle names gives H↔D, K↔N, and Z↔U.",
+        "correct": "Correct! The order of the triangle names gives H↔D, K↔N, and Z↔U."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-14",
+      "sourceRow": 15,
+      "question": "If triangle MAV is congruent to triangle QCN, which vertex corresponds to A?",
+      "options": [
+        "Q",
+        "C",
+        "N",
+        "M"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is C. The order of the triangle names gives M↔Q, A↔C, and V↔N.",
+        "correct": "Correct! The order of the triangle names gives M↔Q, A↔C, and V↔N."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-15",
+      "sourceRow": 16,
+      "question": "If triangle XPM is congruent to triangle AWN, which vertex corresponds to P?",
+      "options": [
+        "X",
+        "W",
+        "A",
+        "N"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is W. The order of the triangle names gives X↔A, P↔W, and M↔N.",
+        "correct": "Correct! The order of the triangle names gives X↔A, P↔W, and M↔N."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-16",
+      "sourceRow": 17,
+      "question": "If triangle UVW is congruent to triangle NHD, which vertex corresponds to V?",
+      "options": [
+        "D",
+        "H",
+        "N",
+        "U"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is H. The order of the triangle names gives U↔N, V↔H, and W↔D.",
+        "correct": "Correct! The order of the triangle names gives U↔N, V↔H, and W↔D."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-17",
+      "sourceRow": 18,
+      "question": "If triangle RBH is congruent to triangle MKS, which vertex corresponds to B?",
+      "options": [
+        "M",
+        "R",
+        "S",
+        "K"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is K. The order of the triangle names gives R↔M, B↔K, and H↔S.",
+        "correct": "Correct! The order of the triangle names gives R↔M, B↔K, and H↔S."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-18",
+      "sourceRow": 19,
+      "question": "Triangle PQR has sides 7 cm, 12 cm and 14 cm. The corresponding sides of triangle XYZ are equal. Which criterion proves congruence?",
+      "options": [
+        "RHS",
+        "SAS",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. Three pairs of equal corresponding sides establish SSS congruence.",
+        "correct": "Correct! Three pairs of equal corresponding sides establish SSS congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-19",
+      "sourceRow": 20,
+      "question": "Two triangles each have sides 6 cm and 5 cm with the included angle 45° equal. Which criterion applies?",
+      "options": [
+        "SSS",
+        "SAS",
+        "ASA",
+        "RHS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SAS. Two sides and their included angle establish SAS congruence.",
+        "correct": "Correct! Two sides and their included angle establish SAS congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-20",
+      "sourceRow": 21,
+      "question": "Two triangles have matching angles 40° and 65° and the included side equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SSS",
+        "SAS",
+        "RHS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is ASA. Two angles and their included side establish ASA congruence.",
+        "correct": "Correct! Two angles and their included side establish ASA congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-21",
+      "sourceRow": 22,
+      "question": "Two right triangles each have hypotenuse 9 cm and one corresponding leg 5 cm. Which criterion can prove congruence?",
+      "options": [
+        "ASA",
+        "SAS",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is RHS. For right triangles, equal hypotenuse and one corresponding side establish RHS congruence.",
+        "correct": "Correct! For right triangles, equal hypotenuse and one corresponding side establish RHS congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-22",
+      "sourceRow": 23,
+      "question": "Which congruence criterion uses three pairs of equal corresponding sides in two triangles?",
+      "options": [
+        "ASA",
+        "RHS",
+        "SAS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. SSS stands for side-side-side.",
+        "correct": "Correct! SSS stands for side-side-side."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-23",
+      "sourceRow": 24,
+      "question": "Two triangles have corresponding side lengths 8 cm, 4 cm and 3 cm. If all three pairs match, which criterion proves congruence?",
+      "options": [
+        "SAS",
+        "RHS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. Three pairs of equal corresponding sides establish congruence by SSS.",
+        "correct": "Correct! Three pairs of equal corresponding sides establish congruence by SSS."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-24",
+      "sourceRow": 25,
+      "question": "Two triangles have corresponding side lengths 6 cm, 6 cm and 8 cm. If all three pairs match, which criterion proves congruence?",
+      "options": [
+        "SAS",
+        "RHS",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. Three pairs of equal corresponding sides establish congruence by SSS.",
+        "correct": "Correct! Three pairs of equal corresponding sides establish congruence by SSS."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-25",
+      "sourceRow": 26,
+      "question": "Two triangles have corresponding side lengths 3 cm, 4 cm and 3 cm. If all three pairs match, which criterion proves congruence?",
+      "options": [
+        "SAS",
+        "ASA",
+        "SSS",
+        "RHS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. Three pairs of equal corresponding sides establish congruence by SSS.",
+        "correct": "Correct! Three pairs of equal corresponding sides establish congruence by SSS."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-26",
+      "sourceRow": 27,
+      "question": "Two triangles have corresponding side lengths 5 cm, 12 cm and 11 cm. If all three pairs match, which criterion proves congruence?",
+      "options": [
+        "SAS",
+        "RHS",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. Three pairs of equal corresponding sides establish congruence by SSS.",
+        "correct": "Correct! Three pairs of equal corresponding sides establish congruence by SSS."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-27",
+      "sourceRow": 28,
+      "question": "Two triangles have corresponding side lengths 7 cm, 4 cm and 11 cm. If all three pairs match, which criterion proves congruence?",
+      "options": [
+        "SSS",
+        "RHS",
+        "ASA",
+        "SAS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is SSS. Three pairs of equal corresponding sides establish congruence by SSS.",
+        "correct": "Correct! Three pairs of equal corresponding sides establish congruence by SSS."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-28",
+      "sourceRow": 29,
+      "question": "Two triangles have corresponding angles 77° and 40° and the included side is equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SSS",
+        "SAS",
+        "RHS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is ASA. Two corresponding angles and their included side establish ASA congruence.",
+        "correct": "Correct! Two corresponding angles and their included side establish ASA congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-29",
+      "sourceRow": 30,
+      "question": "Two triangles have corresponding angles 31° and 35° and the included side is equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "SSS",
+        "SAS",
+        "ASA"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is ASA. Two corresponding angles and their included side establish ASA congruence.",
+        "correct": "Correct! Two corresponding angles and their included side establish ASA congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-30",
+      "sourceRow": 31,
+      "question": "Two triangles have corresponding angles 50° and 77° and the included side is equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SSS",
+        "RHS",
+        "SAS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is ASA. Two corresponding angles and their included side establish ASA congruence.",
+        "correct": "Correct! Two corresponding angles and their included side establish ASA congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-31",
+      "sourceRow": 32,
+      "question": "Two triangles have corresponding angles 56° and 59° and the included side is equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "RHS",
+        "SSS",
+        "SAS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is ASA. Two corresponding angles and their included side establish ASA congruence.",
+        "correct": "Correct! Two corresponding angles and their included side establish ASA congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-32",
+      "sourceRow": 33,
+      "question": "Two triangles have corresponding angles 69° and 62° and the included side is equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is ASA. Two corresponding angles and their included side establish ASA congruence.",
+        "correct": "Correct! Two corresponding angles and their included side establish ASA congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle congruence criteria"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-33",
+      "sourceRow": 34,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-34",
+      "sourceRow": 35,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-35",
+      "sourceRow": 36,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-36",
+      "sourceRow": 37,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-37",
+      "sourceRow": 38,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-38",
+      "sourceRow": 39,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-39",
+      "sourceRow": 40,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-40",
+      "sourceRow": 41,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-41",
+      "sourceRow": 42,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-42",
+      "sourceRow": 43,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-43",
+      "sourceRow": 44,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-44",
+      "sourceRow": 45,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-45",
+      "sourceRow": 46,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-46",
+      "sourceRow": 47,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-47",
+      "sourceRow": 48,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-48",
+      "sourceRow": 49,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-49",
+      "sourceRow": 50,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-50",
+      "sourceRow": 51,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-51",
+      "sourceRow": 52,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-52",
+      "sourceRow": 53,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-53",
+      "sourceRow": 54,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-54",
+      "sourceRow": 55,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-55",
+      "sourceRow": 56,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-56",
+      "sourceRow": 57,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-57",
+      "sourceRow": 58,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-58",
+      "sourceRow": 59,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-59",
+      "sourceRow": 60,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-60",
+      "sourceRow": 61,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-61",
+      "sourceRow": 62,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-62",
+      "sourceRow": 63,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-63",
+      "sourceRow": 64,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-64",
+      "sourceRow": 65,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-65",
+      "sourceRow": 66,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-66",
+      "sourceRow": 67,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-67",
+      "sourceRow": 68,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-68",
+      "sourceRow": 69,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-69",
+      "sourceRow": 70,
+      "question": "Three corresponding sides of two triangles are equal. Which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-70",
+      "sourceRow": 71,
+      "question": "Two corresponding sides and the included angle are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-71",
+      "sourceRow": 72,
+      "question": "Two corresponding angles and the included side are equal. Which criterion applies?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-72",
+      "sourceRow": 73,
+      "question": "The hypotenuse and one corresponding side of two right triangles are equal. Which criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-73",
+      "sourceRow": 74,
+      "question": "Two sides and the included angle of one triangle match the corresponding parts of another. Which criterion proves congruence?",
+      "options": [
+        "SSS",
+        "ASA",
+        "AAA",
+        "SAS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SAS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-74",
+      "sourceRow": 75,
+      "question": "All three corresponding sides of two triangles are equal. Which criterion is used?",
+      "options": [
+        "SAS",
+        "ASA",
+        "SSS",
+        "RHS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: SSS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-75",
+      "sourceRow": 76,
+      "question": "Two angles and the included side correspond and are equal. Which criterion applies?",
+      "options": [
+        "SAS",
+        "SSS",
+        "ASA",
+        "AAA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: ASA"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-76",
+      "sourceRow": 77,
+      "question": "Two right triangles have equal hypotenuses and one corresponding side. Which criterion applies?",
+      "options": [
+        "SSS",
+        "RHS",
+        "AAA",
+        "ASA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence: RHS"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-77",
+      "sourceRow": 78,
+      "question": "Triangle PQR and triangle XYZ have equal three corresponding side lengths. Which congruence test can be used to prove that they are congruent?",
+      "options": [
+        "RHS",
+        "SAS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-78",
+      "sourceRow": 79,
+      "question": "Triangle PQR and triangle XYZ have equal two corresponding side lengths and the angle between them. Which congruence test can be used to prove that they are congruent?",
+      "options": [
+        "SAS",
+        "AAA",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-79",
+      "sourceRow": 80,
+      "question": "Triangle PQR and triangle XYZ have equal two corresponding angles and the side between them. Which congruence test can be used to prove that they are congruent?",
+      "options": [
+        "SAS",
+        "ASA",
+        "AAA",
+        "SSS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-80",
+      "sourceRow": 81,
+      "question": "Triangle PQR and triangle XYZ have equal the hypotenuse and one corresponding side in two right triangles. Which congruence test can be used to prove that they are congruent?",
+      "options": [
+        "AAA",
+        "RHS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-81",
+      "sourceRow": 82,
+      "question": "In triangles ABC and PQR, all three pairs of corresponding sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "ASA",
+        "SAS",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-82",
+      "sourceRow": 83,
+      "question": "In triangles DEF and XYZ, two pairs of corresponding sides and their included angles are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SSS",
+        "SAS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-83",
+      "sourceRow": 84,
+      "question": "In triangles LMN and RST, two pairs of corresponding angles and the included sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SAS",
+        "SSS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-84",
+      "sourceRow": 85,
+      "question": "Triangles JKL and UVW are right-angled, with equal hypotenuses and one corresponding side. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "RHS",
+        "SAS",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-85",
+      "sourceRow": 86,
+      "question": "In triangles GHI and MNO, all three pairs of corresponding sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "ASA",
+        "RHS",
+        "SSS",
+        "SAS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-86",
+      "sourceRow": 87,
+      "question": "In triangles ABC and PQR, two pairs of corresponding sides and their included angles are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "ASA",
+        "SAS",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-87",
+      "sourceRow": 88,
+      "question": "In triangles DEF and XYZ, two pairs of corresponding angles and the included sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "RHS",
+        "SAS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-88",
+      "sourceRow": 89,
+      "question": "Triangles LMN and RST are right-angled, with equal hypotenuses and one corresponding side. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SSS",
+        "SAS",
+        "ASA",
+        "RHS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-89",
+      "sourceRow": 90,
+      "question": "In triangles JKL and UVW, all three pairs of corresponding sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "RHS",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-90",
+      "sourceRow": 91,
+      "question": "In triangles GHI and MNO, two pairs of corresponding sides and their included angles are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "ASA",
+        "SSS",
+        "RHS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-91",
+      "sourceRow": 92,
+      "question": "In triangles ABC and PQR, two pairs of corresponding angles and the included sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "ASA",
+        "SAS",
+        "SSS",
+        "RHS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-92",
+      "sourceRow": 93,
+      "question": "Triangles DEF and XYZ are right-angled, with equal hypotenuses and one corresponding side. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "RHS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-93",
+      "sourceRow": 94,
+      "question": "In triangles LMN and RST, all three pairs of corresponding sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "SSS",
+        "RHS",
+        "ASA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-94",
+      "sourceRow": 95,
+      "question": "In triangles JKL and UVW, two pairs of corresponding sides and their included angles are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "RHS",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-95",
+      "sourceRow": 96,
+      "question": "In triangles GHI and MNO, two pairs of corresponding angles and the included sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-96",
+      "sourceRow": 97,
+      "question": "Triangles ABC and PQR are right-angled, with equal hypotenuses and one corresponding side. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "RHS",
+        "ASA",
+        "SAS",
+        "SSS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-97",
+      "sourceRow": 98,
+      "question": "In triangles DEF and XYZ, all three pairs of corresponding sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "ASA",
+        "SAS",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-98",
+      "sourceRow": 99,
+      "question": "In triangles LMN and RST, two pairs of corresponding sides and their included angles are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SSS",
+        "SAS",
+        "ASA",
+        "RHS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-99",
+      "sourceRow": 100,
+      "question": "In triangles JKL and UVW, two pairs of corresponding angles and the included sides are equal. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "RHS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-congruence-of-triangles-100",
+      "sourceRow": 101,
+      "question": "Triangles GHI and MNO are right-angled, with equal hypotenuses and one corresponding side. Which congruence criterion is sufficient to prove the triangles congruent?",
+      "options": [
+        "SAS",
+        "ASA",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.623Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Relations and Functions"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Relations and Functions/Relations and Functions.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-1",
+      "sourceRow": 2,
+      "question": "If A={1,2} and B={a,b}, how many ordered pairs are in A×B?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The Cartesian product has 2×2 = 4 ordered pairs.",
+        "correct": "The Cartesian product has 2×2 = 4 ordered pairs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. If A={1,2} and B={a,b}, how many ordered pairs are in A×B?",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Cartesian product has 2×2 = 4 ordered pairs.",
+        "correct": "The Cartesian product has 2×2 = 4 ordered pairs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? If A={1,2} and B={a,b}, how many ordered pairs are in A×B?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The Cartesian product has 2×2 = 4 ordered pairs.",
+        "correct": "The Cartesian product has 2×2 = 4 ordered pairs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. If A={1,2} and B={a,b}, how many ordered pairs are in A×B?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Cartesian product has 2×2 = 4 ordered pairs.",
+        "correct": "The Cartesian product has 2×2 = 4 ordered pairs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. If A={1,2} and B={a,b}, how many ordered pairs are in A×B?",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The Cartesian product has 2×2 = 4 ordered pairs.",
+        "correct": "The Cartesian product has 2×2 = 4 ordered pairs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? If A={1,2} and B={a,b}, how many ordered pairs are in A×B?",
+      "options": [
+        "6",
+        "4",
+        "2",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The Cartesian product has 2×2 = 4 ordered pairs.",
+        "correct": "The Cartesian product has 2×2 = 4 ordered pairs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-7",
+      "sourceRow": 8,
+      "question": "Which ordered pair belongs to {1,2}×{x,y}?",
+      "options": [
+        "(y, x)",
+        "(1, 2)",
+        "(2, y)",
+        "(x, 2)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The first coordinate comes from the first set and the second from the second set.",
+        "correct": "The first coordinate comes from the first set and the second from the second set."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. Which ordered pair belongs to {1,2}×{x,y}?",
+      "options": [
+        "(1, 2)",
+        "(y, x)",
+        "(x, 2)",
+        "(2, y)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The first coordinate comes from the first set and the second from the second set.",
+        "correct": "The first coordinate comes from the first set and the second from the second set."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? Which ordered pair belongs to {1,2}×{x,y}?",
+      "options": [
+        "(2, y)",
+        "(y, x)",
+        "(1, 2)",
+        "(x, 2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The first coordinate comes from the first set and the second from the second set.",
+        "correct": "The first coordinate comes from the first set and the second from the second set."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. Which ordered pair belongs to {1,2}×{x,y}?",
+      "options": [
+        "(2, y)",
+        "(1, 2)",
+        "(y, x)",
+        "(x, 2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The first coordinate comes from the first set and the second from the second set.",
+        "correct": "The first coordinate comes from the first set and the second from the second set."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. Which ordered pair belongs to {1,2}×{x,y}?",
+      "options": [
+        "(y, x)",
+        "(x, 2)",
+        "(2, y)",
+        "(1, 2)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The first coordinate comes from the first set and the second from the second set.",
+        "correct": "The first coordinate comes from the first set and the second from the second set."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? Which ordered pair belongs to {1,2}×{x,y}?",
+      "options": [
+        "(x, 2)",
+        "(1, 2)",
+        "(2, y)",
+        "(y, x)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The first coordinate comes from the first set and the second from the second set.",
+        "correct": "The first coordinate comes from the first set and the second from the second set."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-13",
+      "sourceRow": 14,
+      "question": "A relation from A to B is…",
+      "options": [
+        "a subset of B only",
+        "a subset of A×B",
+        "a function in every case",
+        "always equal to A∪B"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A relation is any subset of the Cartesian product.",
+        "correct": "A relation is any subset of the Cartesian product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. A relation from A to B is…",
+      "options": [
+        "a function in every case",
+        "always equal to A∪B",
+        "a subset of B only",
+        "a subset of A×B"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A relation is any subset of the Cartesian product.",
+        "correct": "A relation is any subset of the Cartesian product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? A relation from A to B is…",
+      "options": [
+        "always equal to A∪B",
+        "a function in every case",
+        "a subset of B only",
+        "a subset of A×B"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A relation is any subset of the Cartesian product.",
+        "correct": "A relation is any subset of the Cartesian product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. A relation from A to B is…",
+      "options": [
+        "a subset of A×B",
+        "always equal to A∪B",
+        "a function in every case",
+        "a subset of B only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A relation is any subset of the Cartesian product.",
+        "correct": "A relation is any subset of the Cartesian product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. A relation from A to B is…",
+      "options": [
+        "a function in every case",
+        "a subset of A×B",
+        "a subset of B only",
+        "always equal to A∪B"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A relation is any subset of the Cartesian product.",
+        "correct": "A relation is any subset of the Cartesian product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? A relation from A to B is…",
+      "options": [
+        "a function in every case",
+        "a subset of B only",
+        "a subset of A×B",
+        "always equal to A∪B"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A relation is any subset of the Cartesian product.",
+        "correct": "A relation is any subset of the Cartesian product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-19",
+      "sourceRow": 20,
+      "question": "Which relation on real numbers is a function?",
+      "options": [
+        "y²=x",
+        "x=2 as y for every x",
+        "x²+y²=1 as y for each x",
+        "f(x)=x²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Each real input x has exactly one output x².",
+        "correct": "Each real input x has exactly one output x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. Which relation on real numbers is a function?",
+      "options": [
+        "x²+y²=1 as y for each x",
+        "y²=x",
+        "x=2 as y for every x",
+        "f(x)=x²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Each real input x has exactly one output x².",
+        "correct": "Each real input x has exactly one output x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? Which relation on real numbers is a function?",
+      "options": [
+        "y²=x",
+        "x=2 as y for every x",
+        "f(x)=x²",
+        "x²+y²=1 as y for each x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Each real input x has exactly one output x².",
+        "correct": "Each real input x has exactly one output x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. Which relation on real numbers is a function?",
+      "options": [
+        "y²=x",
+        "x=2 as y for every x",
+        "f(x)=x²",
+        "x²+y²=1 as y for each x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Each real input x has exactly one output x².",
+        "correct": "Each real input x has exactly one output x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. Which relation on real numbers is a function?",
+      "options": [
+        "f(x)=x²",
+        "y²=x",
+        "x²+y²=1 as y for each x",
+        "x=2 as y for every x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Each real input x has exactly one output x².",
+        "correct": "Each real input x has exactly one output x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? Which relation on real numbers is a function?",
+      "options": [
+        "x=2 as y for every x",
+        "f(x)=x²",
+        "x²+y²=1 as y for each x",
+        "y²=x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each real input x has exactly one output x².",
+        "correct": "Each real input x has exactly one output x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-25",
+      "sourceRow": 26,
+      "question": "If f(x)=3x−2, find f(4).",
+      "options": [
+        "12",
+        "8",
+        "10",
+        "14"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "f(4)=3(4)−2=10.",
+        "correct": "f(4)=3(4)−2=10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. If f(x)=3x−2, find f(4).",
+      "options": [
+        "10",
+        "12",
+        "8",
+        "14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "f(4)=3(4)−2=10.",
+        "correct": "f(4)=3(4)−2=10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? If f(x)=3x−2, find f(4).",
+      "options": [
+        "12",
+        "8",
+        "10",
+        "14"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "f(4)=3(4)−2=10.",
+        "correct": "f(4)=3(4)−2=10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. If f(x)=3x−2, find f(4).",
+      "options": [
+        "14",
+        "12",
+        "8",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "f(4)=3(4)−2=10.",
+        "correct": "f(4)=3(4)−2=10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. If f(x)=3x−2, find f(4).",
+      "options": [
+        "12",
+        "14",
+        "8",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "f(4)=3(4)−2=10.",
+        "correct": "f(4)=3(4)−2=10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? If f(x)=3x−2, find f(4).",
+      "options": [
+        "12",
+        "14",
+        "8",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "f(4)=3(4)−2=10.",
+        "correct": "f(4)=3(4)−2=10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-31",
+      "sourceRow": 32,
+      "question": "The domain of f(x)=1/(x−5) is…",
+      "options": [
+        "all real numbers less than 5",
+        "only x=5",
+        "all real numbers except 5",
+        "all real numbers"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The denominator cannot be zero, so x≠5.",
+        "correct": "The denominator cannot be zero, so x≠5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. The domain of f(x)=1/(x−5) is…",
+      "options": [
+        "all real numbers",
+        "all real numbers less than 5",
+        "only x=5",
+        "all real numbers except 5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The denominator cannot be zero, so x≠5.",
+        "correct": "The denominator cannot be zero, so x≠5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? The domain of f(x)=1/(x−5) is…",
+      "options": [
+        "all real numbers less than 5",
+        "all real numbers except 5",
+        "all real numbers",
+        "only x=5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The denominator cannot be zero, so x≠5.",
+        "correct": "The denominator cannot be zero, so x≠5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. The domain of f(x)=1/(x−5) is…",
+      "options": [
+        "only x=5",
+        "all real numbers less than 5",
+        "all real numbers except 5",
+        "all real numbers"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The denominator cannot be zero, so x≠5.",
+        "correct": "The denominator cannot be zero, so x≠5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. The domain of f(x)=1/(x−5) is…",
+      "options": [
+        "only x=5",
+        "all real numbers less than 5",
+        "all real numbers",
+        "all real numbers except 5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The denominator cannot be zero, so x≠5.",
+        "correct": "The denominator cannot be zero, so x≠5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? The domain of f(x)=1/(x−5) is…",
+      "options": [
+        "all real numbers",
+        "all real numbers except 5",
+        "all real numbers less than 5",
+        "only x=5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The denominator cannot be zero, so x≠5.",
+        "correct": "The denominator cannot be zero, so x≠5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-37",
+      "sourceRow": 38,
+      "question": "If f(x)=x+1 and g(x)=2x, find (f∘g)(3).",
+      "options": [
+        "6",
+        "7",
+        "4",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "g(3)=6 and f(6)=7.",
+        "correct": "g(3)=6 and f(6)=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. If f(x)=x+1 and g(x)=2x, find (f∘g)(3).",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "g(3)=6 and f(6)=7.",
+        "correct": "g(3)=6 and f(6)=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? If f(x)=x+1 and g(x)=2x, find (f∘g)(3).",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "g(3)=6 and f(6)=7.",
+        "correct": "g(3)=6 and f(6)=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. If f(x)=x+1 and g(x)=2x, find (f∘g)(3).",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "g(3)=6 and f(6)=7.",
+        "correct": "g(3)=6 and f(6)=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. If f(x)=x+1 and g(x)=2x, find (f∘g)(3).",
+      "options": [
+        "8",
+        "7",
+        "4",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "g(3)=6 and f(6)=7.",
+        "correct": "g(3)=6 and f(6)=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? If f(x)=x+1 and g(x)=2x, find (f∘g)(3).",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "g(3)=6 and f(6)=7.",
+        "correct": "g(3)=6 and f(6)=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-43",
+      "sourceRow": 44,
+      "question": "Which test determines whether a graph represents y as a function of x?",
+      "options": [
+        "Circle test",
+        "Midpoint test",
+        "Vertical line test",
+        "Horizontal line test only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A vertical line must intersect the graph at most once.",
+        "correct": "A vertical line must intersect the graph at most once."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. Which test determines whether a graph represents y as a function of x?",
+      "options": [
+        "Circle test",
+        "Vertical line test",
+        "Midpoint test",
+        "Horizontal line test only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A vertical line must intersect the graph at most once.",
+        "correct": "A vertical line must intersect the graph at most once."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? Which test determines whether a graph represents y as a function of x?",
+      "options": [
+        "Circle test",
+        "Vertical line test",
+        "Midpoint test",
+        "Horizontal line test only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A vertical line must intersect the graph at most once.",
+        "correct": "A vertical line must intersect the graph at most once."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. Which test determines whether a graph represents y as a function of x?",
+      "options": [
+        "Midpoint test",
+        "Vertical line test",
+        "Circle test",
+        "Horizontal line test only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A vertical line must intersect the graph at most once.",
+        "correct": "A vertical line must intersect the graph at most once."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. Which test determines whether a graph represents y as a function of x?",
+      "options": [
+        "Midpoint test",
+        "Horizontal line test only",
+        "Vertical line test",
+        "Circle test"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A vertical line must intersect the graph at most once.",
+        "correct": "A vertical line must intersect the graph at most once."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? Which test determines whether a graph represents y as a function of x?",
+      "options": [
+        "Midpoint test",
+        "Horizontal line test only",
+        "Circle test",
+        "Vertical line test"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A vertical line must intersect the graph at most once.",
+        "correct": "A vertical line must intersect the graph at most once."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-49",
+      "sourceRow": 50,
+      "question": "If f:A→B is onto, then…",
+      "options": [
+        "A and B must be identical",
+        "every element of A has two images",
+        "no element of B is used",
+        "every element of B is an image of some element of A"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "An onto function has range equal to its codomain.",
+        "correct": "An onto function has range equal to its codomain."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. If f:A→B is onto, then…",
+      "options": [
+        "every element of A has two images",
+        "every element of B is an image of some element of A",
+        "no element of B is used",
+        "A and B must be identical"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "An onto function has range equal to its codomain.",
+        "correct": "An onto function has range equal to its codomain."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? If f:A→B is onto, then…",
+      "options": [
+        "no element of B is used",
+        "A and B must be identical",
+        "every element of A has two images",
+        "every element of B is an image of some element of A"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "An onto function has range equal to its codomain.",
+        "correct": "An onto function has range equal to its codomain."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. If f:A→B is onto, then…",
+      "options": [
+        "no element of B is used",
+        "A and B must be identical",
+        "every element of B is an image of some element of A",
+        "every element of A has two images"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "An onto function has range equal to its codomain.",
+        "correct": "An onto function has range equal to its codomain."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. If f:A→B is onto, then…",
+      "options": [
+        "every element of B is an image of some element of A",
+        "A and B must be identical",
+        "no element of B is used",
+        "every element of A has two images"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An onto function has range equal to its codomain.",
+        "correct": "An onto function has range equal to its codomain."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? If f:A→B is onto, then…",
+      "options": [
+        "every element of B is an image of some element of A",
+        "A and B must be identical",
+        "every element of A has two images",
+        "no element of B is used"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An onto function has range equal to its codomain.",
+        "correct": "An onto function has range equal to its codomain."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-55",
+      "sourceRow": 56,
+      "question": "If f(x)=2x+1, what is f⁻¹(x)?",
+      "options": [
+        "2x−1",
+        "1−2x",
+        "(x+1)/2",
+        "(x−1)/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Solve y=2x+1 for x to obtain the inverse.",
+        "correct": "Solve y=2x+1 for x to obtain the inverse."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. If f(x)=2x+1, what is f⁻¹(x)?",
+      "options": [
+        "(x+1)/2",
+        "2x−1",
+        "(x−1)/2",
+        "1−2x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Solve y=2x+1 for x to obtain the inverse.",
+        "correct": "Solve y=2x+1 for x to obtain the inverse."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? If f(x)=2x+1, what is f⁻¹(x)?",
+      "options": [
+        "2x−1",
+        "(x+1)/2",
+        "(x−1)/2",
+        "1−2x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Solve y=2x+1 for x to obtain the inverse.",
+        "correct": "Solve y=2x+1 for x to obtain the inverse."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. If f(x)=2x+1, what is f⁻¹(x)?",
+      "options": [
+        "(x−1)/2",
+        "(x+1)/2",
+        "2x−1",
+        "1−2x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Solve y=2x+1 for x to obtain the inverse.",
+        "correct": "Solve y=2x+1 for x to obtain the inverse."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. If f(x)=2x+1, what is f⁻¹(x)?",
+      "options": [
+        "(x+1)/2",
+        "1−2x",
+        "2x−1",
+        "(x−1)/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Solve y=2x+1 for x to obtain the inverse.",
+        "correct": "Solve y=2x+1 for x to obtain the inverse."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-relations-and-functions-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? If f(x)=2x+1, what is f⁻¹(x)?",
+      "options": [
+        "1−2x",
+        "(x+1)/2",
+        "2x−1",
+        "(x−1)/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Solve y=2x+1 for x to obtain the inverse.",
+        "correct": "Solve y=2x+1 for x to obtain the inverse."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relations and Functions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

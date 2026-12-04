@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.585Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Physics",
+    "topic": "Electromagnetic Induction"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Physics/Electromagnetic Induction/Electromagnetic Induction.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-1",
+      "sourceRow": 2,
+      "question": "Faraday's law states induced emf is proportional to…",
+      "options": [
+        "resistance only",
+        "magnetic flux only",
+        "charge stored",
+        "rate of change of magnetic flux"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Induced emf magnitude equals the rate of flux change.",
+        "correct": "Induced emf magnitude equals the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-2",
+      "sourceRow": 3,
+      "question": "Select the physically correct statement. Faraday's law states induced emf is proportional to…",
+      "options": [
+        "magnetic flux only",
+        "charge stored",
+        "resistance only",
+        "rate of change of magnetic flux"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Induced emf magnitude equals the rate of flux change.",
+        "correct": "Induced emf magnitude equals the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? Faraday's law states induced emf is proportional to…",
+      "options": [
+        "charge stored",
+        "resistance only",
+        "magnetic flux only",
+        "rate of change of magnetic flux"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Induced emf magnitude equals the rate of flux change.",
+        "correct": "Induced emf magnitude equals the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-4",
+      "sourceRow": 5,
+      "question": "Identify the correct principle or relationship. Faraday's law states induced emf is proportional to…",
+      "options": [
+        "magnetic flux only",
+        "charge stored",
+        "resistance only",
+        "rate of change of magnetic flux"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Induced emf magnitude equals the rate of flux change.",
+        "correct": "Induced emf magnitude equals the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate explanation. Faraday's law states induced emf is proportional to…",
+      "options": [
+        "rate of change of magnetic flux",
+        "magnetic flux only",
+        "resistance only",
+        "charge stored"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Induced emf magnitude equals the rate of flux change.",
+        "correct": "Induced emf magnitude equals the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? Faraday's law states induced emf is proportional to…",
+      "options": [
+        "charge stored",
+        "magnetic flux only",
+        "rate of change of magnetic flux",
+        "resistance only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Induced emf magnitude equals the rate of flux change.",
+        "correct": "Induced emf magnitude equals the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-7",
+      "sourceRow": 8,
+      "question": "Lenz's law determines the…",
+      "options": [
+        "value of capacitance",
+        "mass of the conductor",
+        "magnitude of resistance",
+        "direction of induced current"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The induced current opposes the change in flux that produces it.",
+        "correct": "The induced current opposes the change in flux that produces it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-8",
+      "sourceRow": 9,
+      "question": "Select the physically correct statement. Lenz's law determines the…",
+      "options": [
+        "direction of induced current",
+        "mass of the conductor",
+        "value of capacitance",
+        "magnitude of resistance"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The induced current opposes the change in flux that produces it.",
+        "correct": "The induced current opposes the change in flux that produces it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? Lenz's law determines the…",
+      "options": [
+        "mass of the conductor",
+        "value of capacitance",
+        "direction of induced current",
+        "magnitude of resistance"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The induced current opposes the change in flux that produces it.",
+        "correct": "The induced current opposes the change in flux that produces it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-10",
+      "sourceRow": 11,
+      "question": "Identify the correct principle or relationship. Lenz's law determines the…",
+      "options": [
+        "direction of induced current",
+        "value of capacitance",
+        "magnitude of resistance",
+        "mass of the conductor"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The induced current opposes the change in flux that produces it.",
+        "correct": "The induced current opposes the change in flux that produces it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate explanation. Lenz's law determines the…",
+      "options": [
+        "direction of induced current",
+        "mass of the conductor",
+        "value of capacitance",
+        "magnitude of resistance"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The induced current opposes the change in flux that produces it.",
+        "correct": "The induced current opposes the change in flux that produces it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? Lenz's law determines the…",
+      "options": [
+        "direction of induced current",
+        "magnitude of resistance",
+        "value of capacitance",
+        "mass of the conductor"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The induced current opposes the change in flux that produces it.",
+        "correct": "The induced current opposes the change in flux that produces it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-13",
+      "sourceRow": 14,
+      "question": "The SI unit of magnetic flux is…",
+      "options": [
+        "tesla",
+        "henry",
+        "ampere",
+        "weber"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic flux is measured in weber.",
+        "correct": "Magnetic flux is measured in weber."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-14",
+      "sourceRow": 15,
+      "question": "Select the physically correct statement. The SI unit of magnetic flux is…",
+      "options": [
+        "tesla",
+        "ampere",
+        "henry",
+        "weber"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic flux is measured in weber.",
+        "correct": "Magnetic flux is measured in weber."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The SI unit of magnetic flux is…",
+      "options": [
+        "henry",
+        "weber",
+        "ampere",
+        "tesla"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Magnetic flux is measured in weber.",
+        "correct": "Magnetic flux is measured in weber."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-16",
+      "sourceRow": 17,
+      "question": "Identify the correct principle or relationship. The SI unit of magnetic flux is…",
+      "options": [
+        "ampere",
+        "tesla",
+        "henry",
+        "weber"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic flux is measured in weber.",
+        "correct": "Magnetic flux is measured in weber."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate explanation. The SI unit of magnetic flux is…",
+      "options": [
+        "weber",
+        "ampere",
+        "tesla",
+        "henry"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Magnetic flux is measured in weber.",
+        "correct": "Magnetic flux is measured in weber."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The SI unit of magnetic flux is…",
+      "options": [
+        "weber",
+        "ampere",
+        "henry",
+        "tesla"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Magnetic flux is measured in weber.",
+        "correct": "Magnetic flux is measured in weber."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-19",
+      "sourceRow": 20,
+      "question": "The induced emf in a coil of N turns is…",
+      "options": [
+        "−Φ/N",
+        "NΦt",
+        "−N dΦ/dt",
+        "N dΦ/dt without sign"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The negative sign expresses Lenz's law.",
+        "correct": "The negative sign expresses Lenz's law."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-20",
+      "sourceRow": 21,
+      "question": "Select the physically correct statement. The induced emf in a coil of N turns is…",
+      "options": [
+        "−Φ/N",
+        "NΦt",
+        "−N dΦ/dt",
+        "N dΦ/dt without sign"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The negative sign expresses Lenz's law.",
+        "correct": "The negative sign expresses Lenz's law."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? The induced emf in a coil of N turns is…",
+      "options": [
+        "N dΦ/dt without sign",
+        "NΦt",
+        "−N dΦ/dt",
+        "−Φ/N"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The negative sign expresses Lenz's law.",
+        "correct": "The negative sign expresses Lenz's law."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-22",
+      "sourceRow": 23,
+      "question": "Identify the correct principle or relationship. The induced emf in a coil of N turns is…",
+      "options": [
+        "N dΦ/dt without sign",
+        "−N dΦ/dt",
+        "−Φ/N",
+        "NΦt"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The negative sign expresses Lenz's law.",
+        "correct": "The negative sign expresses Lenz's law."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate explanation. The induced emf in a coil of N turns is…",
+      "options": [
+        "NΦt",
+        "N dΦ/dt without sign",
+        "−N dΦ/dt",
+        "−Φ/N"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The negative sign expresses Lenz's law.",
+        "correct": "The negative sign expresses Lenz's law."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? The induced emf in a coil of N turns is…",
+      "options": [
+        "−Φ/N",
+        "NΦt",
+        "−N dΦ/dt",
+        "N dΦ/dt without sign"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The negative sign expresses Lenz's law.",
+        "correct": "The negative sign expresses Lenz's law."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-25",
+      "sourceRow": 26,
+      "question": "Self-inductance is measured in…",
+      "options": [
+        "weber",
+        "tesla",
+        "ohm metre",
+        "henry"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The SI unit of inductance is henry.",
+        "correct": "The SI unit of inductance is henry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-26",
+      "sourceRow": 27,
+      "question": "Select the physically correct statement. Self-inductance is measured in…",
+      "options": [
+        "henry",
+        "weber",
+        "tesla",
+        "ohm metre"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The SI unit of inductance is henry.",
+        "correct": "The SI unit of inductance is henry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? Self-inductance is measured in…",
+      "options": [
+        "henry",
+        "tesla",
+        "ohm metre",
+        "weber"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The SI unit of inductance is henry.",
+        "correct": "The SI unit of inductance is henry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-28",
+      "sourceRow": 29,
+      "question": "Identify the correct principle or relationship. Self-inductance is measured in…",
+      "options": [
+        "henry",
+        "ohm metre",
+        "weber",
+        "tesla"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The SI unit of inductance is henry.",
+        "correct": "The SI unit of inductance is henry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate explanation. Self-inductance is measured in…",
+      "options": [
+        "weber",
+        "tesla",
+        "ohm metre",
+        "henry"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The SI unit of inductance is henry.",
+        "correct": "The SI unit of inductance is henry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? Self-inductance is measured in…",
+      "options": [
+        "tesla",
+        "weber",
+        "henry",
+        "ohm metre"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The SI unit of inductance is henry.",
+        "correct": "The SI unit of inductance is henry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-31",
+      "sourceRow": 32,
+      "question": "The energy stored in an inductor is…",
+      "options": [
+        "2LI",
+        "½LI²",
+        "L/I²",
+        "LI²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Magnetic energy stored is one-half inductance times current squared.",
+        "correct": "Magnetic energy stored is one-half inductance times current squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-32",
+      "sourceRow": 33,
+      "question": "Select the physically correct statement. The energy stored in an inductor is…",
+      "options": [
+        "L/I²",
+        "½LI²",
+        "LI²",
+        "2LI"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Magnetic energy stored is one-half inductance times current squared.",
+        "correct": "Magnetic energy stored is one-half inductance times current squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The energy stored in an inductor is…",
+      "options": [
+        "½LI²",
+        "L/I²",
+        "2LI",
+        "LI²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Magnetic energy stored is one-half inductance times current squared.",
+        "correct": "Magnetic energy stored is one-half inductance times current squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-34",
+      "sourceRow": 35,
+      "question": "Identify the correct principle or relationship. The energy stored in an inductor is…",
+      "options": [
+        "L/I²",
+        "LI²",
+        "½LI²",
+        "2LI"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Magnetic energy stored is one-half inductance times current squared.",
+        "correct": "Magnetic energy stored is one-half inductance times current squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate explanation. The energy stored in an inductor is…",
+      "options": [
+        "2LI",
+        "½LI²",
+        "L/I²",
+        "LI²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Magnetic energy stored is one-half inductance times current squared.",
+        "correct": "Magnetic energy stored is one-half inductance times current squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The energy stored in an inductor is…",
+      "options": [
+        "2LI",
+        "L/I²",
+        "LI²",
+        "½LI²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic energy stored is one-half inductance times current squared.",
+        "correct": "Magnetic energy stored is one-half inductance times current squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-37",
+      "sourceRow": 38,
+      "question": "Mutual induction occurs when…",
+      "options": [
+        "changing current in one coil induces emf in another",
+        "a magnet is stationary far away",
+        "a resistor heats up",
+        "a capacitor is charged by DC only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Changing magnetic flux linked with the second coil induces emf.",
+        "correct": "Changing magnetic flux linked with the second coil induces emf."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-38",
+      "sourceRow": 39,
+      "question": "Select the physically correct statement. Mutual induction occurs when…",
+      "options": [
+        "changing current in one coil induces emf in another",
+        "a magnet is stationary far away",
+        "a resistor heats up",
+        "a capacitor is charged by DC only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Changing magnetic flux linked with the second coil induces emf.",
+        "correct": "Changing magnetic flux linked with the second coil induces emf."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? Mutual induction occurs when…",
+      "options": [
+        "a magnet is stationary far away",
+        "a capacitor is charged by DC only",
+        "a resistor heats up",
+        "changing current in one coil induces emf in another"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Changing magnetic flux linked with the second coil induces emf.",
+        "correct": "Changing magnetic flux linked with the second coil induces emf."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-40",
+      "sourceRow": 41,
+      "question": "Identify the correct principle or relationship. Mutual induction occurs when…",
+      "options": [
+        "changing current in one coil induces emf in another",
+        "a capacitor is charged by DC only",
+        "a magnet is stationary far away",
+        "a resistor heats up"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Changing magnetic flux linked with the second coil induces emf.",
+        "correct": "Changing magnetic flux linked with the second coil induces emf."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate explanation. Mutual induction occurs when…",
+      "options": [
+        "a capacitor is charged by DC only",
+        "a resistor heats up",
+        "a magnet is stationary far away",
+        "changing current in one coil induces emf in another"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Changing magnetic flux linked with the second coil induces emf.",
+        "correct": "Changing magnetic flux linked with the second coil induces emf."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? Mutual induction occurs when…",
+      "options": [
+        "a resistor heats up",
+        "a magnet is stationary far away",
+        "changing current in one coil induces emf in another",
+        "a capacitor is charged by DC only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Changing magnetic flux linked with the second coil induces emf.",
+        "correct": "Changing magnetic flux linked with the second coil induces emf."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-43",
+      "sourceRow": 44,
+      "question": "Eddy currents are…",
+      "options": [
+        "only ionic currents in liquids",
+        "steady currents in an isolated insulator",
+        "currents in an ideal vacuum",
+        "circulating currents induced in bulk conductors"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Changing magnetic flux induces circulating loops of current in conductors.",
+        "correct": "Changing magnetic flux induces circulating loops of current in conductors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-44",
+      "sourceRow": 45,
+      "question": "Select the physically correct statement. Eddy currents are…",
+      "options": [
+        "only ionic currents in liquids",
+        "circulating currents induced in bulk conductors",
+        "currents in an ideal vacuum",
+        "steady currents in an isolated insulator"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Changing magnetic flux induces circulating loops of current in conductors.",
+        "correct": "Changing magnetic flux induces circulating loops of current in conductors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? Eddy currents are…",
+      "options": [
+        "only ionic currents in liquids",
+        "currents in an ideal vacuum",
+        "circulating currents induced in bulk conductors",
+        "steady currents in an isolated insulator"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Changing magnetic flux induces circulating loops of current in conductors.",
+        "correct": "Changing magnetic flux induces circulating loops of current in conductors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-46",
+      "sourceRow": 47,
+      "question": "Identify the correct principle or relationship. Eddy currents are…",
+      "options": [
+        "currents in an ideal vacuum",
+        "circulating currents induced in bulk conductors",
+        "only ionic currents in liquids",
+        "steady currents in an isolated insulator"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Changing magnetic flux induces circulating loops of current in conductors.",
+        "correct": "Changing magnetic flux induces circulating loops of current in conductors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate explanation. Eddy currents are…",
+      "options": [
+        "currents in an ideal vacuum",
+        "steady currents in an isolated insulator",
+        "circulating currents induced in bulk conductors",
+        "only ionic currents in liquids"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Changing magnetic flux induces circulating loops of current in conductors.",
+        "correct": "Changing magnetic flux induces circulating loops of current in conductors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? Eddy currents are…",
+      "options": [
+        "circulating currents induced in bulk conductors",
+        "currents in an ideal vacuum",
+        "only ionic currents in liquids",
+        "steady currents in an isolated insulator"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Changing magnetic flux induces circulating loops of current in conductors.",
+        "correct": "Changing magnetic flux induces circulating loops of current in conductors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-49",
+      "sourceRow": 50,
+      "question": "An AC generator works on…",
+      "options": [
+        "photoelectric effect",
+        "electrolysis",
+        "electromagnetic induction",
+        "thermionic emission"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rotation changes flux through a coil and induces emf.",
+        "correct": "Rotation changes flux through a coil and induces emf."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-50",
+      "sourceRow": 51,
+      "question": "Select the physically correct statement. An AC generator works on…",
+      "options": [
+        "electromagnetic induction",
+        "photoelectric effect",
+        "electrolysis",
+        "thermionic emission"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rotation changes flux through a coil and induces emf.",
+        "correct": "Rotation changes flux through a coil and induces emf."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? An AC generator works on…",
+      "options": [
+        "electromagnetic induction",
+        "photoelectric effect",
+        "thermionic emission",
+        "electrolysis"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rotation changes flux through a coil and induces emf.",
+        "correct": "Rotation changes flux through a coil and induces emf."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-52",
+      "sourceRow": 53,
+      "question": "Identify the correct principle or relationship. An AC generator works on…",
+      "options": [
+        "photoelectric effect",
+        "electromagnetic induction",
+        "electrolysis",
+        "thermionic emission"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rotation changes flux through a coil and induces emf.",
+        "correct": "Rotation changes flux through a coil and induces emf."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate explanation. An AC generator works on…",
+      "options": [
+        "electrolysis",
+        "photoelectric effect",
+        "electromagnetic induction",
+        "thermionic emission"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rotation changes flux through a coil and induces emf.",
+        "correct": "Rotation changes flux through a coil and induces emf."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? An AC generator works on…",
+      "options": [
+        "electromagnetic induction",
+        "photoelectric effect",
+        "electrolysis",
+        "thermionic emission"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rotation changes flux through a coil and induces emf.",
+        "correct": "Rotation changes flux through a coil and induces emf."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-55",
+      "sourceRow": 56,
+      "question": "The magnitude of induced emf increases when flux changes…",
+      "options": [
+        "more slowly",
+        "only at constant flux",
+        "not at all",
+        "more rapidly"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Faraday's law links emf to the rate of flux change.",
+        "correct": "Faraday's law links emf to the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-56",
+      "sourceRow": 57,
+      "question": "Select the physically correct statement. The magnitude of induced emf increases when flux changes…",
+      "options": [
+        "not at all",
+        "more rapidly",
+        "more slowly",
+        "only at constant flux"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Faraday's law links emf to the rate of flux change.",
+        "correct": "Faraday's law links emf to the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? The magnitude of induced emf increases when flux changes…",
+      "options": [
+        "not at all",
+        "more slowly",
+        "only at constant flux",
+        "more rapidly"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Faraday's law links emf to the rate of flux change.",
+        "correct": "Faraday's law links emf to the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-58",
+      "sourceRow": 59,
+      "question": "Identify the correct principle or relationship. The magnitude of induced emf increases when flux changes…",
+      "options": [
+        "more slowly",
+        "more rapidly",
+        "not at all",
+        "only at constant flux"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Faraday's law links emf to the rate of flux change.",
+        "correct": "Faraday's law links emf to the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate explanation. The magnitude of induced emf increases when flux changes…",
+      "options": [
+        "more slowly",
+        "only at constant flux",
+        "not at all",
+        "more rapidly"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Faraday's law links emf to the rate of flux change.",
+        "correct": "Faraday's law links emf to the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-electromagnetic-induction-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? The magnitude of induced emf increases when flux changes…",
+      "options": [
+        "more slowly",
+        "more rapidly",
+        "not at all",
+        "only at constant flux"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Faraday's law links emf to the rate of flux change.",
+        "correct": "Faraday's law links emf to the rate of flux change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Electromagnetic Induction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

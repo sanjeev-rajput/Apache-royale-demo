@@ -1,0 +1,4204 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.427Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Simple Equations"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Simple Equations/Simple Equations.xlsx",
+    "sheet": "Simple Equations"
+  },
+  "questionType": "MCQ",
+  "questionCount": 161,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-1",
+      "sourceRow": 2,
+      "question": "Solve x + 7 = 15.",
+      "options": [
+        "x = 8",
+        "x = 7",
+        "x = 22",
+        "x = 15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 8. Subtract 7 from both sides.",
+        "correct": "Correct! Subtract 7 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "One-step equations"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-2",
+      "sourceRow": 3,
+      "question": "Solve y − 9 = 4.",
+      "options": [
+        "y = 13",
+        "y = 5",
+        "y = 36",
+        "y = −5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is y = 13. Add 9 to both sides.",
+        "correct": "Correct! Add 9 to both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "One-step equations"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-3",
+      "sourceRow": 4,
+      "question": "Solve 5a = 35.",
+      "options": [
+        "a = 7",
+        "a = 5",
+        "a = 30",
+        "a = 40"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is a = 7. Divide both sides by 5.",
+        "correct": "Correct! Divide both sides by 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Equations involving multiplication"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-4",
+      "sourceRow": 5,
+      "question": "Solve m/4 = 6.",
+      "options": [
+        "m = 2",
+        "m = 6",
+        "m = 10",
+        "m = 24"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is m = 24. Multiply both sides by 4.",
+        "correct": "Correct! Multiply both sides by 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Equations involving division"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-5",
+      "sourceRow": 6,
+      "question": "If 2x + 3 = 13, what is x?",
+      "options": [
+        "5",
+        "10",
+        "8",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5. Subtract 3 to get 2x = 10, then divide by 2.",
+        "correct": "Correct! Subtract 3 to get 2x = 10, then divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Two-step equations"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-6",
+      "sourceRow": 7,
+      "question": "If 3p − 5 = 16, what is p?",
+      "options": [
+        "7",
+        "11",
+        "3",
+        "21"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7. Add 5: 3p = 21; divide by 3.",
+        "correct": "Correct! Add 5: 3p = 21; divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Two-step equations"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-7",
+      "sourceRow": 8,
+      "question": "The sum of a number and 12 is 25. Which equation represents this?",
+      "options": [
+        "x − 12 = 25",
+        "12x = 25",
+        "x/12 = 25",
+        "x + 12 = 25"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x + 12 = 25. Let the unknown number be x; its sum with 12 is 25.",
+        "correct": "Correct! Let the unknown number be x; its sum with 12 is 25."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Forming equations"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-8",
+      "sourceRow": 9,
+      "question": "A number multiplied by 6 gives 54. What is the number?",
+      "options": [
+        "9",
+        "8",
+        "60",
+        "48"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9. 6x = 54, so x = 9.",
+        "correct": "Correct! 6x = 54, so x = 9."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Word problems using equations"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-9",
+      "sourceRow": 10,
+      "question": "The perimeter of a square is 36 cm. What is its side length?",
+      "options": [
+        "18 cm",
+        "12 cm",
+        "6 cm",
+        "9 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9 cm. 4s = 36, so s = 9 cm.",
+        "correct": "Correct! 4s = 36, so s = 9 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Equations in geometry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-10",
+      "sourceRow": 11,
+      "question": "Solve 4x + 2 = 2x + 12.",
+      "options": [
+        "x = 5",
+        "x = 10",
+        "x = 7",
+        "x = 2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 5. Subtract 2x and 2: 2x = 10.",
+        "correct": "Correct! Subtract 2x and 2: 2x = 10."
+      },
+      "difficulty": "Difficult",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Equations with variables on both sides"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-11",
+      "sourceRow": 12,
+      "question": "If 7 is added to three times a number, the result is 31. Find the number.",
+      "options": [
+        "12",
+        "9",
+        "6",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. 3x + 7 = 31, so 3x = 24 and x = 8.",
+        "correct": "Correct! 3x + 7 = 31, so 3x = 24 and x = 8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Word problems using equations"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-12",
+      "sourceRow": 13,
+      "question": "Which value satisfies 2n − 1 = 9?",
+      "options": [
+        "4",
+        "8",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5. Substituting 5 gives 10 − 1 = 9.",
+        "correct": "Correct! Substituting 5 gives 10 − 1 = 9."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Checking solutions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-13",
+      "sourceRow": 14,
+      "question": "Solve 6x + (4) = 76.",
+      "options": [
+        "x = 13",
+        "x = 10",
+        "x = 76",
+        "x = 12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 12. Isolate the variable: undo addition or subtraction, then divide by 6.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-14",
+      "sourceRow": 15,
+      "question": "Solve 5x − (-5) = 30.",
+      "options": [
+        "x = 5",
+        "x = 4",
+        "x = 6",
+        "x = 30"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 5. Isolate the variable: undo addition or subtraction, then divide by 5.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-15",
+      "sourceRow": 16,
+      "question": "Solve 5x + (3) = -27.",
+      "options": [
+        "x = -5",
+        "x = -27",
+        "x = -8",
+        "x = -6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = -6. Isolate the variable: undo addition or subtraction, then divide by 5.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-16",
+      "sourceRow": 17,
+      "question": "Solve 7x − (12) = 37.",
+      "options": [
+        "x = 6",
+        "x = 7",
+        "x = 8",
+        "x = 37"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 7. Isolate the variable: undo addition or subtraction, then divide by 7.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-17",
+      "sourceRow": 18,
+      "question": "Solve 4x + (-8) = 20.",
+      "options": [
+        "x = 8",
+        "x = 5",
+        "x = 7",
+        "x = 20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 7. Isolate the variable: undo addition or subtraction, then divide by 4.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-18",
+      "sourceRow": 19,
+      "question": "Solve 6x − (-1) = 31.",
+      "options": [
+        "x = 4",
+        "x = 5",
+        "x = 6",
+        "x = 31"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 5. Isolate the variable: undo addition or subtraction, then divide by 6.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-19",
+      "sourceRow": 20,
+      "question": "Solve 3x + (9) = 15.",
+      "options": [
+        "x = 15",
+        "x = 3",
+        "x = 0",
+        "x = 2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 2. Isolate the variable: undo addition or subtraction, then divide by 3.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-20",
+      "sourceRow": 21,
+      "question": "Solve 2x − (-2) = -14.",
+      "options": [
+        "x = -7",
+        "x = -14",
+        "x = -8",
+        "x = -9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = -8. Isolate the variable: undo addition or subtraction, then divide by 2.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-21",
+      "sourceRow": 22,
+      "question": "Solve 2x + (1) = 1.",
+      "options": [
+        "x = 1",
+        "Choice 1",
+        "x = -2",
+        "x = 0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 0. Isolate the variable: undo addition or subtraction, then divide by 2.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-22",
+      "sourceRow": 23,
+      "question": "Solve 5x − (10) = -40.",
+      "options": [
+        "x = -6",
+        "x = -40",
+        "x = -7",
+        "x = -5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = -6. Isolate the variable: undo addition or subtraction, then divide by 5.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-23",
+      "sourceRow": 24,
+      "question": "Solve 7x + (-4) = 66.",
+      "options": [
+        "x = 66",
+        "x = 11",
+        "x = 8",
+        "x = 10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 10. Isolate the variable: undo addition or subtraction, then divide by 7.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-24",
+      "sourceRow": 25,
+      "question": "Solve 2x − (-4) = 26.",
+      "options": [
+        "x = 10",
+        "x = 26",
+        "x = 11",
+        "x = 12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 11. Isolate the variable: undo addition or subtraction, then divide by 2.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-25",
+      "sourceRow": 26,
+      "question": "Solve 6x + (3) = 93.",
+      "options": [
+        "x = 15",
+        "x = 93",
+        "x = 16",
+        "x = 13"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 15. Isolate the variable: undo addition or subtraction, then divide by 6.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-26",
+      "sourceRow": 27,
+      "question": "Solve 7x − (-11) = 109.",
+      "options": [
+        "x = 14",
+        "x = 109",
+        "x = 13",
+        "x = 15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 14. Isolate the variable: undo addition or subtraction, then divide by 7.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-27",
+      "sourceRow": 28,
+      "question": "Solve 2x + (0) = 24.",
+      "options": [
+        "x = 10",
+        "x = 13",
+        "x = 24",
+        "x = 12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 12. Isolate the variable: undo addition or subtraction, then divide by 2.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-28",
+      "sourceRow": 29,
+      "question": "Solve 5x − (7) = 28.",
+      "options": [
+        "x = 8",
+        "x = 28",
+        "x = 6",
+        "x = 7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 7. Isolate the variable: undo addition or subtraction, then divide by 5.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-29",
+      "sourceRow": 30,
+      "question": "Solve 7x + (-7) = 98.",
+      "options": [
+        "x = 15",
+        "x = 16",
+        "x = 13",
+        "x = 98"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = 15. Isolate the variable: undo addition or subtraction, then divide by 7.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-30",
+      "sourceRow": 31,
+      "question": "Solve 7x − (4) = -60.",
+      "options": [
+        "x = -9",
+        "x = -8",
+        "x = -7",
+        "x = -60"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = -8. Isolate the variable: undo addition or subtraction, then divide by 7.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-31",
+      "sourceRow": 32,
+      "question": "Solve 6x + (12) = -18.",
+      "options": [
+        "x = -18",
+        "x = -7",
+        "x = -4",
+        "x = -5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = -5. Isolate the variable: undo addition or subtraction, then divide by 6.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-32",
+      "sourceRow": 33,
+      "question": "Solve 2x − (2) = -12.",
+      "options": [
+        "x = -6",
+        "x = -12",
+        "x = -5",
+        "x = -4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is x = -5. Isolate the variable: undo addition or subtraction, then divide by 2.",
+        "correct": "Correct! Isolate the variable: undo addition or subtraction, then divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear equations in one variable"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-33",
+      "sourceRow": 34,
+      "question": "Solve 3x + 2 = 11.",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-34",
+      "sourceRow": 35,
+      "question": "If 4 + y = 11, what is the value of y?",
+      "options": [
+        "6",
+        "7",
+        "11",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-35",
+      "sourceRow": 36,
+      "question": "Solve 5x + 4 = 29.",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-36",
+      "sourceRow": 37,
+      "question": "If 6 + y = 13, what is the value of y?",
+      "options": [
+        "13",
+        "7",
+        "8",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-37",
+      "sourceRow": 38,
+      "question": "Solve 2x + 6 = 20.",
+      "options": [
+        "9",
+        "6",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-38",
+      "sourceRow": 39,
+      "question": "If 8 + y = 15, what is the value of y?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-39",
+      "sourceRow": 40,
+      "question": "Solve 4x + 8 = 44.",
+      "options": [
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-40",
+      "sourceRow": 41,
+      "question": "If 10 + y = 17, what is the value of y?",
+      "options": [
+        "8",
+        "6",
+        "17",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-41",
+      "sourceRow": 42,
+      "question": "Solve 6x + 1 = 67.",
+      "options": [
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-42",
+      "sourceRow": 43,
+      "question": "If 12 + y = 19, what is the value of y?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "19"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-43",
+      "sourceRow": 44,
+      "question": "Solve 3x + 3 = 42.",
+      "options": [
+        "13",
+        "15",
+        "12",
+        "14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-44",
+      "sourceRow": 45,
+      "question": "If 14 + y = 21, what is the value of y?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "21"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-45",
+      "sourceRow": 46,
+      "question": "Solve 5x + 5 = 80.",
+      "options": [
+        "16",
+        "15",
+        "17",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-46",
+      "sourceRow": 47,
+      "question": "If 16 + y = 23, what is the value of y?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "23"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-47",
+      "sourceRow": 48,
+      "question": "Solve 2x + 7 = 11.",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-48",
+      "sourceRow": 49,
+      "question": "If 3 + y = 10, what is the value of y?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-49",
+      "sourceRow": 50,
+      "question": "Solve 4x + 9 = 25.",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-50",
+      "sourceRow": 51,
+      "question": "If 5 + y = 12, what is the value of y?",
+      "options": [
+        "8",
+        "6",
+        "12",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-51",
+      "sourceRow": 52,
+      "question": "Solve 6x + 2 = 38.",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-52",
+      "sourceRow": 53,
+      "question": "If 7 + y = 14, what is the value of y?",
+      "options": [
+        "6",
+        "14",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-53",
+      "sourceRow": 54,
+      "question": "Solve 3x + 4 = 28.",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-54",
+      "sourceRow": 55,
+      "question": "If 9 + y = 16, what is the value of y?",
+      "options": [
+        "6",
+        "16",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-55",
+      "sourceRow": 56,
+      "question": "Solve 5x + 6 = 56.",
+      "options": [
+        "10",
+        "12",
+        "9",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-56",
+      "sourceRow": 57,
+      "question": "If 11 + y = 18, what is the value of y?",
+      "options": [
+        "6",
+        "18",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-57",
+      "sourceRow": 58,
+      "question": "Solve 2x + 8 = 32.",
+      "options": [
+        "13",
+        "14",
+        "12",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-58",
+      "sourceRow": 59,
+      "question": "If 13 + y = 20, what is the value of y?",
+      "options": [
+        "7",
+        "20",
+        "8",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-59",
+      "sourceRow": 60,
+      "question": "Solve 4x + 1 = 57.",
+      "options": [
+        "13",
+        "15",
+        "14",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-60",
+      "sourceRow": 61,
+      "question": "If 15 + y = 22, what is the value of y?",
+      "options": [
+        "6",
+        "22",
+        "7",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-61",
+      "sourceRow": 62,
+      "question": "Solve 6x + 3 = 99.",
+      "options": [
+        "17",
+        "15",
+        "18",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-62",
+      "sourceRow": 63,
+      "question": "If 2 + y = 9, what is the value of y?",
+      "options": [
+        "8",
+        "6",
+        "9",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-63",
+      "sourceRow": 64,
+      "question": "Solve 3x + 5 = 14.",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-64",
+      "sourceRow": 65,
+      "question": "If 4 + y = 11, what is the value of y?",
+      "options": [
+        "6",
+        "7",
+        "11",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-65",
+      "sourceRow": 66,
+      "question": "Solve 5x + 7 = 32.",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-66",
+      "sourceRow": 67,
+      "question": "If 6 + y = 13, what is the value of y?",
+      "options": [
+        "13",
+        "7",
+        "8",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-67",
+      "sourceRow": 68,
+      "question": "Solve 2x + 9 = 23.",
+      "options": [
+        "7",
+        "6",
+        "9",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-68",
+      "sourceRow": 69,
+      "question": "If 8 + y = 15, what is the value of y?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-69",
+      "sourceRow": 70,
+      "question": "Solve 4x + 2 = 38.",
+      "options": [
+        "8",
+        "10",
+        "9",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-70",
+      "sourceRow": 71,
+      "question": "If 10 + y = 17, what is the value of y?",
+      "options": [
+        "8",
+        "6",
+        "17",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-71",
+      "sourceRow": 72,
+      "question": "Solve 6x + 4 = 70.",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-72",
+      "sourceRow": 73,
+      "question": "If 12 + y = 19, what is the value of y?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "19"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "simple equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-73",
+      "sourceRow": 74,
+      "question": "Solve 3x − 2 = 10.",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-74",
+      "sourceRow": 75,
+      "question": "Solve the equation y/4 = 5.",
+      "options": [
+        "21",
+        "20",
+        "19",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-75",
+      "sourceRow": 76,
+      "question": "Solve 5x − 4 = 26.",
+      "options": [
+        "5",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-76",
+      "sourceRow": 77,
+      "question": "Solve the equation y/6 = 7.",
+      "options": [
+        "41",
+        "13",
+        "43",
+        "42"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-77",
+      "sourceRow": 78,
+      "question": "Solve 7x − 6 = 50.",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-78",
+      "sourceRow": 79,
+      "question": "Solve the equation y/2 = 9.",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-79",
+      "sourceRow": 80,
+      "question": "Solve 3x − 8 = 22.",
+      "options": [
+        "11",
+        "12",
+        "9",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-80",
+      "sourceRow": 81,
+      "question": "Solve the equation y/4 = 11.",
+      "options": [
+        "15",
+        "44",
+        "45",
+        "43"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-81",
+      "sourceRow": 82,
+      "question": "Solve 5x − 1 = 59.",
+      "options": [
+        "13",
+        "14",
+        "12",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-82",
+      "sourceRow": 83,
+      "question": "Solve the equation y/6 = 13.",
+      "options": [
+        "77",
+        "19",
+        "78",
+        "79"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-83",
+      "sourceRow": 84,
+      "question": "Solve 7x − 3 = 95.",
+      "options": [
+        "16",
+        "15",
+        "13",
+        "14"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-84",
+      "sourceRow": 85,
+      "question": "Solve the equation y/2 = 15.",
+      "options": [
+        "31",
+        "30",
+        "29",
+        "17"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-85",
+      "sourceRow": 86,
+      "question": "Solve 3x − 5 = 43.",
+      "options": [
+        "17",
+        "18",
+        "15",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-86",
+      "sourceRow": 87,
+      "question": "Solve the equation y/4 = 17.",
+      "options": [
+        "69",
+        "21",
+        "67",
+        "68"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-87",
+      "sourceRow": 88,
+      "question": "Solve 5x − 7 = 83.",
+      "options": [
+        "18",
+        "19",
+        "17",
+        "20"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-88",
+      "sourceRow": 89,
+      "question": "Solve the equation y/6 = 19.",
+      "options": [
+        "114",
+        "25",
+        "113",
+        "115"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-89",
+      "sourceRow": 90,
+      "question": "Solve 7x − 9 = 12.",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-90",
+      "sourceRow": 91,
+      "question": "Solve the equation y/2 = 4.",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-91",
+      "sourceRow": 92,
+      "question": "Solve 3x − 2 = 13.",
+      "options": [
+        "7",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-92",
+      "sourceRow": 93,
+      "question": "Solve the equation y/4 = 6.",
+      "options": [
+        "24",
+        "25",
+        "10",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-93",
+      "sourceRow": 94,
+      "question": "Solve 5x − 4 = 31.",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-94",
+      "sourceRow": 95,
+      "question": "Solve the equation y/6 = 8.",
+      "options": [
+        "14",
+        "49",
+        "47",
+        "48"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-95",
+      "sourceRow": 96,
+      "question": "Solve 7x − 6 = 57.",
+      "options": [
+        "9",
+        "8",
+        "11",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-96",
+      "sourceRow": 97,
+      "question": "Solve the equation y/2 = 10.",
+      "options": [
+        "20",
+        "21",
+        "19",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-97",
+      "sourceRow": 98,
+      "question": "Solve 3x − 8 = 25.",
+      "options": [
+        "11",
+        "13",
+        "10",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-98",
+      "sourceRow": 99,
+      "question": "Solve the equation y/4 = 12.",
+      "options": [
+        "47",
+        "48",
+        "16",
+        "49"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-99",
+      "sourceRow": 100,
+      "question": "Solve 5x − 1 = 64.",
+      "options": [
+        "12",
+        "13",
+        "15",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-100",
+      "sourceRow": 101,
+      "question": "Solve the equation y/6 = 14.",
+      "options": [
+        "20",
+        "83",
+        "85",
+        "84"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-101",
+      "sourceRow": 102,
+      "question": "Solve 7x − 3 = 102.",
+      "options": [
+        "15",
+        "16",
+        "14",
+        "17"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-102",
+      "sourceRow": 103,
+      "question": "Solve the equation y/2 = 16.",
+      "options": [
+        "32",
+        "33",
+        "18",
+        "31"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-103",
+      "sourceRow": 104,
+      "question": "Solve 3x − 5 = 46.",
+      "options": [
+        "17",
+        "19",
+        "16",
+        "18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-104",
+      "sourceRow": 105,
+      "question": "Solve the equation y/4 = 18.",
+      "options": [
+        "72",
+        "71",
+        "22",
+        "73"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-105",
+      "sourceRow": 106,
+      "question": "Solve 5x − 7 = 88.",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-106",
+      "sourceRow": 107,
+      "question": "Solve the equation y/6 = 3.",
+      "options": [
+        "19",
+        "18",
+        "17",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-107",
+      "sourceRow": 108,
+      "question": "Solve 7x − 9 = 19.",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-108",
+      "sourceRow": 109,
+      "question": "Solve the equation y/2 = 5.",
+      "options": [
+        "10",
+        "11",
+        "7",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-109",
+      "sourceRow": 110,
+      "question": "Solve 3x − 2 = 16.",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-110",
+      "sourceRow": 111,
+      "question": "Solve the equation y/4 = 7.",
+      "options": [
+        "27",
+        "28",
+        "29",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-111",
+      "sourceRow": 112,
+      "question": "Solve 5x − 4 = 36.",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-112",
+      "sourceRow": 113,
+      "question": "Solve the equation y/6 = 9.",
+      "options": [
+        "53",
+        "15",
+        "55",
+        "54"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-113",
+      "sourceRow": 114,
+      "question": "Solve 7x − 6 = 64.",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-114",
+      "sourceRow": 115,
+      "question": "Solve the equation y/2 = 11.",
+      "options": [
+        "22",
+        "13",
+        "21",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-115",
+      "sourceRow": 116,
+      "question": "Solve 3x − 8 = 28.",
+      "options": [
+        "14",
+        "13",
+        "11",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-116",
+      "sourceRow": 117,
+      "question": "Solve the equation y/4 = 13.",
+      "options": [
+        "53",
+        "52",
+        "51",
+        "17"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-117",
+      "sourceRow": 118,
+      "question": "Solve 5x − 1 = 69.",
+      "options": [
+        "16",
+        "15",
+        "13",
+        "14"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-118",
+      "sourceRow": 119,
+      "question": "Solve the equation y/6 = 15.",
+      "options": [
+        "91",
+        "21",
+        "89",
+        "90"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-119",
+      "sourceRow": 120,
+      "question": "Solve 7x − 3 = 109.",
+      "options": [
+        "16",
+        "17",
+        "15",
+        "18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-120",
+      "sourceRow": 121,
+      "question": "Solve the equation y/2 = 17.",
+      "options": [
+        "33",
+        "19",
+        "34",
+        "35"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-121",
+      "sourceRow": 122,
+      "question": "Solve 3x − 5 = 49.",
+      "options": [
+        "20",
+        "19",
+        "17",
+        "18"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-122",
+      "sourceRow": 123,
+      "question": "Solve the equation y/4 = 19.",
+      "options": [
+        "76",
+        "77",
+        "75",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-123",
+      "sourceRow": 124,
+      "question": "Solve 5x − 7 = 8.",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-124",
+      "sourceRow": 125,
+      "question": "Solve the equation y/6 = 4.",
+      "options": [
+        "24",
+        "25",
+        "10",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-125",
+      "sourceRow": 126,
+      "question": "Solve 7x − 9 = 26.",
+      "options": [
+        "7",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-126",
+      "sourceRow": 127,
+      "question": "Solve the equation y/2 = 6.",
+      "options": [
+        "13",
+        "8",
+        "11",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-127",
+      "sourceRow": 128,
+      "question": "Solve 3x − 2 = 19.",
+      "options": [
+        "8",
+        "9",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-128",
+      "sourceRow": 129,
+      "question": "Solve the equation y/4 = 8.",
+      "options": [
+        "33",
+        "12",
+        "31",
+        "32"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-129",
+      "sourceRow": 130,
+      "question": "Solve 5x − 4 = 41.",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-130",
+      "sourceRow": 131,
+      "question": "Solve the equation y/6 = 10.",
+      "options": [
+        "59",
+        "60",
+        "16",
+        "61"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-131",
+      "sourceRow": 132,
+      "question": "Solve 7x − 6 = 71.",
+      "options": [
+        "13",
+        "12",
+        "10",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-132",
+      "sourceRow": 133,
+      "question": "Solve the equation y/2 = 12.",
+      "options": [
+        "14",
+        "24",
+        "25",
+        "23"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-133",
+      "sourceRow": 134,
+      "question": "Solve 3x − 8 = 31.",
+      "options": [
+        "14",
+        "15",
+        "12",
+        "13"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-134",
+      "sourceRow": 135,
+      "question": "Solve the equation y/4 = 14.",
+      "options": [
+        "56",
+        "57",
+        "18",
+        "55"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-135",
+      "sourceRow": 136,
+      "question": "Solve 5x − 1 = 74.",
+      "options": [
+        "14",
+        "17",
+        "15",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-136",
+      "sourceRow": 137,
+      "question": "Solve the equation y/6 = 16.",
+      "options": [
+        "96",
+        "95",
+        "22",
+        "97"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-137",
+      "sourceRow": 138,
+      "question": "Solve 7x − 3 = 116.",
+      "options": [
+        "18",
+        "17",
+        "16",
+        "19"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-138",
+      "sourceRow": 139,
+      "question": "Solve the equation y/2 = 18.",
+      "options": [
+        "20",
+        "35",
+        "37",
+        "36"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-139",
+      "sourceRow": 140,
+      "question": "Solve 3x − 5 = 52.",
+      "options": [
+        "20",
+        "21",
+        "18",
+        "19"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-140",
+      "sourceRow": 141,
+      "question": "Solve the equation y/4 = 3.",
+      "options": [
+        "12",
+        "13",
+        "7",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-141",
+      "sourceRow": 142,
+      "question": "Solve 5x − 7 = 13.",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-142",
+      "sourceRow": 143,
+      "question": "Solve the equation y/6 = 5.",
+      "options": [
+        "29",
+        "30",
+        "31",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-143",
+      "sourceRow": 144,
+      "question": "Solve 7x − 9 = 33.",
+      "options": [
+        "7",
+        "5",
+        "8",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-144",
+      "sourceRow": 145,
+      "question": "Solve the equation y/2 = 7.",
+      "options": [
+        "15",
+        "14",
+        "13",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-145",
+      "sourceRow": 146,
+      "question": "Solve 3x − 2 = 22.",
+      "options": [
+        "10",
+        "9",
+        "7",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-146",
+      "sourceRow": 147,
+      "question": "Solve the equation y/4 = 9.",
+      "options": [
+        "35",
+        "13",
+        "37",
+        "36"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-147",
+      "sourceRow": 148,
+      "question": "Solve 5x − 4 = 46.",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-148",
+      "sourceRow": 149,
+      "question": "Solve the equation y/6 = 11.",
+      "options": [
+        "67",
+        "66",
+        "65",
+        "17"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-149",
+      "sourceRow": 150,
+      "question": "Solve 7x − 6 = 78.",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-150",
+      "sourceRow": 151,
+      "question": "Solve the equation y/2 = 13.",
+      "options": [
+        "15",
+        "26",
+        "27",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-151",
+      "sourceRow": 152,
+      "question": "Solve 3x − 8 = 34.",
+      "options": [
+        "14",
+        "16",
+        "13",
+        "15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-152",
+      "sourceRow": 153,
+      "question": "Solve the equation y/4 = 15.",
+      "options": [
+        "59",
+        "19",
+        "60",
+        "61"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-153",
+      "sourceRow": 154,
+      "question": "Solve 5x − 1 = 79.",
+      "options": [
+        "17",
+        "15",
+        "18",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-154",
+      "sourceRow": 155,
+      "question": "Solve the equation y/6 = 17.",
+      "options": [
+        "102",
+        "103",
+        "101",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-155",
+      "sourceRow": 156,
+      "question": "Solve 7x − 3 = 123.",
+      "options": [
+        "18",
+        "20",
+        "19",
+        "17"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-156",
+      "sourceRow": 157,
+      "question": "Solve the equation y/2 = 19.",
+      "options": [
+        "39",
+        "21",
+        "37",
+        "38"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-157",
+      "sourceRow": 158,
+      "question": "Solve 3x − 5 = 4.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-158",
+      "sourceRow": 159,
+      "question": "Solve the equation y/4 = 4.",
+      "options": [
+        "17",
+        "8",
+        "15",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-159",
+      "sourceRow": 160,
+      "question": "Solve 5x − 7 = 18.",
+      "options": [
+        "7",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-160",
+      "sourceRow": 161,
+      "question": "Solve the equation y/6 = 6.",
+      "options": [
+        "37",
+        "12",
+        "35",
+        "36"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-simple-equations-161",
+      "sourceRow": 162,
+      "question": "Solve 7x − 9 = 40.",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "linear equations in one variable"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

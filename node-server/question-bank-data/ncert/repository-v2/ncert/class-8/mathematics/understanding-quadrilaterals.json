@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.650Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Understanding Quadrilaterals"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Understanding Quadrilaterals/Understanding Quadrilaterals.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-1",
+      "sourceRow": 2,
+      "question": "What is the sum of the interior angles of a quadrilateral?",
+      "options": [
+        "180°",
+        "270°",
+        "360°",
+        "540°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A quadrilateral can be divided into two triangles.",
+        "correct": "The sum is 2 × 180° = 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-2",
+      "sourceRow": 3,
+      "question": "Three angles of a quadrilateral are 80°, 95° and 105°. Find the fourth angle.",
+      "options": [
+        "70°",
+        "80°",
+        "90°",
+        "100°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Subtract the three known angles from 360°.",
+        "correct": "360° − 280° = 80°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding an unknown angle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-3",
+      "sourceRow": 4,
+      "question": "Each interior angle of a regular hexagon is:",
+      "options": [
+        "90°",
+        "108°",
+        "120°",
+        "135°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Use (n−2) × 180° divided by n.",
+        "correct": "For n = 6, each angle is 120°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-4",
+      "sourceRow": 5,
+      "question": "How many diagonals does a pentagon have?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Use n(n−3)/2.",
+        "correct": "5(2)/2 = 5 diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Diagonals of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-5",
+      "sourceRow": 6,
+      "question": "A parallelogram has one angle of 68°. What is an adjacent angle?",
+      "options": [
+        "68°",
+        "102°",
+        "112°",
+        "122°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Adjacent angles in a parallelogram are supplementary.",
+        "correct": "180° − 68° = 112°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Properties of parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-6",
+      "sourceRow": 7,
+      "question": "Which property is always true for a rectangle?",
+      "options": [
+        "All sides are equal",
+        "Diagonals are equal",
+        "Diagonals are perpendicular",
+        "Only one pair of opposite sides is parallel"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recall the defining properties of a rectangle.",
+        "correct": "A rectangle has equal diagonals."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Properties of rectangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-7",
+      "sourceRow": 8,
+      "question": "A polygon has 8 sides. What is the sum of its interior angles?",
+      "options": [
+        "900°",
+        "1080°",
+        "1260°",
+        "1440°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Use (n−2) × 180° with n = 8.",
+        "correct": "6 × 180° = 1080°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-8",
+      "sourceRow": 9,
+      "question": "The exterior angle of a regular polygon is 30°. How many sides does it have?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The exterior angles sum to 360°.",
+        "correct": "360° ÷ 30° = 12 sides."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-9",
+      "sourceRow": 10,
+      "question": "In a rhombus, one angle is 124°. What is the opposite angle?",
+      "options": [
+        "56°",
+        "90°",
+        "124°",
+        "236°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Opposite angles of a rhombus are equal.",
+        "correct": "The opposite angle is 124°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Properties of a rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-10",
+      "sourceRow": 11,
+      "question": "Which quadrilateral has exactly one pair of parallel sides under the usual school definition?",
+      "options": [
+        "Parallelogram",
+        "Trapezium",
+        "Rhombus",
+        "Rectangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Compare the parallel-side properties of the shapes.",
+        "correct": "A trapezium has one pair of parallel sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Classifying quadrilaterals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-11",
+      "sourceRow": 12,
+      "question": "Three angles of a quadrilateral are 65°, 80° and 90°. Find the fourth angle.",
+      "options": [
+        "235°",
+        "125°",
+        "135°",
+        "115°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-12",
+      "sourceRow": 13,
+      "question": "Three angles of a quadrilateral are 68°, 82° and 91°. Find the fourth angle.",
+      "options": [
+        "129°",
+        "109°",
+        "241°",
+        "119°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-13",
+      "sourceRow": 14,
+      "question": "Three angles of a quadrilateral are 71°, 84° and 92°. Find the fourth angle.",
+      "options": [
+        "247°",
+        "113°",
+        "103°",
+        "123°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-14",
+      "sourceRow": 15,
+      "question": "Three angles of a quadrilateral are 74°, 86° and 93°. Find the fourth angle.",
+      "options": [
+        "97°",
+        "107°",
+        "253°",
+        "117°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-15",
+      "sourceRow": 16,
+      "question": "Three angles of a quadrilateral are 77°, 88° and 94°. Find the fourth angle.",
+      "options": [
+        "91°",
+        "111°",
+        "101°",
+        "259°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-16",
+      "sourceRow": 17,
+      "question": "Three angles of a quadrilateral are 80°, 90° and 95°. Find the fourth angle.",
+      "options": [
+        "85°",
+        "265°",
+        "105°",
+        "95°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-17",
+      "sourceRow": 18,
+      "question": "Three angles of a quadrilateral are 83°, 92° and 96°. Find the fourth angle.",
+      "options": [
+        "79°",
+        "89°",
+        "99°",
+        "271°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-18",
+      "sourceRow": 19,
+      "question": "Three angles of a quadrilateral are 86°, 94° and 97°. Find the fourth angle.",
+      "options": [
+        "73°",
+        "93°",
+        "83°",
+        "277°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-19",
+      "sourceRow": 20,
+      "question": "Three angles of a quadrilateral are 89°, 96° and 98°. Find the fourth angle.",
+      "options": [
+        "67°",
+        "87°",
+        "283°",
+        "77°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-20",
+      "sourceRow": 21,
+      "question": "Three angles of a quadrilateral are 92°, 98° and 99°. Find the fourth angle.",
+      "options": [
+        "71°",
+        "61°",
+        "81°",
+        "289°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-21",
+      "sourceRow": 22,
+      "question": "Three angles of a quadrilateral are 95°, 100° and 100°. Find the fourth angle.",
+      "options": [
+        "75°",
+        "55°",
+        "65°",
+        "295°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The interior angles of a quadrilateral add up to 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-22",
+      "sourceRow": 23,
+      "question": "Find the sum of the interior angles of a 5-sided polygon.",
+      "options": [
+        "900°",
+        "540°",
+        "360°",
+        "720°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-23",
+      "sourceRow": 24,
+      "question": "Find the sum of the interior angles of a 6-sided polygon.",
+      "options": [
+        "900°",
+        "540°",
+        "1080°",
+        "720°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-24",
+      "sourceRow": 25,
+      "question": "Find the sum of the interior angles of a 7-sided polygon.",
+      "options": [
+        "720°",
+        "1080°",
+        "1260°",
+        "900°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-25",
+      "sourceRow": 26,
+      "question": "Find the sum of the interior angles of a 8-sided polygon.",
+      "options": [
+        "900°",
+        "1080°",
+        "1260°",
+        "1440°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-26",
+      "sourceRow": 27,
+      "question": "Find the sum of the interior angles of a 9-sided polygon.",
+      "options": [
+        "1080°",
+        "1620°",
+        "1440°",
+        "1260°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-27",
+      "sourceRow": 28,
+      "question": "Find the sum of the interior angles of a 10-sided polygon.",
+      "options": [
+        "1260°",
+        "1440°",
+        "1800°",
+        "1620°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-28",
+      "sourceRow": 29,
+      "question": "Find the sum of the interior angles of a 11-sided polygon.",
+      "options": [
+        "1620°",
+        "1800°",
+        "1440°",
+        "1980°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-29",
+      "sourceRow": 30,
+      "question": "Find the sum of the interior angles of a 12-sided polygon.",
+      "options": [
+        "1800°",
+        "2160°",
+        "1980°",
+        "1620°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-30",
+      "sourceRow": 31,
+      "question": "Find the sum of the interior angles of a 13-sided polygon.",
+      "options": [
+        "1980°",
+        "2340°",
+        "2160°",
+        "1800°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-31",
+      "sourceRow": 32,
+      "question": "Find the sum of the interior angles of a 14-sided polygon.",
+      "options": [
+        "1980°",
+        "2520°",
+        "2160°",
+        "2340°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-32",
+      "sourceRow": 33,
+      "question": "Find the sum of the interior angles of a 15-sided polygon.",
+      "options": [
+        "2700°",
+        "2340°",
+        "2520°",
+        "2160°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (n−2) × 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interior angle sum of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-33",
+      "sourceRow": 34,
+      "question": "A parallelogram has an angle of 55°. Find an adjacent angle.",
+      "options": [
+        "305°",
+        "55°",
+        "125°",
+        "35°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-34",
+      "sourceRow": 35,
+      "question": "A parallelogram has an angle of 60°. Find an adjacent angle.",
+      "options": [
+        "60°",
+        "120°",
+        "30°",
+        "300°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-35",
+      "sourceRow": 36,
+      "question": "A parallelogram has an angle of 65°. Find an adjacent angle.",
+      "options": [
+        "25°",
+        "65°",
+        "295°",
+        "115°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-36",
+      "sourceRow": 37,
+      "question": "A parallelogram has an angle of 70°. Find an adjacent angle.",
+      "options": [
+        "290°",
+        "20°",
+        "110°",
+        "70°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-37",
+      "sourceRow": 38,
+      "question": "A parallelogram has an angle of 75°. Find an adjacent angle.",
+      "options": [
+        "75°",
+        "285°",
+        "105°",
+        "15°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-38",
+      "sourceRow": 39,
+      "question": "A parallelogram has an angle of 80°. Find an adjacent angle.",
+      "options": [
+        "100°",
+        "10°",
+        "80°",
+        "280°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-39",
+      "sourceRow": 40,
+      "question": "A parallelogram has an angle of 85°. Find an adjacent angle.",
+      "options": [
+        "5°",
+        "85°",
+        "95°",
+        "275°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-40",
+      "sourceRow": 41,
+      "question": "A parallelogram has an angle of 90°. Find an adjacent angle.",
+      "options": [
+        "None of these",
+        "270°",
+        "90°",
+        "All of these"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-41",
+      "sourceRow": 42,
+      "question": "A parallelogram has an angle of 95°. Find an adjacent angle.",
+      "options": [
+        "85°",
+        "None of these",
+        "95°",
+        "265°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-42",
+      "sourceRow": 43,
+      "question": "A parallelogram has an angle of 100°. Find an adjacent angle.",
+      "options": [
+        "None of these",
+        "80°",
+        "100°",
+        "260°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-43",
+      "sourceRow": 44,
+      "question": "A parallelogram has an angle of 105°. Find an adjacent angle.",
+      "options": [
+        "105°",
+        "75°",
+        "None of these",
+        "255°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Adjacent angles are supplementary."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adjacent angles in parallelograms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-44",
+      "sourceRow": 45,
+      "question": "Calculate the number of diagonals in a polygon with 6 sides.",
+      "options": [
+        "15",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use n(n−3)/2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Diagonals of polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-45",
+      "sourceRow": 46,
+      "question": "A regular polygon has an exterior angle of 30°. How many sides does it have?",
+      "options": [
+        "12",
+        "13",
+        "11",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-46",
+      "sourceRow": 47,
+      "question": "A regular polygon has an exterior angle of 40°. How many sides does it have?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-47",
+      "sourceRow": 48,
+      "question": "A regular polygon has an exterior angle of 45°. How many sides does it have?",
+      "options": [
+        "10",
+        "7",
+        "9",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-48",
+      "sourceRow": 49,
+      "question": "A regular polygon has an exterior angle of 60°. How many sides does it have?",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-49",
+      "sourceRow": 50,
+      "question": "A regular polygon has an exterior angle of 72°. How many sides does it have?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-50",
+      "sourceRow": 51,
+      "question": "A regular polygon has an exterior angle of 90°. How many sides does it have?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-51",
+      "sourceRow": 52,
+      "question": "A regular polygon has an exterior angle of 120°. How many sides does it have?",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-52",
+      "sourceRow": 53,
+      "question": "A regular polygon has an exterior angle of 24°. How many sides does it have?",
+      "options": [
+        "12",
+        "14",
+        "15",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-53",
+      "sourceRow": 54,
+      "question": "A regular polygon has an exterior angle of 36°. How many sides does it have?",
+      "options": [
+        "8",
+        "11",
+        "10",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-54",
+      "sourceRow": 55,
+      "question": "A regular polygon has an exterior angle of 18°. How many sides does it have?",
+      "options": [
+        "15",
+        "19",
+        "21",
+        "20"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-55",
+      "sourceRow": 56,
+      "question": "A regular polygon has an exterior angle of 15°. How many sides does it have?",
+      "options": [
+        "25",
+        "18",
+        "23",
+        "24"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°. Divide 360° by the measure of one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-56",
+      "sourceRow": 57,
+      "question": "Each exterior angle of a regular polygon is 25°. How many sides does it have?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-57",
+      "sourceRow": 58,
+      "question": "Each exterior angle of a regular polygon is 30°. How many sides does it have?",
+      "options": [
+        "11",
+        "10",
+        "13",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-58",
+      "sourceRow": 59,
+      "question": "Each exterior angle of a regular polygon is 35°. How many sides does it have?",
+      "options": [
+        "11",
+        "9",
+        "12",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-59",
+      "sourceRow": 60,
+      "question": "Each exterior angle of a regular polygon is 40°. How many sides does it have?",
+      "options": [
+        "9",
+        "11",
+        "8",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-60",
+      "sourceRow": 61,
+      "question": "Each exterior angle of a regular polygon is 45°. How many sides does it have?",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-61",
+      "sourceRow": 62,
+      "question": "Each exterior angle of a regular polygon is 50°. How many sides does it have?",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-62",
+      "sourceRow": 63,
+      "question": "Each exterior angle of a regular polygon is 55°. How many sides does it have?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-63",
+      "sourceRow": 64,
+      "question": "Each exterior angle of a regular polygon is 60°. How many sides does it have?",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-64",
+      "sourceRow": 65,
+      "question": "Each exterior angle of a regular polygon is 65°. How many sides does it have?",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-understanding-quadrilaterals-65",
+      "sourceRow": 66,
+      "question": "Each exterior angle of a regular polygon is 70°. How many sides does it have?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The exterior angles total 360°, so divide 360 by one exterior angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Exterior angles of regular polygons"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

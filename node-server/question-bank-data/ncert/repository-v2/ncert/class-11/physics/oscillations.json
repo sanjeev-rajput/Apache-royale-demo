@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.814Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Physics",
+    "topic": "Oscillations"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Physics/Oscillations/Oscillations.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-physics-oscillations-1",
+      "sourceRow": 2,
+      "question": "In simple harmonic motion, acceleration is…",
+      "options": [
+        "proportional to displacement and directed oppositely",
+        "constant and forward",
+        "proportional to velocity",
+        "zero at all positions"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "SHM has a=-ω²x.",
+        "correct": "SHM has a=-ω²x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. In simple harmonic motion, acceleration is…",
+      "options": [
+        "proportional to displacement and directed oppositely",
+        "proportional to velocity",
+        "zero at all positions",
+        "constant and forward"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "SHM has a=-ω²x.",
+        "correct": "SHM has a=-ω²x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-3",
+      "sourceRow": 4,
+      "question": "Which statement is physically correct? In simple harmonic motion, acceleration is…",
+      "options": [
+        "zero at all positions",
+        "proportional to displacement and directed oppositely",
+        "constant and forward",
+        "proportional to velocity"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "SHM has a=-ω²x.",
+        "correct": "SHM has a=-ω²x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. In simple harmonic motion, acceleration is…",
+      "options": [
+        "constant and forward",
+        "proportional to velocity",
+        "zero at all positions",
+        "proportional to displacement and directed oppositely"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "SHM has a=-ω²x.",
+        "correct": "SHM has a=-ω²x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. In simple harmonic motion, acceleration is…",
+      "options": [
+        "proportional to velocity",
+        "zero at all positions",
+        "proportional to displacement and directed oppositely",
+        "constant and forward"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "SHM has a=-ω²x.",
+        "correct": "SHM has a=-ω²x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? In simple harmonic motion, acceleration is…",
+      "options": [
+        "zero at all positions",
+        "constant and forward",
+        "proportional to velocity",
+        "proportional to displacement and directed oppositely"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "SHM has a=-ω²x.",
+        "correct": "SHM has a=-ω²x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-7",
+      "sourceRow": 8,
+      "question": "The time period of a mass-spring oscillator is…",
+      "options": [
+        "2π√(k/m)",
+        "√(mk)",
+        "2π√(m/k)",
+        "2πm/k"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The angular frequency is √(k/m), so T=2π/ω.",
+        "correct": "The angular frequency is √(k/m), so T=2π/ω."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. The time period of a mass-spring oscillator is…",
+      "options": [
+        "2π√(m/k)",
+        "2πm/k",
+        "√(mk)",
+        "2π√(k/m)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The angular frequency is √(k/m), so T=2π/ω.",
+        "correct": "The angular frequency is √(k/m), so T=2π/ω."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-9",
+      "sourceRow": 10,
+      "question": "Which statement is physically correct? The time period of a mass-spring oscillator is…",
+      "options": [
+        "2π√(m/k)",
+        "√(mk)",
+        "2πm/k",
+        "2π√(k/m)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The angular frequency is √(k/m), so T=2π/ω.",
+        "correct": "The angular frequency is √(k/m), so T=2π/ω."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. The time period of a mass-spring oscillator is…",
+      "options": [
+        "2π√(k/m)",
+        "2πm/k",
+        "√(mk)",
+        "2π√(m/k)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The angular frequency is √(k/m), so T=2π/ω.",
+        "correct": "The angular frequency is √(k/m), so T=2π/ω."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. The time period of a mass-spring oscillator is…",
+      "options": [
+        "2π√(m/k)",
+        "2πm/k",
+        "2π√(k/m)",
+        "√(mk)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The angular frequency is √(k/m), so T=2π/ω.",
+        "correct": "The angular frequency is √(k/m), so T=2π/ω."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? The time period of a mass-spring oscillator is…",
+      "options": [
+        "√(mk)",
+        "2πm/k",
+        "2π√(k/m)",
+        "2π√(m/k)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The angular frequency is √(k/m), so T=2π/ω.",
+        "correct": "The angular frequency is √(k/m), so T=2π/ω."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-13",
+      "sourceRow": 14,
+      "question": "At the mean position of SHM, speed is…",
+      "options": [
+        "maximum",
+        "zero",
+        "minimum non-zero",
+        "equal to acceleration"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "All mechanical energy is kinetic at the mean position.",
+        "correct": "All mechanical energy is kinetic at the mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. At the mean position of SHM, speed is…",
+      "options": [
+        "equal to acceleration",
+        "zero",
+        "minimum non-zero",
+        "maximum"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "All mechanical energy is kinetic at the mean position.",
+        "correct": "All mechanical energy is kinetic at the mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-15",
+      "sourceRow": 16,
+      "question": "Which statement is physically correct? At the mean position of SHM, speed is…",
+      "options": [
+        "equal to acceleration",
+        "minimum non-zero",
+        "maximum",
+        "zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "All mechanical energy is kinetic at the mean position.",
+        "correct": "All mechanical energy is kinetic at the mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. At the mean position of SHM, speed is…",
+      "options": [
+        "minimum non-zero",
+        "maximum",
+        "equal to acceleration",
+        "zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "All mechanical energy is kinetic at the mean position.",
+        "correct": "All mechanical energy is kinetic at the mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. At the mean position of SHM, speed is…",
+      "options": [
+        "zero",
+        "equal to acceleration",
+        "maximum",
+        "minimum non-zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "All mechanical energy is kinetic at the mean position.",
+        "correct": "All mechanical energy is kinetic at the mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? At the mean position of SHM, speed is…",
+      "options": [
+        "equal to acceleration",
+        "maximum",
+        "minimum non-zero",
+        "zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "All mechanical energy is kinetic at the mean position.",
+        "correct": "All mechanical energy is kinetic at the mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-19",
+      "sourceRow": 20,
+      "question": "At an extreme position of SHM, displacement magnitude is…",
+      "options": [
+        "half amplitude",
+        "zero",
+        "maximum",
+        "equal to frequency"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The extreme positions are ± amplitude.",
+        "correct": "The extreme positions are ± amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. At an extreme position of SHM, displacement magnitude is…",
+      "options": [
+        "equal to frequency",
+        "maximum",
+        "zero",
+        "half amplitude"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The extreme positions are ± amplitude.",
+        "correct": "The extreme positions are ± amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-21",
+      "sourceRow": 22,
+      "question": "Which statement is physically correct? At an extreme position of SHM, displacement magnitude is…",
+      "options": [
+        "half amplitude",
+        "maximum",
+        "zero",
+        "equal to frequency"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The extreme positions are ± amplitude.",
+        "correct": "The extreme positions are ± amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. At an extreme position of SHM, displacement magnitude is…",
+      "options": [
+        "equal to frequency",
+        "zero",
+        "maximum",
+        "half amplitude"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The extreme positions are ± amplitude.",
+        "correct": "The extreme positions are ± amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. At an extreme position of SHM, displacement magnitude is…",
+      "options": [
+        "equal to frequency",
+        "zero",
+        "maximum",
+        "half amplitude"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The extreme positions are ± amplitude.",
+        "correct": "The extreme positions are ± amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? At an extreme position of SHM, displacement magnitude is…",
+      "options": [
+        "maximum",
+        "zero",
+        "equal to frequency",
+        "half amplitude"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The extreme positions are ± amplitude.",
+        "correct": "The extreme positions are ± amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-25",
+      "sourceRow": 26,
+      "question": "The SI unit of frequency is…",
+      "options": [
+        "second",
+        "radian",
+        "hertz",
+        "metre"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Frequency is cycles per second, measured in hertz.",
+        "correct": "Frequency is cycles per second, measured in hertz."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. The SI unit of frequency is…",
+      "options": [
+        "radian",
+        "second",
+        "hertz",
+        "metre"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Frequency is cycles per second, measured in hertz.",
+        "correct": "Frequency is cycles per second, measured in hertz."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-27",
+      "sourceRow": 28,
+      "question": "Which statement is physically correct? The SI unit of frequency is…",
+      "options": [
+        "second",
+        "hertz",
+        "radian",
+        "metre"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Frequency is cycles per second, measured in hertz.",
+        "correct": "Frequency is cycles per second, measured in hertz."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. The SI unit of frequency is…",
+      "options": [
+        "radian",
+        "hertz",
+        "metre",
+        "second"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Frequency is cycles per second, measured in hertz.",
+        "correct": "Frequency is cycles per second, measured in hertz."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. The SI unit of frequency is…",
+      "options": [
+        "radian",
+        "metre",
+        "second",
+        "hertz"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Frequency is cycles per second, measured in hertz.",
+        "correct": "Frequency is cycles per second, measured in hertz."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? The SI unit of frequency is…",
+      "options": [
+        "radian",
+        "metre",
+        "second",
+        "hertz"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Frequency is cycles per second, measured in hertz.",
+        "correct": "Frequency is cycles per second, measured in hertz."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-31",
+      "sourceRow": 32,
+      "question": "The relation between angular frequency and frequency is…",
+      "options": [
+        "ω=f/2π",
+        "ω=2f",
+        "ω=πf²",
+        "ω=2πf"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "One cycle corresponds to 2π radians.",
+        "correct": "One cycle corresponds to 2π radians."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. The relation between angular frequency and frequency is…",
+      "options": [
+        "ω=f/2π",
+        "ω=2f",
+        "ω=πf²",
+        "ω=2πf"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "One cycle corresponds to 2π radians.",
+        "correct": "One cycle corresponds to 2π radians."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-33",
+      "sourceRow": 34,
+      "question": "Which statement is physically correct? The relation between angular frequency and frequency is…",
+      "options": [
+        "ω=πf²",
+        "ω=2f",
+        "ω=2πf",
+        "ω=f/2π"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "One cycle corresponds to 2π radians.",
+        "correct": "One cycle corresponds to 2π radians."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. The relation between angular frequency and frequency is…",
+      "options": [
+        "ω=f/2π",
+        "ω=πf²",
+        "ω=2f",
+        "ω=2πf"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "One cycle corresponds to 2π radians.",
+        "correct": "One cycle corresponds to 2π radians."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. The relation between angular frequency and frequency is…",
+      "options": [
+        "ω=2πf",
+        "ω=πf²",
+        "ω=2f",
+        "ω=f/2π"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "One cycle corresponds to 2π radians.",
+        "correct": "One cycle corresponds to 2π radians."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? The relation between angular frequency and frequency is…",
+      "options": [
+        "ω=2f",
+        "ω=f/2π",
+        "ω=πf²",
+        "ω=2πf"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "One cycle corresponds to 2π radians.",
+        "correct": "One cycle corresponds to 2π radians."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-37",
+      "sourceRow": 38,
+      "question": "For a simple pendulum at small oscillations, period is…",
+      "options": [
+        "2π√(l/g)",
+        "2π√(g/l)",
+        "√(lg)",
+        "2πl/g"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The small-angle period depends on length and gravitational acceleration.",
+        "correct": "The small-angle period depends on length and gravitational acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. For a simple pendulum at small oscillations, period is…",
+      "options": [
+        "2πl/g",
+        "2π√(l/g)",
+        "√(lg)",
+        "2π√(g/l)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The small-angle period depends on length and gravitational acceleration.",
+        "correct": "The small-angle period depends on length and gravitational acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-39",
+      "sourceRow": 40,
+      "question": "Which statement is physically correct? For a simple pendulum at small oscillations, period is…",
+      "options": [
+        "√(lg)",
+        "2πl/g",
+        "2π√(l/g)",
+        "2π√(g/l)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The small-angle period depends on length and gravitational acceleration.",
+        "correct": "The small-angle period depends on length and gravitational acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. For a simple pendulum at small oscillations, period is…",
+      "options": [
+        "2πl/g",
+        "2π√(l/g)",
+        "√(lg)",
+        "2π√(g/l)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The small-angle period depends on length and gravitational acceleration.",
+        "correct": "The small-angle period depends on length and gravitational acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. For a simple pendulum at small oscillations, period is…",
+      "options": [
+        "2πl/g",
+        "2π√(g/l)",
+        "2π√(l/g)",
+        "√(lg)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The small-angle period depends on length and gravitational acceleration.",
+        "correct": "The small-angle period depends on length and gravitational acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? For a simple pendulum at small oscillations, period is…",
+      "options": [
+        "2π√(l/g)",
+        "√(lg)",
+        "2π√(g/l)",
+        "2πl/g"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The small-angle period depends on length and gravitational acceleration.",
+        "correct": "The small-angle period depends on length and gravitational acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-43",
+      "sourceRow": 44,
+      "question": "In SHM, total mechanical energy is proportional to…",
+      "options": [
+        "amplitude only",
+        "frequency only",
+        "square of amplitude",
+        "inverse amplitude"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "E=½mω²A².",
+        "correct": "E=½mω²A²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. In SHM, total mechanical energy is proportional to…",
+      "options": [
+        "square of amplitude",
+        "frequency only",
+        "amplitude only",
+        "inverse amplitude"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "E=½mω²A².",
+        "correct": "E=½mω²A²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-45",
+      "sourceRow": 46,
+      "question": "Which statement is physically correct? In SHM, total mechanical energy is proportional to…",
+      "options": [
+        "frequency only",
+        "amplitude only",
+        "square of amplitude",
+        "inverse amplitude"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "E=½mω²A².",
+        "correct": "E=½mω²A²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. In SHM, total mechanical energy is proportional to…",
+      "options": [
+        "inverse amplitude",
+        "square of amplitude",
+        "frequency only",
+        "amplitude only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "E=½mω²A².",
+        "correct": "E=½mω²A²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. In SHM, total mechanical energy is proportional to…",
+      "options": [
+        "inverse amplitude",
+        "frequency only",
+        "amplitude only",
+        "square of amplitude"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "E=½mω²A².",
+        "correct": "E=½mω²A²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? In SHM, total mechanical energy is proportional to…",
+      "options": [
+        "inverse amplitude",
+        "amplitude only",
+        "square of amplitude",
+        "frequency only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "E=½mω²A².",
+        "correct": "E=½mω²A²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-49",
+      "sourceRow": 50,
+      "question": "The phase difference between displacement and velocity in SHM is…",
+      "options": [
+        "2π",
+        "0",
+        "π/2",
+        "π"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Velocity is a quarter cycle out of phase with displacement.",
+        "correct": "Velocity is a quarter cycle out of phase with displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. The phase difference between displacement and velocity in SHM is…",
+      "options": [
+        "π",
+        "0",
+        "π/2",
+        "2π"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Velocity is a quarter cycle out of phase with displacement.",
+        "correct": "Velocity is a quarter cycle out of phase with displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-51",
+      "sourceRow": 52,
+      "question": "Which statement is physically correct? The phase difference between displacement and velocity in SHM is…",
+      "options": [
+        "2π",
+        "0",
+        "π",
+        "π/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Velocity is a quarter cycle out of phase with displacement.",
+        "correct": "Velocity is a quarter cycle out of phase with displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. The phase difference between displacement and velocity in SHM is…",
+      "options": [
+        "π/2",
+        "2π",
+        "0",
+        "π"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Velocity is a quarter cycle out of phase with displacement.",
+        "correct": "Velocity is a quarter cycle out of phase with displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. The phase difference between displacement and velocity in SHM is…",
+      "options": [
+        "2π",
+        "π/2",
+        "π",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Velocity is a quarter cycle out of phase with displacement.",
+        "correct": "Velocity is a quarter cycle out of phase with displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? The phase difference between displacement and velocity in SHM is…",
+      "options": [
+        "0",
+        "2π",
+        "π/2",
+        "π"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Velocity is a quarter cycle out of phase with displacement.",
+        "correct": "Velocity is a quarter cycle out of phase with displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-55",
+      "sourceRow": 56,
+      "question": "Damping causes the amplitude of an oscillation to…",
+      "options": [
+        "become negative",
+        "remain fixed always",
+        "decrease with time",
+        "increase without limit"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Dissipative forces reduce the oscillation amplitude.",
+        "correct": "Dissipative forces reduce the oscillation amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. Damping causes the amplitude of an oscillation to…",
+      "options": [
+        "increase without limit",
+        "decrease with time",
+        "remain fixed always",
+        "become negative"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Dissipative forces reduce the oscillation amplitude.",
+        "correct": "Dissipative forces reduce the oscillation amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-57",
+      "sourceRow": 58,
+      "question": "Which statement is physically correct? Damping causes the amplitude of an oscillation to…",
+      "options": [
+        "remain fixed always",
+        "become negative",
+        "decrease with time",
+        "increase without limit"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Dissipative forces reduce the oscillation amplitude.",
+        "correct": "Dissipative forces reduce the oscillation amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. Damping causes the amplitude of an oscillation to…",
+      "options": [
+        "decrease with time",
+        "remain fixed always",
+        "become negative",
+        "increase without limit"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Dissipative forces reduce the oscillation amplitude.",
+        "correct": "Dissipative forces reduce the oscillation amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. Damping causes the amplitude of an oscillation to…",
+      "options": [
+        "become negative",
+        "decrease with time",
+        "remain fixed always",
+        "increase without limit"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Dissipative forces reduce the oscillation amplitude.",
+        "correct": "Dissipative forces reduce the oscillation amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-oscillations-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? Damping causes the amplitude of an oscillation to…",
+      "options": [
+        "increase without limit",
+        "become negative",
+        "remain fixed always",
+        "decrease with time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Dissipative forces reduce the oscillation amplitude.",
+        "correct": "Dissipative forces reduce the oscillation amplitude."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Oscillations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

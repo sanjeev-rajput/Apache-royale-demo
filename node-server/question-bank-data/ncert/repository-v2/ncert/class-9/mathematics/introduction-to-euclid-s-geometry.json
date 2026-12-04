@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.548Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Mathematics",
+    "topic": "Introduction to Euclid's Geometry"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Mathematics/Introduction to Euclid's Geometry/Introduction to Euclid's Geometry.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-1",
+      "sourceRow": 2,
+      "question": "Who is known as the Father of Geometry?",
+      "options": [
+        "Euclid",
+        "Archimedes",
+        "Pythagoras",
+        "Descartes"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-2",
+      "sourceRow": 3,
+      "question": "A statement accepted without proof is called what in Euclidean geometry?",
+      "options": [
+        "A corollary",
+        "A construction",
+        "A postulate",
+        "A theorem"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "postulates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-3",
+      "sourceRow": 4,
+      "question": "A statement proved using definitions, axioms and earlier results is called what?",
+      "options": [
+        "A diagram",
+        "An undefined term",
+        "A postulate",
+        "A theorem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-4",
+      "sourceRow": 5,
+      "question": "How many distinct lines can pass through two distinct points?",
+      "options": [
+        "Exactly two",
+        "None",
+        "Exactly one",
+        "Infinitely many"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid's axioms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-5",
+      "sourceRow": 6,
+      "question": "A whole is greater than which part of itself?",
+      "options": [
+        "No part",
+        "Only an equal part",
+        "Only its smallest part",
+        "Any proper part"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-6",
+      "sourceRow": 7,
+      "question": "Things equal to the same thing are equal to one another. This is an example of what?",
+      "options": [
+        "A common notion",
+        "A coordinate",
+        "A construction",
+        "A corollary"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-7",
+      "sourceRow": 8,
+      "question": "A point has which dimension?",
+      "options": [
+        "One dimension",
+        "Three dimensions",
+        "Two dimensions",
+        "No dimension"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-8",
+      "sourceRow": 9,
+      "question": "A line has which dimension?",
+      "options": [
+        "Length and breadth",
+        "Volume only",
+        "Area only",
+        "Length only"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-9",
+      "sourceRow": 10,
+      "question": "The ends of a line segment are called what?",
+      "options": [
+        "Radii",
+        "Centres",
+        "Endpoints",
+        "Vertices only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-10",
+      "sourceRow": 11,
+      "question": "Which object is breadthless and extends endlessly in both directions?",
+      "options": [
+        "A polygon",
+        "A line segment",
+        "A line",
+        "A ray"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-11",
+      "sourceRow": 12,
+      "question": "Who is known as the Father of Geometry?",
+      "options": [
+        "Archimedes",
+        "Descartes",
+        "Euclid",
+        "Pythagoras"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-12",
+      "sourceRow": 13,
+      "question": "A statement accepted without proof is called what in Euclidean geometry?",
+      "options": [
+        "A construction",
+        "A postulate",
+        "A corollary",
+        "A theorem"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "postulates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-13",
+      "sourceRow": 14,
+      "question": "A statement proved using definitions, axioms and earlier results is called what?",
+      "options": [
+        "A postulate",
+        "A diagram",
+        "A theorem",
+        "An undefined term"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-14",
+      "sourceRow": 15,
+      "question": "How many distinct lines can pass through two distinct points?",
+      "options": [
+        "Exactly two",
+        "Infinitely many",
+        "Exactly one",
+        "None"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid's axioms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-15",
+      "sourceRow": 16,
+      "question": "A whole is greater than which part of itself?",
+      "options": [
+        "Any proper part",
+        "Only an equal part",
+        "Only its smallest part",
+        "No part"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-16",
+      "sourceRow": 17,
+      "question": "Things equal to the same thing are equal to one another. This is an example of what?",
+      "options": [
+        "A corollary",
+        "A common notion",
+        "A coordinate",
+        "A construction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-17",
+      "sourceRow": 18,
+      "question": "A point has which dimension?",
+      "options": [
+        "No dimension",
+        "Two dimensions",
+        "One dimension",
+        "Three dimensions"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-18",
+      "sourceRow": 19,
+      "question": "A line has which dimension?",
+      "options": [
+        "Area only",
+        "Length only",
+        "Volume only",
+        "Length and breadth"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-19",
+      "sourceRow": 20,
+      "question": "The ends of a line segment are called what?",
+      "options": [
+        "Radii",
+        "Vertices only",
+        "Centres",
+        "Endpoints"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-20",
+      "sourceRow": 21,
+      "question": "Which object is breadthless and extends endlessly in both directions?",
+      "options": [
+        "A polygon",
+        "A line segment",
+        "A ray",
+        "A line"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-21",
+      "sourceRow": 22,
+      "question": "Who is known as the Father of Geometry?",
+      "options": [
+        "Pythagoras",
+        "Descartes",
+        "Euclid",
+        "Archimedes"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-22",
+      "sourceRow": 23,
+      "question": "A statement accepted without proof is called what in Euclidean geometry?",
+      "options": [
+        "A postulate",
+        "A corollary",
+        "A theorem",
+        "A construction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "postulates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-23",
+      "sourceRow": 24,
+      "question": "A statement proved using definitions, axioms and earlier results is called what?",
+      "options": [
+        "An undefined term",
+        "A diagram",
+        "A postulate",
+        "A theorem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-24",
+      "sourceRow": 25,
+      "question": "How many distinct lines can pass through two distinct points?",
+      "options": [
+        "Infinitely many",
+        "None",
+        "Exactly one",
+        "Exactly two"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid's axioms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-25",
+      "sourceRow": 26,
+      "question": "A whole is greater than which part of itself?",
+      "options": [
+        "No part",
+        "Any proper part",
+        "Only its smallest part",
+        "Only an equal part"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-26",
+      "sourceRow": 27,
+      "question": "Things equal to the same thing are equal to one another. This is an example of what?",
+      "options": [
+        "A common notion",
+        "A construction",
+        "A coordinate",
+        "A corollary"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-27",
+      "sourceRow": 28,
+      "question": "A point has which dimension?",
+      "options": [
+        "Three dimensions",
+        "Two dimensions",
+        "No dimension",
+        "One dimension"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-28",
+      "sourceRow": 29,
+      "question": "A line has which dimension?",
+      "options": [
+        "Volume only",
+        "Area only",
+        "Length and breadth",
+        "Length only"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-29",
+      "sourceRow": 30,
+      "question": "The ends of a line segment are called what?",
+      "options": [
+        "Centres",
+        "Endpoints",
+        "Radii",
+        "Vertices only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-30",
+      "sourceRow": 31,
+      "question": "Which object is breadthless and extends endlessly in both directions?",
+      "options": [
+        "A polygon",
+        "A ray",
+        "A line segment",
+        "A line"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-31",
+      "sourceRow": 32,
+      "question": "Who is known as the Father of Geometry?",
+      "options": [
+        "Pythagoras",
+        "Archimedes",
+        "Euclid",
+        "Descartes"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-32",
+      "sourceRow": 33,
+      "question": "A statement accepted without proof is called what in Euclidean geometry?",
+      "options": [
+        "A theorem",
+        "A postulate",
+        "A corollary",
+        "A construction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "postulates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-33",
+      "sourceRow": 34,
+      "question": "A statement proved using definitions, axioms and earlier results is called what?",
+      "options": [
+        "A diagram",
+        "A postulate",
+        "A theorem",
+        "An undefined term"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-34",
+      "sourceRow": 35,
+      "question": "How many distinct lines can pass through two distinct points?",
+      "options": [
+        "None",
+        "Infinitely many",
+        "Exactly one",
+        "Exactly two"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid's axioms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-35",
+      "sourceRow": 36,
+      "question": "A whole is greater than which part of itself?",
+      "options": [
+        "Only its smallest part",
+        "No part",
+        "Only an equal part",
+        "Any proper part"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-36",
+      "sourceRow": 37,
+      "question": "Things equal to the same thing are equal to one another. This is an example of what?",
+      "options": [
+        "A construction",
+        "A coordinate",
+        "A corollary",
+        "A common notion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-37",
+      "sourceRow": 38,
+      "question": "A point has which dimension?",
+      "options": [
+        "Two dimensions",
+        "One dimension",
+        "Three dimensions",
+        "No dimension"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-38",
+      "sourceRow": 39,
+      "question": "A line has which dimension?",
+      "options": [
+        "Length only",
+        "Volume only",
+        "Area only",
+        "Length and breadth"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-39",
+      "sourceRow": 40,
+      "question": "The ends of a line segment are called what?",
+      "options": [
+        "Radii",
+        "Centres",
+        "Vertices only",
+        "Endpoints"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-40",
+      "sourceRow": 41,
+      "question": "Which object is breadthless and extends endlessly in both directions?",
+      "options": [
+        "A line",
+        "A polygon",
+        "A ray",
+        "A line segment"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-41",
+      "sourceRow": 42,
+      "question": "Who is known as the Father of Geometry?",
+      "options": [
+        "Archimedes",
+        "Descartes",
+        "Pythagoras",
+        "Euclid"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-42",
+      "sourceRow": 43,
+      "question": "A statement accepted without proof is called what in Euclidean geometry?",
+      "options": [
+        "A corollary",
+        "A construction",
+        "A theorem",
+        "A postulate"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "postulates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-43",
+      "sourceRow": 44,
+      "question": "A statement proved using definitions, axioms and earlier results is called what?",
+      "options": [
+        "An undefined term",
+        "A diagram",
+        "A postulate",
+        "A theorem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-44",
+      "sourceRow": 45,
+      "question": "How many distinct lines can pass through two distinct points?",
+      "options": [
+        "None",
+        "Exactly two",
+        "Exactly one",
+        "Infinitely many"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid's axioms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-45",
+      "sourceRow": 46,
+      "question": "A whole is greater than which part of itself?",
+      "options": [
+        "Only an equal part",
+        "Only its smallest part",
+        "Any proper part",
+        "No part"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-46",
+      "sourceRow": 47,
+      "question": "Things equal to the same thing are equal to one another. This is an example of what?",
+      "options": [
+        "A coordinate",
+        "A corollary",
+        "A construction",
+        "A common notion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-47",
+      "sourceRow": 48,
+      "question": "A point has which dimension?",
+      "options": [
+        "Three dimensions",
+        "No dimension",
+        "One dimension",
+        "Two dimensions"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-48",
+      "sourceRow": 49,
+      "question": "A line has which dimension?",
+      "options": [
+        "Length and breadth",
+        "Area only",
+        "Length only",
+        "Volume only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-49",
+      "sourceRow": 50,
+      "question": "The ends of a line segment are called what?",
+      "options": [
+        "Vertices only",
+        "Endpoints",
+        "Centres",
+        "Radii"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-50",
+      "sourceRow": 51,
+      "question": "Which object is breadthless and extends endlessly in both directions?",
+      "options": [
+        "A polygon",
+        "A ray",
+        "A line",
+        "A line segment"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-51",
+      "sourceRow": 52,
+      "question": "Who is known as the Father of Geometry?",
+      "options": [
+        "Descartes",
+        "Euclid",
+        "Archimedes",
+        "Pythagoras"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-52",
+      "sourceRow": 53,
+      "question": "A statement accepted without proof is called what in Euclidean geometry?",
+      "options": [
+        "A corollary",
+        "A theorem",
+        "A postulate",
+        "A construction"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "postulates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-53",
+      "sourceRow": 54,
+      "question": "A statement proved using definitions, axioms and earlier results is called what?",
+      "options": [
+        "An undefined term",
+        "A postulate",
+        "A diagram",
+        "A theorem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-54",
+      "sourceRow": 55,
+      "question": "How many distinct lines can pass through two distinct points?",
+      "options": [
+        "None",
+        "Exactly two",
+        "Exactly one",
+        "Infinitely many"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Euclid's axioms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-55",
+      "sourceRow": 56,
+      "question": "A whole is greater than which part of itself?",
+      "options": [
+        "Only its smallest part",
+        "No part",
+        "Only an equal part",
+        "Any proper part"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-56",
+      "sourceRow": 57,
+      "question": "Things equal to the same thing are equal to one another. This is an example of what?",
+      "options": [
+        "A construction",
+        "A common notion",
+        "A corollary",
+        "A coordinate"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "common notions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-57",
+      "sourceRow": 58,
+      "question": "A point has which dimension?",
+      "options": [
+        "Two dimensions",
+        "Three dimensions",
+        "No dimension",
+        "One dimension"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-58",
+      "sourceRow": 59,
+      "question": "A line has which dimension?",
+      "options": [
+        "Area only",
+        "Volume only",
+        "Length and breadth",
+        "Length only"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-59",
+      "sourceRow": 60,
+      "question": "The ends of a line segment are called what?",
+      "options": [
+        "Centres",
+        "Endpoints",
+        "Vertices only",
+        "Radii"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-introduction-to-euclid-s-geometry-60",
+      "sourceRow": 61,
+      "question": "Which object is breadthless and extends endlessly in both directions?",
+      "options": [
+        "A line",
+        "A polygon",
+        "A line segment",
+        "A ray"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "The answer follows from the basic definitions and accepted principles of Euclidean geometry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

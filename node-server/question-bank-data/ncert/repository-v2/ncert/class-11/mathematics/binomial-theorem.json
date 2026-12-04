@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.501Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Binomial Theorem"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Binomial Theorem/Binomial Theorem.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-1",
+      "sourceRow": 2,
+      "question": "What is the coefficient of x in (1+x)⁵?",
+      "options": [
+        "1",
+        "5",
+        "10",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The x term has coefficient ⁵C₁=5.",
+        "correct": "The x term has coefficient ⁵C₁=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. What is the coefficient of x in (1+x)⁵?",
+      "options": [
+        "10",
+        "5",
+        "1",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The x term has coefficient ⁵C₁=5.",
+        "correct": "The x term has coefficient ⁵C₁=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? What is the coefficient of x in (1+x)⁵?",
+      "options": [
+        "5",
+        "1",
+        "25",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The x term has coefficient ⁵C₁=5.",
+        "correct": "The x term has coefficient ⁵C₁=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. What is the coefficient of x in (1+x)⁵?",
+      "options": [
+        "1",
+        "10",
+        "5",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The x term has coefficient ⁵C₁=5.",
+        "correct": "The x term has coefficient ⁵C₁=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. What is the coefficient of x in (1+x)⁵?",
+      "options": [
+        "1",
+        "10",
+        "5",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The x term has coefficient ⁵C₁=5.",
+        "correct": "The x term has coefficient ⁵C₁=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? What is the coefficient of x in (1+x)⁵?",
+      "options": [
+        "5",
+        "1",
+        "10",
+        "25"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The x term has coefficient ⁵C₁=5.",
+        "correct": "The x term has coefficient ⁵C₁=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-7",
+      "sourceRow": 8,
+      "question": "How many terms are in the expansion of (a+b)⁶?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The expansion has n+1 terms.",
+        "correct": "The expansion has n+1 terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. How many terms are in the expansion of (a+b)⁶?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The expansion has n+1 terms.",
+        "correct": "The expansion has n+1 terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? How many terms are in the expansion of (a+b)⁶?",
+      "options": [
+        "12",
+        "7",
+        "8",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The expansion has n+1 terms.",
+        "correct": "The expansion has n+1 terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. How many terms are in the expansion of (a+b)⁶?",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The expansion has n+1 terms.",
+        "correct": "The expansion has n+1 terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. How many terms are in the expansion of (a+b)⁶?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The expansion has n+1 terms.",
+        "correct": "The expansion has n+1 terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? How many terms are in the expansion of (a+b)⁶?",
+      "options": [
+        "7",
+        "12",
+        "8",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The expansion has n+1 terms.",
+        "correct": "The expansion has n+1 terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-13",
+      "sourceRow": 14,
+      "question": "What is the general term in (a+b)ⁿ?",
+      "options": [
+        "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ",
+        "Tᵣ = ⁿPᵣ aʳbⁿ",
+        "Tᵣ₊₁ = ⁿCᵣ aʳbʳ",
+        "Tᵣ = aⁿ+bⁿ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The binomial general term uses the combination coefficient and complementary powers.",
+        "correct": "The binomial general term uses the combination coefficient and complementary powers."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. What is the general term in (a+b)ⁿ?",
+      "options": [
+        "Tᵣ₊₁ = ⁿCᵣ aʳbʳ",
+        "Tᵣ = aⁿ+bⁿ",
+        "Tᵣ = ⁿPᵣ aʳbⁿ",
+        "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The binomial general term uses the combination coefficient and complementary powers.",
+        "correct": "The binomial general term uses the combination coefficient and complementary powers."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? What is the general term in (a+b)ⁿ?",
+      "options": [
+        "Tᵣ = aⁿ+bⁿ",
+        "Tᵣ = ⁿPᵣ aʳbⁿ",
+        "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ",
+        "Tᵣ₊₁ = ⁿCᵣ aʳbʳ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The binomial general term uses the combination coefficient and complementary powers.",
+        "correct": "The binomial general term uses the combination coefficient and complementary powers."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. What is the general term in (a+b)ⁿ?",
+      "options": [
+        "Tᵣ = aⁿ+bⁿ",
+        "Tᵣ₊₁ = ⁿCᵣ aʳbʳ",
+        "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ",
+        "Tᵣ = ⁿPᵣ aʳbⁿ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The binomial general term uses the combination coefficient and complementary powers.",
+        "correct": "The binomial general term uses the combination coefficient and complementary powers."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. What is the general term in (a+b)ⁿ?",
+      "options": [
+        "Tᵣ₊₁ = ⁿCᵣ aʳbʳ",
+        "Tᵣ = aⁿ+bⁿ",
+        "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ",
+        "Tᵣ = ⁿPᵣ aʳbⁿ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The binomial general term uses the combination coefficient and complementary powers.",
+        "correct": "The binomial general term uses the combination coefficient and complementary powers."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? What is the general term in (a+b)ⁿ?",
+      "options": [
+        "Tᵣ = ⁿPᵣ aʳbⁿ",
+        "Tᵣ₊₁ = ⁿCᵣ aʳbʳ",
+        "Tᵣ = aⁿ+bⁿ",
+        "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The binomial general term uses the combination coefficient and complementary powers.",
+        "correct": "The binomial general term uses the combination coefficient and complementary powers."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-19",
+      "sourceRow": 20,
+      "question": "What is the constant term in (x+1/x)²?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Expansion gives x²+2+1/x².",
+        "correct": "Expansion gives x²+2+1/x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. What is the constant term in (x+1/x)²?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Expansion gives x²+2+1/x².",
+        "correct": "Expansion gives x²+2+1/x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? What is the constant term in (x+1/x)²?",
+      "options": [
+        "4",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Expansion gives x²+2+1/x².",
+        "correct": "Expansion gives x²+2+1/x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. What is the constant term in (x+1/x)²?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Expansion gives x²+2+1/x².",
+        "correct": "Expansion gives x²+2+1/x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. What is the constant term in (x+1/x)²?",
+      "options": [
+        "4",
+        "1",
+        "0",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Expansion gives x²+2+1/x².",
+        "correct": "Expansion gives x²+2+1/x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? What is the constant term in (x+1/x)²?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Expansion gives x²+2+1/x².",
+        "correct": "Expansion gives x²+2+1/x²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-25",
+      "sourceRow": 26,
+      "question": "What is the middle term in (a+b)⁴?",
+      "options": [
+        "4a³b",
+        "4ab³",
+        "6a²b²",
+        "a⁴"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are five terms; the third is ⁴C₂a²b²=6a²b².",
+        "correct": "There are five terms; the third is ⁴C₂a²b²=6a²b²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. What is the middle term in (a+b)⁴?",
+      "options": [
+        "a⁴",
+        "4a³b",
+        "4ab³",
+        "6a²b²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are five terms; the third is ⁴C₂a²b²=6a²b².",
+        "correct": "There are five terms; the third is ⁴C₂a²b²=6a²b²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? What is the middle term in (a+b)⁴?",
+      "options": [
+        "4ab³",
+        "a⁴",
+        "6a²b²",
+        "4a³b"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are five terms; the third is ⁴C₂a²b²=6a²b².",
+        "correct": "There are five terms; the third is ⁴C₂a²b²=6a²b²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. What is the middle term in (a+b)⁴?",
+      "options": [
+        "a⁴",
+        "4a³b",
+        "4ab³",
+        "6a²b²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are five terms; the third is ⁴C₂a²b²=6a²b².",
+        "correct": "There are five terms; the third is ⁴C₂a²b²=6a²b²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. What is the middle term in (a+b)⁴?",
+      "options": [
+        "4a³b",
+        "4ab³",
+        "a⁴",
+        "6a²b²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are five terms; the third is ⁴C₂a²b²=6a²b².",
+        "correct": "There are five terms; the third is ⁴C₂a²b²=6a²b²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? What is the middle term in (a+b)⁴?",
+      "options": [
+        "4ab³",
+        "4a³b",
+        "6a²b²",
+        "a⁴"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are five terms; the third is ⁴C₂a²b²=6a²b².",
+        "correct": "There are five terms; the third is ⁴C₂a²b²=6a²b²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-31",
+      "sourceRow": 32,
+      "question": "What is the coefficient of x² in (1+x)⁴?",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The coefficient is ⁴C₂=6.",
+        "correct": "The coefficient is ⁴C₂=6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. What is the coefficient of x² in (1+x)⁴?",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coefficient is ⁴C₂=6.",
+        "correct": "The coefficient is ⁴C₂=6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? What is the coefficient of x² in (1+x)⁴?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coefficient is ⁴C₂=6.",
+        "correct": "The coefficient is ⁴C₂=6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. What is the coefficient of x² in (1+x)⁴?",
+      "options": [
+        "8",
+        "12",
+        "6",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The coefficient is ⁴C₂=6.",
+        "correct": "The coefficient is ⁴C₂=6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. What is the coefficient of x² in (1+x)⁴?",
+      "options": [
+        "8",
+        "12",
+        "6",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The coefficient is ⁴C₂=6.",
+        "correct": "The coefficient is ⁴C₂=6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? What is the coefficient of x² in (1+x)⁴?",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coefficient is ⁴C₂=6.",
+        "correct": "The coefficient is ⁴C₂=6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-37",
+      "sourceRow": 38,
+      "question": "Which coefficient appears in the expansion of (a+b)³ for ab²?",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coefficient is ³C₂=3.",
+        "correct": "The coefficient is ³C₂=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. Which coefficient appears in the expansion of (a+b)³ for ab²?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The coefficient is ³C₂=3.",
+        "correct": "The coefficient is ³C₂=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? Which coefficient appears in the expansion of (a+b)³ for ab²?",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coefficient is ³C₂=3.",
+        "correct": "The coefficient is ³C₂=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. Which coefficient appears in the expansion of (a+b)³ for ab²?",
+      "options": [
+        "6",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The coefficient is ³C₂=3.",
+        "correct": "The coefficient is ³C₂=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. Which coefficient appears in the expansion of (a+b)³ for ab²?",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coefficient is ³C₂=3.",
+        "correct": "The coefficient is ³C₂=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? Which coefficient appears in the expansion of (a+b)³ for ab²?",
+      "options": [
+        "2",
+        "6",
+        "1",
+        "3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The coefficient is ³C₂=3.",
+        "correct": "The coefficient is ³C₂=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-43",
+      "sourceRow": 44,
+      "question": "What is the first term in the expansion of (x+2)³ when arranged in descending powers of x?",
+      "options": [
+        "x³",
+        "12x",
+        "6x²",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The first term is x³.",
+        "correct": "The first term is x³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. What is the first term in the expansion of (x+2)³ when arranged in descending powers of x?",
+      "options": [
+        "8",
+        "x³",
+        "6x²",
+        "12x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The first term is x³.",
+        "correct": "The first term is x³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? What is the first term in the expansion of (x+2)³ when arranged in descending powers of x?",
+      "options": [
+        "x³",
+        "12x",
+        "6x²",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The first term is x³.",
+        "correct": "The first term is x³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. What is the first term in the expansion of (x+2)³ when arranged in descending powers of x?",
+      "options": [
+        "8",
+        "12x",
+        "6x²",
+        "x³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The first term is x³.",
+        "correct": "The first term is x³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. What is the first term in the expansion of (x+2)³ when arranged in descending powers of x?",
+      "options": [
+        "12x",
+        "x³",
+        "6x²",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The first term is x³.",
+        "correct": "The first term is x³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? What is the first term in the expansion of (x+2)³ when arranged in descending powers of x?",
+      "options": [
+        "8",
+        "6x²",
+        "x³",
+        "12x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The first term is x³.",
+        "correct": "The first term is x³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-49",
+      "sourceRow": 50,
+      "question": "What is the sum of the binomial coefficients in (1+x)⁵?",
+      "options": [
+        "16",
+        "25",
+        "64",
+        "32"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Setting x=1 gives (1+1)⁵=32.",
+        "correct": "Setting x=1 gives (1+1)⁵=32."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. What is the sum of the binomial coefficients in (1+x)⁵?",
+      "options": [
+        "64",
+        "16",
+        "32",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Setting x=1 gives (1+1)⁵=32.",
+        "correct": "Setting x=1 gives (1+1)⁵=32."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? What is the sum of the binomial coefficients in (1+x)⁵?",
+      "options": [
+        "16",
+        "64",
+        "25",
+        "32"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Setting x=1 gives (1+1)⁵=32.",
+        "correct": "Setting x=1 gives (1+1)⁵=32."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. What is the sum of the binomial coefficients in (1+x)⁵?",
+      "options": [
+        "64",
+        "16",
+        "32",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Setting x=1 gives (1+1)⁵=32.",
+        "correct": "Setting x=1 gives (1+1)⁵=32."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. What is the sum of the binomial coefficients in (1+x)⁵?",
+      "options": [
+        "25",
+        "16",
+        "64",
+        "32"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Setting x=1 gives (1+1)⁵=32.",
+        "correct": "Setting x=1 gives (1+1)⁵=32."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? What is the sum of the binomial coefficients in (1+x)⁵?",
+      "options": [
+        "25",
+        "64",
+        "32",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Setting x=1 gives (1+1)⁵=32.",
+        "correct": "Setting x=1 gives (1+1)⁵=32."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-55",
+      "sourceRow": 56,
+      "question": "For (x−1)³, what is the coefficient of x²?",
+      "options": [
+        "−3",
+        "3",
+        "1",
+        "−1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Expansion is x³−3x²+3x−1.",
+        "correct": "Expansion is x³−3x²+3x−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. For (x−1)³, what is the coefficient of x²?",
+      "options": [
+        "3",
+        "−3",
+        "1",
+        "−1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Expansion is x³−3x²+3x−1.",
+        "correct": "Expansion is x³−3x²+3x−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? For (x−1)³, what is the coefficient of x²?",
+      "options": [
+        "−1",
+        "1",
+        "−3",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Expansion is x³−3x²+3x−1.",
+        "correct": "Expansion is x³−3x²+3x−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. For (x−1)³, what is the coefficient of x²?",
+      "options": [
+        "3",
+        "−3",
+        "1",
+        "−1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Expansion is x³−3x²+3x−1.",
+        "correct": "Expansion is x³−3x²+3x−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. For (x−1)³, what is the coefficient of x²?",
+      "options": [
+        "3",
+        "1",
+        "−3",
+        "−1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Expansion is x³−3x²+3x−1.",
+        "correct": "Expansion is x³−3x²+3x−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-binomial-theorem-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? For (x−1)³, what is the coefficient of x²?",
+      "options": [
+        "−1",
+        "1",
+        "3",
+        "−3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Expansion is x³−3x²+3x−1.",
+        "correct": "Expansion is x³−3x²+3x−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Binomial Theorem"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

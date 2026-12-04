@@ -63,7 +63,7 @@ package views.actionitemviews.adaptive
                             {
                                 var entry:Object = _owner.context.assessmentHistory[i];
                                 var pct:Number = Math.max(0, Math.min(100, Number(entry.percentage)));
-                                var sourceLabel:String = String(entry.source) == "question_bank" ? "Question Bank" : "AI assessment";
+                                var sourceLabel:String = String(entry.source) == "ncert_question_bank" ? "NCERT Question Bank" : (String(entry.source) == "question_bank" ? "Question Bank" : "AI assessment");
                                 chartHtml += "<div style='margin:10px 0;padding:8px;border:1px solid #dce3ed;border-radius:8px'>" +
                                     "<b>Attempt " + (i + 1) + " · " + StringUtil.escapeHTML(sourceLabel) + "</b>" +
                                     "<div style='height:9px;background:#e8edf4;border-radius:8px;margin:6px 0;overflow:hidden'>" +
@@ -77,7 +77,7 @@ package views.actionitemviews.adaptive
                             addProgressHeading("Assessment review");
                             for each (var review:Object in _owner.context.assessmentHistory)
                             {
-                                var sourceName:String = String(review.source) == "question_bank" ? "Question Bank" : "AI assessment";
+                                var sourceName:String = String(review.source) == "ncert_question_bank" ? "NCERT Question Bank" : (String(review.source) == "question_bank" ? "Question Bank" : "AI assessment");
                                 var heading:HTMLText = new HTMLText();
                                 heading.percentWidth = 100;
                                 heading.html = "<b>" + StringUtil.escapeHTML(String(review.title || sourceName)) +

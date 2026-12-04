@@ -1,0 +1,4178 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.406Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Rational Numbers"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Rational Numbers/Rational Numbers.xlsx",
+    "sheet": "Rational Numbers"
+  },
+  "questionType": "MCQ",
+  "questionCount": 160,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-1",
+      "sourceRow": 2,
+      "question": "Which of these is a rational number?",
+      "options": [
+        "−7/9",
+        "√5",
+        "√2",
+        "π"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −7/9. A rational number can be expressed as a ratio of two integers with non-zero denominator.",
+        "correct": "Correct! A rational number can be expressed as a ratio of two integers with non-zero denominator."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-2",
+      "sourceRow": 3,
+      "question": "Which fraction represents the integer −4?",
+      "options": [
+        "−4/1",
+        "1/4",
+        "4/1",
+        "−1/4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −4/1. Every integer n can be written as n/1.",
+        "correct": "Correct! Every integer n can be written as n/1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Representation of rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-3",
+      "sourceRow": 4,
+      "question": "Which is greater: −2/3 or −3/4?",
+      "options": [
+        "They are equal",
+        "−3/4",
+        "Cannot be compared",
+        "−2/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −2/3. −2/3 is approximately −0.667, which is greater than −0.75.",
+        "correct": "Correct! −2/3 is approximately −0.667, which is greater than −0.75."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-4",
+      "sourceRow": 5,
+      "question": "What is 1/2 + (−1/3)?",
+      "options": [
+        "−1/6",
+        "5/6",
+        "1/6",
+        "−5/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1/6. 3/6 − 2/6 = 1/6.",
+        "correct": "Correct! 3/6 − 2/6 = 1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-5",
+      "sourceRow": 6,
+      "question": "What is (−3/5) × (10/9)?",
+      "options": [
+        "−2/3",
+        "6/5",
+        "−6/5",
+        "2/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −2/3. Multiply and simplify: −30/45 = −2/3.",
+        "correct": "Correct! Multiply and simplify: −30/45 = −2/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-6",
+      "sourceRow": 7,
+      "question": "What is (−4/7) ÷ (2/3)?",
+      "options": [
+        "−6/7",
+        "−8/21",
+        "−7/6",
+        "6/7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −6/7. Multiply by reciprocal: −4/7 × 3/2 = −6/7.",
+        "correct": "Correct! Multiply by reciprocal: −4/7 × 3/2 = −6/7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-7",
+      "sourceRow": 8,
+      "question": "What is the additive inverse of 5/8?",
+      "options": [
+        "−8/5",
+        "8/5",
+        "−5/8",
+        "5/8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −5/8. A number and its additive inverse sum to zero.",
+        "correct": "Correct! A number and its additive inverse sum to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-8",
+      "sourceRow": 9,
+      "question": "What is the multiplicative inverse of −3/7?",
+      "options": [
+        "−7/3",
+        "−3/7",
+        "3/7",
+        "7/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −7/3. Interchange numerator and denominator, retaining the negative sign.",
+        "correct": "Correct! Interchange numerator and denominator, retaining the negative sign."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplicative inverse"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-9",
+      "sourceRow": 10,
+      "question": "Which rational number lies between 1/3 and 1/2?",
+      "options": [
+        "2/3",
+        "3/4",
+        "5/12",
+        "1/4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5/12. 5/12 is approximately 0.417, between 0.333 and 0.5.",
+        "correct": "Correct! 5/12 is approximately 0.417, between 0.333 and 0.5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rational numbers on number line"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Reasoning",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-10",
+      "sourceRow": 11,
+      "question": "What is the standard form of −12/18?",
+      "options": [
+        "−3/2",
+        "−6/9",
+        "2/3",
+        "−2/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −2/3. Divide numerator and denominator by 6.",
+        "correct": "Correct! Divide numerator and denominator by 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-11",
+      "sourceRow": 12,
+      "question": "Which statement is true for rational numbers a and b?",
+      "options": [
+        "a + b is rational",
+        "a/b is irrational",
+        "a × b is never an integer",
+        "a ÷ b is always defined"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is a + b is rational. Rational numbers are closed under addition, subtraction and multiplication; division is defined when b is non-zero.",
+        "correct": "Correct! Rational numbers are closed under addition, subtraction and multiplication; division is defined when b is non-zero."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Closure properties"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-12",
+      "sourceRow": 13,
+      "question": "Which rational number is equal to 0.125?",
+      "options": [
+        "1/8",
+        "1/4",
+        "1/5",
+        "1/10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1/8. 0.125 = 125/1000 = 1/8.",
+        "correct": "Correct! 0.125 = 125/1000 = 1/8."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Decimal representation of rational numbers"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-13",
+      "sourceRow": 14,
+      "question": "Evaluate 4/6 − 1/5.",
+      "options": [
+        "7/15",
+        "13/15",
+        "-7/15",
+        "2/15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7/15. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-14",
+      "sourceRow": 15,
+      "question": "Evaluate 2/6 − 5/8.",
+      "options": [
+        "-7/24",
+        "23/24",
+        "5/24",
+        "7/24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -7/24. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-15",
+      "sourceRow": 16,
+      "question": "Evaluate 3/4 − 9/2.",
+      "options": [
+        "-15/4",
+        "15/4",
+        "27/8",
+        "21/4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -15/4. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-16",
+      "sourceRow": 17,
+      "question": "Evaluate 1/5 − 2/9.",
+      "options": [
+        "1/45",
+        "2/45",
+        "-1/45",
+        "19/45"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -1/45. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-17",
+      "sourceRow": 18,
+      "question": "Evaluate 3/9 − 4/3.",
+      "options": [
+        "5/3",
+        "1/1",
+        "-1/1",
+        "4/9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -1/1. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-18",
+      "sourceRow": 19,
+      "question": "Evaluate 1/3 − 3/8.",
+      "options": [
+        "1/8",
+        "17/24",
+        "-1/24",
+        "1/24"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -1/24. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-19",
+      "sourceRow": 20,
+      "question": "Evaluate 1/3 − 9/9.",
+      "options": [
+        "2/3",
+        "-2/3",
+        "1/3",
+        "4/3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -2/3. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-20",
+      "sourceRow": 21,
+      "question": "Evaluate 1/7 − 8/9.",
+      "options": [
+        "-47/63",
+        "65/63",
+        "8/63",
+        "47/63"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -47/63. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-21",
+      "sourceRow": 22,
+      "question": "Evaluate 8/8 − 1/8.",
+      "options": [
+        "1/8",
+        "9/8",
+        "-7/8",
+        "7/8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7/8. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-22",
+      "sourceRow": 23,
+      "question": "Evaluate 7/9 − 1/4.",
+      "options": [
+        "7/36",
+        "-19/36",
+        "37/36",
+        "19/36"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 19/36. Find a common denominator, subtract, and reduce to standard form.",
+        "correct": "Correct! Find a common denominator, subtract, and reduce to standard form."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-23",
+      "sourceRow": 24,
+      "question": "Express 6/7 in standard form.",
+      "options": [
+        "Choice 1",
+        "7/6",
+        "-6/7",
+        "6/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6/7. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-24",
+      "sourceRow": 25,
+      "question": "Express 6/8 in standard form.",
+      "options": [
+        "4/3",
+        "6/8",
+        "-3/4",
+        "3/4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3/4. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-25",
+      "sourceRow": 26,
+      "question": "Express -7/7 in standard form.",
+      "options": [
+        "-1/1",
+        "1/-1",
+        "-7/7",
+        "1/1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -1/1. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-26",
+      "sourceRow": 27,
+      "question": "Express -12/8 in standard form.",
+      "options": [
+        "-3/2",
+        "3/2",
+        "2/-3",
+        "-12/8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -3/2. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-27",
+      "sourceRow": 28,
+      "question": "Express -12/9 in standard form.",
+      "options": [
+        "3/-4",
+        "-12/9",
+        "-4/3",
+        "4/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -4/3. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-28",
+      "sourceRow": 29,
+      "question": "Express 10/9 in standard form.",
+      "options": [
+        "10/9",
+        "-10/9",
+        "9/10",
+        "Choice 1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 10/9. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-29",
+      "sourceRow": 30,
+      "question": "Express 12/7 in standard form.",
+      "options": [
+        "Choice 1",
+        "7/12",
+        "-12/7",
+        "12/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 12/7. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-30",
+      "sourceRow": 31,
+      "question": "Express 12/4 in standard form.",
+      "options": [
+        "12/4",
+        "1/3",
+        "3/1",
+        "-3/1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3/1. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-31",
+      "sourceRow": 32,
+      "question": "Express 3/3 in standard form.",
+      "options": [
+        "-1/1",
+        "3/3",
+        "1/1",
+        "Choice 1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1/1. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-32",
+      "sourceRow": 33,
+      "question": "Express 4/3 in standard form.",
+      "options": [
+        "3/4",
+        "4/3",
+        "Choice 1",
+        "-4/3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4/3. Divide numerator and denominator by their greatest common divisor.",
+        "correct": "Correct! Divide numerator and denominator by their greatest common divisor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Standard form of rational numbers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-33",
+      "sourceRow": 34,
+      "question": "Find the sum of 2/3 and 4/4.",
+      "options": [
+        "10/3",
+        "5/3",
+        "7/6",
+        "8/3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-34",
+      "sourceRow": 35,
+      "question": "Which integer lies exactly halfway between 3 and 5?",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-35",
+      "sourceRow": 36,
+      "question": "Which fraction is equivalent to 4/5?",
+      "options": [
+        "20/25",
+        "9/10",
+        "4/10",
+        "20/5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-36",
+      "sourceRow": 37,
+      "question": "Find the sum of 5/6 and 5/3.",
+      "options": [
+        "2/1",
+        "7/2",
+        "5/1",
+        "5/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-37",
+      "sourceRow": 38,
+      "question": "Which integer lies exactly halfway between 6 and 8?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-38",
+      "sourceRow": 39,
+      "question": "Which fraction is equivalent to 7/8?",
+      "options": [
+        "28/8",
+        "7/12",
+        "28/32",
+        "11/12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-39",
+      "sourceRow": 40,
+      "question": "Find the sum of 8/2 and 6/2.",
+      "options": [
+        "7/1",
+        "8/1",
+        "13/2",
+        "14/1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-40",
+      "sourceRow": 41,
+      "question": "Which integer lies exactly halfway between 9 and 11?",
+      "options": [
+        "12",
+        "9",
+        "11",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-41",
+      "sourceRow": 42,
+      "question": "Which fraction is equivalent to 1/4?",
+      "options": [
+        "3/4",
+        "1/7",
+        "3/12",
+        "4/7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-42",
+      "sourceRow": 43,
+      "question": "Find the sum of 2/5 and 7/8.",
+      "options": [
+        "51/20",
+        "31/40",
+        "91/40",
+        "51/40"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-43",
+      "sourceRow": 44,
+      "question": "Which integer lies exactly halfway between 3 and 5?",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-44",
+      "sourceRow": 45,
+      "question": "Which fraction is equivalent to 4/7?",
+      "options": [
+        "8/7",
+        "8/14",
+        "6/9",
+        "4/9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-45",
+      "sourceRow": 46,
+      "question": "Find the sum of 5/8 and 8/7.",
+      "options": [
+        "71/56",
+        "99/56",
+        "99/28",
+        "155/56"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-46",
+      "sourceRow": 47,
+      "question": "Which integer lies exactly halfway between 6 and 8?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-47",
+      "sourceRow": 48,
+      "question": "Which fraction is equivalent to 7/3?",
+      "options": [
+        "12/8",
+        "7/8",
+        "35/15",
+        "35/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-48",
+      "sourceRow": 49,
+      "question": "Find the sum of 8/4 and 1/6.",
+      "options": [
+        "5/3",
+        "19/6",
+        "13/3",
+        "13/6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-49",
+      "sourceRow": 50,
+      "question": "Which integer lies exactly halfway between 9 and 11?",
+      "options": [
+        "12",
+        "9",
+        "11",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-50",
+      "sourceRow": 51,
+      "question": "Which fraction is equivalent to 1/6?",
+      "options": [
+        "1/10",
+        "5/10",
+        "4/24",
+        "4/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-51",
+      "sourceRow": 52,
+      "question": "Find the sum of 2/7 and 2/5.",
+      "options": [
+        "59/35",
+        "48/35",
+        "13/70",
+        "24/35"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-52",
+      "sourceRow": 53,
+      "question": "Which integer lies exactly halfway between 3 and 5?",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-53",
+      "sourceRow": 54,
+      "question": "Which fraction is equivalent to 4/2?",
+      "options": [
+        "4/5",
+        "12/2",
+        "12/6",
+        "7/5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-54",
+      "sourceRow": 55,
+      "question": "Find the sum of 5/3 and 3/4.",
+      "options": [
+        "41/12",
+        "29/12",
+        "23/12",
+        "29/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-55",
+      "sourceRow": 56,
+      "question": "Which integer lies exactly halfway between 6 and 8?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-56",
+      "sourceRow": 57,
+      "question": "Which fraction is equivalent to 7/5?",
+      "options": [
+        "14/5",
+        "7/7",
+        "14/10",
+        "9/7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-57",
+      "sourceRow": 58,
+      "question": "Find the sum of 8/6 and 4/3.",
+      "options": [
+        "16/3",
+        "13/6",
+        "11/3",
+        "8/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-58",
+      "sourceRow": 59,
+      "question": "Which integer lies exactly halfway between 9 and 11?",
+      "options": [
+        "12",
+        "9",
+        "11",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-59",
+      "sourceRow": 60,
+      "question": "Which fraction is equivalent to 1/8?",
+      "options": [
+        "5/40",
+        "6/13",
+        "1/13",
+        "5/8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-60",
+      "sourceRow": 61,
+      "question": "Find the sum of 2/2 and 5/2.",
+      "options": [
+        "9/2",
+        "7/2",
+        "7/1",
+        "3/1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-61",
+      "sourceRow": 62,
+      "question": "Which integer lies exactly halfway between 3 and 5?",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-62",
+      "sourceRow": 63,
+      "question": "Which fraction is equivalent to 4/4?",
+      "options": [
+        "4/8",
+        "16/16",
+        "8/8",
+        "16/4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-63",
+      "sourceRow": 64,
+      "question": "Find the sum of 5/5 and 6/8.",
+      "options": [
+        "7/4",
+        "11/4",
+        "7/2",
+        "5/4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-64",
+      "sourceRow": 65,
+      "question": "Which integer lies exactly halfway between 6 and 8?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-65",
+      "sourceRow": 66,
+      "question": "Which fraction is equivalent to 7/7?",
+      "options": [
+        "10/10",
+        "7/10",
+        "21/21",
+        "21/7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-66",
+      "sourceRow": 67,
+      "question": "Find the sum of 8/8 and 7/7.",
+      "options": [
+        "3/2",
+        "4/1",
+        "2/1",
+        "3/1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-67",
+      "sourceRow": 68,
+      "question": "Which integer lies exactly halfway between 9 and 11?",
+      "options": [
+        "12",
+        "9",
+        "11",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-68",
+      "sourceRow": 69,
+      "question": "Which fraction is equivalent to 1/3?",
+      "options": [
+        "3/5",
+        "2/6",
+        "1/5",
+        "2/3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-69",
+      "sourceRow": 70,
+      "question": "Find the sum of 2/4 and 8/6.",
+      "options": [
+        "11/6",
+        "11/3",
+        "17/6",
+        "4/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-70",
+      "sourceRow": 71,
+      "question": "Which integer lies exactly halfway between 3 and 5?",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-71",
+      "sourceRow": 72,
+      "question": "Which fraction is equivalent to 4/6?",
+      "options": [
+        "9/11",
+        "4/11",
+        "20/30",
+        "20/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-72",
+      "sourceRow": 73,
+      "question": "Find the sum of 5/7 and 1/5.",
+      "options": [
+        "32/35",
+        "67/35",
+        "29/70",
+        "64/35"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-73",
+      "sourceRow": 74,
+      "question": "What is the additive inverse of 2/3?",
+      "options": [
+        "-3/2",
+        "3/2",
+        "2/3",
+        "-2/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-74",
+      "sourceRow": 75,
+      "question": "Which number is greater: 3/4 or 8/7?",
+      "options": [
+        "1",
+        "0",
+        "3/4",
+        "8/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-75",
+      "sourceRow": 76,
+      "question": "Subtract 4/3 from 4/5.",
+      "options": [
+        "-8/15",
+        "32/15",
+        "7/15",
+        "-23/15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-76",
+      "sourceRow": 77,
+      "question": "What is the additive inverse of 5/6?",
+      "options": [
+        "6/5",
+        "-5/6",
+        "-6/5",
+        "5/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-77",
+      "sourceRow": 78,
+      "question": "Which number is greater: 6/7 or 3/7?",
+      "options": [
+        "1",
+        "3/7",
+        "6/7",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-78",
+      "sourceRow": 79,
+      "question": "Subtract 6/3 from 7/8.",
+      "options": [
+        "-17/8",
+        "-1/8",
+        "-9/8",
+        "23/8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-79",
+      "sourceRow": 80,
+      "question": "What is the additive inverse of 8/2?",
+      "options": [
+        "-2/8",
+        "8/2",
+        "-8/2",
+        "2/8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-80",
+      "sourceRow": 81,
+      "question": "Which number is greater: 1/3 or 5/7?",
+      "options": [
+        "1",
+        "1/3",
+        "0",
+        "5/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-81",
+      "sourceRow": 82,
+      "question": "Subtract 8/3 from 2/4.",
+      "options": [
+        "-13/6",
+        "-19/6",
+        "19/6",
+        "-7/6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-82",
+      "sourceRow": 83,
+      "question": "What is the additive inverse of 3/5?",
+      "options": [
+        "-3/5",
+        "5/3",
+        "3/5",
+        "-5/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-83",
+      "sourceRow": 84,
+      "question": "Which number is greater: 4/6 or 7/7?",
+      "options": [
+        "1",
+        "7/7",
+        "0",
+        "4/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-84",
+      "sourceRow": 85,
+      "question": "Subtract 3/3 from 5/7.",
+      "options": [
+        "-2/7",
+        "-9/7",
+        "5/7",
+        "12/7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-85",
+      "sourceRow": 86,
+      "question": "What is the additive inverse of 6/8?",
+      "options": [
+        "6/8",
+        "8/6",
+        "-8/6",
+        "-6/8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-86",
+      "sourceRow": 87,
+      "question": "Which number is greater: 7/2 or 2/7?",
+      "options": [
+        "2/7",
+        "0",
+        "1",
+        "7/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-87",
+      "sourceRow": 88,
+      "question": "Subtract 5/3 from 8/3.",
+      "options": [
+        "2/1",
+        "1/1",
+        "13/3",
+        "0/1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-88",
+      "sourceRow": 89,
+      "question": "What is the additive inverse of 1/4?",
+      "options": [
+        "-4/1",
+        "4/1",
+        "1/4",
+        "-1/4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-89",
+      "sourceRow": 90,
+      "question": "Which number is greater: 2/5 or 4/7?",
+      "options": [
+        "2/5",
+        "0",
+        "1",
+        "4/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-90",
+      "sourceRow": 91,
+      "question": "Subtract 7/3 from 3/6.",
+      "options": [
+        "-5/6",
+        "-11/6",
+        "17/6",
+        "-17/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-91",
+      "sourceRow": 92,
+      "question": "What is the additive inverse of 4/7?",
+      "options": [
+        "7/4",
+        "-4/7",
+        "-7/4",
+        "4/7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-92",
+      "sourceRow": 93,
+      "question": "Which number is greater: 5/8 or 6/7?",
+      "options": [
+        "5/8",
+        "0",
+        "1",
+        "6/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-93",
+      "sourceRow": 94,
+      "question": "Subtract 2/3 from 6/2.",
+      "options": [
+        "11/3",
+        "4/3",
+        "7/3",
+        "10/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-94",
+      "sourceRow": 95,
+      "question": "What is the additive inverse of 7/3?",
+      "options": [
+        "-3/7",
+        "7/3",
+        "-7/3",
+        "3/7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-95",
+      "sourceRow": 96,
+      "question": "Which number is greater: 8/4 or 8/7?",
+      "options": [
+        "1",
+        "0",
+        "8/4",
+        "8/7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-96",
+      "sourceRow": 97,
+      "question": "Subtract 4/3 from 1/5.",
+      "options": [
+        "23/15",
+        "-32/15",
+        "-17/15",
+        "-2/15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-97",
+      "sourceRow": 98,
+      "question": "What is the additive inverse of 2/6?",
+      "options": [
+        "-2/6",
+        "6/2",
+        "2/6",
+        "-6/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-98",
+      "sourceRow": 99,
+      "question": "Which number is greater: 3/7 or 3/7?",
+      "options": [
+        "3/7",
+        "3/7",
+        "1",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-99",
+      "sourceRow": 100,
+      "question": "Subtract 6/3 from 4/8.",
+      "options": [
+        "-1/2",
+        "-3/2",
+        "5/2",
+        "-5/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-100",
+      "sourceRow": 101,
+      "question": "What is the additive inverse of 5/2?",
+      "options": [
+        "5/2",
+        "2/5",
+        "-5/2",
+        "-2/5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-101",
+      "sourceRow": 102,
+      "question": "Which number is greater: 6/3 or 5/7?",
+      "options": [
+        "5/7",
+        "1",
+        "6/3",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-102",
+      "sourceRow": 103,
+      "question": "Subtract 8/3 from 7/4.",
+      "options": [
+        "-11/12",
+        "-23/12",
+        "53/12",
+        "1/12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-103",
+      "sourceRow": 104,
+      "question": "What is the additive inverse of 8/5?",
+      "options": [
+        "8/5",
+        "-5/8",
+        "5/8",
+        "-8/5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-104",
+      "sourceRow": 105,
+      "question": "Which number is greater: 1/6 or 7/7?",
+      "options": [
+        "1/6",
+        "1",
+        "7/7",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-105",
+      "sourceRow": 106,
+      "question": "Subtract 3/3 from 2/7.",
+      "options": [
+        "-12/7",
+        "2/7",
+        "-5/7",
+        "9/7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-106",
+      "sourceRow": 107,
+      "question": "What is the additive inverse of 3/8?",
+      "options": [
+        "8/3",
+        "-3/8",
+        "-8/3",
+        "3/8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-107",
+      "sourceRow": 108,
+      "question": "Which number is greater: 4/2 or 2/7?",
+      "options": [
+        "2/7",
+        "4/2",
+        "0",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-108",
+      "sourceRow": 109,
+      "question": "Subtract 5/3 from 5/3.",
+      "options": [
+        "0/1",
+        "10/3",
+        "1/1",
+        "-1/1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-109",
+      "sourceRow": 110,
+      "question": "What is the additive inverse of 6/4?",
+      "options": [
+        "-4/6",
+        "6/4",
+        "-6/4",
+        "4/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-110",
+      "sourceRow": 111,
+      "question": "Which number is greater: 7/5 or 4/7?",
+      "options": [
+        "1",
+        "4/7",
+        "7/5",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-111",
+      "sourceRow": 112,
+      "question": "Subtract 7/3 from 8/6.",
+      "options": [
+        "-2/1",
+        "0/1",
+        "-1/1",
+        "11/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-112",
+      "sourceRow": 113,
+      "question": "What is the additive inverse of 1/7?",
+      "options": [
+        "-1/7",
+        "7/1",
+        "1/7",
+        "-7/1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-113",
+      "sourceRow": 114,
+      "question": "Which number is greater: 2/8 or 6/7?",
+      "options": [
+        "1",
+        "2/8",
+        "6/7",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-114",
+      "sourceRow": 115,
+      "question": "Subtract 2/3 from 3/2.",
+      "options": [
+        "-1/6",
+        "11/6",
+        "5/6",
+        "13/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-115",
+      "sourceRow": 116,
+      "question": "What is the additive inverse of 4/3?",
+      "options": [
+        "4/3",
+        "3/4",
+        "-4/3",
+        "-3/4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-116",
+      "sourceRow": 117,
+      "question": "Which number is greater: 5/4 or 8/7?",
+      "options": [
+        "1",
+        "5/4",
+        "0",
+        "8/7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-117",
+      "sourceRow": 118,
+      "question": "Subtract 4/3 from 6/5.",
+      "options": [
+        "-2/15",
+        "-17/15",
+        "13/15",
+        "38/15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-118",
+      "sourceRow": 119,
+      "question": "What is the additive inverse of 7/6?",
+      "options": [
+        "7/6",
+        "-6/7",
+        "6/7",
+        "-7/6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-119",
+      "sourceRow": 120,
+      "question": "Which number is greater: 8/7 or 3/7?",
+      "options": [
+        "3/7",
+        "0",
+        "1",
+        "8/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-120",
+      "sourceRow": 121,
+      "question": "Subtract 6/3 from 1/8.",
+      "options": [
+        "-15/8",
+        "-23/8",
+        "-7/8",
+        "17/8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-121",
+      "sourceRow": 122,
+      "question": "What is the additive inverse of 2/2?",
+      "options": [
+        "2/2",
+        "2/2",
+        "-2/2",
+        "-2/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-122",
+      "sourceRow": 123,
+      "question": "Which number is greater: 3/3 or 5/7?",
+      "options": [
+        "5/7",
+        "0",
+        "1",
+        "3/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-123",
+      "sourceRow": 124,
+      "question": "Subtract 8/3 from 4/4.",
+      "options": [
+        "-2/3",
+        "-5/3",
+        "11/3",
+        "-8/3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-124",
+      "sourceRow": 125,
+      "question": "What is the additive inverse of 5/5?",
+      "options": [
+        "-5/5",
+        "5/5",
+        "-5/5",
+        "5/5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-125",
+      "sourceRow": 126,
+      "question": "Which number is greater: 6/6 or 7/7?",
+      "options": [
+        "6/6",
+        "0",
+        "1",
+        "7/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-126",
+      "sourceRow": 127,
+      "question": "Subtract 3/3 from 7/7.",
+      "options": [
+        "2/1",
+        "-1/1",
+        "1/1",
+        "0/1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-127",
+      "sourceRow": 128,
+      "question": "What is the additive inverse of 8/8?",
+      "options": [
+        "8/8",
+        "-8/8",
+        "8/8",
+        "-8/8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-128",
+      "sourceRow": 129,
+      "question": "Which number is greater: 1/2 or 2/7?",
+      "options": [
+        "1/2",
+        "1",
+        "2/7",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-129",
+      "sourceRow": 130,
+      "question": "Subtract 5/3 from 2/3.",
+      "options": [
+        "7/3",
+        "-2/1",
+        "-1/1",
+        "0/1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-130",
+      "sourceRow": 131,
+      "question": "What is the additive inverse of 3/4?",
+      "options": [
+        "3/4",
+        "4/3",
+        "-3/4",
+        "-4/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-131",
+      "sourceRow": 132,
+      "question": "Which number is greater: 4/5 or 4/7?",
+      "options": [
+        "4/7",
+        "4/5",
+        "1",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-132",
+      "sourceRow": 133,
+      "question": "Subtract 7/3 from 5/6.",
+      "options": [
+        "-1/2",
+        "-3/2",
+        "19/6",
+        "-5/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-133",
+      "sourceRow": 134,
+      "question": "What is the additive inverse of 6/7?",
+      "options": [
+        "6/7",
+        "-7/6",
+        "7/6",
+        "-6/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-134",
+      "sourceRow": 135,
+      "question": "Which number is greater: 7/8 or 6/7?",
+      "options": [
+        "6/7",
+        "0",
+        "7/8",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-135",
+      "sourceRow": 136,
+      "question": "Subtract 2/3 from 8/2.",
+      "options": [
+        "7/3",
+        "13/3",
+        "10/3",
+        "14/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-136",
+      "sourceRow": 137,
+      "question": "What is the additive inverse of 1/3?",
+      "options": [
+        "3/1",
+        "1/3",
+        "-3/1",
+        "-1/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-137",
+      "sourceRow": 138,
+      "question": "Which number is greater: 2/4 or 8/7?",
+      "options": [
+        "2/4",
+        "1",
+        "8/7",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-138",
+      "sourceRow": 139,
+      "question": "Subtract 4/3 from 3/5.",
+      "options": [
+        "-26/15",
+        "4/15",
+        "-11/15",
+        "29/15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-139",
+      "sourceRow": 140,
+      "question": "What is the additive inverse of 4/6?",
+      "options": [
+        "-6/4",
+        "4/6",
+        "-4/6",
+        "6/4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-140",
+      "sourceRow": 141,
+      "question": "Which number is greater: 5/7 or 3/7?",
+      "options": [
+        "1",
+        "0",
+        "3/7",
+        "5/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-141",
+      "sourceRow": 142,
+      "question": "Subtract 6/3 from 6/8.",
+      "options": [
+        "-1/4",
+        "11/4",
+        "-9/4",
+        "-5/4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-142",
+      "sourceRow": 143,
+      "question": "What is the additive inverse of 7/2?",
+      "options": [
+        "2/7",
+        "7/2",
+        "-7/2",
+        "-2/7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-143",
+      "sourceRow": 144,
+      "question": "Which number is greater: 8/3 or 5/7?",
+      "options": [
+        "1",
+        "5/7",
+        "8/3",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-144",
+      "sourceRow": 145,
+      "question": "Subtract 8/3 from 1/4.",
+      "options": [
+        "-29/12",
+        "35/12",
+        "-17/12",
+        "-41/12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-145",
+      "sourceRow": 146,
+      "question": "What is the additive inverse of 2/5?",
+      "options": [
+        "2/5",
+        "5/2",
+        "-2/5",
+        "-5/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-146",
+      "sourceRow": 147,
+      "question": "Which number is greater: 3/6 or 7/7?",
+      "options": [
+        "1",
+        "3/6",
+        "7/7",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-147",
+      "sourceRow": 148,
+      "question": "Subtract 3/3 from 4/7.",
+      "options": [
+        "-3/7",
+        "-10/7",
+        "11/7",
+        "4/7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-148",
+      "sourceRow": 149,
+      "question": "Which number is greater: 6/2 or 2/7?",
+      "options": [
+        "1",
+        "2/7",
+        "0",
+        "6/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-149",
+      "sourceRow": 150,
+      "question": "Subtract 5/3 from 7/3.",
+      "options": [
+        "2/3",
+        "-1/3",
+        "5/3",
+        "4/1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-150",
+      "sourceRow": 151,
+      "question": "What is the additive inverse of 8/4?",
+      "options": [
+        "4/8",
+        "8/4",
+        "-4/8",
+        "-8/4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-151",
+      "sourceRow": 152,
+      "question": "Which number is greater: 1/5 or 4/7?",
+      "options": [
+        "1",
+        "1/5",
+        "0",
+        "4/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-152",
+      "sourceRow": 153,
+      "question": "Subtract 7/3 from 2/6.",
+      "options": [
+        "-2/1",
+        "-3/1",
+        "-1/1",
+        "8/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-153",
+      "sourceRow": 154,
+      "question": "What is the additive inverse of 3/7?",
+      "options": [
+        "-7/3",
+        "3/7",
+        "-3/7",
+        "7/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-154",
+      "sourceRow": 155,
+      "question": "Which number is greater: 4/8 or 6/7?",
+      "options": [
+        "4/8",
+        "0",
+        "1",
+        "6/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-155",
+      "sourceRow": 156,
+      "question": "Subtract 2/3 from 5/2.",
+      "options": [
+        "17/6",
+        "19/6",
+        "5/6",
+        "11/6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-156",
+      "sourceRow": 157,
+      "question": "What is the additive inverse of 6/3?",
+      "options": [
+        "3/6",
+        "6/3",
+        "-6/3",
+        "-3/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-157",
+      "sourceRow": 158,
+      "question": "Which number is greater: 7/4 or 8/7?",
+      "options": [
+        "8/7",
+        "0",
+        "1",
+        "7/4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-158",
+      "sourceRow": 159,
+      "question": "Subtract 4/3 from 8/5.",
+      "options": [
+        "44/15",
+        "-11/15",
+        "19/15",
+        "4/15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-159",
+      "sourceRow": 160,
+      "question": "What is the additive inverse of 1/6?",
+      "options": [
+        "1/6",
+        "6/1",
+        "-1/6",
+        "-6/1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-rational-numbers-160",
+      "sourceRow": 161,
+      "question": "Which number is greater: 2/7 or 3/7?",
+      "options": [
+        "0",
+        "1",
+        "2/7",
+        "3/7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "rational number operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.802Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Science",
+    "topic": "Gravitation"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Science/Gravitation/Gravitation.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-science-gravitation-1",
+      "sourceRow": 2,
+      "question": "Which statement correctly describes universal gravitation?",
+      "options": [
+        "magnetic force only",
+        "friction only",
+        "electrostatic force only",
+        "gravitational force"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Every object in the universe attracts every other object with a gravitational force."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-2",
+      "sourceRow": 3,
+      "question": "Which statement correctly describes gravitational force factors?",
+      "options": [
+        "sum of masses only",
+        "temperature only",
+        "masses and inverse square of distance",
+        "distance squared only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Gravitational force increases with the product of the masses and decreases with the square of their separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-3",
+      "sourceRow": 4,
+      "question": "Which statement correctly describes free fall?",
+      "options": [
+        "friction only",
+        "gravity and a strong applied push",
+        "gravity only",
+        "magnetic force only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object is in free fall when gravity is the only force acting on it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "free fall"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-4",
+      "sourceRow": 5,
+      "question": "Which statement correctly describes acceleration due to gravity?",
+      "options": [
+        "1.8 m/s²",
+        "98 m/s²",
+        "9.8 m/s²",
+        "0.98 m/s²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Near Earth's surface, acceleration due to gravity is approximately 9.8 m/s²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravity"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-5",
+      "sourceRow": 6,
+      "question": "Which statement correctly describes mass?",
+      "options": [
+        "gravitational force on an object",
+        "amount of matter",
+        "volume of the object",
+        "weight divided by area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is the amount of matter in an object and remains constant when location changes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly describes weight?",
+      "options": [
+        "inertia",
+        "amount of matter",
+        "density",
+        "gravitational force"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Weight is the gravitational force acting on an object."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-7",
+      "sourceRow": 8,
+      "question": "Which statement correctly describes thrust?",
+      "options": [
+        "mass per unit volume",
+        "perpendicular force",
+        "force parallel to a surface only",
+        "work per unit time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Thrust is the force acting perpendicular to a surface."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-8",
+      "sourceRow": 9,
+      "question": "Which statement correctly describes pressure?",
+      "options": [
+        "thrust per unit area",
+        "area per unit thrust",
+        "mass × acceleration",
+        "distance per time"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Pressure is thrust per unit area."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-9",
+      "sourceRow": 10,
+      "question": "Which statement correctly describes buoyancy?",
+      "options": [
+        "tension",
+        "buoyant force",
+        "magnetic force",
+        "friction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The upward force exerted by a fluid on an immersed object is called buoyant force."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-10",
+      "sourceRow": 11,
+      "question": "Which statement correctly describes Archimedes' principle?",
+      "options": [
+        "weight of fluid displaced",
+        "density of air only",
+        "mass of the body only",
+        "volume of the container"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An immersed body experiences an upthrust equal to the weight of the fluid displaced."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-11",
+      "sourceRow": 12,
+      "question": "A student is revising universal gravitation. Which option is scientifically accurate?",
+      "options": [
+        "electrostatic force only",
+        "gravitational force",
+        "magnetic force only",
+        "friction only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Every object in the universe attracts every other object with a gravitational force."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-12",
+      "sourceRow": 13,
+      "question": "A student is revising gravitational force factors. Which option is scientifically accurate?",
+      "options": [
+        "masses and inverse square of distance",
+        "distance squared only",
+        "sum of masses only",
+        "temperature only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Gravitational force increases with the product of the masses and decreases with the square of their separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-13",
+      "sourceRow": 14,
+      "question": "A student is revising free fall. Which option is scientifically accurate?",
+      "options": [
+        "magnetic force only",
+        "gravity and a strong applied push",
+        "friction only",
+        "gravity only"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object is in free fall when gravity is the only force acting on it."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "free fall"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-14",
+      "sourceRow": 15,
+      "question": "A student is revising acceleration due to gravity. Which option is scientifically accurate?",
+      "options": [
+        "0.98 m/s²",
+        "98 m/s²",
+        "9.8 m/s²",
+        "1.8 m/s²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Near Earth's surface, acceleration due to gravity is approximately 9.8 m/s²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravity"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-15",
+      "sourceRow": 16,
+      "question": "A student is revising mass. Which option is scientifically accurate?",
+      "options": [
+        "amount of matter",
+        "weight divided by area",
+        "gravitational force on an object",
+        "volume of the object"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is the amount of matter in an object and remains constant when location changes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-16",
+      "sourceRow": 17,
+      "question": "A student is revising weight. Which option is scientifically accurate?",
+      "options": [
+        "inertia",
+        "density",
+        "gravitational force",
+        "amount of matter"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Weight is the gravitational force acting on an object."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-17",
+      "sourceRow": 18,
+      "question": "A student is revising thrust. Which option is scientifically accurate?",
+      "options": [
+        "force parallel to a surface only",
+        "perpendicular force",
+        "work per unit time",
+        "mass per unit volume"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Thrust is the force acting perpendicular to a surface."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-18",
+      "sourceRow": 19,
+      "question": "A student is revising pressure. Which option is scientifically accurate?",
+      "options": [
+        "thrust per unit area",
+        "mass × acceleration",
+        "distance per time",
+        "area per unit thrust"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Pressure is thrust per unit area."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-19",
+      "sourceRow": 20,
+      "question": "A student is revising buoyancy. Which option is scientifically accurate?",
+      "options": [
+        "magnetic force",
+        "friction",
+        "buoyant force",
+        "tension"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The upward force exerted by a fluid on an immersed object is called buoyant force."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-20",
+      "sourceRow": 21,
+      "question": "A student is revising Archimedes' principle. Which option is scientifically accurate?",
+      "options": [
+        "weight of fluid displaced",
+        "volume of the container",
+        "mass of the body only",
+        "density of air only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An immersed body experiences an upthrust equal to the weight of the fluid displaced."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-21",
+      "sourceRow": 22,
+      "question": "Which option identifies the key principle involved in universal gravitation?",
+      "options": [
+        "electrostatic force only",
+        "gravitational force",
+        "magnetic force only",
+        "friction only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Every object in the universe attracts every other object with a gravitational force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-22",
+      "sourceRow": 23,
+      "question": "Which option identifies the key principle involved in gravitational force factors?",
+      "options": [
+        "sum of masses only",
+        "distance squared only",
+        "masses and inverse square of distance",
+        "temperature only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Gravitational force increases with the product of the masses and decreases with the square of their separation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-23",
+      "sourceRow": 24,
+      "question": "Which option identifies the key principle involved in free fall?",
+      "options": [
+        "magnetic force only",
+        "friction only",
+        "gravity only",
+        "gravity and a strong applied push"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object is in free fall when gravity is the only force acting on it."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "free fall"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-24",
+      "sourceRow": 25,
+      "question": "Which option identifies the key principle involved in acceleration due to gravity?",
+      "options": [
+        "0.98 m/s²",
+        "1.8 m/s²",
+        "98 m/s²",
+        "9.8 m/s²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Near Earth's surface, acceleration due to gravity is approximately 9.8 m/s²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "gravity"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-25",
+      "sourceRow": 26,
+      "question": "Which option identifies the key principle involved in mass?",
+      "options": [
+        "gravitational force on an object",
+        "volume of the object",
+        "weight divided by area",
+        "amount of matter"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is the amount of matter in an object and remains constant when location changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-26",
+      "sourceRow": 27,
+      "question": "Which option identifies the key principle involved in weight?",
+      "options": [
+        "density",
+        "gravitational force",
+        "inertia",
+        "amount of matter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Weight is the gravitational force acting on an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-27",
+      "sourceRow": 28,
+      "question": "Which option identifies the key principle involved in thrust?",
+      "options": [
+        "work per unit time",
+        "perpendicular force",
+        "force parallel to a surface only",
+        "mass per unit volume"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Thrust is the force acting perpendicular to a surface."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-28",
+      "sourceRow": 29,
+      "question": "Which option identifies the key principle involved in pressure?",
+      "options": [
+        "mass × acceleration",
+        "thrust per unit area",
+        "area per unit thrust",
+        "distance per time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Pressure is thrust per unit area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-29",
+      "sourceRow": 30,
+      "question": "Which option identifies the key principle involved in buoyancy?",
+      "options": [
+        "buoyant force",
+        "magnetic force",
+        "tension",
+        "friction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The upward force exerted by a fluid on an immersed object is called buoyant force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-30",
+      "sourceRow": 31,
+      "question": "Which option identifies the key principle involved in Archimedes' principle?",
+      "options": [
+        "mass of the body only",
+        "volume of the container",
+        "density of air only",
+        "weight of fluid displaced"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An immersed body experiences an upthrust equal to the weight of the fluid displaced."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-31",
+      "sourceRow": 32,
+      "question": "When explaining universal gravitation, which statement should be included?",
+      "options": [
+        "friction only",
+        "electrostatic force only",
+        "gravitational force",
+        "magnetic force only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Every object in the universe attracts every other object with a gravitational force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-32",
+      "sourceRow": 33,
+      "question": "When explaining gravitational force factors, which statement should be included?",
+      "options": [
+        "masses and inverse square of distance",
+        "sum of masses only",
+        "distance squared only",
+        "temperature only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Gravitational force increases with the product of the masses and decreases with the square of their separation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-33",
+      "sourceRow": 34,
+      "question": "When explaining free fall, which statement should be included?",
+      "options": [
+        "gravity only",
+        "friction only",
+        "gravity and a strong applied push",
+        "magnetic force only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object is in free fall when gravity is the only force acting on it."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "free fall"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-34",
+      "sourceRow": 35,
+      "question": "When explaining acceleration due to gravity, which statement should be included?",
+      "options": [
+        "98 m/s²",
+        "9.8 m/s²",
+        "0.98 m/s²",
+        "1.8 m/s²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Near Earth's surface, acceleration due to gravity is approximately 9.8 m/s²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravity"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-35",
+      "sourceRow": 36,
+      "question": "When explaining mass, which statement should be included?",
+      "options": [
+        "weight divided by area",
+        "amount of matter",
+        "volume of the object",
+        "gravitational force on an object"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is the amount of matter in an object and remains constant when location changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-36",
+      "sourceRow": 37,
+      "question": "When explaining weight, which statement should be included?",
+      "options": [
+        "density",
+        "gravitational force",
+        "inertia",
+        "amount of matter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Weight is the gravitational force acting on an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-37",
+      "sourceRow": 38,
+      "question": "When explaining thrust, which statement should be included?",
+      "options": [
+        "mass per unit volume",
+        "perpendicular force",
+        "work per unit time",
+        "force parallel to a surface only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Thrust is the force acting perpendicular to a surface."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-38",
+      "sourceRow": 39,
+      "question": "When explaining pressure, which statement should be included?",
+      "options": [
+        "area per unit thrust",
+        "thrust per unit area",
+        "mass × acceleration",
+        "distance per time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Pressure is thrust per unit area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-39",
+      "sourceRow": 40,
+      "question": "When explaining buoyancy, which statement should be included?",
+      "options": [
+        "tension",
+        "friction",
+        "magnetic force",
+        "buoyant force"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The upward force exerted by a fluid on an immersed object is called buoyant force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-40",
+      "sourceRow": 41,
+      "question": "When explaining Archimedes' principle, which statement should be included?",
+      "options": [
+        "weight of fluid displaced",
+        "mass of the body only",
+        "density of air only",
+        "volume of the container"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An immersed body experiences an upthrust equal to the weight of the fluid displaced."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-41",
+      "sourceRow": 42,
+      "question": "Which description best distinguishes universal gravitation from related ideas?",
+      "options": [
+        "gravitational force",
+        "electrostatic force only",
+        "friction only",
+        "magnetic force only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Every object in the universe attracts every other object with a gravitational force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-42",
+      "sourceRow": 43,
+      "question": "Which description best distinguishes gravitational force factors from related ideas?",
+      "options": [
+        "sum of masses only",
+        "masses and inverse square of distance",
+        "distance squared only",
+        "temperature only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Gravitational force increases with the product of the masses and decreases with the square of their separation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-43",
+      "sourceRow": 44,
+      "question": "Which description best distinguishes free fall from related ideas?",
+      "options": [
+        "friction only",
+        "gravity and a strong applied push",
+        "magnetic force only",
+        "gravity only"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object is in free fall when gravity is the only force acting on it."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "free fall"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-44",
+      "sourceRow": 45,
+      "question": "Which description best distinguishes acceleration due to gravity from related ideas?",
+      "options": [
+        "9.8 m/s²",
+        "0.98 m/s²",
+        "1.8 m/s²",
+        "98 m/s²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Near Earth's surface, acceleration due to gravity is approximately 9.8 m/s²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravity"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-45",
+      "sourceRow": 46,
+      "question": "Which description best distinguishes mass from related ideas?",
+      "options": [
+        "amount of matter",
+        "weight divided by area",
+        "gravitational force on an object",
+        "volume of the object"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is the amount of matter in an object and remains constant when location changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-46",
+      "sourceRow": 47,
+      "question": "Which description best distinguishes weight from related ideas?",
+      "options": [
+        "density",
+        "gravitational force",
+        "amount of matter",
+        "inertia"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Weight is the gravitational force acting on an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-47",
+      "sourceRow": 48,
+      "question": "Which description best distinguishes thrust from related ideas?",
+      "options": [
+        "mass per unit volume",
+        "perpendicular force",
+        "force parallel to a surface only",
+        "work per unit time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Thrust is the force acting perpendicular to a surface."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-48",
+      "sourceRow": 49,
+      "question": "Which description best distinguishes pressure from related ideas?",
+      "options": [
+        "distance per time",
+        "mass × acceleration",
+        "thrust per unit area",
+        "area per unit thrust"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Pressure is thrust per unit area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-49",
+      "sourceRow": 50,
+      "question": "Which description best distinguishes buoyancy from related ideas?",
+      "options": [
+        "buoyant force",
+        "friction",
+        "magnetic force",
+        "tension"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The upward force exerted by a fluid on an immersed object is called buoyant force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-50",
+      "sourceRow": 51,
+      "question": "Which description best distinguishes Archimedes' principle from related ideas?",
+      "options": [
+        "weight of fluid displaced",
+        "volume of the container",
+        "density of air only",
+        "mass of the body only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An immersed body experiences an upthrust equal to the weight of the fluid displaced."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-51",
+      "sourceRow": 52,
+      "question": "Which statement about universal gravitation is correct?",
+      "options": [
+        "friction only",
+        "gravitational force",
+        "magnetic force only",
+        "electrostatic force only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Every object in the universe attracts every other object with a gravitational force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-52",
+      "sourceRow": 53,
+      "question": "Which statement about gravitational force factors is correct?",
+      "options": [
+        "sum of masses only",
+        "masses and inverse square of distance",
+        "distance squared only",
+        "temperature only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Gravitational force increases with the product of the masses and decreases with the square of their separation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravitation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-53",
+      "sourceRow": 54,
+      "question": "Which statement about free fall is correct?",
+      "options": [
+        "gravity only",
+        "magnetic force only",
+        "gravity and a strong applied push",
+        "friction only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object is in free fall when gravity is the only force acting on it."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "free fall"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-54",
+      "sourceRow": 55,
+      "question": "Which statement about acceleration due to gravity is correct?",
+      "options": [
+        "9.8 m/s²",
+        "1.8 m/s²",
+        "98 m/s²",
+        "0.98 m/s²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Near Earth's surface, acceleration due to gravity is approximately 9.8 m/s²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "gravity"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-55",
+      "sourceRow": 56,
+      "question": "Which statement about mass is correct?",
+      "options": [
+        "weight divided by area",
+        "gravitational force on an object",
+        "volume of the object",
+        "amount of matter"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is the amount of matter in an object and remains constant when location changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-56",
+      "sourceRow": 57,
+      "question": "Which statement about weight is correct?",
+      "options": [
+        "density",
+        "gravitational force",
+        "inertia",
+        "amount of matter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Weight is the gravitational force acting on an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "mass and weight"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-57",
+      "sourceRow": 58,
+      "question": "Which statement about thrust is correct?",
+      "options": [
+        "work per unit time",
+        "force parallel to a surface only",
+        "perpendicular force",
+        "mass per unit volume"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Thrust is the force acting perpendicular to a surface."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-58",
+      "sourceRow": 59,
+      "question": "Which statement about pressure is correct?",
+      "options": [
+        "thrust per unit area",
+        "mass × acceleration",
+        "area per unit thrust",
+        "distance per time"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Pressure is thrust per unit area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "pressure"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-59",
+      "sourceRow": 60,
+      "question": "Which statement about buoyancy is correct?",
+      "options": [
+        "magnetic force",
+        "friction",
+        "buoyant force",
+        "tension"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The upward force exerted by a fluid on an immersed object is called buoyant force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-gravitation-60",
+      "sourceRow": 61,
+      "question": "Which statement about Archimedes' principle is correct?",
+      "options": [
+        "volume of the container",
+        "density of air only",
+        "weight of fluid displaced",
+        "mass of the body only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An immersed body experiences an upthrust equal to the weight of the fluid displaced."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "buoyancy"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

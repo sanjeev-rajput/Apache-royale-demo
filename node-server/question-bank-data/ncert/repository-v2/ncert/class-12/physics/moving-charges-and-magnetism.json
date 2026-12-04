@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.644Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Physics",
+    "topic": "Moving Charges and Magnetism"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Physics/Moving Charges and Magnetism/Moving Charges and Magnetism.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-1",
+      "sourceRow": 2,
+      "question": "The magnetic force on a charge q moving with velocity v is…",
+      "options": [
+        "qB/v",
+        "qE/B",
+        "q(v·B)",
+        "q(v×B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Lorentz magnetic force is the vector cross product q v×B.",
+        "correct": "The Lorentz magnetic force is the vector cross product q v×B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-2",
+      "sourceRow": 3,
+      "question": "Select the physically correct statement. The magnetic force on a charge q moving with velocity v is…",
+      "options": [
+        "q(v·B)",
+        "qE/B",
+        "qB/v",
+        "q(v×B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Lorentz magnetic force is the vector cross product q v×B.",
+        "correct": "The Lorentz magnetic force is the vector cross product q v×B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? The magnetic force on a charge q moving with velocity v is…",
+      "options": [
+        "qB/v",
+        "qE/B",
+        "q(v·B)",
+        "q(v×B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Lorentz magnetic force is the vector cross product q v×B.",
+        "correct": "The Lorentz magnetic force is the vector cross product q v×B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-4",
+      "sourceRow": 5,
+      "question": "Identify the correct principle or relationship. The magnetic force on a charge q moving with velocity v is…",
+      "options": [
+        "q(v·B)",
+        "qB/v",
+        "qE/B",
+        "q(v×B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Lorentz magnetic force is the vector cross product q v×B.",
+        "correct": "The Lorentz magnetic force is the vector cross product q v×B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate explanation. The magnetic force on a charge q moving with velocity v is…",
+      "options": [
+        "qB/v",
+        "qE/B",
+        "q(v·B)",
+        "q(v×B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Lorentz magnetic force is the vector cross product q v×B.",
+        "correct": "The Lorentz magnetic force is the vector cross product q v×B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? The magnetic force on a charge q moving with velocity v is…",
+      "options": [
+        "qB/v",
+        "qE/B",
+        "q(v·B)",
+        "q(v×B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The Lorentz magnetic force is the vector cross product q v×B.",
+        "correct": "The Lorentz magnetic force is the vector cross product q v×B."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-7",
+      "sourceRow": 8,
+      "question": "A charged particle moving parallel to a uniform magnetic field experiences magnetic force…",
+      "options": [
+        "zero",
+        "maximum",
+        "qvB",
+        "infinite"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The cross product vanishes when velocity is parallel to the field.",
+        "correct": "The cross product vanishes when velocity is parallel to the field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-8",
+      "sourceRow": 9,
+      "question": "Select the physically correct statement. A charged particle moving parallel to a uniform magnetic field experiences magnetic force…",
+      "options": [
+        "maximum",
+        "infinite",
+        "zero",
+        "qvB"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The cross product vanishes when velocity is parallel to the field.",
+        "correct": "The cross product vanishes when velocity is parallel to the field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? A charged particle moving parallel to a uniform magnetic field experiences magnetic force…",
+      "options": [
+        "infinite",
+        "qvB",
+        "maximum",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The cross product vanishes when velocity is parallel to the field.",
+        "correct": "The cross product vanishes when velocity is parallel to the field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-10",
+      "sourceRow": 11,
+      "question": "Identify the correct principle or relationship. A charged particle moving parallel to a uniform magnetic field experiences magnetic force…",
+      "options": [
+        "infinite",
+        "zero",
+        "maximum",
+        "qvB"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The cross product vanishes when velocity is parallel to the field.",
+        "correct": "The cross product vanishes when velocity is parallel to the field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate explanation. A charged particle moving parallel to a uniform magnetic field experiences magnetic force…",
+      "options": [
+        "maximum",
+        "zero",
+        "qvB",
+        "infinite"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The cross product vanishes when velocity is parallel to the field.",
+        "correct": "The cross product vanishes when velocity is parallel to the field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? A charged particle moving parallel to a uniform magnetic field experiences magnetic force…",
+      "options": [
+        "qvB",
+        "zero",
+        "infinite",
+        "maximum"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The cross product vanishes when velocity is parallel to the field.",
+        "correct": "The cross product vanishes when velocity is parallel to the field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-13",
+      "sourceRow": 14,
+      "question": "The SI unit of magnetic field is…",
+      "options": [
+        "tesla",
+        "weber",
+        "ampere",
+        "henry"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Magnetic flux density is measured in tesla.",
+        "correct": "Magnetic flux density is measured in tesla."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-14",
+      "sourceRow": 15,
+      "question": "Select the physically correct statement. The SI unit of magnetic field is…",
+      "options": [
+        "weber",
+        "henry",
+        "ampere",
+        "tesla"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic flux density is measured in tesla.",
+        "correct": "Magnetic flux density is measured in tesla."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The SI unit of magnetic field is…",
+      "options": [
+        "henry",
+        "ampere",
+        "weber",
+        "tesla"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic flux density is measured in tesla.",
+        "correct": "Magnetic flux density is measured in tesla."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-16",
+      "sourceRow": 17,
+      "question": "Identify the correct principle or relationship. The SI unit of magnetic field is…",
+      "options": [
+        "tesla",
+        "henry",
+        "ampere",
+        "weber"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Magnetic flux density is measured in tesla.",
+        "correct": "Magnetic flux density is measured in tesla."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate explanation. The SI unit of magnetic field is…",
+      "options": [
+        "ampere",
+        "henry",
+        "weber",
+        "tesla"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic flux density is measured in tesla.",
+        "correct": "Magnetic flux density is measured in tesla."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The SI unit of magnetic field is…",
+      "options": [
+        "weber",
+        "henry",
+        "ampere",
+        "tesla"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Magnetic flux density is measured in tesla.",
+        "correct": "Magnetic flux density is measured in tesla."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-19",
+      "sourceRow": 20,
+      "question": "The magnetic field around a long straight current-carrying wire varies as…",
+      "options": [
+        "r²",
+        "1/r",
+        "constant with r",
+        "1/r²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Ampere's law gives B=μ₀I/(2πr).",
+        "correct": "Ampere's law gives B=μ₀I/(2πr)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-20",
+      "sourceRow": 21,
+      "question": "Select the physically correct statement. The magnetic field around a long straight current-carrying wire varies as…",
+      "options": [
+        "1/r²",
+        "r²",
+        "constant with r",
+        "1/r"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Ampere's law gives B=μ₀I/(2πr).",
+        "correct": "Ampere's law gives B=μ₀I/(2πr)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? The magnetic field around a long straight current-carrying wire varies as…",
+      "options": [
+        "r²",
+        "constant with r",
+        "1/r²",
+        "1/r"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Ampere's law gives B=μ₀I/(2πr).",
+        "correct": "Ampere's law gives B=μ₀I/(2πr)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-22",
+      "sourceRow": 23,
+      "question": "Identify the correct principle or relationship. The magnetic field around a long straight current-carrying wire varies as…",
+      "options": [
+        "1/r²",
+        "r²",
+        "1/r",
+        "constant with r"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Ampere's law gives B=μ₀I/(2πr).",
+        "correct": "Ampere's law gives B=μ₀I/(2πr)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate explanation. The magnetic field around a long straight current-carrying wire varies as…",
+      "options": [
+        "r²",
+        "1/r²",
+        "constant with r",
+        "1/r"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Ampere's law gives B=μ₀I/(2πr).",
+        "correct": "Ampere's law gives B=μ₀I/(2πr)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? The magnetic field around a long straight current-carrying wire varies as…",
+      "options": [
+        "1/r",
+        "constant with r",
+        "1/r²",
+        "r²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Ampere's law gives B=μ₀I/(2πr).",
+        "correct": "Ampere's law gives B=μ₀I/(2πr)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-25",
+      "sourceRow": 26,
+      "question": "The magnetic field at the centre of a circular loop of radius R carrying current I is…",
+      "options": [
+        "μ₀I/(2πR²)",
+        "μ₀R/(2I)",
+        "μ₀IR/2",
+        "μ₀I/(2R)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For one circular turn, B=μ₀I/(2R).",
+        "correct": "For one circular turn, B=μ₀I/(2R)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-26",
+      "sourceRow": 27,
+      "question": "Select the physically correct statement. The magnetic field at the centre of a circular loop of radius R carrying current I is…",
+      "options": [
+        "μ₀R/(2I)",
+        "μ₀I/(2πR²)",
+        "μ₀I/(2R)",
+        "μ₀IR/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For one circular turn, B=μ₀I/(2R).",
+        "correct": "For one circular turn, B=μ₀I/(2R)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? The magnetic field at the centre of a circular loop of radius R carrying current I is…",
+      "options": [
+        "μ₀I/(2R)",
+        "μ₀I/(2πR²)",
+        "μ₀R/(2I)",
+        "μ₀IR/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For one circular turn, B=μ₀I/(2R).",
+        "correct": "For one circular turn, B=μ₀I/(2R)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-28",
+      "sourceRow": 29,
+      "question": "Identify the correct principle or relationship. The magnetic field at the centre of a circular loop of radius R carrying current I is…",
+      "options": [
+        "μ₀I/(2πR²)",
+        "μ₀R/(2I)",
+        "μ₀I/(2R)",
+        "μ₀IR/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For one circular turn, B=μ₀I/(2R).",
+        "correct": "For one circular turn, B=μ₀I/(2R)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate explanation. The magnetic field at the centre of a circular loop of radius R carrying current I is…",
+      "options": [
+        "μ₀I/(2πR²)",
+        "μ₀IR/2",
+        "μ₀R/(2I)",
+        "μ₀I/(2R)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For one circular turn, B=μ₀I/(2R).",
+        "correct": "For one circular turn, B=μ₀I/(2R)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? The magnetic field at the centre of a circular loop of radius R carrying current I is…",
+      "options": [
+        "μ₀IR/2",
+        "μ₀I/(2R)",
+        "μ₀R/(2I)",
+        "μ₀I/(2πR²)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For one circular turn, B=μ₀I/(2R).",
+        "correct": "For one circular turn, B=μ₀I/(2R)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-31",
+      "sourceRow": 32,
+      "question": "The force on a straight conductor of length L carrying current I in a uniform field B is…",
+      "options": [
+        "BIL cosθ always",
+        "BIL sinθ",
+        "BIL²",
+        "BI/L"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The force depends on the angle between current and magnetic field.",
+        "correct": "The force depends on the angle between current and magnetic field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-32",
+      "sourceRow": 33,
+      "question": "Select the physically correct statement. The force on a straight conductor of length L carrying current I in a uniform field B is…",
+      "options": [
+        "BIL cosθ always",
+        "BIL²",
+        "BI/L",
+        "BIL sinθ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The force depends on the angle between current and magnetic field.",
+        "correct": "The force depends on the angle between current and magnetic field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The force on a straight conductor of length L carrying current I in a uniform field B is…",
+      "options": [
+        "BIL sinθ",
+        "BI/L",
+        "BIL²",
+        "BIL cosθ always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The force depends on the angle between current and magnetic field.",
+        "correct": "The force depends on the angle between current and magnetic field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-34",
+      "sourceRow": 35,
+      "question": "Identify the correct principle or relationship. The force on a straight conductor of length L carrying current I in a uniform field B is…",
+      "options": [
+        "BIL²",
+        "BIL cosθ always",
+        "BIL sinθ",
+        "BI/L"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The force depends on the angle between current and magnetic field.",
+        "correct": "The force depends on the angle between current and magnetic field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate explanation. The force on a straight conductor of length L carrying current I in a uniform field B is…",
+      "options": [
+        "BIL sinθ",
+        "BIL²",
+        "BI/L",
+        "BIL cosθ always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The force depends on the angle between current and magnetic field.",
+        "correct": "The force depends on the angle between current and magnetic field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The force on a straight conductor of length L carrying current I in a uniform field B is…",
+      "options": [
+        "BI/L",
+        "BIL sinθ",
+        "BIL cosθ always",
+        "BIL²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The force depends on the angle between current and magnetic field.",
+        "correct": "The force depends on the angle between current and magnetic field."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-37",
+      "sourceRow": 38,
+      "question": "Two long parallel currents in the same direction…",
+      "options": [
+        "attract",
+        "cancel each other's current",
+        "exert no force",
+        "repel"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Parallel currents in the same direction attract.",
+        "correct": "Parallel currents in the same direction attract."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-38",
+      "sourceRow": 39,
+      "question": "Select the physically correct statement. Two long parallel currents in the same direction…",
+      "options": [
+        "exert no force",
+        "attract",
+        "repel",
+        "cancel each other's current"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Parallel currents in the same direction attract.",
+        "correct": "Parallel currents in the same direction attract."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? Two long parallel currents in the same direction…",
+      "options": [
+        "attract",
+        "repel",
+        "exert no force",
+        "cancel each other's current"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Parallel currents in the same direction attract.",
+        "correct": "Parallel currents in the same direction attract."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-40",
+      "sourceRow": 41,
+      "question": "Identify the correct principle or relationship. Two long parallel currents in the same direction…",
+      "options": [
+        "cancel each other's current",
+        "repel",
+        "attract",
+        "exert no force"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Parallel currents in the same direction attract.",
+        "correct": "Parallel currents in the same direction attract."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate explanation. Two long parallel currents in the same direction…",
+      "options": [
+        "repel",
+        "exert no force",
+        "attract",
+        "cancel each other's current"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Parallel currents in the same direction attract.",
+        "correct": "Parallel currents in the same direction attract."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? Two long parallel currents in the same direction…",
+      "options": [
+        "repel",
+        "attract",
+        "cancel each other's current",
+        "exert no force"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Parallel currents in the same direction attract.",
+        "correct": "Parallel currents in the same direction attract."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-43",
+      "sourceRow": 44,
+      "question": "The torque on a current loop of N turns and area A is…",
+      "options": [
+        "NIAB sinθ",
+        "NIA/B",
+        "NIB/A",
+        "NIAB cosθ always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The loop's magnetic moment is NIA and torque is mB sinθ.",
+        "correct": "The loop's magnetic moment is NIA and torque is mB sinθ."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-44",
+      "sourceRow": 45,
+      "question": "Select the physically correct statement. The torque on a current loop of N turns and area A is…",
+      "options": [
+        "NIA/B",
+        "NIAB cosθ always",
+        "NIAB sinθ",
+        "NIB/A"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The loop's magnetic moment is NIA and torque is mB sinθ.",
+        "correct": "The loop's magnetic moment is NIA and torque is mB sinθ."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? The torque on a current loop of N turns and area A is…",
+      "options": [
+        "NIAB sinθ",
+        "NIA/B",
+        "NIB/A",
+        "NIAB cosθ always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The loop's magnetic moment is NIA and torque is mB sinθ.",
+        "correct": "The loop's magnetic moment is NIA and torque is mB sinθ."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-46",
+      "sourceRow": 47,
+      "question": "Identify the correct principle or relationship. The torque on a current loop of N turns and area A is…",
+      "options": [
+        "NIAB sinθ",
+        "NIAB cosθ always",
+        "NIB/A",
+        "NIA/B"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The loop's magnetic moment is NIA and torque is mB sinθ.",
+        "correct": "The loop's magnetic moment is NIA and torque is mB sinθ."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate explanation. The torque on a current loop of N turns and area A is…",
+      "options": [
+        "NIB/A",
+        "NIAB sinθ",
+        "NIAB cosθ always",
+        "NIA/B"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The loop's magnetic moment is NIA and torque is mB sinθ.",
+        "correct": "The loop's magnetic moment is NIA and torque is mB sinθ."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? The torque on a current loop of N turns and area A is…",
+      "options": [
+        "NIB/A",
+        "NIAB cosθ always",
+        "NIAB sinθ",
+        "NIA/B"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The loop's magnetic moment is NIA and torque is mB sinθ.",
+        "correct": "The loop's magnetic moment is NIA and torque is mB sinθ."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-49",
+      "sourceRow": 50,
+      "question": "A moving-coil galvanometer can be converted into an ammeter by connecting…",
+      "options": [
+        "a low resistance shunt in parallel",
+        "a high resistance in series",
+        "a high resistance in parallel",
+        "a capacitor in series"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A shunt diverts most current around the galvanometer coil.",
+        "correct": "A shunt diverts most current around the galvanometer coil."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-50",
+      "sourceRow": 51,
+      "question": "Select the physically correct statement. A moving-coil galvanometer can be converted into an ammeter by connecting…",
+      "options": [
+        "a low resistance shunt in parallel",
+        "a capacitor in series",
+        "a high resistance in parallel",
+        "a high resistance in series"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A shunt diverts most current around the galvanometer coil.",
+        "correct": "A shunt diverts most current around the galvanometer coil."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? A moving-coil galvanometer can be converted into an ammeter by connecting…",
+      "options": [
+        "a high resistance in parallel",
+        "a high resistance in series",
+        "a capacitor in series",
+        "a low resistance shunt in parallel"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A shunt diverts most current around the galvanometer coil.",
+        "correct": "A shunt diverts most current around the galvanometer coil."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-52",
+      "sourceRow": 53,
+      "question": "Identify the correct principle or relationship. A moving-coil galvanometer can be converted into an ammeter by connecting…",
+      "options": [
+        "a high resistance in parallel",
+        "a low resistance shunt in parallel",
+        "a high resistance in series",
+        "a capacitor in series"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A shunt diverts most current around the galvanometer coil.",
+        "correct": "A shunt diverts most current around the galvanometer coil."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate explanation. A moving-coil galvanometer can be converted into an ammeter by connecting…",
+      "options": [
+        "a low resistance shunt in parallel",
+        "a capacitor in series",
+        "a high resistance in series",
+        "a high resistance in parallel"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A shunt diverts most current around the galvanometer coil.",
+        "correct": "A shunt diverts most current around the galvanometer coil."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? A moving-coil galvanometer can be converted into an ammeter by connecting…",
+      "options": [
+        "a capacitor in series",
+        "a low resistance shunt in parallel",
+        "a high resistance in series",
+        "a high resistance in parallel"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A shunt diverts most current around the galvanometer coil.",
+        "correct": "A shunt diverts most current around the galvanometer coil."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-55",
+      "sourceRow": 56,
+      "question": "The cyclotron frequency of a non-relativistic charged particle is…",
+      "options": [
+        "q/(2πmB)",
+        "qB/(2πm)",
+        "mB/q",
+        "2πm/(qB)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The frequency is independent of speed and orbit radius in the non-relativistic limit.",
+        "correct": "The frequency is independent of speed and orbit radius in the non-relativistic limit."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-56",
+      "sourceRow": 57,
+      "question": "Select the physically correct statement. The cyclotron frequency of a non-relativistic charged particle is…",
+      "options": [
+        "2πm/(qB)",
+        "q/(2πmB)",
+        "mB/q",
+        "qB/(2πm)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The frequency is independent of speed and orbit radius in the non-relativistic limit.",
+        "correct": "The frequency is independent of speed and orbit radius in the non-relativistic limit."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? The cyclotron frequency of a non-relativistic charged particle is…",
+      "options": [
+        "q/(2πmB)",
+        "qB/(2πm)",
+        "mB/q",
+        "2πm/(qB)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The frequency is independent of speed and orbit radius in the non-relativistic limit.",
+        "correct": "The frequency is independent of speed and orbit radius in the non-relativistic limit."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-58",
+      "sourceRow": 59,
+      "question": "Identify the correct principle or relationship. The cyclotron frequency of a non-relativistic charged particle is…",
+      "options": [
+        "2πm/(qB)",
+        "q/(2πmB)",
+        "mB/q",
+        "qB/(2πm)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The frequency is independent of speed and orbit radius in the non-relativistic limit.",
+        "correct": "The frequency is independent of speed and orbit radius in the non-relativistic limit."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate explanation. The cyclotron frequency of a non-relativistic charged particle is…",
+      "options": [
+        "mB/q",
+        "qB/(2πm)",
+        "q/(2πmB)",
+        "2πm/(qB)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The frequency is independent of speed and orbit radius in the non-relativistic limit.",
+        "correct": "The frequency is independent of speed and orbit radius in the non-relativistic limit."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-moving-charges-and-magnetism-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? The cyclotron frequency of a non-relativistic charged particle is…",
+      "options": [
+        "mB/q",
+        "2πm/(qB)",
+        "qB/(2πm)",
+        "q/(2πmB)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The frequency is independent of speed and orbit radius in the non-relativistic limit.",
+        "correct": "The frequency is independent of speed and orbit radius in the non-relativistic limit."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Moving Charges and Magnetism"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

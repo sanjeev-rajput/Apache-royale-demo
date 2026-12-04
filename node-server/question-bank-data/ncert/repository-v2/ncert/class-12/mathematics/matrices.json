@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.432Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Matrices"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Matrices/Matrices.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-matrices-1",
+      "sourceRow": 2,
+      "question": "A matrix with m rows and n columns has order…",
+      "options": [
+        "m+n",
+        "mn×1",
+        "n×m always",
+        "m×n"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Matrix order lists rows first and columns second.",
+        "correct": "Matrix order lists rows first and columns second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. A matrix with m rows and n columns has order…",
+      "options": [
+        "m×n",
+        "mn×1",
+        "n×m always",
+        "m+n"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Matrix order lists rows first and columns second.",
+        "correct": "Matrix order lists rows first and columns second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? A matrix with m rows and n columns has order…",
+      "options": [
+        "n×m always",
+        "m+n",
+        "mn×1",
+        "m×n"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Matrix order lists rows first and columns second.",
+        "correct": "Matrix order lists rows first and columns second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. A matrix with m rows and n columns has order…",
+      "options": [
+        "m×n",
+        "m+n",
+        "n×m always",
+        "mn×1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Matrix order lists rows first and columns second.",
+        "correct": "Matrix order lists rows first and columns second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. A matrix with m rows and n columns has order…",
+      "options": [
+        "n×m always",
+        "m×n",
+        "mn×1",
+        "m+n"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Matrix order lists rows first and columns second.",
+        "correct": "Matrix order lists rows first and columns second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? A matrix with m rows and n columns has order…",
+      "options": [
+        "n×m always",
+        "m×n",
+        "m+n",
+        "mn×1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Matrix order lists rows first and columns second.",
+        "correct": "Matrix order lists rows first and columns second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-7",
+      "sourceRow": 8,
+      "question": "A square matrix has…",
+      "options": [
+        "one column only",
+        "all entries equal",
+        "one row only",
+        "equal number of rows and columns"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Square matrices have order n×n.",
+        "correct": "Square matrices have order n×n."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. A square matrix has…",
+      "options": [
+        "one row only",
+        "one column only",
+        "all entries equal",
+        "equal number of rows and columns"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Square matrices have order n×n.",
+        "correct": "Square matrices have order n×n."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? A square matrix has…",
+      "options": [
+        "equal number of rows and columns",
+        "all entries equal",
+        "one column only",
+        "one row only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Square matrices have order n×n.",
+        "correct": "Square matrices have order n×n."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. A square matrix has…",
+      "options": [
+        "one row only",
+        "all entries equal",
+        "equal number of rows and columns",
+        "one column only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Square matrices have order n×n.",
+        "correct": "Square matrices have order n×n."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. A square matrix has…",
+      "options": [
+        "one row only",
+        "all entries equal",
+        "equal number of rows and columns",
+        "one column only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Square matrices have order n×n.",
+        "correct": "Square matrices have order n×n."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? A square matrix has…",
+      "options": [
+        "one column only",
+        "all entries equal",
+        "one row only",
+        "equal number of rows and columns"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Square matrices have order n×n.",
+        "correct": "Square matrices have order n×n."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-13",
+      "sourceRow": 14,
+      "question": "The identity matrix I satisfies…",
+      "options": [
+        "AI=IA=A for compatible square A",
+        "AI=A²",
+        "AI=0 always",
+        "A+I=A always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The identity matrix is the multiplicative identity.",
+        "correct": "The identity matrix is the multiplicative identity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. The identity matrix I satisfies…",
+      "options": [
+        "AI=IA=A for compatible square A",
+        "A+I=A always",
+        "AI=0 always",
+        "AI=A²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The identity matrix is the multiplicative identity.",
+        "correct": "The identity matrix is the multiplicative identity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The identity matrix I satisfies…",
+      "options": [
+        "AI=0 always",
+        "A+I=A always",
+        "AI=IA=A for compatible square A",
+        "AI=A²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The identity matrix is the multiplicative identity.",
+        "correct": "The identity matrix is the multiplicative identity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. The identity matrix I satisfies…",
+      "options": [
+        "AI=A²",
+        "AI=0 always",
+        "AI=IA=A for compatible square A",
+        "A+I=A always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The identity matrix is the multiplicative identity.",
+        "correct": "The identity matrix is the multiplicative identity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. The identity matrix I satisfies…",
+      "options": [
+        "AI=0 always",
+        "AI=IA=A for compatible square A",
+        "AI=A²",
+        "A+I=A always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The identity matrix is the multiplicative identity.",
+        "correct": "The identity matrix is the multiplicative identity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The identity matrix I satisfies…",
+      "options": [
+        "A+I=A always",
+        "AI=IA=A for compatible square A",
+        "AI=0 always",
+        "AI=A²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The identity matrix is the multiplicative identity.",
+        "correct": "The identity matrix is the multiplicative identity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-19",
+      "sourceRow": 20,
+      "question": "A matrix equal to its transpose is…",
+      "options": [
+        "skew-symmetric",
+        "symmetric",
+        "singular",
+        "diagonal only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Symmetric matrices satisfy Aᵀ=A.",
+        "correct": "Symmetric matrices satisfy Aᵀ=A."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. A matrix equal to its transpose is…",
+      "options": [
+        "skew-symmetric",
+        "symmetric",
+        "singular",
+        "diagonal only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Symmetric matrices satisfy Aᵀ=A.",
+        "correct": "Symmetric matrices satisfy Aᵀ=A."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? A matrix equal to its transpose is…",
+      "options": [
+        "symmetric",
+        "singular",
+        "skew-symmetric",
+        "diagonal only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Symmetric matrices satisfy Aᵀ=A.",
+        "correct": "Symmetric matrices satisfy Aᵀ=A."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. A matrix equal to its transpose is…",
+      "options": [
+        "diagonal only",
+        "singular",
+        "symmetric",
+        "skew-symmetric"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Symmetric matrices satisfy Aᵀ=A.",
+        "correct": "Symmetric matrices satisfy Aᵀ=A."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. A matrix equal to its transpose is…",
+      "options": [
+        "symmetric",
+        "diagonal only",
+        "skew-symmetric",
+        "singular"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Symmetric matrices satisfy Aᵀ=A.",
+        "correct": "Symmetric matrices satisfy Aᵀ=A."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? A matrix equal to its transpose is…",
+      "options": [
+        "singular",
+        "diagonal only",
+        "symmetric",
+        "skew-symmetric"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Symmetric matrices satisfy Aᵀ=A.",
+        "correct": "Symmetric matrices satisfy Aᵀ=A."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-25",
+      "sourceRow": 26,
+      "question": "For a skew-symmetric matrix A, its diagonal entries are…",
+      "options": [
+        "all positive",
+        "zero",
+        "one",
+        "all equal to each other"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Aᵀ=−A implies aii=−aii, so aii=0.",
+        "correct": "Aᵀ=−A implies aii=−aii, so aii=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. For a skew-symmetric matrix A, its diagonal entries are…",
+      "options": [
+        "all positive",
+        "all equal to each other",
+        "one",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Aᵀ=−A implies aii=−aii, so aii=0.",
+        "correct": "Aᵀ=−A implies aii=−aii, so aii=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? For a skew-symmetric matrix A, its diagonal entries are…",
+      "options": [
+        "all positive",
+        "one",
+        "zero",
+        "all equal to each other"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Aᵀ=−A implies aii=−aii, so aii=0.",
+        "correct": "Aᵀ=−A implies aii=−aii, so aii=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. For a skew-symmetric matrix A, its diagonal entries are…",
+      "options": [
+        "zero",
+        "all positive",
+        "one",
+        "all equal to each other"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Aᵀ=−A implies aii=−aii, so aii=0.",
+        "correct": "Aᵀ=−A implies aii=−aii, so aii=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. For a skew-symmetric matrix A, its diagonal entries are…",
+      "options": [
+        "zero",
+        "all equal to each other",
+        "all positive",
+        "one"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Aᵀ=−A implies aii=−aii, so aii=0.",
+        "correct": "Aᵀ=−A implies aii=−aii, so aii=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? For a skew-symmetric matrix A, its diagonal entries are…",
+      "options": [
+        "one",
+        "all equal to each other",
+        "zero",
+        "all positive"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Aᵀ=−A implies aii=−aii, so aii=0.",
+        "correct": "Aᵀ=−A implies aii=−aii, so aii=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-31",
+      "sourceRow": 32,
+      "question": "Matrix multiplication AB is defined when…",
+      "options": [
+        "columns of A equal rows of B",
+        "rows of A equal rows of B",
+        "columns of A equal columns of B",
+        "A and B are both diagonal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The inner dimensions must match.",
+        "correct": "The inner dimensions must match."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. Matrix multiplication AB is defined when…",
+      "options": [
+        "columns of A equal columns of B",
+        "A and B are both diagonal",
+        "rows of A equal rows of B",
+        "columns of A equal rows of B"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The inner dimensions must match.",
+        "correct": "The inner dimensions must match."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? Matrix multiplication AB is defined when…",
+      "options": [
+        "columns of A equal columns of B",
+        "rows of A equal rows of B",
+        "A and B are both diagonal",
+        "columns of A equal rows of B"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The inner dimensions must match.",
+        "correct": "The inner dimensions must match."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. Matrix multiplication AB is defined when…",
+      "options": [
+        "columns of A equal rows of B",
+        "rows of A equal rows of B",
+        "A and B are both diagonal",
+        "columns of A equal columns of B"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The inner dimensions must match.",
+        "correct": "The inner dimensions must match."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. Matrix multiplication AB is defined when…",
+      "options": [
+        "columns of A equal rows of B",
+        "columns of A equal columns of B",
+        "A and B are both diagonal",
+        "rows of A equal rows of B"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The inner dimensions must match.",
+        "correct": "The inner dimensions must match."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? Matrix multiplication AB is defined when…",
+      "options": [
+        "columns of A equal columns of B",
+        "rows of A equal rows of B",
+        "columns of A equal rows of B",
+        "A and B are both diagonal"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The inner dimensions must match.",
+        "correct": "The inner dimensions must match."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-37",
+      "sourceRow": 38,
+      "question": "In general, matrix multiplication is…",
+      "options": [
+        "commutative",
+        "not commutative",
+        "only defined for equal matrices",
+        "always zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Usually AB≠BA.",
+        "correct": "Usually AB≠BA."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. In general, matrix multiplication is…",
+      "options": [
+        "commutative",
+        "always zero",
+        "only defined for equal matrices",
+        "not commutative"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Usually AB≠BA.",
+        "correct": "Usually AB≠BA."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? In general, matrix multiplication is…",
+      "options": [
+        "always zero",
+        "commutative",
+        "not commutative",
+        "only defined for equal matrices"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Usually AB≠BA.",
+        "correct": "Usually AB≠BA."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. In general, matrix multiplication is…",
+      "options": [
+        "commutative",
+        "always zero",
+        "not commutative",
+        "only defined for equal matrices"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Usually AB≠BA.",
+        "correct": "Usually AB≠BA."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. In general, matrix multiplication is…",
+      "options": [
+        "only defined for equal matrices",
+        "commutative",
+        "always zero",
+        "not commutative"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Usually AB≠BA.",
+        "correct": "Usually AB≠BA."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? In general, matrix multiplication is…",
+      "options": [
+        "commutative",
+        "not commutative",
+        "only defined for equal matrices",
+        "always zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Usually AB≠BA.",
+        "correct": "Usually AB≠BA."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-43",
+      "sourceRow": 44,
+      "question": "The transpose of (AB) is…",
+      "options": [
+        "BᵀAᵀ",
+        "BA",
+        "AB",
+        "AᵀBᵀ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Transposition reverses the order of factors.",
+        "correct": "Transposition reverses the order of factors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. The transpose of (AB) is…",
+      "options": [
+        "BᵀAᵀ",
+        "BA",
+        "AᵀBᵀ",
+        "AB"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Transposition reverses the order of factors.",
+        "correct": "Transposition reverses the order of factors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? The transpose of (AB) is…",
+      "options": [
+        "BᵀAᵀ",
+        "AB",
+        "AᵀBᵀ",
+        "BA"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Transposition reverses the order of factors.",
+        "correct": "Transposition reverses the order of factors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. The transpose of (AB) is…",
+      "options": [
+        "BA",
+        "BᵀAᵀ",
+        "AᵀBᵀ",
+        "AB"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Transposition reverses the order of factors.",
+        "correct": "Transposition reverses the order of factors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. The transpose of (AB) is…",
+      "options": [
+        "AB",
+        "BᵀAᵀ",
+        "BA",
+        "AᵀBᵀ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Transposition reverses the order of factors.",
+        "correct": "Transposition reverses the order of factors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? The transpose of (AB) is…",
+      "options": [
+        "AB",
+        "AᵀBᵀ",
+        "BᵀAᵀ",
+        "BA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Transposition reverses the order of factors.",
+        "correct": "Transposition reverses the order of factors."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-49",
+      "sourceRow": 50,
+      "question": "A zero matrix has…",
+      "options": [
+        "all diagonal entries one",
+        "no rows",
+        "all entries equal to zero",
+        "all entries one"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Every element of a zero matrix is zero.",
+        "correct": "Every element of a zero matrix is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. A zero matrix has…",
+      "options": [
+        "no rows",
+        "all entries equal to zero",
+        "all diagonal entries one",
+        "all entries one"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Every element of a zero matrix is zero.",
+        "correct": "Every element of a zero matrix is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? A zero matrix has…",
+      "options": [
+        "all diagonal entries one",
+        "all entries one",
+        "no rows",
+        "all entries equal to zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Every element of a zero matrix is zero.",
+        "correct": "Every element of a zero matrix is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. A zero matrix has…",
+      "options": [
+        "all entries equal to zero",
+        "all entries one",
+        "no rows",
+        "all diagonal entries one"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Every element of a zero matrix is zero.",
+        "correct": "Every element of a zero matrix is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. A zero matrix has…",
+      "options": [
+        "all entries equal to zero",
+        "no rows",
+        "all entries one",
+        "all diagonal entries one"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Every element of a zero matrix is zero.",
+        "correct": "Every element of a zero matrix is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? A zero matrix has…",
+      "options": [
+        "all entries equal to zero",
+        "no rows",
+        "all entries one",
+        "all diagonal entries one"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Every element of a zero matrix is zero.",
+        "correct": "Every element of a zero matrix is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-55",
+      "sourceRow": 56,
+      "question": "If A is 2×3 and B is 3×4, then AB has order…",
+      "options": [
+        "3×3",
+        "2×3",
+        "2×4",
+        "4×2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The product has the outer dimensions.",
+        "correct": "The product has the outer dimensions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. If A is 2×3 and B is 3×4, then AB has order…",
+      "options": [
+        "2×3",
+        "3×3",
+        "2×4",
+        "4×2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The product has the outer dimensions.",
+        "correct": "The product has the outer dimensions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? If A is 2×3 and B is 3×4, then AB has order…",
+      "options": [
+        "2×3",
+        "4×2",
+        "3×3",
+        "2×4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The product has the outer dimensions.",
+        "correct": "The product has the outer dimensions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. If A is 2×3 and B is 3×4, then AB has order…",
+      "options": [
+        "3×3",
+        "2×4",
+        "4×2",
+        "2×3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The product has the outer dimensions.",
+        "correct": "The product has the outer dimensions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. If A is 2×3 and B is 3×4, then AB has order…",
+      "options": [
+        "3×3",
+        "2×3",
+        "4×2",
+        "2×4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The product has the outer dimensions.",
+        "correct": "The product has the outer dimensions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-matrices-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? If A is 2×3 and B is 3×4, then AB has order…",
+      "options": [
+        "2×4",
+        "3×3",
+        "4×2",
+        "2×3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The product has the outer dimensions.",
+        "correct": "The product has the outer dimensions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Matrices"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

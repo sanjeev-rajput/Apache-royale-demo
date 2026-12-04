@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.857Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Physics",
+    "topic": "Thermodynamics"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Physics/Thermodynamics/Thermodynamics.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-physics-thermodynamics-1",
+      "sourceRow": 2,
+      "question": "The zeroth law of thermodynamics establishes the concept of…",
+      "options": [
+        "entropy only",
+        "specific heat only",
+        "temperature",
+        "work only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Thermal equilibrium is transitive and underlies temperature measurement.",
+        "correct": "Thermal equilibrium is transitive and underlies temperature measurement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. The zeroth law of thermodynamics establishes the concept of…",
+      "options": [
+        "temperature",
+        "work only",
+        "specific heat only",
+        "entropy only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Thermal equilibrium is transitive and underlies temperature measurement.",
+        "correct": "Thermal equilibrium is transitive and underlies temperature measurement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-3",
+      "sourceRow": 4,
+      "question": "Which statement is physically correct? The zeroth law of thermodynamics establishes the concept of…",
+      "options": [
+        "entropy only",
+        "work only",
+        "specific heat only",
+        "temperature"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Thermal equilibrium is transitive and underlies temperature measurement.",
+        "correct": "Thermal equilibrium is transitive and underlies temperature measurement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. The zeroth law of thermodynamics establishes the concept of…",
+      "options": [
+        "specific heat only",
+        "entropy only",
+        "work only",
+        "temperature"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Thermal equilibrium is transitive and underlies temperature measurement.",
+        "correct": "Thermal equilibrium is transitive and underlies temperature measurement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. The zeroth law of thermodynamics establishes the concept of…",
+      "options": [
+        "specific heat only",
+        "temperature",
+        "work only",
+        "entropy only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Thermal equilibrium is transitive and underlies temperature measurement.",
+        "correct": "Thermal equilibrium is transitive and underlies temperature measurement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? The zeroth law of thermodynamics establishes the concept of…",
+      "options": [
+        "temperature",
+        "entropy only",
+        "specific heat only",
+        "work only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Thermal equilibrium is transitive and underlies temperature measurement.",
+        "correct": "Thermal equilibrium is transitive and underlies temperature measurement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-7",
+      "sourceRow": 8,
+      "question": "The first law of thermodynamics expresses conservation of…",
+      "options": [
+        "electric charge only",
+        "angular momentum",
+        "energy",
+        "momentum"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Heat supplied changes internal energy and does work.",
+        "correct": "Heat supplied changes internal energy and does work."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. The first law of thermodynamics expresses conservation of…",
+      "options": [
+        "energy",
+        "angular momentum",
+        "momentum",
+        "electric charge only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Heat supplied changes internal energy and does work.",
+        "correct": "Heat supplied changes internal energy and does work."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-9",
+      "sourceRow": 10,
+      "question": "Which statement is physically correct? The first law of thermodynamics expresses conservation of…",
+      "options": [
+        "electric charge only",
+        "angular momentum",
+        "momentum",
+        "energy"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Heat supplied changes internal energy and does work.",
+        "correct": "Heat supplied changes internal energy and does work."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. The first law of thermodynamics expresses conservation of…",
+      "options": [
+        "electric charge only",
+        "angular momentum",
+        "momentum",
+        "energy"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Heat supplied changes internal energy and does work.",
+        "correct": "Heat supplied changes internal energy and does work."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. The first law of thermodynamics expresses conservation of…",
+      "options": [
+        "energy",
+        "momentum",
+        "angular momentum",
+        "electric charge only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Heat supplied changes internal energy and does work.",
+        "correct": "Heat supplied changes internal energy and does work."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? The first law of thermodynamics expresses conservation of…",
+      "options": [
+        "angular momentum",
+        "electric charge only",
+        "momentum",
+        "energy"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Heat supplied changes internal energy and does work.",
+        "correct": "Heat supplied changes internal energy and does work."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-13",
+      "sourceRow": 14,
+      "question": "For an ideal gas in an isothermal process, the change in internal energy is…",
+      "options": [
+        "zero",
+        "positive always",
+        "negative always",
+        "equal to work in every sign convention"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Ideal-gas internal energy depends only on temperature.",
+        "correct": "Ideal-gas internal energy depends only on temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. For an ideal gas in an isothermal process, the change in internal energy is…",
+      "options": [
+        "zero",
+        "positive always",
+        "equal to work in every sign convention",
+        "negative always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Ideal-gas internal energy depends only on temperature.",
+        "correct": "Ideal-gas internal energy depends only on temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-15",
+      "sourceRow": 16,
+      "question": "Which statement is physically correct? For an ideal gas in an isothermal process, the change in internal energy is…",
+      "options": [
+        "equal to work in every sign convention",
+        "zero",
+        "positive always",
+        "negative always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Ideal-gas internal energy depends only on temperature.",
+        "correct": "Ideal-gas internal energy depends only on temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. For an ideal gas in an isothermal process, the change in internal energy is…",
+      "options": [
+        "negative always",
+        "equal to work in every sign convention",
+        "zero",
+        "positive always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Ideal-gas internal energy depends only on temperature.",
+        "correct": "Ideal-gas internal energy depends only on temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. For an ideal gas in an isothermal process, the change in internal energy is…",
+      "options": [
+        "zero",
+        "equal to work in every sign convention",
+        "negative always",
+        "positive always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Ideal-gas internal energy depends only on temperature.",
+        "correct": "Ideal-gas internal energy depends only on temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? For an ideal gas in an isothermal process, the change in internal energy is…",
+      "options": [
+        "positive always",
+        "zero",
+        "equal to work in every sign convention",
+        "negative always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Ideal-gas internal energy depends only on temperature.",
+        "correct": "Ideal-gas internal energy depends only on temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-19",
+      "sourceRow": 20,
+      "question": "In an adiabatic process, heat exchanged is…",
+      "options": [
+        "constant and positive",
+        "zero",
+        "equal to work always",
+        "maximum"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Adiabatic means no heat transfer.",
+        "correct": "Adiabatic means no heat transfer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. In an adiabatic process, heat exchanged is…",
+      "options": [
+        "equal to work always",
+        "constant and positive",
+        "zero",
+        "maximum"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Adiabatic means no heat transfer.",
+        "correct": "Adiabatic means no heat transfer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-21",
+      "sourceRow": 22,
+      "question": "Which statement is physically correct? In an adiabatic process, heat exchanged is…",
+      "options": [
+        "equal to work always",
+        "maximum",
+        "zero",
+        "constant and positive"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Adiabatic means no heat transfer.",
+        "correct": "Adiabatic means no heat transfer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. In an adiabatic process, heat exchanged is…",
+      "options": [
+        "equal to work always",
+        "zero",
+        "constant and positive",
+        "maximum"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Adiabatic means no heat transfer.",
+        "correct": "Adiabatic means no heat transfer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. In an adiabatic process, heat exchanged is…",
+      "options": [
+        "maximum",
+        "equal to work always",
+        "constant and positive",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Adiabatic means no heat transfer.",
+        "correct": "Adiabatic means no heat transfer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? In an adiabatic process, heat exchanged is…",
+      "options": [
+        "maximum",
+        "zero",
+        "equal to work always",
+        "constant and positive"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Adiabatic means no heat transfer.",
+        "correct": "Adiabatic means no heat transfer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-25",
+      "sourceRow": 26,
+      "question": "For an ideal gas, PV=nRT is the…",
+      "options": [
+        "continuity equation",
+        "law of gravitation",
+        "equation of state",
+        "Bernoulli equation"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The ideal gas law relates pressure, volume, amount and temperature.",
+        "correct": "The ideal gas law relates pressure, volume, amount and temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. For an ideal gas, PV=nRT is the…",
+      "options": [
+        "Bernoulli equation",
+        "continuity equation",
+        "law of gravitation",
+        "equation of state"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The ideal gas law relates pressure, volume, amount and temperature.",
+        "correct": "The ideal gas law relates pressure, volume, amount and temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-27",
+      "sourceRow": 28,
+      "question": "Which statement is physically correct? For an ideal gas, PV=nRT is the…",
+      "options": [
+        "continuity equation",
+        "law of gravitation",
+        "Bernoulli equation",
+        "equation of state"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The ideal gas law relates pressure, volume, amount and temperature.",
+        "correct": "The ideal gas law relates pressure, volume, amount and temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. For an ideal gas, PV=nRT is the…",
+      "options": [
+        "continuity equation",
+        "equation of state",
+        "Bernoulli equation",
+        "law of gravitation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The ideal gas law relates pressure, volume, amount and temperature.",
+        "correct": "The ideal gas law relates pressure, volume, amount and temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. For an ideal gas, PV=nRT is the…",
+      "options": [
+        "law of gravitation",
+        "equation of state",
+        "continuity equation",
+        "Bernoulli equation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The ideal gas law relates pressure, volume, amount and temperature.",
+        "correct": "The ideal gas law relates pressure, volume, amount and temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? For an ideal gas, PV=nRT is the…",
+      "options": [
+        "Bernoulli equation",
+        "law of gravitation",
+        "continuity equation",
+        "equation of state"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The ideal gas law relates pressure, volume, amount and temperature.",
+        "correct": "The ideal gas law relates pressure, volume, amount and temperature."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-31",
+      "sourceRow": 32,
+      "question": "In a cyclic thermodynamic process, change in internal energy over one cycle is…",
+      "options": [
+        "zero",
+        "positive",
+        "negative",
+        "infinite"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The system returns to its initial state, so internal energy change is zero.",
+        "correct": "The system returns to its initial state, so internal energy change is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. In a cyclic thermodynamic process, change in internal energy over one cycle is…",
+      "options": [
+        "positive",
+        "infinite",
+        "zero",
+        "negative"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The system returns to its initial state, so internal energy change is zero.",
+        "correct": "The system returns to its initial state, so internal energy change is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-33",
+      "sourceRow": 34,
+      "question": "Which statement is physically correct? In a cyclic thermodynamic process, change in internal energy over one cycle is…",
+      "options": [
+        "infinite",
+        "zero",
+        "positive",
+        "negative"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The system returns to its initial state, so internal energy change is zero.",
+        "correct": "The system returns to its initial state, so internal energy change is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. In a cyclic thermodynamic process, change in internal energy over one cycle is…",
+      "options": [
+        "negative",
+        "positive",
+        "infinite",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The system returns to its initial state, so internal energy change is zero.",
+        "correct": "The system returns to its initial state, so internal energy change is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. In a cyclic thermodynamic process, change in internal energy over one cycle is…",
+      "options": [
+        "zero",
+        "negative",
+        "infinite",
+        "positive"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The system returns to its initial state, so internal energy change is zero.",
+        "correct": "The system returns to its initial state, so internal energy change is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? In a cyclic thermodynamic process, change in internal energy over one cycle is…",
+      "options": [
+        "positive",
+        "negative",
+        "infinite",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The system returns to its initial state, so internal energy change is zero.",
+        "correct": "The system returns to its initial state, so internal energy change is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-37",
+      "sourceRow": 38,
+      "question": "A heat engine converts part of absorbed heat into…",
+      "options": [
+        "work",
+        "temperature only",
+        "charge",
+        "mass"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A heat engine produces work while rejecting some heat.",
+        "correct": "A heat engine produces work while rejecting some heat."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. A heat engine converts part of absorbed heat into…",
+      "options": [
+        "mass",
+        "temperature only",
+        "work",
+        "charge"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A heat engine produces work while rejecting some heat.",
+        "correct": "A heat engine produces work while rejecting some heat."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-39",
+      "sourceRow": 40,
+      "question": "Which statement is physically correct? A heat engine converts part of absorbed heat into…",
+      "options": [
+        "charge",
+        "work",
+        "temperature only",
+        "mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A heat engine produces work while rejecting some heat.",
+        "correct": "A heat engine produces work while rejecting some heat."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. A heat engine converts part of absorbed heat into…",
+      "options": [
+        "work",
+        "temperature only",
+        "mass",
+        "charge"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A heat engine produces work while rejecting some heat.",
+        "correct": "A heat engine produces work while rejecting some heat."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. A heat engine converts part of absorbed heat into…",
+      "options": [
+        "temperature only",
+        "work",
+        "charge",
+        "mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A heat engine produces work while rejecting some heat.",
+        "correct": "A heat engine produces work while rejecting some heat."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? A heat engine converts part of absorbed heat into…",
+      "options": [
+        "charge",
+        "work",
+        "mass",
+        "temperature only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A heat engine produces work while rejecting some heat.",
+        "correct": "A heat engine produces work while rejecting some heat."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-43",
+      "sourceRow": 44,
+      "question": "The efficiency of a heat engine is…",
+      "options": [
+        "heat rejected divided by work",
+        "work input divided by heat output",
+        "work output divided by heat input",
+        "heat input plus work output"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Efficiency is useful work output per heat absorbed.",
+        "correct": "Efficiency is useful work output per heat absorbed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. The efficiency of a heat engine is…",
+      "options": [
+        "work input divided by heat output",
+        "heat rejected divided by work",
+        "heat input plus work output",
+        "work output divided by heat input"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Efficiency is useful work output per heat absorbed.",
+        "correct": "Efficiency is useful work output per heat absorbed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-45",
+      "sourceRow": 46,
+      "question": "Which statement is physically correct? The efficiency of a heat engine is…",
+      "options": [
+        "work input divided by heat output",
+        "heat input plus work output",
+        "heat rejected divided by work",
+        "work output divided by heat input"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Efficiency is useful work output per heat absorbed.",
+        "correct": "Efficiency is useful work output per heat absorbed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. The efficiency of a heat engine is…",
+      "options": [
+        "work output divided by heat input",
+        "heat rejected divided by work",
+        "work input divided by heat output",
+        "heat input plus work output"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Efficiency is useful work output per heat absorbed.",
+        "correct": "Efficiency is useful work output per heat absorbed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. The efficiency of a heat engine is…",
+      "options": [
+        "work input divided by heat output",
+        "work output divided by heat input",
+        "heat rejected divided by work",
+        "heat input plus work output"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Efficiency is useful work output per heat absorbed.",
+        "correct": "Efficiency is useful work output per heat absorbed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? The efficiency of a heat engine is…",
+      "options": [
+        "work output divided by heat input",
+        "heat input plus work output",
+        "work input divided by heat output",
+        "heat rejected divided by work"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Efficiency is useful work output per heat absorbed.",
+        "correct": "Efficiency is useful work output per heat absorbed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-49",
+      "sourceRow": 50,
+      "question": "In an isochoric process, the volume is…",
+      "options": [
+        "constant pressure",
+        "zero",
+        "constant",
+        "constant temperature"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Isochoric means fixed volume; boundary work is zero.",
+        "correct": "Isochoric means fixed volume; boundary work is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. In an isochoric process, the volume is…",
+      "options": [
+        "constant temperature",
+        "constant pressure",
+        "constant",
+        "zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Isochoric means fixed volume; boundary work is zero.",
+        "correct": "Isochoric means fixed volume; boundary work is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-51",
+      "sourceRow": 52,
+      "question": "Which statement is physically correct? In an isochoric process, the volume is…",
+      "options": [
+        "constant pressure",
+        "zero",
+        "constant",
+        "constant temperature"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Isochoric means fixed volume; boundary work is zero.",
+        "correct": "Isochoric means fixed volume; boundary work is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. In an isochoric process, the volume is…",
+      "options": [
+        "constant",
+        "zero",
+        "constant pressure",
+        "constant temperature"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Isochoric means fixed volume; boundary work is zero.",
+        "correct": "Isochoric means fixed volume; boundary work is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. In an isochoric process, the volume is…",
+      "options": [
+        "constant pressure",
+        "constant temperature",
+        "constant",
+        "zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Isochoric means fixed volume; boundary work is zero.",
+        "correct": "Isochoric means fixed volume; boundary work is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? In an isochoric process, the volume is…",
+      "options": [
+        "constant pressure",
+        "zero",
+        "constant temperature",
+        "constant"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Isochoric means fixed volume; boundary work is zero.",
+        "correct": "Isochoric means fixed volume; boundary work is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-55",
+      "sourceRow": 56,
+      "question": "The second law implies that heat cannot spontaneously flow from…",
+      "options": [
+        "one body to another at equal temperature",
+        "a hot body to surroundings",
+        "a colder body to a hotter body",
+        "a hotter body to a colder body"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Spontaneous heat flow has a preferred direction from hot to cold.",
+        "correct": "Spontaneous heat flow has a preferred direction from hot to cold."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. The second law implies that heat cannot spontaneously flow from…",
+      "options": [
+        "a colder body to a hotter body",
+        "one body to another at equal temperature",
+        "a hotter body to a colder body",
+        "a hot body to surroundings"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Spontaneous heat flow has a preferred direction from hot to cold.",
+        "correct": "Spontaneous heat flow has a preferred direction from hot to cold."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-57",
+      "sourceRow": 58,
+      "question": "Which statement is physically correct? The second law implies that heat cannot spontaneously flow from…",
+      "options": [
+        "a colder body to a hotter body",
+        "a hotter body to a colder body",
+        "one body to another at equal temperature",
+        "a hot body to surroundings"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Spontaneous heat flow has a preferred direction from hot to cold.",
+        "correct": "Spontaneous heat flow has a preferred direction from hot to cold."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. The second law implies that heat cannot spontaneously flow from…",
+      "options": [
+        "a hotter body to a colder body",
+        "a colder body to a hotter body",
+        "a hot body to surroundings",
+        "one body to another at equal temperature"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Spontaneous heat flow has a preferred direction from hot to cold.",
+        "correct": "Spontaneous heat flow has a preferred direction from hot to cold."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. The second law implies that heat cannot spontaneously flow from…",
+      "options": [
+        "one body to another at equal temperature",
+        "a hot body to surroundings",
+        "a hotter body to a colder body",
+        "a colder body to a hotter body"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Spontaneous heat flow has a preferred direction from hot to cold.",
+        "correct": "Spontaneous heat flow has a preferred direction from hot to cold."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-thermodynamics-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? The second law implies that heat cannot spontaneously flow from…",
+      "options": [
+        "one body to another at equal temperature",
+        "a hotter body to a colder body",
+        "a colder body to a hotter body",
+        "a hot body to surroundings"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Spontaneous heat flow has a preferred direction from hot to cold.",
+        "correct": "Spontaneous heat flow has a preferred direction from hot to cold."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Thermodynamics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.939Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Science",
+    "topic": "Tissues"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Science/Tissues/Tissues.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-science-tissues-1",
+      "sourceRow": 2,
+      "question": "Which statement correctly describes tissue?",
+      "options": [
+        "organism",
+        "tissue",
+        "molecule",
+        "organ system"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A tissue is a group of similar cells performing a specific function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "organisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-2",
+      "sourceRow": 3,
+      "question": "Which statement correctly describes meristematic tissue?",
+      "options": [
+        "epithelial tissue",
+        "meristematic tissue",
+        "permanent tissue",
+        "connective tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Meristematic tissue consists of actively dividing plant cells."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "plant tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-3",
+      "sourceRow": 4,
+      "question": "Which statement correctly describes apical meristem?",
+      "options": [
+        "cork",
+        "lateral meristem only",
+        "apical meristem",
+        "phloem"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Apical meristems at root and shoot tips increase the length of a plant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "plant growth"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-4",
+      "sourceRow": 5,
+      "question": "Which statement correctly describes xylem?",
+      "options": [
+        "parenchyma only",
+        "xylem",
+        "phloem",
+        "epidermis"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Xylem transports water and minerals from roots to other parts of a plant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-5",
+      "sourceRow": 6,
+      "question": "Which statement correctly describes phloem?",
+      "options": [
+        "cambium only",
+        "phloem",
+        "xylem",
+        "sclerenchyma"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Phloem transports food prepared in leaves to other parts of the plant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly describes epithelial tissue?",
+      "options": [
+        "muscular tissue",
+        "bone tissue",
+        "epithelial tissue",
+        "nervous tissue"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Epithelial tissue covers body surfaces and lines internal organs and cavities."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-7",
+      "sourceRow": 8,
+      "question": "Which statement correctly describes connective tissue?",
+      "options": [
+        "nervous tissue",
+        "meristematic tissue",
+        "epithelial tissue",
+        "connective tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Connective tissue supports, binds or connects different tissues and organs."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-8",
+      "sourceRow": 9,
+      "question": "Which statement correctly describes muscular tissue?",
+      "options": [
+        "adipose tissue",
+        "blood plasma",
+        "cartilage only",
+        "muscular tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Muscular tissue contracts to produce movement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-9",
+      "sourceRow": 10,
+      "question": "Which statement correctly describes nervous tissue?",
+      "options": [
+        "nervous tissue",
+        "phloem",
+        "xylem",
+        "epidermis"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Nervous tissue receives and transmits electrical impulses."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-10",
+      "sourceRow": 11,
+      "question": "Which statement correctly describes blood?",
+      "options": [
+        "meristematic tissue",
+        "epithelial tissue",
+        "blood",
+        "muscular tissue"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Blood is a fluid connective tissue."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "connective tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-11",
+      "sourceRow": 12,
+      "question": "A student is revising tissue. Which option is scientifically accurate?",
+      "options": [
+        "organism",
+        "molecule",
+        "tissue",
+        "organ system"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A tissue is a group of similar cells performing a specific function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "organisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-12",
+      "sourceRow": 13,
+      "question": "A student is revising meristematic tissue. Which option is scientifically accurate?",
+      "options": [
+        "epithelial tissue",
+        "connective tissue",
+        "meristematic tissue",
+        "permanent tissue"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Meristematic tissue consists of actively dividing plant cells."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "plant tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-13",
+      "sourceRow": 14,
+      "question": "A student is revising apical meristem. Which option is scientifically accurate?",
+      "options": [
+        "cork",
+        "lateral meristem only",
+        "phloem",
+        "apical meristem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Apical meristems at root and shoot tips increase the length of a plant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "plant growth"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-14",
+      "sourceRow": 15,
+      "question": "A student is revising xylem. Which option is scientifically accurate?",
+      "options": [
+        "epidermis",
+        "parenchyma only",
+        "phloem",
+        "xylem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Xylem transports water and minerals from roots to other parts of a plant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-15",
+      "sourceRow": 16,
+      "question": "A student is revising phloem. Which option is scientifically accurate?",
+      "options": [
+        "sclerenchyma",
+        "xylem",
+        "phloem",
+        "cambium only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Phloem transports food prepared in leaves to other parts of the plant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-16",
+      "sourceRow": 17,
+      "question": "A student is revising epithelial tissue. Which option is scientifically accurate?",
+      "options": [
+        "muscular tissue",
+        "epithelial tissue",
+        "nervous tissue",
+        "bone tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Epithelial tissue covers body surfaces and lines internal organs and cavities."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-17",
+      "sourceRow": 18,
+      "question": "A student is revising connective tissue. Which option is scientifically accurate?",
+      "options": [
+        "epithelial tissue",
+        "connective tissue",
+        "meristematic tissue",
+        "nervous tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Connective tissue supports, binds or connects different tissues and organs."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-18",
+      "sourceRow": 19,
+      "question": "A student is revising muscular tissue. Which option is scientifically accurate?",
+      "options": [
+        "blood plasma",
+        "cartilage only",
+        "adipose tissue",
+        "muscular tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Muscular tissue contracts to produce movement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-19",
+      "sourceRow": 20,
+      "question": "A student is revising nervous tissue. Which option is scientifically accurate?",
+      "options": [
+        "xylem",
+        "phloem",
+        "nervous tissue",
+        "epidermis"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Nervous tissue receives and transmits electrical impulses."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-20",
+      "sourceRow": 21,
+      "question": "A student is revising blood. Which option is scientifically accurate?",
+      "options": [
+        "blood",
+        "meristematic tissue",
+        "muscular tissue",
+        "epithelial tissue"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Blood is a fluid connective tissue."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "connective tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-21",
+      "sourceRow": 22,
+      "question": "Which option identifies the key principle involved in tissue?",
+      "options": [
+        "organism",
+        "organ system",
+        "tissue",
+        "molecule"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A tissue is a group of similar cells performing a specific function."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "organisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-22",
+      "sourceRow": 23,
+      "question": "Which option identifies the key principle involved in meristematic tissue?",
+      "options": [
+        "connective tissue",
+        "meristematic tissue",
+        "permanent tissue",
+        "epithelial tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Meristematic tissue consists of actively dividing plant cells."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "plant tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-23",
+      "sourceRow": 24,
+      "question": "Which option identifies the key principle involved in apical meristem?",
+      "options": [
+        "apical meristem",
+        "cork",
+        "lateral meristem only",
+        "phloem"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Apical meristems at root and shoot tips increase the length of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "plant growth"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-24",
+      "sourceRow": 25,
+      "question": "Which option identifies the key principle involved in xylem?",
+      "options": [
+        "phloem",
+        "epidermis",
+        "xylem",
+        "parenchyma only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Xylem transports water and minerals from roots to other parts of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-25",
+      "sourceRow": 26,
+      "question": "Which option identifies the key principle involved in phloem?",
+      "options": [
+        "sclerenchyma",
+        "xylem",
+        "cambium only",
+        "phloem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Phloem transports food prepared in leaves to other parts of the plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-26",
+      "sourceRow": 27,
+      "question": "Which option identifies the key principle involved in epithelial tissue?",
+      "options": [
+        "epithelial tissue",
+        "nervous tissue",
+        "muscular tissue",
+        "bone tissue"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Epithelial tissue covers body surfaces and lines internal organs and cavities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-27",
+      "sourceRow": 28,
+      "question": "Which option identifies the key principle involved in connective tissue?",
+      "options": [
+        "meristematic tissue",
+        "epithelial tissue",
+        "connective tissue",
+        "nervous tissue"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Connective tissue supports, binds or connects different tissues and organs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-28",
+      "sourceRow": 29,
+      "question": "Which option identifies the key principle involved in muscular tissue?",
+      "options": [
+        "muscular tissue",
+        "adipose tissue",
+        "cartilage only",
+        "blood plasma"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Muscular tissue contracts to produce movement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-29",
+      "sourceRow": 30,
+      "question": "Which option identifies the key principle involved in nervous tissue?",
+      "options": [
+        "epidermis",
+        "xylem",
+        "phloem",
+        "nervous tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Nervous tissue receives and transmits electrical impulses."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-30",
+      "sourceRow": 31,
+      "question": "Which option identifies the key principle involved in blood?",
+      "options": [
+        "muscular tissue",
+        "blood",
+        "epithelial tissue",
+        "meristematic tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Blood is a fluid connective tissue."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "connective tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-31",
+      "sourceRow": 32,
+      "question": "When explaining tissue, which statement should be included?",
+      "options": [
+        "molecule",
+        "organ system",
+        "tissue",
+        "organism"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A tissue is a group of similar cells performing a specific function."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "organisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-32",
+      "sourceRow": 33,
+      "question": "When explaining meristematic tissue, which statement should be included?",
+      "options": [
+        "connective tissue",
+        "permanent tissue",
+        "meristematic tissue",
+        "epithelial tissue"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Meristematic tissue consists of actively dividing plant cells."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "plant tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-33",
+      "sourceRow": 34,
+      "question": "When explaining apical meristem, which statement should be included?",
+      "options": [
+        "lateral meristem only",
+        "phloem",
+        "cork",
+        "apical meristem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Apical meristems at root and shoot tips increase the length of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "plant growth"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-34",
+      "sourceRow": 35,
+      "question": "When explaining xylem, which statement should be included?",
+      "options": [
+        "xylem",
+        "epidermis",
+        "phloem",
+        "parenchyma only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Xylem transports water and minerals from roots to other parts of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-35",
+      "sourceRow": 36,
+      "question": "When explaining phloem, which statement should be included?",
+      "options": [
+        "sclerenchyma",
+        "phloem",
+        "cambium only",
+        "xylem"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Phloem transports food prepared in leaves to other parts of the plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-36",
+      "sourceRow": 37,
+      "question": "When explaining epithelial tissue, which statement should be included?",
+      "options": [
+        "nervous tissue",
+        "muscular tissue",
+        "bone tissue",
+        "epithelial tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Epithelial tissue covers body surfaces and lines internal organs and cavities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-37",
+      "sourceRow": 38,
+      "question": "When explaining connective tissue, which statement should be included?",
+      "options": [
+        "nervous tissue",
+        "connective tissue",
+        "meristematic tissue",
+        "epithelial tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Connective tissue supports, binds or connects different tissues and organs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-38",
+      "sourceRow": 39,
+      "question": "When explaining muscular tissue, which statement should be included?",
+      "options": [
+        "cartilage only",
+        "adipose tissue",
+        "blood plasma",
+        "muscular tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Muscular tissue contracts to produce movement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-39",
+      "sourceRow": 40,
+      "question": "When explaining nervous tissue, which statement should be included?",
+      "options": [
+        "xylem",
+        "nervous tissue",
+        "epidermis",
+        "phloem"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Nervous tissue receives and transmits electrical impulses."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-40",
+      "sourceRow": 41,
+      "question": "When explaining blood, which statement should be included?",
+      "options": [
+        "epithelial tissue",
+        "meristematic tissue",
+        "muscular tissue",
+        "blood"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Blood is a fluid connective tissue."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "connective tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-41",
+      "sourceRow": 42,
+      "question": "Which description best distinguishes tissue from related ideas?",
+      "options": [
+        "organism",
+        "molecule",
+        "tissue",
+        "organ system"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A tissue is a group of similar cells performing a specific function."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "organisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-42",
+      "sourceRow": 43,
+      "question": "Which description best distinguishes meristematic tissue from related ideas?",
+      "options": [
+        "connective tissue",
+        "epithelial tissue",
+        "permanent tissue",
+        "meristematic tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Meristematic tissue consists of actively dividing plant cells."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "plant tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-43",
+      "sourceRow": 44,
+      "question": "Which description best distinguishes apical meristem from related ideas?",
+      "options": [
+        "apical meristem",
+        "cork",
+        "lateral meristem only",
+        "phloem"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Apical meristems at root and shoot tips increase the length of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "plant growth"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-44",
+      "sourceRow": 45,
+      "question": "Which description best distinguishes xylem from related ideas?",
+      "options": [
+        "phloem",
+        "epidermis",
+        "parenchyma only",
+        "xylem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Xylem transports water and minerals from roots to other parts of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-45",
+      "sourceRow": 46,
+      "question": "Which description best distinguishes phloem from related ideas?",
+      "options": [
+        "phloem",
+        "sclerenchyma",
+        "xylem",
+        "cambium only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Phloem transports food prepared in leaves to other parts of the plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-46",
+      "sourceRow": 47,
+      "question": "Which description best distinguishes epithelial tissue from related ideas?",
+      "options": [
+        "muscular tissue",
+        "epithelial tissue",
+        "bone tissue",
+        "nervous tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Epithelial tissue covers body surfaces and lines internal organs and cavities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-47",
+      "sourceRow": 48,
+      "question": "Which description best distinguishes connective tissue from related ideas?",
+      "options": [
+        "connective tissue",
+        "epithelial tissue",
+        "meristematic tissue",
+        "nervous tissue"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Connective tissue supports, binds or connects different tissues and organs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-48",
+      "sourceRow": 49,
+      "question": "Which description best distinguishes muscular tissue from related ideas?",
+      "options": [
+        "cartilage only",
+        "muscular tissue",
+        "blood plasma",
+        "adipose tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Muscular tissue contracts to produce movement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-49",
+      "sourceRow": 50,
+      "question": "Which description best distinguishes nervous tissue from related ideas?",
+      "options": [
+        "epidermis",
+        "phloem",
+        "xylem",
+        "nervous tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Nervous tissue receives and transmits electrical impulses."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-50",
+      "sourceRow": 51,
+      "question": "Which description best distinguishes blood from related ideas?",
+      "options": [
+        "meristematic tissue",
+        "muscular tissue",
+        "blood",
+        "epithelial tissue"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Blood is a fluid connective tissue."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "connective tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-51",
+      "sourceRow": 52,
+      "question": "Which statement about tissue is correct?",
+      "options": [
+        "organism",
+        "organ system",
+        "molecule",
+        "tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A tissue is a group of similar cells performing a specific function."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "organisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-52",
+      "sourceRow": 53,
+      "question": "Which statement about meristematic tissue is correct?",
+      "options": [
+        "permanent tissue",
+        "epithelial tissue",
+        "meristematic tissue",
+        "connective tissue"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Meristematic tissue consists of actively dividing plant cells."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "plant tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-53",
+      "sourceRow": 54,
+      "question": "Which statement about apical meristem is correct?",
+      "options": [
+        "apical meristem",
+        "phloem",
+        "lateral meristem only",
+        "cork"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Apical meristems at root and shoot tips increase the length of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "plant growth"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-54",
+      "sourceRow": 55,
+      "question": "Which statement about xylem is correct?",
+      "options": [
+        "phloem",
+        "epidermis",
+        "xylem",
+        "parenchyma only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Xylem transports water and minerals from roots to other parts of a plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-55",
+      "sourceRow": 56,
+      "question": "Which statement about phloem is correct?",
+      "options": [
+        "sclerenchyma",
+        "cambium only",
+        "xylem",
+        "phloem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Phloem transports food prepared in leaves to other parts of the plant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "vascular tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-56",
+      "sourceRow": 57,
+      "question": "Which statement about epithelial tissue is correct?",
+      "options": [
+        "muscular tissue",
+        "epithelial tissue",
+        "bone tissue",
+        "nervous tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Epithelial tissue covers body surfaces and lines internal organs and cavities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-57",
+      "sourceRow": 58,
+      "question": "Which statement about connective tissue is correct?",
+      "options": [
+        "meristematic tissue",
+        "nervous tissue",
+        "epithelial tissue",
+        "connective tissue"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Connective tissue supports, binds or connects different tissues and organs."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-58",
+      "sourceRow": 59,
+      "question": "Which statement about muscular tissue is correct?",
+      "options": [
+        "blood plasma",
+        "muscular tissue",
+        "adipose tissue",
+        "cartilage only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Muscular tissue contracts to produce movement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-59",
+      "sourceRow": 60,
+      "question": "Which statement about nervous tissue is correct?",
+      "options": [
+        "epidermis",
+        "xylem",
+        "nervous tissue",
+        "phloem"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Nervous tissue receives and transmits electrical impulses."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "animal tissues"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-tissues-60",
+      "sourceRow": 61,
+      "question": "Which statement about blood is correct?",
+      "options": [
+        "meristematic tissue",
+        "blood",
+        "muscular tissue",
+        "epithelial tissue"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Blood is a fluid connective tissue."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "connective tissue"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

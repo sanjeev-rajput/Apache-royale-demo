@@ -1,0 +1,2618 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.748Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Science",
+    "topic": "Soil"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Science/Soil/Soil.xlsx",
+    "sheet": "Soil"
+  },
+  "questionType": "MCQ",
+  "questionCount": 100,
+  "questions": [
+    {
+      "id": "ncert-class-7-science-soil-1",
+      "sourceRow": 2,
+      "question": "Which soil layer is usually richest in humus?",
+      "options": [
+        "Topsoil",
+        "Parent rock",
+        "Lower subsoil",
+        "Bedrock"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-2",
+      "sourceRow": 3,
+      "question": "What is the decayed organic matter in soil called?",
+      "options": [
+        "Silt",
+        "Humus",
+        "Clay",
+        "Gravel"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-3",
+      "sourceRow": 4,
+      "question": "Which soil particle is the largest among sand, silt and clay?",
+      "options": [
+        "Clay",
+        "Silt",
+        "Humus",
+        "Sand"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-4",
+      "sourceRow": 5,
+      "question": "Which soil type generally has the largest water-holding capacity?",
+      "options": [
+        "Sandy soil",
+        "Coarse sand",
+        "Gravel",
+        "Clayey soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-5",
+      "sourceRow": 6,
+      "question": "Which soil type allows water to pass through most quickly?",
+      "options": [
+        "Compact clay",
+        "Clayey soil",
+        "Humus-rich clay",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-6",
+      "sourceRow": 7,
+      "question": "What is the removal of topsoil by wind or water called?",
+      "options": [
+        "Humification",
+        "Soil formation",
+        "Soil erosion",
+        "Irrigation"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-7",
+      "sourceRow": 8,
+      "question": "Which practice helps reduce soil erosion on slopes?",
+      "options": [
+        "Overgrazing",
+        "Removing vegetation",
+        "Deforestation",
+        "Terrace farming"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-8",
+      "sourceRow": 9,
+      "question": "Which component makes soil suitable for plant growth by supplying nutrients?",
+      "options": [
+        "Only air",
+        "Plastic pieces",
+        "Only stones",
+        "Mineral particles and humus"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-9",
+      "sourceRow": 10,
+      "question": "What is the rate at which water passes through soil called?",
+      "options": [
+        "Evaporation rate",
+        "Respiration rate",
+        "Percolation rate",
+        "Condensation rate"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-10",
+      "sourceRow": 11,
+      "question": "Which soil horizon is generally below topsoil?",
+      "options": [
+        "Leaf litter only",
+        "Bedrock surface",
+        "Atmosphere",
+        "Subsoil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-11",
+      "sourceRow": 12,
+      "question": "During a field visit, which statement about soil profile is correct? (case 1)",
+      "options": [
+        "Topsoil",
+        "Parent rock",
+        "Lower subsoil",
+        "Bedrock"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-12",
+      "sourceRow": 13,
+      "question": "A student is asked to identify the correct fact about soil composition. Which option should the student choose? (case 2)",
+      "options": [
+        "Clay",
+        "Humus",
+        "Gravel",
+        "Silt"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-13",
+      "sourceRow": 14,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil particle is the largest among sand, silt and clay? (case 3)",
+      "options": [
+        "Humus",
+        "Silt",
+        "Sand",
+        "Clay"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-14",
+      "sourceRow": 15,
+      "question": "In a science laboratory, which statement about soil properties is correct? (case 4)",
+      "options": [
+        "Coarse sand",
+        "Sandy soil",
+        "Clayey soil",
+        "Gravel"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-15",
+      "sourceRow": 16,
+      "question": "A student is asked to identify the correct fact about percolation. Which option should the student choose? (case 5)",
+      "options": [
+        "Clayey soil",
+        "Compact clay",
+        "Humus-rich clay",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-16",
+      "sourceRow": 17,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the removal of topsoil by wind or water called? (case 6)",
+      "options": [
+        "Soil formation",
+        "Irrigation",
+        "Soil erosion",
+        "Humification"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-17",
+      "sourceRow": 18,
+      "question": "While observing a household example, which statement about soil conservation is correct? (case 7)",
+      "options": [
+        "Overgrazing",
+        "Terrace farming",
+        "Deforestation",
+        "Removing vegetation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-18",
+      "sourceRow": 19,
+      "question": "A student is asked to identify the correct fact about soil composition. Which option should the student choose? (case 8)",
+      "options": [
+        "Only air",
+        "Plastic pieces",
+        "Only stones",
+        "Mineral particles and humus"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-19",
+      "sourceRow": 20,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the rate at which water passes through soil called? (case 9)",
+      "options": [
+        "Condensation rate",
+        "Evaporation rate",
+        "Respiration rate",
+        "Percolation rate"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-20",
+      "sourceRow": 21,
+      "question": "In a school garden, which statement about soil profile is correct? (case 10)",
+      "options": [
+        "Leaf litter only",
+        "Subsoil",
+        "Atmosphere",
+        "Bedrock surface"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-21",
+      "sourceRow": 22,
+      "question": "A student is asked to identify the correct fact about soil profile. Which option should the student choose? (case 11)",
+      "options": [
+        "Topsoil",
+        "Lower subsoil",
+        "Parent rock",
+        "Bedrock"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-22",
+      "sourceRow": 23,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the decayed organic matter in soil called? (case 12)",
+      "options": [
+        "Gravel",
+        "Silt",
+        "Clay",
+        "Humus"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-23",
+      "sourceRow": 24,
+      "question": "During a classroom activity, which statement about soil texture is correct? (case 13)",
+      "options": [
+        "Humus",
+        "Sand",
+        "Clay",
+        "Silt"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-24",
+      "sourceRow": 25,
+      "question": "A student is asked to identify the correct fact about soil properties. Which option should the student choose? (case 14)",
+      "options": [
+        "Sandy soil",
+        "Clayey soil",
+        "Coarse sand",
+        "Gravel"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-25",
+      "sourceRow": 26,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil type allows water to pass through most quickly? (case 15)",
+      "options": [
+        "Humus-rich clay",
+        "Clayey soil",
+        "Compact clay",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-26",
+      "sourceRow": 27,
+      "question": "While interpreting an everyday observation, which statement about soil erosion is correct? (case 16)",
+      "options": [
+        "Soil formation",
+        "Soil erosion",
+        "Humification",
+        "Irrigation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-27",
+      "sourceRow": 28,
+      "question": "A student is asked to identify the correct fact about soil conservation. Which option should the student choose? (case 17)",
+      "options": [
+        "Overgrazing",
+        "Terrace farming",
+        "Removing vegetation",
+        "Deforestation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-28",
+      "sourceRow": 29,
+      "question": "Which option gives the correct scientific explanation related to this observation: which component makes soil suitable for plant growth by supplying nutrients? (case 18)",
+      "options": [
+        "Mineral particles and humus",
+        "Plastic pieces",
+        "Only air",
+        "Only stones"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-29",
+      "sourceRow": 30,
+      "question": "During a nature walk, which statement about percolation is correct? (case 19)",
+      "options": [
+        "Evaporation rate",
+        "Percolation rate",
+        "Condensation rate",
+        "Respiration rate"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-30",
+      "sourceRow": 31,
+      "question": "A student is asked to identify the correct fact about soil profile. Which option should the student choose? (case 20)",
+      "options": [
+        "Atmosphere",
+        "Bedrock surface",
+        "Subsoil",
+        "Leaf litter only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-31",
+      "sourceRow": 32,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil layer is usually richest in humus? (case 21)",
+      "options": [
+        "Topsoil",
+        "Lower subsoil",
+        "Parent rock",
+        "Bedrock"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-32",
+      "sourceRow": 33,
+      "question": "In a textbook exercise, which statement about soil composition is correct? (case 22)",
+      "options": [
+        "Clay",
+        "Silt",
+        "Gravel",
+        "Humus"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-33",
+      "sourceRow": 34,
+      "question": "A student is asked to identify the correct fact about soil texture. Which option should the student choose? (case 23)",
+      "options": [
+        "Sand",
+        "Silt",
+        "Clay",
+        "Humus"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-34",
+      "sourceRow": 35,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil type generally has the largest water-holding capacity? (case 24)",
+      "options": [
+        "Coarse sand",
+        "Clayey soil",
+        "Gravel",
+        "Sandy soil"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-35",
+      "sourceRow": 36,
+      "question": "When explaining the concept to a classmate, which statement about percolation is correct? (case 25)",
+      "options": [
+        "Humus-rich clay",
+        "Compact clay",
+        "Clayey soil",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-36",
+      "sourceRow": 37,
+      "question": "A student is asked to identify the correct fact about soil erosion. Which option should the student choose? (case 26)",
+      "options": [
+        "Irrigation",
+        "Soil formation",
+        "Humification",
+        "Soil erosion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-37",
+      "sourceRow": 38,
+      "question": "Which option gives the correct scientific explanation related to this observation: which practice helps reduce soil erosion on slopes? (case 27)",
+      "options": [
+        "Overgrazing",
+        "Removing vegetation",
+        "Deforestation",
+        "Terrace farming"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-38",
+      "sourceRow": 39,
+      "question": "While preparing a science project, which statement about soil composition is correct? (case 28)",
+      "options": [
+        "Plastic pieces",
+        "Mineral particles and humus",
+        "Only stones",
+        "Only air"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-39",
+      "sourceRow": 40,
+      "question": "A student is asked to identify the correct fact about percolation. Which option should the student choose? (case 29)",
+      "options": [
+        "Condensation rate",
+        "Evaporation rate",
+        "Respiration rate",
+        "Percolation rate"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-40",
+      "sourceRow": 41,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil horizon is generally below topsoil? (case 30)",
+      "options": [
+        "Subsoil",
+        "Atmosphere",
+        "Leaf litter only",
+        "Bedrock surface"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-41",
+      "sourceRow": 42,
+      "question": "During a field visit, which statement about soil profile is correct? (case 31)",
+      "options": [
+        "Lower subsoil",
+        "Topsoil",
+        "Bedrock",
+        "Parent rock"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-42",
+      "sourceRow": 43,
+      "question": "A student is asked to identify the correct fact about soil composition. Which option should the student choose? (case 32)",
+      "options": [
+        "Clay",
+        "Humus",
+        "Gravel",
+        "Silt"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-43",
+      "sourceRow": 44,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil particle is the largest among sand, silt and clay? (case 33)",
+      "options": [
+        "Clay",
+        "Silt",
+        "Sand",
+        "Humus"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-44",
+      "sourceRow": 45,
+      "question": "In a science laboratory, which statement about soil properties is correct? (case 34)",
+      "options": [
+        "Coarse sand",
+        "Gravel",
+        "Sandy soil",
+        "Clayey soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-45",
+      "sourceRow": 46,
+      "question": "A student is asked to identify the correct fact about percolation. Which option should the student choose? (case 35)",
+      "options": [
+        "Clayey soil",
+        "Humus-rich clay",
+        "Compact clay",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-46",
+      "sourceRow": 47,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the removal of topsoil by wind or water called? (case 36)",
+      "options": [
+        "Irrigation",
+        "Soil formation",
+        "Soil erosion",
+        "Humification"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-47",
+      "sourceRow": 48,
+      "question": "While observing a household example, which statement about soil conservation is correct? (case 37)",
+      "options": [
+        "Overgrazing",
+        "Deforestation",
+        "Removing vegetation",
+        "Terrace farming"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-48",
+      "sourceRow": 49,
+      "question": "A student is asked to identify the correct fact about soil composition. Which option should the student choose? (case 38)",
+      "options": [
+        "Mineral particles and humus",
+        "Only air",
+        "Only stones",
+        "Plastic pieces"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-49",
+      "sourceRow": 50,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the rate at which water passes through soil called? (case 39)",
+      "options": [
+        "Condensation rate",
+        "Percolation rate",
+        "Evaporation rate",
+        "Respiration rate"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-50",
+      "sourceRow": 51,
+      "question": "In a school garden, which statement about soil profile is correct? (case 40)",
+      "options": [
+        "Subsoil",
+        "Bedrock surface",
+        "Atmosphere",
+        "Leaf litter only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-51",
+      "sourceRow": 52,
+      "question": "A student is asked to identify the correct fact about soil profile. Which option should the student choose? (case 41)",
+      "options": [
+        "Bedrock",
+        "Topsoil",
+        "Lower subsoil",
+        "Parent rock"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-52",
+      "sourceRow": 53,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the decayed organic matter in soil called? (case 42)",
+      "options": [
+        "Gravel",
+        "Silt",
+        "Clay",
+        "Humus"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-53",
+      "sourceRow": 54,
+      "question": "During a classroom activity, which statement about soil texture is correct? (case 43)",
+      "options": [
+        "Sand",
+        "Humus",
+        "Clay",
+        "Silt"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-54",
+      "sourceRow": 55,
+      "question": "A student is asked to identify the correct fact about soil properties. Which option should the student choose? (case 44)",
+      "options": [
+        "Coarse sand",
+        "Sandy soil",
+        "Gravel",
+        "Clayey soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-55",
+      "sourceRow": 56,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil type allows water to pass through most quickly? (case 45)",
+      "options": [
+        "Clayey soil",
+        "Humus-rich clay",
+        "Compact clay",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-56",
+      "sourceRow": 57,
+      "question": "While interpreting an everyday observation, which statement about soil erosion is correct? (case 46)",
+      "options": [
+        "Humification",
+        "Soil formation",
+        "Soil erosion",
+        "Irrigation"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-57",
+      "sourceRow": 58,
+      "question": "A student is asked to identify the correct fact about soil conservation. Which option should the student choose? (case 47)",
+      "options": [
+        "Removing vegetation",
+        "Terrace farming",
+        "Overgrazing",
+        "Deforestation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-58",
+      "sourceRow": 59,
+      "question": "Which option gives the correct scientific explanation related to this observation: which component makes soil suitable for plant growth by supplying nutrients? (case 48)",
+      "options": [
+        "Only stones",
+        "Plastic pieces",
+        "Only air",
+        "Mineral particles and humus"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-59",
+      "sourceRow": 60,
+      "question": "During a nature walk, which statement about percolation is correct? (case 49)",
+      "options": [
+        "Evaporation rate",
+        "Condensation rate",
+        "Respiration rate",
+        "Percolation rate"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-60",
+      "sourceRow": 61,
+      "question": "A student is asked to identify the correct fact about soil profile. Which option should the student choose? (case 50)",
+      "options": [
+        "Bedrock surface",
+        "Leaf litter only",
+        "Atmosphere",
+        "Subsoil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-61",
+      "sourceRow": 62,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil layer is usually richest in humus? (case 51)",
+      "options": [
+        "Parent rock",
+        "Bedrock",
+        "Topsoil",
+        "Lower subsoil"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-62",
+      "sourceRow": 63,
+      "question": "In a textbook exercise, which statement about soil composition is correct? (case 52)",
+      "options": [
+        "Clay",
+        "Humus",
+        "Gravel",
+        "Silt"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-63",
+      "sourceRow": 64,
+      "question": "A student is asked to identify the correct fact about soil texture. Which option should the student choose? (case 53)",
+      "options": [
+        "Clay",
+        "Silt",
+        "Sand",
+        "Humus"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-64",
+      "sourceRow": 65,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil type generally has the largest water-holding capacity? (case 54)",
+      "options": [
+        "Gravel",
+        "Clayey soil",
+        "Sandy soil",
+        "Coarse sand"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-65",
+      "sourceRow": 66,
+      "question": "When explaining the concept to a classmate, which statement about percolation is correct? (case 55)",
+      "options": [
+        "Humus-rich clay",
+        "Clayey soil",
+        "Sandy soil",
+        "Compact clay"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-66",
+      "sourceRow": 67,
+      "question": "A student is asked to identify the correct fact about soil erosion. Which option should the student choose? (case 56)",
+      "options": [
+        "Soil formation",
+        "Irrigation",
+        "Soil erosion",
+        "Humification"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-67",
+      "sourceRow": 68,
+      "question": "Which option gives the correct scientific explanation related to this observation: which practice helps reduce soil erosion on slopes? (case 57)",
+      "options": [
+        "Terrace farming",
+        "Overgrazing",
+        "Removing vegetation",
+        "Deforestation"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-68",
+      "sourceRow": 69,
+      "question": "While preparing a science project, which statement about soil composition is correct? (case 58)",
+      "options": [
+        "Only air",
+        "Plastic pieces",
+        "Mineral particles and humus",
+        "Only stones"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-69",
+      "sourceRow": 70,
+      "question": "A student is asked to identify the correct fact about percolation. Which option should the student choose? (case 59)",
+      "options": [
+        "Percolation rate",
+        "Respiration rate",
+        "Evaporation rate",
+        "Condensation rate"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-70",
+      "sourceRow": 71,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil horizon is generally below topsoil? (case 60)",
+      "options": [
+        "Atmosphere",
+        "Subsoil",
+        "Bedrock surface",
+        "Leaf litter only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-71",
+      "sourceRow": 72,
+      "question": "During a field visit, which statement about soil profile is correct? (case 61)",
+      "options": [
+        "Topsoil",
+        "Bedrock",
+        "Lower subsoil",
+        "Parent rock"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-72",
+      "sourceRow": 73,
+      "question": "A student is asked to identify the correct fact about soil composition. Which option should the student choose? (case 62)",
+      "options": [
+        "Silt",
+        "Gravel",
+        "Clay",
+        "Humus"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-73",
+      "sourceRow": 74,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil particle is the largest among sand, silt and clay? (case 63)",
+      "options": [
+        "Humus",
+        "Silt",
+        "Sand",
+        "Clay"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-74",
+      "sourceRow": 75,
+      "question": "In a science laboratory, which statement about soil properties is correct? (case 64)",
+      "options": [
+        "Gravel",
+        "Clayey soil",
+        "Coarse sand",
+        "Sandy soil"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-75",
+      "sourceRow": 76,
+      "question": "A student is asked to identify the correct fact about percolation. Which option should the student choose? (case 65)",
+      "options": [
+        "Sandy soil",
+        "Clayey soil",
+        "Humus-rich clay",
+        "Compact clay"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-76",
+      "sourceRow": 77,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the removal of topsoil by wind or water called? (case 66)",
+      "options": [
+        "Humification",
+        "Soil erosion",
+        "Soil formation",
+        "Irrigation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-77",
+      "sourceRow": 78,
+      "question": "While observing a household example, which statement about soil conservation is correct? (case 67)",
+      "options": [
+        "Overgrazing",
+        "Deforestation",
+        "Terrace farming",
+        "Removing vegetation"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-78",
+      "sourceRow": 79,
+      "question": "A student is asked to identify the correct fact about soil composition. Which option should the student choose? (case 68)",
+      "options": [
+        "Plastic pieces",
+        "Only stones",
+        "Mineral particles and humus",
+        "Only air"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-79",
+      "sourceRow": 80,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the rate at which water passes through soil called? (case 69)",
+      "options": [
+        "Evaporation rate",
+        "Percolation rate",
+        "Respiration rate",
+        "Condensation rate"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-80",
+      "sourceRow": 81,
+      "question": "In a school garden, which statement about soil profile is correct? (case 70)",
+      "options": [
+        "Leaf litter only",
+        "Bedrock surface",
+        "Subsoil",
+        "Atmosphere"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-81",
+      "sourceRow": 82,
+      "question": "A student is asked to identify the correct fact about soil profile. Which option should the student choose? (case 71)",
+      "options": [
+        "Lower subsoil",
+        "Bedrock",
+        "Parent rock",
+        "Topsoil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-82",
+      "sourceRow": 83,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the decayed organic matter in soil called? (case 72)",
+      "options": [
+        "Humus",
+        "Gravel",
+        "Clay",
+        "Silt"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-83",
+      "sourceRow": 84,
+      "question": "During a classroom activity, which statement about soil texture is correct? (case 73)",
+      "options": [
+        "Sand",
+        "Clay",
+        "Silt",
+        "Humus"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-84",
+      "sourceRow": 85,
+      "question": "A student is asked to identify the correct fact about soil properties. Which option should the student choose? (case 74)",
+      "options": [
+        "Gravel",
+        "Sandy soil",
+        "Clayey soil",
+        "Coarse sand"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-85",
+      "sourceRow": 86,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil type allows water to pass through most quickly? (case 75)",
+      "options": [
+        "Clayey soil",
+        "Compact clay",
+        "Humus-rich clay",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-86",
+      "sourceRow": 87,
+      "question": "While interpreting an everyday observation, which statement about soil erosion is correct? (case 76)",
+      "options": [
+        "Irrigation",
+        "Soil erosion",
+        "Soil formation",
+        "Humification"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-87",
+      "sourceRow": 88,
+      "question": "A student is asked to identify the correct fact about soil conservation. Which option should the student choose? (case 77)",
+      "options": [
+        "Terrace farming",
+        "Removing vegetation",
+        "Overgrazing",
+        "Deforestation"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-88",
+      "sourceRow": 89,
+      "question": "Which option gives the correct scientific explanation related to this observation: which component makes soil suitable for plant growth by supplying nutrients? (case 78)",
+      "options": [
+        "Only stones",
+        "Plastic pieces",
+        "Mineral particles and humus",
+        "Only air"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-89",
+      "sourceRow": 90,
+      "question": "During a nature walk, which statement about percolation is correct? (case 79)",
+      "options": [
+        "Respiration rate",
+        "Percolation rate",
+        "Evaporation rate",
+        "Condensation rate"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-90",
+      "sourceRow": 91,
+      "question": "A student is asked to identify the correct fact about soil profile. Which option should the student choose? (case 80)",
+      "options": [
+        "Atmosphere",
+        "Subsoil",
+        "Bedrock surface",
+        "Leaf litter only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-91",
+      "sourceRow": 92,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil layer is usually richest in humus? (case 81)",
+      "options": [
+        "Topsoil",
+        "Lower subsoil",
+        "Parent rock",
+        "Bedrock"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Topsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-92",
+      "sourceRow": 93,
+      "question": "In a textbook exercise, which statement about soil composition is correct? (case 82)",
+      "options": [
+        "Silt",
+        "Humus",
+        "Clay",
+        "Gravel"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-93",
+      "sourceRow": 94,
+      "question": "A student is asked to identify the correct fact about soil texture. Which option should the student choose? (case 83)",
+      "options": [
+        "Clay",
+        "Sand",
+        "Humus",
+        "Silt"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sand is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil texture"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-94",
+      "sourceRow": 95,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil type generally has the largest water-holding capacity? (case 84)",
+      "options": [
+        "Clayey soil",
+        "Coarse sand",
+        "Sandy soil",
+        "Gravel"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clayey soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-95",
+      "sourceRow": 96,
+      "question": "When explaining the concept to a classmate, which statement about percolation is correct? (case 85)",
+      "options": [
+        "Humus-rich clay",
+        "Clayey soil",
+        "Compact clay",
+        "Sandy soil"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Sandy soil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-96",
+      "sourceRow": 97,
+      "question": "A student is asked to identify the correct fact about soil erosion. Which option should the student choose? (case 86)",
+      "options": [
+        "Humification",
+        "Soil erosion",
+        "Irrigation",
+        "Soil formation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Soil erosion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil erosion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-97",
+      "sourceRow": 98,
+      "question": "Which option gives the correct scientific explanation related to this observation: which practice helps reduce soil erosion on slopes? (case 87)",
+      "options": [
+        "Deforestation",
+        "Overgrazing",
+        "Removing vegetation",
+        "Terrace farming"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Terrace farming is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil conservation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-98",
+      "sourceRow": 99,
+      "question": "While preparing a science project, which statement about soil composition is correct? (case 88)",
+      "options": [
+        "Mineral particles and humus",
+        "Only air",
+        "Plastic pieces",
+        "Only stones"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Mineral particles and humus is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil composition"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-99",
+      "sourceRow": 100,
+      "question": "A student is asked to identify the correct fact about percolation. Which option should the student choose? (case 89)",
+      "options": [
+        "Evaporation rate",
+        "Respiration rate",
+        "Percolation rate",
+        "Condensation rate"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Percolation rate is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "percolation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-soil-100",
+      "sourceRow": 101,
+      "question": "Which option gives the correct scientific explanation related to this observation: which soil horizon is generally below topsoil? (case 90)",
+      "options": [
+        "Bedrock surface",
+        "Subsoil",
+        "Leaf litter only",
+        "Atmosphere"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Subsoil is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "soil profile"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

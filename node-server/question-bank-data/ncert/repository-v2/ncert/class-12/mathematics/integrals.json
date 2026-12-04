@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.387Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Integrals"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Integrals/Integrals.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-integrals-1",
+      "sourceRow": 2,
+      "question": "An antiderivative of xⁿ for n≠−1 is…",
+      "options": [
+        "xⁿ⁺¹/(n+1)+C",
+        "nxⁿ⁻¹+C",
+        "xⁿ/n+C",
+        "ln|x|+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Integrate the power by increasing exponent and dividing by the new exponent.",
+        "correct": "Integrate the power by increasing exponent and dividing by the new exponent."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. An antiderivative of xⁿ for n≠−1 is…",
+      "options": [
+        "nxⁿ⁻¹+C",
+        "ln|x|+C",
+        "xⁿ⁺¹/(n+1)+C",
+        "xⁿ/n+C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate the power by increasing exponent and dividing by the new exponent.",
+        "correct": "Integrate the power by increasing exponent and dividing by the new exponent."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? An antiderivative of xⁿ for n≠−1 is…",
+      "options": [
+        "xⁿ/n+C",
+        "ln|x|+C",
+        "xⁿ⁺¹/(n+1)+C",
+        "nxⁿ⁻¹+C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate the power by increasing exponent and dividing by the new exponent.",
+        "correct": "Integrate the power by increasing exponent and dividing by the new exponent."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. An antiderivative of xⁿ for n≠−1 is…",
+      "options": [
+        "xⁿ/n+C",
+        "xⁿ⁺¹/(n+1)+C",
+        "ln|x|+C",
+        "nxⁿ⁻¹+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Integrate the power by increasing exponent and dividing by the new exponent.",
+        "correct": "Integrate the power by increasing exponent and dividing by the new exponent."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. An antiderivative of xⁿ for n≠−1 is…",
+      "options": [
+        "xⁿ/n+C",
+        "xⁿ⁺¹/(n+1)+C",
+        "nxⁿ⁻¹+C",
+        "ln|x|+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Integrate the power by increasing exponent and dividing by the new exponent.",
+        "correct": "Integrate the power by increasing exponent and dividing by the new exponent."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? An antiderivative of xⁿ for n≠−1 is…",
+      "options": [
+        "xⁿ⁺¹/(n+1)+C",
+        "nxⁿ⁻¹+C",
+        "xⁿ/n+C",
+        "ln|x|+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Integrate the power by increasing exponent and dividing by the new exponent.",
+        "correct": "Integrate the power by increasing exponent and dividing by the new exponent."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-7",
+      "sourceRow": 8,
+      "question": "The integral of cos x dx is…",
+      "options": [
+        "−cos x+C",
+        "−sin x+C",
+        "cos x+C",
+        "sin x+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Sine differentiates to cosine.",
+        "correct": "Sine differentiates to cosine."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. The integral of cos x dx is…",
+      "options": [
+        "−cos x+C",
+        "−sin x+C",
+        "cos x+C",
+        "sin x+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Sine differentiates to cosine.",
+        "correct": "Sine differentiates to cosine."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? The integral of cos x dx is…",
+      "options": [
+        "−cos x+C",
+        "sin x+C",
+        "cos x+C",
+        "−sin x+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Sine differentiates to cosine.",
+        "correct": "Sine differentiates to cosine."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. The integral of cos x dx is…",
+      "options": [
+        "−sin x+C",
+        "−cos x+C",
+        "sin x+C",
+        "cos x+C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Sine differentiates to cosine.",
+        "correct": "Sine differentiates to cosine."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. The integral of cos x dx is…",
+      "options": [
+        "cos x+C",
+        "sin x+C",
+        "−cos x+C",
+        "−sin x+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Sine differentiates to cosine.",
+        "correct": "Sine differentiates to cosine."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? The integral of cos x dx is…",
+      "options": [
+        "−sin x+C",
+        "cos x+C",
+        "−cos x+C",
+        "sin x+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Sine differentiates to cosine.",
+        "correct": "Sine differentiates to cosine."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-13",
+      "sourceRow": 14,
+      "question": "The integral of 1/x dx is…",
+      "options": [
+        "eˣ+C",
+        "ln|x|+C",
+        "x²/2+C",
+        "−1/x²+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The logarithmic antiderivative applies for x≠0.",
+        "correct": "The logarithmic antiderivative applies for x≠0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. The integral of 1/x dx is…",
+      "options": [
+        "−1/x²+C",
+        "x²/2+C",
+        "eˣ+C",
+        "ln|x|+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The logarithmic antiderivative applies for x≠0.",
+        "correct": "The logarithmic antiderivative applies for x≠0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The integral of 1/x dx is…",
+      "options": [
+        "eˣ+C",
+        "ln|x|+C",
+        "−1/x²+C",
+        "x²/2+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The logarithmic antiderivative applies for x≠0.",
+        "correct": "The logarithmic antiderivative applies for x≠0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. The integral of 1/x dx is…",
+      "options": [
+        "ln|x|+C",
+        "−1/x²+C",
+        "x²/2+C",
+        "eˣ+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The logarithmic antiderivative applies for x≠0.",
+        "correct": "The logarithmic antiderivative applies for x≠0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. The integral of 1/x dx is…",
+      "options": [
+        "−1/x²+C",
+        "x²/2+C",
+        "eˣ+C",
+        "ln|x|+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The logarithmic antiderivative applies for x≠0.",
+        "correct": "The logarithmic antiderivative applies for x≠0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The integral of 1/x dx is…",
+      "options": [
+        "ln|x|+C",
+        "x²/2+C",
+        "eˣ+C",
+        "−1/x²+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The logarithmic antiderivative applies for x≠0.",
+        "correct": "The logarithmic antiderivative applies for x≠0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-19",
+      "sourceRow": 20,
+      "question": "The integral of eˣ dx is…",
+      "options": [
+        "eˣ/x+C",
+        "ln x+C",
+        "xeˣ+C",
+        "eˣ+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The exponential function is its own antiderivative.",
+        "correct": "The exponential function is its own antiderivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. The integral of eˣ dx is…",
+      "options": [
+        "eˣ/x+C",
+        "ln x+C",
+        "eˣ+C",
+        "xeˣ+C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The exponential function is its own antiderivative.",
+        "correct": "The exponential function is its own antiderivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? The integral of eˣ dx is…",
+      "options": [
+        "ln x+C",
+        "eˣ/x+C",
+        "xeˣ+C",
+        "eˣ+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The exponential function is its own antiderivative.",
+        "correct": "The exponential function is its own antiderivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. The integral of eˣ dx is…",
+      "options": [
+        "eˣ+C",
+        "xeˣ+C",
+        "ln x+C",
+        "eˣ/x+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The exponential function is its own antiderivative.",
+        "correct": "The exponential function is its own antiderivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. The integral of eˣ dx is…",
+      "options": [
+        "eˣ+C",
+        "xeˣ+C",
+        "ln x+C",
+        "eˣ/x+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The exponential function is its own antiderivative.",
+        "correct": "The exponential function is its own antiderivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? The integral of eˣ dx is…",
+      "options": [
+        "ln x+C",
+        "xeˣ+C",
+        "eˣ/x+C",
+        "eˣ+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The exponential function is its own antiderivative.",
+        "correct": "The exponential function is its own antiderivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-25",
+      "sourceRow": 26,
+      "question": "The substitution method is based on…",
+      "options": [
+        "matrix multiplication",
+        "the product rule only",
+        "the quotient rule only",
+        "the chain rule"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Substitution reverses the chain rule.",
+        "correct": "Substitution reverses the chain rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. The substitution method is based on…",
+      "options": [
+        "the product rule only",
+        "the chain rule",
+        "the quotient rule only",
+        "matrix multiplication"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Substitution reverses the chain rule.",
+        "correct": "Substitution reverses the chain rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? The substitution method is based on…",
+      "options": [
+        "matrix multiplication",
+        "the quotient rule only",
+        "the chain rule",
+        "the product rule only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Substitution reverses the chain rule.",
+        "correct": "Substitution reverses the chain rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. The substitution method is based on…",
+      "options": [
+        "the chain rule",
+        "the quotient rule only",
+        "the product rule only",
+        "matrix multiplication"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Substitution reverses the chain rule.",
+        "correct": "Substitution reverses the chain rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. The substitution method is based on…",
+      "options": [
+        "matrix multiplication",
+        "the chain rule",
+        "the quotient rule only",
+        "the product rule only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Substitution reverses the chain rule.",
+        "correct": "Substitution reverses the chain rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? The substitution method is based on…",
+      "options": [
+        "the product rule only",
+        "the quotient rule only",
+        "the chain rule",
+        "matrix multiplication"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Substitution reverses the chain rule.",
+        "correct": "Substitution reverses the chain rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-31",
+      "sourceRow": 32,
+      "question": "Integration by parts is expressed as…",
+      "options": [
+        "∫u dv=u/v",
+        "∫u dv=u+v",
+        "∫u dv=uv+∫u dv",
+        "∫u dv=uv−∫v du"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "This is the integral form of the product rule.",
+        "correct": "This is the integral form of the product rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. Integration by parts is expressed as…",
+      "options": [
+        "∫u dv=u/v",
+        "∫u dv=uv+∫u dv",
+        "∫u dv=uv−∫v du",
+        "∫u dv=u+v"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "This is the integral form of the product rule.",
+        "correct": "This is the integral form of the product rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? Integration by parts is expressed as…",
+      "options": [
+        "∫u dv=u/v",
+        "∫u dv=uv+∫u dv",
+        "∫u dv=u+v",
+        "∫u dv=uv−∫v du"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "This is the integral form of the product rule.",
+        "correct": "This is the integral form of the product rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. Integration by parts is expressed as…",
+      "options": [
+        "∫u dv=u+v",
+        "∫u dv=uv+∫u dv",
+        "∫u dv=uv−∫v du",
+        "∫u dv=u/v"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "This is the integral form of the product rule.",
+        "correct": "This is the integral form of the product rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. Integration by parts is expressed as…",
+      "options": [
+        "∫u dv=u/v",
+        "∫u dv=uv−∫v du",
+        "∫u dv=u+v",
+        "∫u dv=uv+∫u dv"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the integral form of the product rule.",
+        "correct": "This is the integral form of the product rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? Integration by parts is expressed as…",
+      "options": [
+        "∫u dv=u+v",
+        "∫u dv=uv+∫u dv",
+        "∫u dv=u/v",
+        "∫u dv=uv−∫v du"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "This is the integral form of the product rule.",
+        "correct": "This is the integral form of the product rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-37",
+      "sourceRow": 38,
+      "question": "The definite integral ∫ₐᵇ f(x)dx represents…",
+      "options": [
+        "signed area accumulation from a to b",
+        "the maximum value",
+        "always a positive geometric area",
+        "the derivative at a"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Definite integration accumulates signed contributions.",
+        "correct": "Definite integration accumulates signed contributions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. The definite integral ∫ₐᵇ f(x)dx represents…",
+      "options": [
+        "always a positive geometric area",
+        "signed area accumulation from a to b",
+        "the derivative at a",
+        "the maximum value"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Definite integration accumulates signed contributions.",
+        "correct": "Definite integration accumulates signed contributions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? The definite integral ∫ₐᵇ f(x)dx represents…",
+      "options": [
+        "the derivative at a",
+        "the maximum value",
+        "always a positive geometric area",
+        "signed area accumulation from a to b"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Definite integration accumulates signed contributions.",
+        "correct": "Definite integration accumulates signed contributions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. The definite integral ∫ₐᵇ f(x)dx represents…",
+      "options": [
+        "the maximum value",
+        "signed area accumulation from a to b",
+        "always a positive geometric area",
+        "the derivative at a"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Definite integration accumulates signed contributions.",
+        "correct": "Definite integration accumulates signed contributions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. The definite integral ∫ₐᵇ f(x)dx represents…",
+      "options": [
+        "signed area accumulation from a to b",
+        "always a positive geometric area",
+        "the derivative at a",
+        "the maximum value"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Definite integration accumulates signed contributions.",
+        "correct": "Definite integration accumulates signed contributions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? The definite integral ∫ₐᵇ f(x)dx represents…",
+      "options": [
+        "the maximum value",
+        "signed area accumulation from a to b",
+        "the derivative at a",
+        "always a positive geometric area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Definite integration accumulates signed contributions.",
+        "correct": "Definite integration accumulates signed contributions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-43",
+      "sourceRow": 44,
+      "question": "The value of ∫₀¹ 2x dx is…",
+      "options": [
+        "0",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The antiderivative is x²; evaluating from 0 to 1 gives 1.",
+        "correct": "The antiderivative is x²; evaluating from 0 to 1 gives 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. The value of ∫₀¹ 2x dx is…",
+      "options": [
+        "0",
+        "4",
+        "1",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The antiderivative is x²; evaluating from 0 to 1 gives 1.",
+        "correct": "The antiderivative is x²; evaluating from 0 to 1 gives 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? The value of ∫₀¹ 2x dx is…",
+      "options": [
+        "4",
+        "1",
+        "0",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The antiderivative is x²; evaluating from 0 to 1 gives 1.",
+        "correct": "The antiderivative is x²; evaluating from 0 to 1 gives 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. The value of ∫₀¹ 2x dx is…",
+      "options": [
+        "2",
+        "0",
+        "4",
+        "1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The antiderivative is x²; evaluating from 0 to 1 gives 1.",
+        "correct": "The antiderivative is x²; evaluating from 0 to 1 gives 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. The value of ∫₀¹ 2x dx is…",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The antiderivative is x²; evaluating from 0 to 1 gives 1.",
+        "correct": "The antiderivative is x²; evaluating from 0 to 1 gives 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? The value of ∫₀¹ 2x dx is…",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The antiderivative is x²; evaluating from 0 to 1 gives 1.",
+        "correct": "The antiderivative is x²; evaluating from 0 to 1 gives 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-49",
+      "sourceRow": 50,
+      "question": "The integral of an odd function over [−a,a] is…",
+      "options": [
+        "twice its integral over [0,a]",
+        "always one",
+        "zero",
+        "always positive"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Odd symmetry causes cancellation on symmetric limits.",
+        "correct": "Odd symmetry causes cancellation on symmetric limits."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. The integral of an odd function over [−a,a] is…",
+      "options": [
+        "always one",
+        "zero",
+        "twice its integral over [0,a]",
+        "always positive"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Odd symmetry causes cancellation on symmetric limits.",
+        "correct": "Odd symmetry causes cancellation on symmetric limits."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? The integral of an odd function over [−a,a] is…",
+      "options": [
+        "twice its integral over [0,a]",
+        "always positive",
+        "always one",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Odd symmetry causes cancellation on symmetric limits.",
+        "correct": "Odd symmetry causes cancellation on symmetric limits."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. The integral of an odd function over [−a,a] is…",
+      "options": [
+        "always one",
+        "always positive",
+        "zero",
+        "twice its integral over [0,a]"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Odd symmetry causes cancellation on symmetric limits.",
+        "correct": "Odd symmetry causes cancellation on symmetric limits."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. The integral of an odd function over [−a,a] is…",
+      "options": [
+        "twice its integral over [0,a]",
+        "always one",
+        "always positive",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Odd symmetry causes cancellation on symmetric limits.",
+        "correct": "Odd symmetry causes cancellation on symmetric limits."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? The integral of an odd function over [−a,a] is…",
+      "options": [
+        "zero",
+        "always one",
+        "twice its integral over [0,a]",
+        "always positive"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Odd symmetry causes cancellation on symmetric limits.",
+        "correct": "Odd symmetry causes cancellation on symmetric limits."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-55",
+      "sourceRow": 56,
+      "question": "If F'(x)=f(x), then ∫f(x)dx is…",
+      "options": [
+        "F(x)−x",
+        "f'(x)+C",
+        "F'(x)+C",
+        "F(x)+C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Indefinite integration gives a family of antiderivatives.",
+        "correct": "Indefinite integration gives a family of antiderivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. If F'(x)=f(x), then ∫f(x)dx is…",
+      "options": [
+        "F(x)+C",
+        "F'(x)+C",
+        "F(x)−x",
+        "f'(x)+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Indefinite integration gives a family of antiderivatives.",
+        "correct": "Indefinite integration gives a family of antiderivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? If F'(x)=f(x), then ∫f(x)dx is…",
+      "options": [
+        "F'(x)+C",
+        "F(x)+C",
+        "F(x)−x",
+        "f'(x)+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Indefinite integration gives a family of antiderivatives.",
+        "correct": "Indefinite integration gives a family of antiderivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. If F'(x)=f(x), then ∫f(x)dx is…",
+      "options": [
+        "F'(x)+C",
+        "F(x)−x",
+        "F(x)+C",
+        "f'(x)+C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Indefinite integration gives a family of antiderivatives.",
+        "correct": "Indefinite integration gives a family of antiderivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. If F'(x)=f(x), then ∫f(x)dx is…",
+      "options": [
+        "F(x)−x",
+        "F(x)+C",
+        "f'(x)+C",
+        "F'(x)+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Indefinite integration gives a family of antiderivatives.",
+        "correct": "Indefinite integration gives a family of antiderivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-integrals-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? If F'(x)=f(x), then ∫f(x)dx is…",
+      "options": [
+        "F(x)+C",
+        "f'(x)+C",
+        "F(x)−x",
+        "F'(x)+C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Indefinite integration gives a family of antiderivatives.",
+        "correct": "Indefinite integration gives a family of antiderivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

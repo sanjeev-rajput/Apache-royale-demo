@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.373Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Differential Equations"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Differential Equations/Differential Equations.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-1",
+      "sourceRow": 2,
+      "question": "The order of a differential equation is the…",
+      "options": [
+        "number of constants only",
+        "highest order derivative present",
+        "highest power of the dependent variable",
+        "degree of the polynomial"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Order is the order of the highest derivative.",
+        "correct": "Order is the order of the highest derivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. The order of a differential equation is the…",
+      "options": [
+        "degree of the polynomial",
+        "highest order derivative present",
+        "highest power of the dependent variable",
+        "number of constants only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Order is the order of the highest derivative.",
+        "correct": "Order is the order of the highest derivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? The order of a differential equation is the…",
+      "options": [
+        "highest power of the dependent variable",
+        "number of constants only",
+        "highest order derivative present",
+        "degree of the polynomial"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Order is the order of the highest derivative.",
+        "correct": "Order is the order of the highest derivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. The order of a differential equation is the…",
+      "options": [
+        "highest order derivative present",
+        "number of constants only",
+        "degree of the polynomial",
+        "highest power of the dependent variable"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Order is the order of the highest derivative.",
+        "correct": "Order is the order of the highest derivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. The order of a differential equation is the…",
+      "options": [
+        "number of constants only",
+        "highest order derivative present",
+        "degree of the polynomial",
+        "highest power of the dependent variable"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Order is the order of the highest derivative.",
+        "correct": "Order is the order of the highest derivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? The order of a differential equation is the…",
+      "options": [
+        "number of constants only",
+        "highest power of the dependent variable",
+        "highest order derivative present",
+        "degree of the polynomial"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Order is the order of the highest derivative.",
+        "correct": "Order is the order of the highest derivative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-7",
+      "sourceRow": 8,
+      "question": "The degree of a differential equation is defined when it is…",
+      "options": [
+        "always a trigonometric expression",
+        "a polynomial in derivatives",
+        "linear in x only",
+        "free of derivatives"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives.",
+        "correct": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. The degree of a differential equation is defined when it is…",
+      "options": [
+        "a polynomial in derivatives",
+        "free of derivatives",
+        "linear in x only",
+        "always a trigonometric expression"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives.",
+        "correct": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? The degree of a differential equation is defined when it is…",
+      "options": [
+        "always a trigonometric expression",
+        "a polynomial in derivatives",
+        "linear in x only",
+        "free of derivatives"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives.",
+        "correct": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. The degree of a differential equation is defined when it is…",
+      "options": [
+        "free of derivatives",
+        "always a trigonometric expression",
+        "linear in x only",
+        "a polynomial in derivatives"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives.",
+        "correct": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. The degree of a differential equation is defined when it is…",
+      "options": [
+        "linear in x only",
+        "always a trigonometric expression",
+        "a polynomial in derivatives",
+        "free of derivatives"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives.",
+        "correct": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? The degree of a differential equation is defined when it is…",
+      "options": [
+        "a polynomial in derivatives",
+        "linear in x only",
+        "free of derivatives",
+        "always a trigonometric expression"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives.",
+        "correct": "Degree is the power of the highest-order derivative after clearing radicals/fractions in derivatives."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-13",
+      "sourceRow": 14,
+      "question": "The order of dy/dx + y = 0 is…",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The highest derivative is first order.",
+        "correct": "The highest derivative is first order."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. The order of dy/dx + y = 0 is…",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The highest derivative is first order.",
+        "correct": "The highest derivative is first order."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The order of dy/dx + y = 0 is…",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The highest derivative is first order.",
+        "correct": "The highest derivative is first order."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. The order of dy/dx + y = 0 is…",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The highest derivative is first order.",
+        "correct": "The highest derivative is first order."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. The order of dy/dx + y = 0 is…",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The highest derivative is first order.",
+        "correct": "The highest derivative is first order."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The order of dy/dx + y = 0 is…",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The highest derivative is first order.",
+        "correct": "The highest derivative is first order."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-19",
+      "sourceRow": 20,
+      "question": "A solution of dy/dx=ky is…",
+      "options": [
+        "y=Cx²",
+        "y=eˣ+k",
+        "y=kx+C",
+        "y=Ceᵏˣ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Separating variables gives ln|y|=kx+C.",
+        "correct": "Separating variables gives ln|y|=kx+C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. A solution of dy/dx=ky is…",
+      "options": [
+        "y=eˣ+k",
+        "y=Ceᵏˣ",
+        "y=Cx²",
+        "y=kx+C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Separating variables gives ln|y|=kx+C.",
+        "correct": "Separating variables gives ln|y|=kx+C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? A solution of dy/dx=ky is…",
+      "options": [
+        "y=Ceᵏˣ",
+        "y=eˣ+k",
+        "y=kx+C",
+        "y=Cx²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Separating variables gives ln|y|=kx+C.",
+        "correct": "Separating variables gives ln|y|=kx+C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. A solution of dy/dx=ky is…",
+      "options": [
+        "y=Cx²",
+        "y=Ceᵏˣ",
+        "y=kx+C",
+        "y=eˣ+k"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Separating variables gives ln|y|=kx+C.",
+        "correct": "Separating variables gives ln|y|=kx+C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. A solution of dy/dx=ky is…",
+      "options": [
+        "y=Ceᵏˣ",
+        "y=kx+C",
+        "y=eˣ+k",
+        "y=Cx²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Separating variables gives ln|y|=kx+C.",
+        "correct": "Separating variables gives ln|y|=kx+C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? A solution of dy/dx=ky is…",
+      "options": [
+        "y=Cx²",
+        "y=kx+C",
+        "y=eˣ+k",
+        "y=Ceᵏˣ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Separating variables gives ln|y|=kx+C.",
+        "correct": "Separating variables gives ln|y|=kx+C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-25",
+      "sourceRow": 26,
+      "question": "A variable-separable equation can be written as…",
+      "options": [
+        "dy+dx=0 always",
+        "y=f'(x)",
+        "g(y)dy=f(x)dx",
+        "g(x)dy=f(y)dx only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Separate dependent and independent variables on opposite sides.",
+        "correct": "Separate dependent and independent variables on opposite sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. A variable-separable equation can be written as…",
+      "options": [
+        "dy+dx=0 always",
+        "g(y)dy=f(x)dx",
+        "g(x)dy=f(y)dx only",
+        "y=f'(x)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Separate dependent and independent variables on opposite sides.",
+        "correct": "Separate dependent and independent variables on opposite sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? A variable-separable equation can be written as…",
+      "options": [
+        "y=f'(x)",
+        "g(y)dy=f(x)dx",
+        "dy+dx=0 always",
+        "g(x)dy=f(y)dx only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Separate dependent and independent variables on opposite sides.",
+        "correct": "Separate dependent and independent variables on opposite sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. A variable-separable equation can be written as…",
+      "options": [
+        "g(y)dy=f(x)dx",
+        "g(x)dy=f(y)dx only",
+        "y=f'(x)",
+        "dy+dx=0 always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Separate dependent and independent variables on opposite sides.",
+        "correct": "Separate dependent and independent variables on opposite sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. A variable-separable equation can be written as…",
+      "options": [
+        "dy+dx=0 always",
+        "g(y)dy=f(x)dx",
+        "y=f'(x)",
+        "g(x)dy=f(y)dx only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Separate dependent and independent variables on opposite sides.",
+        "correct": "Separate dependent and independent variables on opposite sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? A variable-separable equation can be written as…",
+      "options": [
+        "g(x)dy=f(y)dx only",
+        "g(y)dy=f(x)dx",
+        "y=f'(x)",
+        "dy+dx=0 always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Separate dependent and independent variables on opposite sides.",
+        "correct": "Separate dependent and independent variables on opposite sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-31",
+      "sourceRow": 32,
+      "question": "The general solution of a first-order differential equation typically contains…",
+      "options": [
+        "one arbitrary constant",
+        "two arbitrary constants always",
+        "three arbitrary constants",
+        "no arbitrary constants"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A first-order equation generally yields one arbitrary constant.",
+        "correct": "A first-order equation generally yields one arbitrary constant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. The general solution of a first-order differential equation typically contains…",
+      "options": [
+        "three arbitrary constants",
+        "two arbitrary constants always",
+        "one arbitrary constant",
+        "no arbitrary constants"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A first-order equation generally yields one arbitrary constant.",
+        "correct": "A first-order equation generally yields one arbitrary constant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The general solution of a first-order differential equation typically contains…",
+      "options": [
+        "three arbitrary constants",
+        "no arbitrary constants",
+        "one arbitrary constant",
+        "two arbitrary constants always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A first-order equation generally yields one arbitrary constant.",
+        "correct": "A first-order equation generally yields one arbitrary constant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. The general solution of a first-order differential equation typically contains…",
+      "options": [
+        "two arbitrary constants always",
+        "three arbitrary constants",
+        "one arbitrary constant",
+        "no arbitrary constants"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A first-order equation generally yields one arbitrary constant.",
+        "correct": "A first-order equation generally yields one arbitrary constant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. The general solution of a first-order differential equation typically contains…",
+      "options": [
+        "three arbitrary constants",
+        "no arbitrary constants",
+        "two arbitrary constants always",
+        "one arbitrary constant"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A first-order equation generally yields one arbitrary constant.",
+        "correct": "A first-order equation generally yields one arbitrary constant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The general solution of a first-order differential equation typically contains…",
+      "options": [
+        "three arbitrary constants",
+        "no arbitrary constants",
+        "one arbitrary constant",
+        "two arbitrary constants always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A first-order equation generally yields one arbitrary constant.",
+        "correct": "A first-order equation generally yields one arbitrary constant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-37",
+      "sourceRow": 38,
+      "question": "The differential equation dy/dx=0 has general solution…",
+      "options": [
+        "y=x",
+        "y=eˣ",
+        "x=C",
+        "y=C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A function with zero derivative is constant.",
+        "correct": "A function with zero derivative is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. The differential equation dy/dx=0 has general solution…",
+      "options": [
+        "x=C",
+        "y=C",
+        "y=x",
+        "y=eˣ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A function with zero derivative is constant.",
+        "correct": "A function with zero derivative is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? The differential equation dy/dx=0 has general solution…",
+      "options": [
+        "y=x",
+        "y=C",
+        "x=C",
+        "y=eˣ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A function with zero derivative is constant.",
+        "correct": "A function with zero derivative is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. The differential equation dy/dx=0 has general solution…",
+      "options": [
+        "y=eˣ",
+        "y=x",
+        "x=C",
+        "y=C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A function with zero derivative is constant.",
+        "correct": "A function with zero derivative is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. The differential equation dy/dx=0 has general solution…",
+      "options": [
+        "y=C",
+        "y=x",
+        "x=C",
+        "y=eˣ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A function with zero derivative is constant.",
+        "correct": "A function with zero derivative is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? The differential equation dy/dx=0 has general solution…",
+      "options": [
+        "y=eˣ",
+        "y=C",
+        "y=x",
+        "x=C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A function with zero derivative is constant.",
+        "correct": "A function with zero derivative is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-43",
+      "sourceRow": 44,
+      "question": "A linear first-order equation in y has standard form…",
+      "options": [
+        "y(dy/dx)=P(x)",
+        "dy/dx+P(x)y=Q(x)",
+        "d²y/dx²+P(x)=0",
+        "dy/dx+y²=Q(x)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the standard first-order linear form.",
+        "correct": "This is the standard first-order linear form."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. A linear first-order equation in y has standard form…",
+      "options": [
+        "d²y/dx²+P(x)=0",
+        "dy/dx+P(x)y=Q(x)",
+        "y(dy/dx)=P(x)",
+        "dy/dx+y²=Q(x)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the standard first-order linear form.",
+        "correct": "This is the standard first-order linear form."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? A linear first-order equation in y has standard form…",
+      "options": [
+        "y(dy/dx)=P(x)",
+        "dy/dx+y²=Q(x)",
+        "d²y/dx²+P(x)=0",
+        "dy/dx+P(x)y=Q(x)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "This is the standard first-order linear form.",
+        "correct": "This is the standard first-order linear form."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. A linear first-order equation in y has standard form…",
+      "options": [
+        "y(dy/dx)=P(x)",
+        "dy/dx+P(x)y=Q(x)",
+        "d²y/dx²+P(x)=0",
+        "dy/dx+y²=Q(x)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the standard first-order linear form.",
+        "correct": "This is the standard first-order linear form."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. A linear first-order equation in y has standard form…",
+      "options": [
+        "d²y/dx²+P(x)=0",
+        "y(dy/dx)=P(x)",
+        "dy/dx+y²=Q(x)",
+        "dy/dx+P(x)y=Q(x)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "This is the standard first-order linear form.",
+        "correct": "This is the standard first-order linear form."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? A linear first-order equation in y has standard form…",
+      "options": [
+        "dy/dx+P(x)y=Q(x)",
+        "dy/dx+y²=Q(x)",
+        "d²y/dx²+P(x)=0",
+        "y(dy/dx)=P(x)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "This is the standard first-order linear form.",
+        "correct": "This is the standard first-order linear form."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-49",
+      "sourceRow": 50,
+      "question": "The integrating factor for dy/dx+P(x)y=Q(x) is…",
+      "options": [
+        "P(x)Q(x)",
+        "e^(∫Q(x)dx)",
+        "1/P(x)",
+        "e^(∫P(x)dx)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The integrating factor makes the left side a product derivative.",
+        "correct": "The integrating factor makes the left side a product derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. The integrating factor for dy/dx+P(x)y=Q(x) is…",
+      "options": [
+        "e^(∫Q(x)dx)",
+        "1/P(x)",
+        "P(x)Q(x)",
+        "e^(∫P(x)dx)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The integrating factor makes the left side a product derivative.",
+        "correct": "The integrating factor makes the left side a product derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? The integrating factor for dy/dx+P(x)y=Q(x) is…",
+      "options": [
+        "1/P(x)",
+        "e^(∫P(x)dx)",
+        "e^(∫Q(x)dx)",
+        "P(x)Q(x)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The integrating factor makes the left side a product derivative.",
+        "correct": "The integrating factor makes the left side a product derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. The integrating factor for dy/dx+P(x)y=Q(x) is…",
+      "options": [
+        "P(x)Q(x)",
+        "e^(∫P(x)dx)",
+        "e^(∫Q(x)dx)",
+        "1/P(x)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The integrating factor makes the left side a product derivative.",
+        "correct": "The integrating factor makes the left side a product derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. The integrating factor for dy/dx+P(x)y=Q(x) is…",
+      "options": [
+        "e^(∫P(x)dx)",
+        "P(x)Q(x)",
+        "e^(∫Q(x)dx)",
+        "1/P(x)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The integrating factor makes the left side a product derivative.",
+        "correct": "The integrating factor makes the left side a product derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? The integrating factor for dy/dx+P(x)y=Q(x) is…",
+      "options": [
+        "P(x)Q(x)",
+        "e^(∫Q(x)dx)",
+        "1/P(x)",
+        "e^(∫P(x)dx)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The integrating factor makes the left side a product derivative.",
+        "correct": "The integrating factor makes the left side a product derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-55",
+      "sourceRow": 56,
+      "question": "A particular solution is obtained from a general solution by…",
+      "options": [
+        "setting the independent variable to zero always",
+        "removing the dependent variable",
+        "assigning a value to the arbitrary constant using a condition",
+        "differentiating twice"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "An initial or boundary condition determines the constant.",
+        "correct": "An initial or boundary condition determines the constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. A particular solution is obtained from a general solution by…",
+      "options": [
+        "setting the independent variable to zero always",
+        "assigning a value to the arbitrary constant using a condition",
+        "removing the dependent variable",
+        "differentiating twice"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "An initial or boundary condition determines the constant.",
+        "correct": "An initial or boundary condition determines the constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? A particular solution is obtained from a general solution by…",
+      "options": [
+        "assigning a value to the arbitrary constant using a condition",
+        "setting the independent variable to zero always",
+        "differentiating twice",
+        "removing the dependent variable"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An initial or boundary condition determines the constant.",
+        "correct": "An initial or boundary condition determines the constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. A particular solution is obtained from a general solution by…",
+      "options": [
+        "removing the dependent variable",
+        "setting the independent variable to zero always",
+        "assigning a value to the arbitrary constant using a condition",
+        "differentiating twice"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "An initial or boundary condition determines the constant.",
+        "correct": "An initial or boundary condition determines the constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. A particular solution is obtained from a general solution by…",
+      "options": [
+        "differentiating twice",
+        "setting the independent variable to zero always",
+        "assigning a value to the arbitrary constant using a condition",
+        "removing the dependent variable"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "An initial or boundary condition determines the constant.",
+        "correct": "An initial or boundary condition determines the constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-differential-equations-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? A particular solution is obtained from a general solution by…",
+      "options": [
+        "assigning a value to the arbitrary constant using a condition",
+        "differentiating twice",
+        "setting the independent variable to zero always",
+        "removing the dependent variable"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An initial or boundary condition determines the constant.",
+        "correct": "An initial or boundary condition determines the constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Differential Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

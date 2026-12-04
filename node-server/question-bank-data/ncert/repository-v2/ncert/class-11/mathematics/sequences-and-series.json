@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.639Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Sequences and Series"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Sequences and Series/Sequences and Series.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-1",
+      "sourceRow": 2,
+      "question": "Find the 10th term of the AP 3, 7, 11, …",
+      "options": [
+        "35",
+        "43",
+        "40",
+        "39"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "aₙ=a+(n−1)d=3+9×4=39.",
+        "correct": "aₙ=a+(n−1)d=3+9×4=39."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. Find the 10th term of the AP 3, 7, 11, …",
+      "options": [
+        "40",
+        "39",
+        "43",
+        "35"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "aₙ=a+(n−1)d=3+9×4=39.",
+        "correct": "aₙ=a+(n−1)d=3+9×4=39."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? Find the 10th term of the AP 3, 7, 11, …",
+      "options": [
+        "39",
+        "43",
+        "40",
+        "35"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "aₙ=a+(n−1)d=3+9×4=39.",
+        "correct": "aₙ=a+(n−1)d=3+9×4=39."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. Find the 10th term of the AP 3, 7, 11, …",
+      "options": [
+        "40",
+        "39",
+        "43",
+        "35"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "aₙ=a+(n−1)d=3+9×4=39.",
+        "correct": "aₙ=a+(n−1)d=3+9×4=39."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. Find the 10th term of the AP 3, 7, 11, …",
+      "options": [
+        "43",
+        "39",
+        "35",
+        "40"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "aₙ=a+(n−1)d=3+9×4=39.",
+        "correct": "aₙ=a+(n−1)d=3+9×4=39."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? Find the 10th term of the AP 3, 7, 11, …",
+      "options": [
+        "39",
+        "40",
+        "43",
+        "35"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "aₙ=a+(n−1)d=3+9×4=39.",
+        "correct": "aₙ=a+(n−1)d=3+9×4=39."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-7",
+      "sourceRow": 8,
+      "question": "Find the common difference of 12, 9, 6, 3, …",
+      "options": [
+        "−3",
+        "−9",
+        "−6",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Each term decreases by 3.",
+        "correct": "Each term decreases by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. Find the common difference of 12, 9, 6, 3, …",
+      "options": [
+        "−9",
+        "−3",
+        "−6",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each term decreases by 3.",
+        "correct": "Each term decreases by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? Find the common difference of 12, 9, 6, 3, …",
+      "options": [
+        "−9",
+        "−6",
+        "−3",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Each term decreases by 3.",
+        "correct": "Each term decreases by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. Find the common difference of 12, 9, 6, 3, …",
+      "options": [
+        "−3",
+        "−9",
+        "3",
+        "−6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Each term decreases by 3.",
+        "correct": "Each term decreases by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. Find the common difference of 12, 9, 6, 3, …",
+      "options": [
+        "−3",
+        "−9",
+        "−6",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Each term decreases by 3.",
+        "correct": "Each term decreases by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? Find the common difference of 12, 9, 6, 3, …",
+      "options": [
+        "3",
+        "−6",
+        "−3",
+        "−9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Each term decreases by 3.",
+        "correct": "Each term decreases by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-13",
+      "sourceRow": 14,
+      "question": "Find the sum of the first 5 terms of 2, 4, 6, 8, …",
+      "options": [
+        "40",
+        "30",
+        "20",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum is 2+4+6+8+10=30.",
+        "correct": "The sum is 2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. Find the sum of the first 5 terms of 2, 4, 6, 8, …",
+      "options": [
+        "20",
+        "40",
+        "25",
+        "30"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The sum is 2+4+6+8+10=30.",
+        "correct": "The sum is 2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? Find the sum of the first 5 terms of 2, 4, 6, 8, …",
+      "options": [
+        "20",
+        "30",
+        "25",
+        "40"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum is 2+4+6+8+10=30.",
+        "correct": "The sum is 2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. Find the sum of the first 5 terms of 2, 4, 6, 8, …",
+      "options": [
+        "40",
+        "25",
+        "30",
+        "20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The sum is 2+4+6+8+10=30.",
+        "correct": "The sum is 2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. Find the sum of the first 5 terms of 2, 4, 6, 8, …",
+      "options": [
+        "40",
+        "30",
+        "25",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum is 2+4+6+8+10=30.",
+        "correct": "The sum is 2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? Find the sum of the first 5 terms of 2, 4, 6, 8, …",
+      "options": [
+        "30",
+        "40",
+        "20",
+        "25"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The sum is 2+4+6+8+10=30.",
+        "correct": "The sum is 2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-19",
+      "sourceRow": 20,
+      "question": "The nth term of a GP with first term 2 and common ratio 3 is…",
+      "options": [
+        "2×3ⁿ⁻¹",
+        "2×3n",
+        "2+3n",
+        "3×2ⁿ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The nth GP term is arⁿ⁻¹.",
+        "correct": "The nth GP term is arⁿ⁻¹."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. The nth term of a GP with first term 2 and common ratio 3 is…",
+      "options": [
+        "2+3n",
+        "3×2ⁿ",
+        "2×3ⁿ⁻¹",
+        "2×3n"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The nth GP term is arⁿ⁻¹.",
+        "correct": "The nth GP term is arⁿ⁻¹."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? The nth term of a GP with first term 2 and common ratio 3 is…",
+      "options": [
+        "2+3n",
+        "3×2ⁿ",
+        "2×3ⁿ⁻¹",
+        "2×3n"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The nth GP term is arⁿ⁻¹.",
+        "correct": "The nth GP term is arⁿ⁻¹."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. The nth term of a GP with first term 2 and common ratio 3 is…",
+      "options": [
+        "2+3n",
+        "2×3ⁿ⁻¹",
+        "2×3n",
+        "3×2ⁿ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The nth GP term is arⁿ⁻¹.",
+        "correct": "The nth GP term is arⁿ⁻¹."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. The nth term of a GP with first term 2 and common ratio 3 is…",
+      "options": [
+        "2×3ⁿ⁻¹",
+        "2+3n",
+        "3×2ⁿ",
+        "2×3n"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The nth GP term is arⁿ⁻¹.",
+        "correct": "The nth GP term is arⁿ⁻¹."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? The nth term of a GP with first term 2 and common ratio 3 is…",
+      "options": [
+        "3×2ⁿ",
+        "2×3ⁿ⁻¹",
+        "2+3n",
+        "2×3n"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The nth GP term is arⁿ⁻¹.",
+        "correct": "The nth GP term is arⁿ⁻¹."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-25",
+      "sourceRow": 26,
+      "question": "Find the common ratio of 3, 6, 12, 24, …",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each term is twice the preceding term.",
+        "correct": "Each term is twice the preceding term."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. Find the common ratio of 3, 6, 12, 24, …",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Each term is twice the preceding term.",
+        "correct": "Each term is twice the preceding term."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? Find the common ratio of 3, 6, 12, 24, …",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Each term is twice the preceding term.",
+        "correct": "Each term is twice the preceding term."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. Find the common ratio of 3, 6, 12, 24, …",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each term is twice the preceding term.",
+        "correct": "Each term is twice the preceding term."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. Find the common ratio of 3, 6, 12, 24, …",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each term is twice the preceding term.",
+        "correct": "Each term is twice the preceding term."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? Find the common ratio of 3, 6, 12, 24, …",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Each term is twice the preceding term.",
+        "correct": "Each term is twice the preceding term."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-31",
+      "sourceRow": 32,
+      "question": "What is the sum of the first n natural numbers?",
+      "options": [
+        "n(n−1)/2",
+        "n(n+1)",
+        "n²",
+        "n(n+1)/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The standard sum is n(n+1)/2.",
+        "correct": "The standard sum is n(n+1)/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. What is the sum of the first n natural numbers?",
+      "options": [
+        "n(n+1)",
+        "n(n−1)/2",
+        "n²",
+        "n(n+1)/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The standard sum is n(n+1)/2.",
+        "correct": "The standard sum is n(n+1)/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? What is the sum of the first n natural numbers?",
+      "options": [
+        "n²",
+        "n(n−1)/2",
+        "n(n+1)/2",
+        "n(n+1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The standard sum is n(n+1)/2.",
+        "correct": "The standard sum is n(n+1)/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. What is the sum of the first n natural numbers?",
+      "options": [
+        "n(n+1)/2",
+        "n²",
+        "n(n−1)/2",
+        "n(n+1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The standard sum is n(n+1)/2.",
+        "correct": "The standard sum is n(n+1)/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. What is the sum of the first n natural numbers?",
+      "options": [
+        "n(n−1)/2",
+        "n²",
+        "n(n+1)",
+        "n(n+1)/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The standard sum is n(n+1)/2.",
+        "correct": "The standard sum is n(n+1)/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? What is the sum of the first n natural numbers?",
+      "options": [
+        "n(n+1)",
+        "n(n+1)/2",
+        "n(n−1)/2",
+        "n²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The standard sum is n(n+1)/2.",
+        "correct": "The standard sum is n(n+1)/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-37",
+      "sourceRow": 38,
+      "question": "What is the sum of the first n odd natural numbers?",
+      "options": [
+        "2n",
+        "n²+1",
+        "n²",
+        "n(n+1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The sum of the first n odd numbers equals n².",
+        "correct": "The sum of the first n odd numbers equals n²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. What is the sum of the first n odd natural numbers?",
+      "options": [
+        "2n",
+        "n²",
+        "n(n+1)",
+        "n²+1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum of the first n odd numbers equals n².",
+        "correct": "The sum of the first n odd numbers equals n²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? What is the sum of the first n odd natural numbers?",
+      "options": [
+        "n²+1",
+        "n²",
+        "2n",
+        "n(n+1)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum of the first n odd numbers equals n².",
+        "correct": "The sum of the first n odd numbers equals n²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. What is the sum of the first n odd natural numbers?",
+      "options": [
+        "2n",
+        "n²",
+        "n(n+1)",
+        "n²+1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum of the first n odd numbers equals n².",
+        "correct": "The sum of the first n odd numbers equals n²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. What is the sum of the first n odd natural numbers?",
+      "options": [
+        "n(n+1)",
+        "n²+1",
+        "2n",
+        "n²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The sum of the first n odd numbers equals n².",
+        "correct": "The sum of the first n odd numbers equals n²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? What is the sum of the first n odd natural numbers?",
+      "options": [
+        "n²",
+        "n²+1",
+        "2n",
+        "n(n+1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The sum of the first n odd numbers equals n².",
+        "correct": "The sum of the first n odd numbers equals n²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-43",
+      "sourceRow": 44,
+      "question": "If an AP has a=5 and d=2, find a₆.",
+      "options": [
+        "17",
+        "12",
+        "15",
+        "13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "a₆=5+5×2=15.",
+        "correct": "a₆=5+5×2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. If an AP has a=5 and d=2, find a₆.",
+      "options": [
+        "13",
+        "17",
+        "15",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "a₆=5+5×2=15.",
+        "correct": "a₆=5+5×2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? If an AP has a=5 and d=2, find a₆.",
+      "options": [
+        "12",
+        "15",
+        "17",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "a₆=5+5×2=15.",
+        "correct": "a₆=5+5×2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. If an AP has a=5 and d=2, find a₆.",
+      "options": [
+        "13",
+        "15",
+        "12",
+        "17"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "a₆=5+5×2=15.",
+        "correct": "a₆=5+5×2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. If an AP has a=5 and d=2, find a₆.",
+      "options": [
+        "15",
+        "17",
+        "13",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "a₆=5+5×2=15.",
+        "correct": "a₆=5+5×2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? If an AP has a=5 and d=2, find a₆.",
+      "options": [
+        "12",
+        "15",
+        "13",
+        "17"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "a₆=5+5×2=15.",
+        "correct": "a₆=5+5×2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-49",
+      "sourceRow": 50,
+      "question": "Which sequence is geometric?",
+      "options": [
+        "2, 4, 6, 8, …",
+        "1, 4, 9, 16, …",
+        "2, 6, 18, 54, …",
+        "5, 4, 3, 2, …"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A geometric sequence has a constant ratio of 3.",
+        "correct": "A geometric sequence has a constant ratio of 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. Which sequence is geometric?",
+      "options": [
+        "2, 6, 18, 54, …",
+        "2, 4, 6, 8, …",
+        "1, 4, 9, 16, …",
+        "5, 4, 3, 2, …"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A geometric sequence has a constant ratio of 3.",
+        "correct": "A geometric sequence has a constant ratio of 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? Which sequence is geometric?",
+      "options": [
+        "5, 4, 3, 2, …",
+        "2, 4, 6, 8, …",
+        "2, 6, 18, 54, …",
+        "1, 4, 9, 16, …"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A geometric sequence has a constant ratio of 3.",
+        "correct": "A geometric sequence has a constant ratio of 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. Which sequence is geometric?",
+      "options": [
+        "1, 4, 9, 16, …",
+        "5, 4, 3, 2, …",
+        "2, 4, 6, 8, …",
+        "2, 6, 18, 54, …"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A geometric sequence has a constant ratio of 3.",
+        "correct": "A geometric sequence has a constant ratio of 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. Which sequence is geometric?",
+      "options": [
+        "2, 6, 18, 54, …",
+        "1, 4, 9, 16, …",
+        "5, 4, 3, 2, …",
+        "2, 4, 6, 8, …"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A geometric sequence has a constant ratio of 3.",
+        "correct": "A geometric sequence has a constant ratio of 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? Which sequence is geometric?",
+      "options": [
+        "2, 4, 6, 8, …",
+        "2, 6, 18, 54, …",
+        "5, 4, 3, 2, …",
+        "1, 4, 9, 16, …"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A geometric sequence has a constant ratio of 3.",
+        "correct": "A geometric sequence has a constant ratio of 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-55",
+      "sourceRow": 56,
+      "question": "What is the sum of the first 4 terms of the GP 1, 2, 4, 8, …?",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "18"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "1+2+4+8=15.",
+        "correct": "1+2+4+8=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. What is the sum of the first 4 terms of the GP 1, 2, 4, 8, …?",
+      "options": [
+        "16",
+        "15",
+        "14",
+        "18"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "1+2+4+8=15.",
+        "correct": "1+2+4+8=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? What is the sum of the first 4 terms of the GP 1, 2, 4, 8, …?",
+      "options": [
+        "18",
+        "14",
+        "16",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "1+2+4+8=15.",
+        "correct": "1+2+4+8=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. What is the sum of the first 4 terms of the GP 1, 2, 4, 8, …?",
+      "options": [
+        "16",
+        "15",
+        "18",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "1+2+4+8=15.",
+        "correct": "1+2+4+8=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. What is the sum of the first 4 terms of the GP 1, 2, 4, 8, …?",
+      "options": [
+        "15",
+        "14",
+        "18",
+        "16"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "1+2+4+8=15.",
+        "correct": "1+2+4+8=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-sequences-and-series-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? What is the sum of the first 4 terms of the GP 1, 2, 4, 8, …?",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "1+2+4+8=15.",
+        "correct": "1+2+4+8=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sequences and Series"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

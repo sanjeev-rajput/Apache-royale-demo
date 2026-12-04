@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.572Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Introduction to Graphs"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Introduction to Graphs/Introduction to Graphs.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-1",
+      "sourceRow": 2,
+      "question": "In the point (4, 7), what is the x-coordinate?",
+      "options": [
+        "4",
+        "7",
+        "11",
+        "-4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The first coordinate is the x-coordinate.",
+        "correct": "The x-coordinate is 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Coordinates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-2",
+      "sourceRow": 3,
+      "question": "In which quadrant does the point (-3, 5) lie?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Negative x and positive y indicate the second quadrant.",
+        "correct": "(-3, 5) lies in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-3",
+      "sourceRow": 4,
+      "question": "What are the coordinates of the origin?",
+      "options": [
+        "(1, 1)",
+        "(0, 1)",
+        "(1, 0)",
+        "(0, 0)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The origin is where the two axes intersect.",
+        "correct": "Both coordinates are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Origin"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-4",
+      "sourceRow": 5,
+      "question": "A point lies on the y-axis and is 6 units above the origin. What are its coordinates?",
+      "options": [
+        "(6, 0)",
+        "(0, 6)",
+        "(0, -6)",
+        "(6, 6)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Every point on the y-axis has x-coordinate zero.",
+        "correct": "The point is (0, 6)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-5",
+      "sourceRow": 6,
+      "question": "Which point lies on the x-axis?",
+      "options": [
+        "(0, 5)",
+        "(3, 0)",
+        "(2, 4)",
+        "(-1, 7)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Every point on the x-axis has y-coordinate zero.",
+        "correct": "(3, 0) lies on the x-axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-6",
+      "sourceRow": 7,
+      "question": "The point (2, 3) is moved 4 units to the right. What is the new point?",
+      "options": [
+        "(2, 7)",
+        "(6, 3)",
+        "(-2, 3)",
+        "(6, 7)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Moving right increases the x-coordinate only.",
+        "correct": "The new point is (6, 3)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Plotting and translation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-7",
+      "sourceRow": 8,
+      "question": "A line graph shows a steady increase from Monday to Friday. What does this indicate?",
+      "options": [
+        "Values decreased each day",
+        "Values remained constant",
+        "Values increased over the period",
+        "No data were recorded"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Read the direction of the plotted line.",
+        "correct": "An upward trend indicates increasing values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting line graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Interpret",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-8",
+      "sourceRow": 9,
+      "question": "Which scale is most suitable to plot values 0, 5, 10, 15, 20 on an axis?",
+      "options": [
+        "1 unit = 1",
+        "1 unit = 2",
+        "1 unit = 5",
+        "1 unit = 20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Choose a scale that spaces the values evenly and clearly.",
+        "correct": "A scale of 1 unit = 5 places consecutive values one unit apart."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Choosing graph scales"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-9",
+      "sourceRow": 10,
+      "question": "A point has coordinates (−4, −2). In which quadrant is it?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Both coordinates are negative in the third quadrant.",
+        "correct": "The point lies in Quadrant III."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-10",
+      "sourceRow": 11,
+      "question": "For y = 2x, what is y when x = 5?",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Substitute x = 5 into y = 2x.",
+        "correct": "y = 2 × 5 = 10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-11",
+      "sourceRow": 12,
+      "question": "What is the y-coordinate of the point (2, 3)?",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-12",
+      "sourceRow": 13,
+      "question": "What is the y-coordinate of the point (3, 5)?",
+      "options": [
+        "8",
+        "3",
+        "6",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-13",
+      "sourceRow": 14,
+      "question": "What is the y-coordinate of the point (4, 7)?",
+      "options": [
+        "4",
+        "11",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-14",
+      "sourceRow": 15,
+      "question": "What is the y-coordinate of the point (5, 9)?",
+      "options": [
+        "10",
+        "14",
+        "9",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-15",
+      "sourceRow": 16,
+      "question": "What is the y-coordinate of the point (6, 11)?",
+      "options": [
+        "12",
+        "11",
+        "6",
+        "17"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-16",
+      "sourceRow": 17,
+      "question": "What is the y-coordinate of the point (7, 13)?",
+      "options": [
+        "7",
+        "20",
+        "13",
+        "14"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-17",
+      "sourceRow": 18,
+      "question": "What is the y-coordinate of the point (8, 15)?",
+      "options": [
+        "8",
+        "23",
+        "16",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-18",
+      "sourceRow": 19,
+      "question": "What is the y-coordinate of the point (9, 17)?",
+      "options": [
+        "9",
+        "17",
+        "26",
+        "18"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-19",
+      "sourceRow": 20,
+      "question": "What is the y-coordinate of the point (10, 19)?",
+      "options": [
+        "10",
+        "19",
+        "20",
+        "29"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-20",
+      "sourceRow": 21,
+      "question": "What is the y-coordinate of the point (11, 21)?",
+      "options": [
+        "11",
+        "22",
+        "32",
+        "21"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-21",
+      "sourceRow": 22,
+      "question": "What is the y-coordinate of the point (12, 23)?",
+      "options": [
+        "35",
+        "23",
+        "12",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Easy"
+      },
+      "difficulty": "Understand",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Reading ordered pairs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-22",
+      "sourceRow": 23,
+      "question": "Identify the quadrant containing the point (-10, 20).",
+      "options": [
+        "IV",
+        "I",
+        "III",
+        "II"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-23",
+      "sourceRow": 24,
+      "question": "Identify the quadrant containing the point (-11, 21).",
+      "options": [
+        "III",
+        "II",
+        "I",
+        "IV"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-24",
+      "sourceRow": 25,
+      "question": "Identify the quadrant containing the point (-12, 22).",
+      "options": [
+        "I",
+        "IV",
+        "II",
+        "III"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-25",
+      "sourceRow": 26,
+      "question": "Identify the quadrant containing the point (-13, 23).",
+      "options": [
+        "IV",
+        "II",
+        "I",
+        "III"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-26",
+      "sourceRow": 27,
+      "question": "Identify the quadrant containing the point (-14, 24).",
+      "options": [
+        "IV",
+        "II",
+        "III",
+        "I"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-27",
+      "sourceRow": 28,
+      "question": "Identify the quadrant containing the point (-15, 25).",
+      "options": [
+        "III",
+        "IV",
+        "I",
+        "II"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-28",
+      "sourceRow": 29,
+      "question": "Identify the quadrant containing the point (-16, 26).",
+      "options": [
+        "II",
+        "I",
+        "IV",
+        "III"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-29",
+      "sourceRow": 30,
+      "question": "Identify the quadrant containing the point (-17, 27).",
+      "options": [
+        "III",
+        "IV",
+        "I",
+        "II"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-30",
+      "sourceRow": 31,
+      "question": "Identify the quadrant containing the point (-18, 28).",
+      "options": [
+        "IV",
+        "III",
+        "I",
+        "II"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-31",
+      "sourceRow": 32,
+      "question": "Identify the quadrant containing the point (-19, 29).",
+      "options": [
+        "III",
+        "IV",
+        "I",
+        "II"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-32",
+      "sourceRow": 33,
+      "question": "Identify the quadrant containing the point (-20, 30).",
+      "options": [
+        "I",
+        "III",
+        "IV",
+        "II"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Negative x and positive y place a point in Quadrant II."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadrants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-33",
+      "sourceRow": 34,
+      "question": "Which point has x-coordinate 2 and lies on the x-axis?",
+      "options": [
+        "(2, 0)",
+        "(-2, 0)",
+        "(0, 2)",
+        "(2, 2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-34",
+      "sourceRow": 35,
+      "question": "Which point has x-coordinate 3 and lies on the x-axis?",
+      "options": [
+        "(0, 3)",
+        "(3, 0)",
+        "(3, 3)",
+        "(-3, 0)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-35",
+      "sourceRow": 36,
+      "question": "Which point has x-coordinate 4 and lies on the x-axis?",
+      "options": [
+        "(4, 0)",
+        "(-4, 0)",
+        "(4, 4)",
+        "(0, 4)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-36",
+      "sourceRow": 37,
+      "question": "Which point has x-coordinate 5 and lies on the x-axis?",
+      "options": [
+        "(5, 5)",
+        "(5, 0)",
+        "(0, 5)",
+        "(-5, 0)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-37",
+      "sourceRow": 38,
+      "question": "Which point has x-coordinate 6 and lies on the x-axis?",
+      "options": [
+        "(6, 6)",
+        "(0, 6)",
+        "(-6, 0)",
+        "(6, 0)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-38",
+      "sourceRow": 39,
+      "question": "Which point has x-coordinate 7 and lies on the x-axis?",
+      "options": [
+        "(7, 0)",
+        "(0, 7)",
+        "(-7, 0)",
+        "(7, 7)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-39",
+      "sourceRow": 40,
+      "question": "Which point has x-coordinate 8 and lies on the x-axis?",
+      "options": [
+        "(8, 8)",
+        "(-8, 0)",
+        "(8, 0)",
+        "(0, 8)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-40",
+      "sourceRow": 41,
+      "question": "Which point has x-coordinate 9 and lies on the x-axis?",
+      "options": [
+        "(-9, 0)",
+        "(9, 9)",
+        "(9, 0)",
+        "(0, 9)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-41",
+      "sourceRow": 42,
+      "question": "Which point has x-coordinate 10 and lies on the x-axis?",
+      "options": [
+        "(-10, 0)",
+        "(10, 0)",
+        "(10, 10)",
+        "(0, 10)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-42",
+      "sourceRow": 43,
+      "question": "Which point has x-coordinate 11 and lies on the x-axis?",
+      "options": [
+        "(-11, 0)",
+        "(11, 0)",
+        "(11, 11)",
+        "(0, 11)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-43",
+      "sourceRow": 44,
+      "question": "Which point has x-coordinate 12 and lies on the x-axis?",
+      "options": [
+        "(0, 12)",
+        "(12, 0)",
+        "(12, 12)",
+        "(-12, 0)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every point on the x-axis has y-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Points on coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-44",
+      "sourceRow": 45,
+      "question": "If y = 2x, what is y when x = 2?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-45",
+      "sourceRow": 46,
+      "question": "If y = 2x, what is y when x = 3?",
+      "options": [
+        "3",
+        "4",
+        "8",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-46",
+      "sourceRow": 47,
+      "question": "If y = 2x, what is y when x = 4?",
+      "options": [
+        "10",
+        "4",
+        "8",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-47",
+      "sourceRow": 48,
+      "question": "If y = 2x, what is y when x = 5?",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-48",
+      "sourceRow": 49,
+      "question": "If y = 2x, what is y when x = 6?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-49",
+      "sourceRow": 50,
+      "question": "If y = 2x, what is y when x = 7?",
+      "options": [
+        "16",
+        "7",
+        "14",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-50",
+      "sourceRow": 51,
+      "question": "If y = 2x, what is y when x = 8?",
+      "options": [
+        "16",
+        "8",
+        "18",
+        "14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-51",
+      "sourceRow": 52,
+      "question": "If y = 2x, what is y when x = 9?",
+      "options": [
+        "9",
+        "16",
+        "20",
+        "18"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-52",
+      "sourceRow": 53,
+      "question": "If y = 2x, what is y when x = 10?",
+      "options": [
+        "22",
+        "20",
+        "10",
+        "18"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-53",
+      "sourceRow": 54,
+      "question": "If y = 2x, what is y when x = 11?",
+      "options": [
+        "20",
+        "24",
+        "11",
+        "22"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-54",
+      "sourceRow": 55,
+      "question": "If y = 2x, what is y when x = 12?",
+      "options": [
+        "24",
+        "26",
+        "22",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute the x-value into the relation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple linear graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-55",
+      "sourceRow": 56,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 2.",
+      "options": [
+        "6",
+        "3",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-56",
+      "sourceRow": 57,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 3.",
+      "options": [
+        "11",
+        "10",
+        "4",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-57",
+      "sourceRow": 58,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 4.",
+      "options": [
+        "14",
+        "13",
+        "12",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-58",
+      "sourceRow": 59,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 5.",
+      "options": [
+        "17",
+        "15",
+        "16",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-59",
+      "sourceRow": 60,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 6.",
+      "options": [
+        "20",
+        "19",
+        "18",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-60",
+      "sourceRow": 61,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 7.",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-61",
+      "sourceRow": 62,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 8.",
+      "options": [
+        "26",
+        "9",
+        "25",
+        "24"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-62",
+      "sourceRow": 63,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 9.",
+      "options": [
+        "28",
+        "29",
+        "27",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-63",
+      "sourceRow": 64,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 10.",
+      "options": [
+        "31",
+        "30",
+        "32",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-64",
+      "sourceRow": 65,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 11.",
+      "options": [
+        "12",
+        "34",
+        "33",
+        "35"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-introduction-to-graphs-65",
+      "sourceRow": 66,
+      "question": "A point lies on the graph y = 3x + 1. Find y when x = 12.",
+      "options": [
+        "38",
+        "13",
+        "36",
+        "37"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Substitute x into the given rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting linear relations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

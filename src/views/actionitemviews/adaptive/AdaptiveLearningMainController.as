@@ -176,9 +176,9 @@ package views.actionitemviews.adaptive
             _actions.setAdaptivePracticePending(value);
         }
 
-        public function renderQuestionBankSelection(data:Object):void
+        public function renderQuestionBankSelection(data:Object, provider:String = "publisher"):void
         {
-            _questionBank.renderQuestionBankSelection(data);
+            _questionBank.renderQuestionBankSelection(data, provider);
         }
 
         public function findMatchingQBClass(value:String):Object

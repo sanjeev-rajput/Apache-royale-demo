@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.528Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Direct and Inverse Proportions"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Direct and Inverse Proportions/Direct and Inverse Proportions.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-1",
+      "sourceRow": 2,
+      "question": "If 4 notebooks cost ₹60, what is the cost of 10 notebooks at the same rate?",
+      "options": [
+        "₹120",
+        "₹135",
+        "₹150",
+        "₹160"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the unit cost, then multiply by 10.",
+        "correct": "Each costs ₹15; 10 cost ₹150."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-2",
+      "sourceRow": 3,
+      "question": "A car travels 150 km in 3 hours at constant speed. How far will it travel in 5 hours?",
+      "options": [
+        "200 km",
+        "225 km",
+        "250 km",
+        "300 km"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Distance is directly proportional to time at constant speed.",
+        "correct": "Speed = 50 km/h; distance = 250 km."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-3",
+      "sourceRow": 4,
+      "question": "Six workers complete a job in 12 days. How many days would 8 workers take at the same rate?",
+      "options": [
+        "8 days",
+        "9 days",
+        "10 days",
+        "16 days"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Workers × days remains constant.",
+        "correct": "6×12 = 8×d, so d = 9 days."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-4",
+      "sourceRow": 5,
+      "question": "If y is directly proportional to x and y = 18 when x = 6, find y when x = 10.",
+      "options": [
+        "24",
+        "28",
+        "30",
+        "36"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the constant ratio y/x.",
+        "correct": "y/x = 3, so y = 30."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-5",
+      "sourceRow": 6,
+      "question": "A tap fills a tank in 8 hours. How long would two identical taps take together?",
+      "options": [
+        "2 hours",
+        "4 hours",
+        "8 hours",
+        "16 hours"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Doubling the identical filling rate halves the time.",
+        "correct": "The two taps fill it in 4 hours."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-6",
+      "sourceRow": 7,
+      "question": "If 12 machines produce 900 items in a shift, how many items do 8 identical machines produce?",
+      "options": [
+        "450",
+        "500",
+        "600",
+        "720"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Output is directly proportional to the number of machines for equal shifts.",
+        "correct": "900 × 8/12 = 600."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion in production"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-7",
+      "sourceRow": 8,
+      "question": "A journey takes 5 hours at 60 km/h. How long would it take at 75 km/h for the same distance?",
+      "options": [
+        "3 hours",
+        "4 hours",
+        "4.5 hours",
+        "6.25 hours"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For a fixed distance, speed × time is constant.",
+        "correct": "Distance = 300 km; time = 300/75 = 4 hours."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion with speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-8",
+      "sourceRow": 9,
+      "question": "If 3 kg of rice costs ₹186, what is the cost of 7 kg at the same rate?",
+      "options": [
+        "₹372",
+        "₹404",
+        "₹434",
+        "₹465"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the price per kilogram and multiply by 7.",
+        "correct": "₹186/3 = ₹62 per kg; 7 kg costs ₹434."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion with unit rate"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-9",
+      "sourceRow": 10,
+      "question": "Ten people can paint a hall in 6 days. How many people are needed to finish it in 4 days, assuming equal work rates?",
+      "options": [
+        "12",
+        "14",
+        "15",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "People × days remains constant.",
+        "correct": "10×6 = p×4, so p = 15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-10",
+      "sourceRow": 11,
+      "question": "Which pair of quantities is usually inversely proportional for a fixed journey?",
+      "options": [
+        "Distance and time at fixed speed",
+        "Speed and time",
+        "Number of items and total cost at fixed price",
+        "Hours worked and wages at fixed hourly rate"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For a fixed distance, increasing speed reduces travel time.",
+        "correct": "Speed and time are inversely proportional."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Identifying proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-11",
+      "sourceRow": 12,
+      "question": "If 3 identical items cost ₹36, what is the cost of 7 items?",
+      "options": [
+        "₹36",
+        "₹84",
+        "₹43",
+        "₹96"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-12",
+      "sourceRow": 13,
+      "question": "If 4 identical items cost ₹56, what is the cost of 8 items?",
+      "options": [
+        "₹112",
+        "₹56",
+        "₹126",
+        "₹64"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-13",
+      "sourceRow": 14,
+      "question": "If 5 identical items cost ₹80, what is the cost of 9 items?",
+      "options": [
+        "₹80",
+        "₹144",
+        "₹160",
+        "₹89"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-14",
+      "sourceRow": 15,
+      "question": "If 6 identical items cost ₹108, what is the cost of 10 items?",
+      "options": [
+        "₹180",
+        "₹108",
+        "₹198",
+        "₹118"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-15",
+      "sourceRow": 16,
+      "question": "If 7 identical items cost ₹140, what is the cost of 11 items?",
+      "options": [
+        "₹151",
+        "₹240",
+        "₹220",
+        "₹140"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-16",
+      "sourceRow": 17,
+      "question": "If 3 identical items cost ₹66, what is the cost of 7 items?",
+      "options": [
+        "₹73",
+        "₹66",
+        "₹176",
+        "₹154"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-17",
+      "sourceRow": 18,
+      "question": "If 4 identical items cost ₹96, what is the cost of 8 items?",
+      "options": [
+        "₹216",
+        "₹96",
+        "₹104",
+        "₹192"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-18",
+      "sourceRow": 19,
+      "question": "If 5 identical items cost ₹130, what is the cost of 9 items?",
+      "options": [
+        "₹139",
+        "₹130",
+        "₹234",
+        "₹260"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-19",
+      "sourceRow": 20,
+      "question": "If 6 identical items cost ₹168, what is the cost of 10 items?",
+      "options": [
+        "₹168",
+        "₹280",
+        "₹308",
+        "₹178"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-20",
+      "sourceRow": 21,
+      "question": "If 7 identical items cost ₹210, what is the cost of 11 items?",
+      "options": [
+        "₹360",
+        "₹330",
+        "₹221",
+        "₹210"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-21",
+      "sourceRow": 22,
+      "question": "If 3 identical items cost ₹96, what is the cost of 7 items?",
+      "options": [
+        "₹103",
+        "₹224",
+        "₹96",
+        "₹256"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "At a fixed unit price, total cost varies directly with quantity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-22",
+      "sourceRow": 23,
+      "question": "4 workers finish a task in 12 days. How many days will 6 workers take at the same rate?",
+      "options": [
+        "8.0",
+        "7.0",
+        "10.0",
+        "18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-23",
+      "sourceRow": 24,
+      "question": "5 workers finish a task in 13 days. How many days will 7 workers take at the same rate?",
+      "options": [
+        "11.2857",
+        "9.2857",
+        "8.2857",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-24",
+      "sourceRow": 25,
+      "question": "6 workers finish a task in 14 days. How many days will 8 workers take at the same rate?",
+      "options": [
+        "22",
+        "12.5",
+        "9.5",
+        "10.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-25",
+      "sourceRow": 26,
+      "question": "7 workers finish a task in 15 days. How many days will 9 workers take at the same rate?",
+      "options": [
+        "10.6667",
+        "11.6667",
+        "13.6667",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-26",
+      "sourceRow": 27,
+      "question": "8 workers finish a task in 16 days. How many days will 10 workers take at the same rate?",
+      "options": [
+        "14.8",
+        "26",
+        "12.8",
+        "11.8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-27",
+      "sourceRow": 28,
+      "question": "9 workers finish a task in 17 days. How many days will 11 workers take at the same rate?",
+      "options": [
+        "13.9091",
+        "15.9091",
+        "28",
+        "12.9091"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-28",
+      "sourceRow": 29,
+      "question": "4 workers finish a task in 18 days. How many days will 6 workers take at the same rate?",
+      "options": [
+        "24",
+        "11.0",
+        "14.0",
+        "12.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-29",
+      "sourceRow": 30,
+      "question": "5 workers finish a task in 19 days. How many days will 7 workers take at the same rate?",
+      "options": [
+        "12.5714",
+        "13.5714",
+        "15.5714",
+        "26"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-30",
+      "sourceRow": 31,
+      "question": "6 workers finish a task in 20 days. How many days will 8 workers take at the same rate?",
+      "options": [
+        "17.0",
+        "28",
+        "14.0",
+        "15.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-31",
+      "sourceRow": 32,
+      "question": "7 workers finish a task in 21 days. How many days will 9 workers take at the same rate?",
+      "options": [
+        "16.3333",
+        "18.3333",
+        "30",
+        "15.3333"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-32",
+      "sourceRow": 33,
+      "question": "8 workers finish a task in 22 days. How many days will 10 workers take at the same rate?",
+      "options": [
+        "17.6",
+        "32",
+        "19.6",
+        "16.6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For fixed work, workers × days remains constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-33",
+      "sourceRow": 34,
+      "question": "A journey takes 6 hours at 30 km/h. How long will the same journey take at 45 km/h?",
+      "options": [
+        "4.0 hours",
+        "7 hours",
+        "6.0 hours",
+        "5.0 hours"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-34",
+      "sourceRow": 35,
+      "question": "A journey takes 7 hours at 35 km/h. How long will the same journey take at 50 km/h?",
+      "options": [
+        "8 hours",
+        "6.9 hours",
+        "5.9 hours",
+        "4.9 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-35",
+      "sourceRow": 36,
+      "question": "A journey takes 8 hours at 40 km/h. How long will the same journey take at 55 km/h?",
+      "options": [
+        "5.8182 hours",
+        "7.8182 hours",
+        "9 hours",
+        "6.8182 hours"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-36",
+      "sourceRow": 37,
+      "question": "A journey takes 9 hours at 45 km/h. How long will the same journey take at 60 km/h?",
+      "options": [
+        "10 hours",
+        "7.75 hours",
+        "8.75 hours",
+        "6.75 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-37",
+      "sourceRow": 38,
+      "question": "A journey takes 6 hours at 50 km/h. How long will the same journey take at 65 km/h?",
+      "options": [
+        "6.6154 hours",
+        "5.6154 hours",
+        "7 hours",
+        "4.6154 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-38",
+      "sourceRow": 39,
+      "question": "A journey takes 7 hours at 55 km/h. How long will the same journey take at 70 km/h?",
+      "options": [
+        "7.5 hours",
+        "6.5 hours",
+        "5.5 hours",
+        "8 hours"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-39",
+      "sourceRow": 40,
+      "question": "A journey takes 8 hours at 60 km/h. How long will the same journey take at 75 km/h?",
+      "options": [
+        "7.4 hours",
+        "9 hours",
+        "6.4 hours",
+        "8.4 hours"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-40",
+      "sourceRow": 41,
+      "question": "A journey takes 9 hours at 65 km/h. How long will the same journey take at 80 km/h?",
+      "options": [
+        "8.3125 hours",
+        "9.3125 hours",
+        "10 hours",
+        "7.3125 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-41",
+      "sourceRow": 42,
+      "question": "A journey takes 6 hours at 70 km/h. How long will the same journey take at 85 km/h?",
+      "options": [
+        "5.9412 hours",
+        "7 hours",
+        "4.9412 hours",
+        "6.9412 hours"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-42",
+      "sourceRow": 43,
+      "question": "A journey takes 7 hours at 75 km/h. How long will the same journey take at 90 km/h?",
+      "options": [
+        "8 hours",
+        "6.8333 hours",
+        "5.8333 hours",
+        "7.8333 hours"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-43",
+      "sourceRow": 44,
+      "question": "A journey takes 8 hours at 80 km/h. How long will the same journey take at 95 km/h?",
+      "options": [
+        "9 hours",
+        "8.7368 hours",
+        "7.7368 hours",
+        "6.7368 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "For a fixed distance, speed × time is constant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion of speed and time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-44",
+      "sourceRow": 45,
+      "question": "If y is directly proportional to x and y = 12 when x = 4, find y when x = 7.",
+      "options": [
+        "24",
+        "18",
+        "21",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-45",
+      "sourceRow": 46,
+      "question": "If y is directly proportional to x and y = 20 when x = 5, find y when x = 8.",
+      "options": [
+        "12",
+        "29",
+        "35",
+        "32"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-46",
+      "sourceRow": 47,
+      "question": "If y is directly proportional to x and y = 30 when x = 6, find y when x = 9.",
+      "options": [
+        "45",
+        "42",
+        "14",
+        "48"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-47",
+      "sourceRow": 48,
+      "question": "If y is directly proportional to x and y = 42 when x = 7, find y when x = 10.",
+      "options": [
+        "60",
+        "63",
+        "57",
+        "16"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-48",
+      "sourceRow": 49,
+      "question": "If y is directly proportional to x and y = 56 when x = 8, find y when x = 11.",
+      "options": [
+        "74",
+        "80",
+        "18",
+        "77"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-49",
+      "sourceRow": 50,
+      "question": "If y is directly proportional to x and y = 27 when x = 9, find y when x = 12.",
+      "options": [
+        "15",
+        "36",
+        "39",
+        "33"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-50",
+      "sourceRow": 51,
+      "question": "If y is directly proportional to x and y = 40 when x = 10, find y when x = 13.",
+      "options": [
+        "55",
+        "17",
+        "49",
+        "52"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-51",
+      "sourceRow": 52,
+      "question": "If y is directly proportional to x and y = 55 when x = 11, find y when x = 14.",
+      "options": [
+        "19",
+        "73",
+        "70",
+        "67"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-52",
+      "sourceRow": 53,
+      "question": "If y is directly proportional to x and y = 72 when x = 12, find y when x = 15.",
+      "options": [
+        "87",
+        "21",
+        "90",
+        "93"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-53",
+      "sourceRow": 54,
+      "question": "If y is directly proportional to x and y = 91 when x = 13, find y when x = 16.",
+      "options": [
+        "109",
+        "112",
+        "23",
+        "115"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-54",
+      "sourceRow": 55,
+      "question": "If y is directly proportional to x and y = 42 when x = 14, find y when x = 17.",
+      "options": [
+        "51",
+        "20",
+        "54",
+        "48"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find the constant ratio y/x, then multiply by the new x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Direct proportion equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-55",
+      "sourceRow": 56,
+      "question": "2 identical taps fill a tank in 24 hours. How long will 4 such taps take?",
+      "options": [
+        "14.0 hours",
+        "12.0 hours",
+        "28 hours",
+        "24 hours"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-56",
+      "sourceRow": 57,
+      "question": "3 identical taps fill a tank in 26 hours. How long will 5 such taps take?",
+      "options": [
+        "17.6 hours",
+        "31 hours",
+        "26 hours",
+        "15.6 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-57",
+      "sourceRow": 58,
+      "question": "4 identical taps fill a tank in 28 hours. How long will 6 such taps take?",
+      "options": [
+        "20.6667 hours",
+        "28 hours",
+        "34 hours",
+        "18.6667 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-58",
+      "sourceRow": 59,
+      "question": "5 identical taps fill a tank in 30 hours. How long will 7 such taps take?",
+      "options": [
+        "21.4286 hours",
+        "30 hours",
+        "37 hours",
+        "23.4286 hours"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-59",
+      "sourceRow": 60,
+      "question": "2 identical taps fill a tank in 32 hours. How long will 4 such taps take?",
+      "options": [
+        "36 hours",
+        "16.0 hours",
+        "32 hours",
+        "18.0 hours"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-60",
+      "sourceRow": 61,
+      "question": "3 identical taps fill a tank in 34 hours. How long will 5 such taps take?",
+      "options": [
+        "34 hours",
+        "20.4 hours",
+        "22.4 hours",
+        "39 hours"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-61",
+      "sourceRow": 62,
+      "question": "4 identical taps fill a tank in 36 hours. How long will 6 such taps take?",
+      "options": [
+        "24.0 hours",
+        "26.0 hours",
+        "36 hours",
+        "42 hours"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-62",
+      "sourceRow": 63,
+      "question": "5 identical taps fill a tank in 38 hours. How long will 7 such taps take?",
+      "options": [
+        "27.1429 hours",
+        "29.1429 hours",
+        "38 hours",
+        "45 hours"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-63",
+      "sourceRow": 64,
+      "question": "2 identical taps fill a tank in 40 hours. How long will 4 such taps take?",
+      "options": [
+        "40 hours",
+        "22.0 hours",
+        "20.0 hours",
+        "44 hours"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-64",
+      "sourceRow": 65,
+      "question": "3 identical taps fill a tank in 42 hours. How long will 5 such taps take?",
+      "options": [
+        "42 hours",
+        "47 hours",
+        "25.2 hours",
+        "27.2 hours"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-direct-and-inverse-proportions-65",
+      "sourceRow": 66,
+      "question": "4 identical taps fill a tank in 44 hours. How long will 6 such taps take?",
+      "options": [
+        "50 hours",
+        "31.3333 hours",
+        "44 hours",
+        "29.3333 hours"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "More identical taps increase the rate, so time varies inversely."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Inverse proportion in rates"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

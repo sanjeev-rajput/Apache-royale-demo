@@ -1,0 +1,3632 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.241Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Data Handling"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Data Handling/Data Handling.xlsx",
+    "sheet": "Data Handling"
+  },
+  "questionType": "MCQ",
+  "questionCount": 139,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-data-handling-1",
+      "sourceRow": 2,
+      "question": "Find the mean of 4, 6, 8 and 10.",
+      "options": [
+        "6",
+        "8",
+        "28",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7. Mean = (4 + 6 + 8 + 10)/4 = 7.",
+        "correct": "Correct! Mean = (4 + 6 + 8 + 10)/4 = 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-2",
+      "sourceRow": 3,
+      "question": "Find the median of 3, 7, 9, 11 and 15.",
+      "options": [
+        "45",
+        "11",
+        "9",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9. The middle value in the ordered list is 9.",
+        "correct": "Correct! The middle value in the ordered list is 9."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-3",
+      "sourceRow": 4,
+      "question": "Find the mode of 2, 3, 3, 4, 5, 3, 6.",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3. 3 occurs most frequently.",
+        "correct": "Correct! 3 occurs most frequently."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-4",
+      "sourceRow": 5,
+      "question": "What is the range of 12, 5, 18, 9 and 14?",
+      "options": [
+        "9",
+        "23",
+        "13",
+        "14"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 13. Range = maximum − minimum = 18 − 5 = 13.",
+        "correct": "Correct! Range = maximum − minimum = 18 − 5 = 13."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Range"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-5",
+      "sourceRow": 6,
+      "question": "A fair die is rolled. What is the probability of getting 4?",
+      "options": [
+        "1/6",
+        "1/2",
+        "1/4",
+        "4/6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1/6. One of six equally likely outcomes is 4.",
+        "correct": "Correct! One of six equally likely outcomes is 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-6",
+      "sourceRow": 7,
+      "question": "A bag has 3 red and 2 blue balls. What is the probability of picking a blue ball?",
+      "options": [
+        "2/3",
+        "3/5",
+        "1/2",
+        "2/5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2/5. There are 2 favourable outcomes among 5 balls.",
+        "correct": "Correct! There are 2 favourable outcomes among 5 balls."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-7",
+      "sourceRow": 8,
+      "question": "A coin is tossed once. What is the probability of getting a head?",
+      "options": [
+        "1",
+        "0",
+        "1/4",
+        "1/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1/2. There are two equally likely outcomes, head and tail.",
+        "correct": "Correct! There are two equally likely outcomes, head and tail."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-8",
+      "sourceRow": 9,
+      "question": "The marks are 5, 7, 7, 8 and 13. What is the median?",
+      "options": [
+        "7",
+        "8",
+        "5",
+        "40"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7. The middle value after ordering is 7.",
+        "correct": "Correct! The middle value after ordering is 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-9",
+      "sourceRow": 10,
+      "question": "A bar graph uses 1 cm to represent 5 students. What does a 4 cm bar represent?",
+      "options": [
+        "25 students",
+        "15 students",
+        "20 students",
+        "9 students"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 20 students. 4 × 5 = 20 students.",
+        "correct": "Correct! 4 × 5 = 20 students."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Reading bar graphs"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-10",
+      "sourceRow": 11,
+      "question": "The mean of 5 numbers is 12. What is their total?",
+      "options": [
+        "60",
+        "17",
+        "50",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 60. Total = mean × number of observations = 12 × 5.",
+        "correct": "Correct! Total = mean × number of observations = 12 × 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-11",
+      "sourceRow": 12,
+      "question": "Which graph is most suitable for comparing the number of students in different classes?",
+      "options": [
+        "Circle only",
+        "Number line",
+        "Tree diagram",
+        "Bar graph"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Bar graph. A bar graph makes category comparisons clear.",
+        "correct": "Correct! A bar graph makes category comparisons clear."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Data representation"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-12",
+      "sourceRow": 13,
+      "question": "If an event is certain to happen, its probability is:",
+      "options": [
+        "1",
+        "1/2",
+        "0",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1. A certain event has probability 1.",
+        "correct": "Correct! A certain event has probability 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Probability scale"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-13",
+      "sourceRow": 14,
+      "question": "Find the mean of 12, 7, 12, 16, 3.",
+      "options": [
+        "9",
+        "50",
+        "10",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 10. Add the five observations (50) and divide by 5.",
+        "correct": "Correct! Add the five observations (50) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-14",
+      "sourceRow": 15,
+      "question": "Find the mean of 9, 14, 22, 19, 12.",
+      "options": [
+        "76",
+        "14.2",
+        "17.2",
+        "15.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 15.2. Add the five observations (76) and divide by 5.",
+        "correct": "Correct! Add the five observations (76) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-15",
+      "sourceRow": 16,
+      "question": "Find the mean of 20, 3, 11, 24, 16.",
+      "options": [
+        "13.8",
+        "74",
+        "16.8",
+        "14.8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14.8. Add the five observations (74) and divide by 5.",
+        "correct": "Correct! Add the five observations (74) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-16",
+      "sourceRow": 17,
+      "question": "Find the mean of 18, 19, 7, 11, 4.",
+      "options": [
+        "59",
+        "13.8",
+        "11.8",
+        "10.8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 11.8. Add the five observations (59) and divide by 5.",
+        "correct": "Correct! Add the five observations (59) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-17",
+      "sourceRow": 18,
+      "question": "Find the mean of 24, 22, 16, 23, 23.",
+      "options": [
+        "23.6",
+        "21.6",
+        "20.6",
+        "108"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 21.6. Add the five observations (108) and divide by 5.",
+        "correct": "Correct! Add the five observations (108) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-18",
+      "sourceRow": 19,
+      "question": "Find the mean of 25, 4, 17, 20, 6.",
+      "options": [
+        "16.4",
+        "14.4",
+        "72",
+        "13.4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14.4. Add the five observations (72) and divide by 5.",
+        "correct": "Correct! Add the five observations (72) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-19",
+      "sourceRow": 20,
+      "question": "Find the mean of 21, 17, 22, 4, 3.",
+      "options": [
+        "67",
+        "12.4",
+        "15.4",
+        "13.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 13.4. Add the five observations (67) and divide by 5.",
+        "correct": "Correct! Add the five observations (67) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-20",
+      "sourceRow": 21,
+      "question": "Find the mean of 12, 25, 20, 3, 20.",
+      "options": [
+        "16",
+        "15",
+        "80",
+        "18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 16. Add the five observations (80) and divide by 5.",
+        "correct": "Correct! Add the five observations (80) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-21",
+      "sourceRow": 22,
+      "question": "Find the mean of 21, 13, 25, 24, 10.",
+      "options": [
+        "93",
+        "18.6",
+        "17.6",
+        "20.6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 18.6. Add the five observations (93) and divide by 5.",
+        "correct": "Correct! Add the five observations (93) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-22",
+      "sourceRow": 23,
+      "question": "Find the mean of 9, 12, 7, 11, 8.",
+      "options": [
+        "8.4",
+        "9.4",
+        "47",
+        "11.4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9.4. Add the five observations (47) and divide by 5.",
+        "correct": "Correct! Add the five observations (47) and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-23",
+      "sourceRow": 24,
+      "question": "Find the median of 1, 11, 26, 28, 31.",
+      "options": [
+        "26",
+        "97",
+        "11",
+        "28"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 26. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-24",
+      "sourceRow": 25,
+      "question": "Find the median of 16, 18, 25, 26, 31.",
+      "options": [
+        "25",
+        "26",
+        "18",
+        "116"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 25. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-25",
+      "sourceRow": 26,
+      "question": "Find the median of 14, 18, 23, 26, 29.",
+      "options": [
+        "26",
+        "18",
+        "23",
+        "110"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 23. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-26",
+      "sourceRow": 27,
+      "question": "Find the median of 6, 10, 14, 24, 35.",
+      "options": [
+        "89",
+        "10",
+        "24",
+        "14"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-27",
+      "sourceRow": 28,
+      "question": "Find the median of 9, 11, 24, 32, 37.",
+      "options": [
+        "32",
+        "11",
+        "24",
+        "113"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 24. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-28",
+      "sourceRow": 29,
+      "question": "Find the median of 11, 16, 22, 24, 29.",
+      "options": [
+        "24",
+        "22",
+        "102",
+        "16"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 22. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-29",
+      "sourceRow": 30,
+      "question": "Find the median of 6, 8, 20, 33, 39.",
+      "options": [
+        "33",
+        "8",
+        "20",
+        "106"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 20. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-30",
+      "sourceRow": 31,
+      "question": "Find the median of 3, 5, 20, 21, 30.",
+      "options": [
+        "79",
+        "20",
+        "5",
+        "21"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 20. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-31",
+      "sourceRow": 32,
+      "question": "Find the median of 9, 13, 14, 17, 22.",
+      "options": [
+        "13",
+        "17",
+        "14",
+        "75"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-32",
+      "sourceRow": 33,
+      "question": "Find the median of 12, 15, 19, 25, 36.",
+      "options": [
+        "15",
+        "19",
+        "25",
+        "107"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 19. Arrange the observations in order; the middle (third) value is the median.",
+        "correct": "Correct! Arrange the observations in order; the middle (third) value is the median."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-33",
+      "sourceRow": 34,
+      "question": "Find the arithmetic mean of 3, 5, 4, 8, 2.",
+      "options": [
+        "3.4",
+        "5.4",
+        "5.5",
+        "4.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-34",
+      "sourceRow": 35,
+      "question": "In a frequency table, a value is recorded 4 times. What is its frequency?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-35",
+      "sourceRow": 36,
+      "question": "Find the median of 2, 2, 4, 5, 9.",
+      "options": [
+        "2",
+        "4",
+        "4",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-36",
+      "sourceRow": 37,
+      "question": "Find the arithmetic mean of 6, 11, 5, 8, 2.",
+      "options": [
+        "5.4",
+        "6.4",
+        "7.4",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-37",
+      "sourceRow": 38,
+      "question": "In a frequency table, a value is recorded 7 times. What is its frequency?",
+      "options": [
+        "1",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-38",
+      "sourceRow": 39,
+      "question": "Find the median of 2, 3, 4, 6, 8.",
+      "options": [
+        "6",
+        "4",
+        "4",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-39",
+      "sourceRow": 40,
+      "question": "Find the arithmetic mean of 2, 8, 6, 8, 2.",
+      "options": [
+        "6.2",
+        "5.2",
+        "4.2",
+        "6.5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-40",
+      "sourceRow": 41,
+      "question": "In a frequency table, a value is recorded 10 times. What is its frequency?",
+      "options": [
+        "11",
+        "1",
+        "9",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-41",
+      "sourceRow": 42,
+      "question": "Find the median of 2, 3, 4, 4, 4.",
+      "options": [
+        "3",
+        "4",
+        "4",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-42",
+      "sourceRow": 43,
+      "question": "Find the arithmetic mean of 5, 5, 7, 8, 2.",
+      "options": [
+        "6.75",
+        "5.4",
+        "4.4",
+        "6.4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-43",
+      "sourceRow": 44,
+      "question": "In a frequency table, a value is recorded 4 times. What is its frequency?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-44",
+      "sourceRow": 45,
+      "question": "Find the median of 2, 4, 5, 7, 9.",
+      "options": [
+        "7",
+        "4",
+        "5",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-45",
+      "sourceRow": 46,
+      "question": "Find the arithmetic mean of 8, 11, 8, 8, 2.",
+      "options": [
+        "6.4",
+        "9.25",
+        "7.4",
+        "8.4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-46",
+      "sourceRow": 47,
+      "question": "In a frequency table, a value is recorded 7 times. What is its frequency?",
+      "options": [
+        "1",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-47",
+      "sourceRow": 48,
+      "question": "Find the median of 2, 3, 4, 6, 6.",
+      "options": [
+        "3",
+        "4",
+        "4",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-48",
+      "sourceRow": 49,
+      "question": "Find the arithmetic mean of 4, 8, 1, 8, 2.",
+      "options": [
+        "5.6",
+        "5.75",
+        "3.6",
+        "4.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-49",
+      "sourceRow": 50,
+      "question": "In a frequency table, a value is recorded 10 times. What is its frequency?",
+      "options": [
+        "11",
+        "1",
+        "9",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-50",
+      "sourceRow": 51,
+      "question": "Find the median of 2, 3, 4, 6, 7.",
+      "options": [
+        "3",
+        "4",
+        "4",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-51",
+      "sourceRow": 52,
+      "question": "Find the arithmetic mean of 7, 5, 2, 8, 2.",
+      "options": [
+        "5.8",
+        "3.8",
+        "6",
+        "4.8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-52",
+      "sourceRow": 53,
+      "question": "In a frequency table, a value is recorded 4 times. What is its frequency?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-53",
+      "sourceRow": 54,
+      "question": "Find the median of 2, 2, 4, 8, 9.",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-54",
+      "sourceRow": 55,
+      "question": "Find the arithmetic mean of 3, 11, 3, 8, 2.",
+      "options": [
+        "6.75",
+        "4.4",
+        "5.4",
+        "6.4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-55",
+      "sourceRow": 56,
+      "question": "In a frequency table, a value is recorded 7 times. What is its frequency?",
+      "options": [
+        "1",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-56",
+      "sourceRow": 57,
+      "question": "Find the median of 1, 2, 4, 5, 6.",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-57",
+      "sourceRow": 58,
+      "question": "Find the arithmetic mean of 6, 8, 4, 8, 2.",
+      "options": [
+        "4.6",
+        "5.6",
+        "6.6",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-58",
+      "sourceRow": 59,
+      "question": "In a frequency table, a value is recorded 10 times. What is its frequency?",
+      "options": [
+        "11",
+        "1",
+        "9",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-59",
+      "sourceRow": 60,
+      "question": "Find the median of 2, 2, 3, 4, 8.",
+      "options": [
+        "3",
+        "4",
+        "3",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-60",
+      "sourceRow": 61,
+      "question": "Find the arithmetic mean of 2, 5, 5, 8, 2.",
+      "options": [
+        "3.4",
+        "5.4",
+        "5.5",
+        "4.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-61",
+      "sourceRow": 62,
+      "question": "In a frequency table, a value is recorded 4 times. What is its frequency?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-62",
+      "sourceRow": 63,
+      "question": "Find the median of 2, 3, 4, 4, 9.",
+      "options": [
+        "3",
+        "4",
+        "4",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-63",
+      "sourceRow": 64,
+      "question": "Find the arithmetic mean of 5, 11, 6, 8, 2.",
+      "options": [
+        "5.4",
+        "6.4",
+        "7.4",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-64",
+      "sourceRow": 65,
+      "question": "In a frequency table, a value is recorded 7 times. What is its frequency?",
+      "options": [
+        "1",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-65",
+      "sourceRow": 66,
+      "question": "Find the median of 2, 4, 4, 6, 7.",
+      "options": [
+        "6",
+        "4",
+        "4",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-66",
+      "sourceRow": 67,
+      "question": "Find the arithmetic mean of 8, 8, 7, 8, 2.",
+      "options": [
+        "8.25",
+        "5.6",
+        "7.6",
+        "6.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-67",
+      "sourceRow": 68,
+      "question": "In a frequency table, a value is recorded 10 times. What is its frequency?",
+      "options": [
+        "11",
+        "1",
+        "9",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-68",
+      "sourceRow": 69,
+      "question": "Find the median of 2, 3, 3, 4, 5.",
+      "options": [
+        "3",
+        "4",
+        "3",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-69",
+      "sourceRow": 70,
+      "question": "Find the arithmetic mean of 4, 5, 8, 8, 2.",
+      "options": [
+        "6.75",
+        "5.4",
+        "4.4",
+        "6.4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-70",
+      "sourceRow": 71,
+      "question": "In a frequency table, a value is recorded 4 times. What is its frequency?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-71",
+      "sourceRow": 72,
+      "question": "Find the median of 2, 4, 6, 6, 9.",
+      "options": [
+        "6",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-72",
+      "sourceRow": 73,
+      "question": "Find the arithmetic mean of 7, 11, 1, 8, 2.",
+      "options": [
+        "4.8",
+        "5.8",
+        "7.25",
+        "6.8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "data handling"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-73",
+      "sourceRow": 74,
+      "question": "Find the mean of the observations 5, 6, 10, 6, 6.",
+      "options": [
+        "7.6",
+        "5.6",
+        "8.25",
+        "6.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-74",
+      "sourceRow": 75,
+      "question": "A survey records 5 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Median",
+        "Mean",
+        "Range",
+        "Frequency"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-75",
+      "sourceRow": 76,
+      "question": "Find the median of the observations 3, 4, 6, 10, 11.",
+      "options": [
+        "10",
+        "4",
+        "6",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-76",
+      "sourceRow": 77,
+      "question": "Find the mean of the observations 3, 8, 4, 4, 8.",
+      "options": [
+        "5.4",
+        "6.75",
+        "4.4",
+        "6.4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-77",
+      "sourceRow": 78,
+      "question": "A survey records 8 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Frequency",
+        "Median",
+        "Range",
+        "Mean"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-78",
+      "sourceRow": 79,
+      "question": "Find the median of the observations 5, 6, 8, 9, 9.",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-79",
+      "sourceRow": 80,
+      "question": "Find the mean of the observations 12, 10, 7, 10, 10.",
+      "options": [
+        "8.8",
+        "12.25",
+        "9.8",
+        "10.8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-80",
+      "sourceRow": 81,
+      "question": "A survey records 3 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Frequency",
+        "Range",
+        "Mean",
+        "Median"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-81",
+      "sourceRow": 82,
+      "question": "Find the median of the observations 3, 6, 7, 7, 8.",
+      "options": [
+        "7",
+        "7",
+        "6",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-82",
+      "sourceRow": 83,
+      "question": "Find the mean of the observations 10, 12, 10, 8, 2.",
+      "options": [
+        "9.4",
+        "10.5",
+        "7.4",
+        "8.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-83",
+      "sourceRow": 84,
+      "question": "A survey records 6 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Range",
+        "Mean",
+        "Frequency",
+        "Median"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-84",
+      "sourceRow": 85,
+      "question": "Find the median of the observations 4, 5, 6, 9, 10.",
+      "options": [
+        "6",
+        "6",
+        "5",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-85",
+      "sourceRow": 86,
+      "question": "Find the mean of the observations 8, 1, 4, 6, 4.",
+      "options": [
+        "5.6",
+        "5.75",
+        "4.6",
+        "3.6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-86",
+      "sourceRow": 87,
+      "question": "A survey records 9 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Frequency",
+        "Range",
+        "Mean",
+        "Median"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-87",
+      "sourceRow": 88,
+      "question": "Find the median of the observations 2, 3, 9, 10, 11.",
+      "options": [
+        "9",
+        "10",
+        "7",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-88",
+      "sourceRow": 89,
+      "question": "Find the mean of the observations 6, 3, 7, 4, 6.",
+      "options": [
+        "5.2",
+        "4.2",
+        "6.2",
+        "6.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-89",
+      "sourceRow": 90,
+      "question": "A survey records 4 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Range",
+        "Median",
+        "Frequency",
+        "Mean"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-90",
+      "sourceRow": 91,
+      "question": "Find the median of the observations 3, 4, 8, 12, 13.",
+      "options": [
+        "8",
+        "12",
+        "4",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-91",
+      "sourceRow": 92,
+      "question": "Find the mean of the observations 4, 5, 10, 10, 8.",
+      "options": [
+        "8.4",
+        "9.25",
+        "6.4",
+        "7.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-92",
+      "sourceRow": 93,
+      "question": "A survey records 7 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Range",
+        "Frequency",
+        "Median",
+        "Mean"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-93",
+      "sourceRow": 94,
+      "question": "Find the median of the observations 2, 6, 6, 6, 10.",
+      "options": [
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-94",
+      "sourceRow": 95,
+      "question": "Find the mean of the observations 2, 7, 4, 8, 10.",
+      "options": [
+        "5.2",
+        "7.75",
+        "7.2",
+        "6.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-95",
+      "sourceRow": 96,
+      "question": "A survey records 10 students choosing cricket. What does this number represent in a frequency table?",
+      "options": [
+        "Mean",
+        "Frequency",
+        "Range",
+        "Median"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-96",
+      "sourceRow": 97,
+      "question": "Find the median of the observations 4, 4, 8, 8, 9.",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-97",
+      "sourceRow": 98,
+      "question": "Find the mean of the observations 11, 9, 7, 6, 2.",
+      "options": [
+        "8.75",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-98",
+      "sourceRow": 99,
+      "question": "Find the median of the observations 3, 6, 6, 10, 10.",
+      "options": [
+        "6",
+        "10",
+        "7",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-99",
+      "sourceRow": 100,
+      "question": "Find the mean of the observations 9, 11, 10, 4, 4.",
+      "options": [
+        "7.6",
+        "9.5",
+        "6.6",
+        "8.6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-100",
+      "sourceRow": 101,
+      "question": "Find the median of the observations 2, 4, 6, 8, 8.",
+      "options": [
+        "8",
+        "5",
+        "6",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-101",
+      "sourceRow": 102,
+      "question": "Find the mean of the observations 7, 13, 4, 10, 6.",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-102",
+      "sourceRow": 103,
+      "question": "Find the median of the observations 2, 4, 6, 9, 10.",
+      "options": [
+        "6",
+        "9",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-103",
+      "sourceRow": 104,
+      "question": "Find the mean of the observations 5, 2, 7, 8, 8.",
+      "options": [
+        "5",
+        "7.5",
+        "7",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-104",
+      "sourceRow": 105,
+      "question": "Find the median of the observations 3, 4, 6, 11, 12.",
+      "options": [
+        "11",
+        "7",
+        "4",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-105",
+      "sourceRow": 106,
+      "question": "Find the mean of the observations 3, 4, 10, 6, 10.",
+      "options": [
+        "8.25",
+        "5.6",
+        "6.6",
+        "7.6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-106",
+      "sourceRow": 107,
+      "question": "Find the median of the observations 1, 6, 8, 9, 10.",
+      "options": [
+        "8",
+        "6",
+        "6",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-107",
+      "sourceRow": 108,
+      "question": "Find the mean of the observations 12, 6, 4, 4, 2.",
+      "options": [
+        "5.6",
+        "6.6",
+        "4.6",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-108",
+      "sourceRow": 109,
+      "question": "Find the median of the observations 3, 7, 8, 9, 10.",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-109",
+      "sourceRow": 110,
+      "question": "Find the mean of the observations 10, 8, 7, 10, 4.",
+      "options": [
+        "7.8",
+        "8.8",
+        "6.8",
+        "9.75"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-110",
+      "sourceRow": 111,
+      "question": "Find the median of the observations 2, 3, 5, 5, 6.",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-111",
+      "sourceRow": 112,
+      "question": "Find the mean of the observations 8, 10, 10, 8, 6.",
+      "options": [
+        "7.4",
+        "8.4",
+        "10.5",
+        "9.4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-112",
+      "sourceRow": 113,
+      "question": "Find the median of the observations 3, 4, 4, 6, 7.",
+      "options": [
+        "4",
+        "6",
+        "4",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-113",
+      "sourceRow": 114,
+      "question": "Find the mean of the observations 6, 12, 4, 6, 8.",
+      "options": [
+        "6.2",
+        "8.2",
+        "9",
+        "7.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-114",
+      "sourceRow": 115,
+      "question": "Find the median of the observations 6, 9, 9, 10, 12.",
+      "options": [
+        "9",
+        "10",
+        "9",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-115",
+      "sourceRow": 116,
+      "question": "Find the mean of the observations 4, 1, 7, 4, 10.",
+      "options": [
+        "6.2",
+        "6.5",
+        "4.2",
+        "5.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-116",
+      "sourceRow": 117,
+      "question": "Find the median of the observations 3, 8, 8, 10, 11.",
+      "options": [
+        "8",
+        "10",
+        "8",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-117",
+      "sourceRow": 118,
+      "question": "Find the mean of the observations 2, 3, 10, 10, 2.",
+      "options": [
+        "6.4",
+        "5.4",
+        "6.75",
+        "4.4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-118",
+      "sourceRow": 119,
+      "question": "Find the median of the observations 6, 6, 8, 10, 13.",
+      "options": [
+        "8",
+        "8",
+        "10",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-119",
+      "sourceRow": 120,
+      "question": "Find the mean of the observations 11, 5, 4, 8, 4.",
+      "options": [
+        "5.4",
+        "7.4",
+        "8",
+        "6.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-120",
+      "sourceRow": 121,
+      "question": "Find the median of the observations 2, 2, 4, 6, 9.",
+      "options": [
+        "6",
+        "4",
+        "4",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-121",
+      "sourceRow": 122,
+      "question": "Find the mean of the observations 9, 7, 7, 6, 6.",
+      "options": [
+        "7",
+        "6",
+        "8.75",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-122",
+      "sourceRow": 123,
+      "question": "Find the median of the observations 3, 4, 4, 4, 10.",
+      "options": [
+        "4",
+        "4",
+        "5",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-123",
+      "sourceRow": 124,
+      "question": "Find the mean of the observations 7, 9, 10, 4, 8.",
+      "options": [
+        "9.5",
+        "6.6",
+        "8.6",
+        "7.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-124",
+      "sourceRow": 125,
+      "question": "Find the median of the observations 2, 6, 6, 6, 8.",
+      "options": [
+        "6",
+        "5",
+        "6",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-125",
+      "sourceRow": 126,
+      "question": "Find the mean of the observations 5, 11, 4, 10, 10.",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-126",
+      "sourceRow": 127,
+      "question": "Find the median of the observations 6, 8, 8, 9, 11.",
+      "options": [
+        "8",
+        "8",
+        "9",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-127",
+      "sourceRow": 128,
+      "question": "Find the mean of the observations 3, 13, 7, 8, 2.",
+      "options": [
+        "7.6",
+        "5.6",
+        "8.25",
+        "6.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-128",
+      "sourceRow": 129,
+      "question": "Find the median of the observations 3, 4, 9, 10, 10.",
+      "options": [
+        "10",
+        "7",
+        "4",
+        "9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-129",
+      "sourceRow": 130,
+      "question": "Find the mean of the observations 12, 2, 10, 6, 4.",
+      "options": [
+        "5.8",
+        "6.8",
+        "8.5",
+        "7.8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-130",
+      "sourceRow": 131,
+      "question": "Find the median of the observations 2, 6, 7, 10, 12.",
+      "options": [
+        "7",
+        "6",
+        "10",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-131",
+      "sourceRow": 132,
+      "question": "Find the mean of the observations 10, 4, 4, 4, 6.",
+      "options": [
+        "5.6",
+        "6.6",
+        "4.6",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-132",
+      "sourceRow": 133,
+      "question": "Find the median of the observations 1, 4, 5, 8, 9.",
+      "options": [
+        "5",
+        "8",
+        "4",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-133",
+      "sourceRow": 134,
+      "question": "Find the mean of the observations 8, 6, 7, 10, 8.",
+      "options": [
+        "7.8",
+        "9.75",
+        "6.8",
+        "8.8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-134",
+      "sourceRow": 135,
+      "question": "Find the median of the observations 3, 3, 3, 6, 6.",
+      "options": [
+        "3",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-135",
+      "sourceRow": 136,
+      "question": "Find the mean of the observations 6, 8, 10, 8, 10.",
+      "options": [
+        "7.4",
+        "8.4",
+        "10.5",
+        "9.4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-136",
+      "sourceRow": 137,
+      "question": "Find the median of the observations 4, 5, 6, 8, 12.",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-137",
+      "sourceRow": 138,
+      "question": "Find the mean of the observations 4, 10, 4, 6, 2.",
+      "options": [
+        "6.2",
+        "6.5",
+        "4.2",
+        "5.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-138",
+      "sourceRow": 139,
+      "question": "Find the median of the observations 7, 9, 10, 10, 10.",
+      "options": [
+        "9",
+        "10",
+        "9",
+        "10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-data-handling-139",
+      "sourceRow": 140,
+      "question": "Find the mean of the observations 2, 12, 7, 4, 4.",
+      "options": [
+        "7.25",
+        "6.8",
+        "4.8",
+        "5.8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "mean median and frequency"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

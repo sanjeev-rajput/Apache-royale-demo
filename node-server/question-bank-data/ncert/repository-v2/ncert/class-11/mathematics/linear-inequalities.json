@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.573Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Linear Inequalities"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Linear Inequalities/Linear Inequalities.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-1",
+      "sourceRow": 2,
+      "question": "Solve 2x+3 < 11.",
+      "options": [
+        "x > 7",
+        "x > 4",
+        "x < 7",
+        "x < 4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Subtract 3 and divide by 2 to obtain x<4.",
+        "correct": "Subtract 3 and divide by 2 to obtain x<4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. Solve 2x+3 < 11.",
+      "options": [
+        "x > 7",
+        "x > 4",
+        "x < 4",
+        "x < 7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Subtract 3 and divide by 2 to obtain x<4.",
+        "correct": "Subtract 3 and divide by 2 to obtain x<4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? Solve 2x+3 < 11.",
+      "options": [
+        "x > 7",
+        "x < 4",
+        "x > 4",
+        "x < 7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Subtract 3 and divide by 2 to obtain x<4.",
+        "correct": "Subtract 3 and divide by 2 to obtain x<4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. Solve 2x+3 < 11.",
+      "options": [
+        "x > 4",
+        "x < 4",
+        "x > 7",
+        "x < 7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Subtract 3 and divide by 2 to obtain x<4.",
+        "correct": "Subtract 3 and divide by 2 to obtain x<4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. Solve 2x+3 < 11.",
+      "options": [
+        "x > 4",
+        "x < 7",
+        "x > 7",
+        "x < 4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Subtract 3 and divide by 2 to obtain x<4.",
+        "correct": "Subtract 3 and divide by 2 to obtain x<4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? Solve 2x+3 < 11.",
+      "options": [
+        "x < 4",
+        "x > 7",
+        "x < 7",
+        "x > 4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Subtract 3 and divide by 2 to obtain x<4.",
+        "correct": "Subtract 3 and divide by 2 to obtain x<4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-7",
+      "sourceRow": 8,
+      "question": "When an inequality is multiplied by a negative number, what happens to its sign?",
+      "options": [
+        "The inequality sign reverses",
+        "The sign stays unchanged",
+        "The inequality becomes an equation",
+        "The variables disappear"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Multiplying or dividing by a negative reverses the inequality.",
+        "correct": "Multiplying or dividing by a negative reverses the inequality."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. When an inequality is multiplied by a negative number, what happens to its sign?",
+      "options": [
+        "The inequality becomes an equation",
+        "The inequality sign reverses",
+        "The variables disappear",
+        "The sign stays unchanged"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Multiplying or dividing by a negative reverses the inequality.",
+        "correct": "Multiplying or dividing by a negative reverses the inequality."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? When an inequality is multiplied by a negative number, what happens to its sign?",
+      "options": [
+        "The variables disappear",
+        "The inequality sign reverses",
+        "The sign stays unchanged",
+        "The inequality becomes an equation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Multiplying or dividing by a negative reverses the inequality.",
+        "correct": "Multiplying or dividing by a negative reverses the inequality."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. When an inequality is multiplied by a negative number, what happens to its sign?",
+      "options": [
+        "The inequality sign reverses",
+        "The variables disappear",
+        "The inequality becomes an equation",
+        "The sign stays unchanged"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Multiplying or dividing by a negative reverses the inequality.",
+        "correct": "Multiplying or dividing by a negative reverses the inequality."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. When an inequality is multiplied by a negative number, what happens to its sign?",
+      "options": [
+        "The inequality becomes an equation",
+        "The variables disappear",
+        "The inequality sign reverses",
+        "The sign stays unchanged"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Multiplying or dividing by a negative reverses the inequality.",
+        "correct": "Multiplying or dividing by a negative reverses the inequality."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? When an inequality is multiplied by a negative number, what happens to its sign?",
+      "options": [
+        "The inequality sign reverses",
+        "The inequality becomes an equation",
+        "The sign stays unchanged",
+        "The variables disappear"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Multiplying or dividing by a negative reverses the inequality.",
+        "correct": "Multiplying or dividing by a negative reverses the inequality."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-13",
+      "sourceRow": 14,
+      "question": "Which point satisfies x+y ≤ 4?",
+      "options": [
+        "(4, 2)",
+        "(3, 3)",
+        "(1, 2)",
+        "(5, 0)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For (1,2), x+y=3≤4.",
+        "correct": "For (1,2), x+y=3≤4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. Which point satisfies x+y ≤ 4?",
+      "options": [
+        "(3, 3)",
+        "(5, 0)",
+        "(4, 2)",
+        "(1, 2)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For (1,2), x+y=3≤4.",
+        "correct": "For (1,2), x+y=3≤4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? Which point satisfies x+y ≤ 4?",
+      "options": [
+        "(4, 2)",
+        "(5, 0)",
+        "(3, 3)",
+        "(1, 2)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For (1,2), x+y=3≤4.",
+        "correct": "For (1,2), x+y=3≤4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. Which point satisfies x+y ≤ 4?",
+      "options": [
+        "(1, 2)",
+        "(4, 2)",
+        "(5, 0)",
+        "(3, 3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For (1,2), x+y=3≤4.",
+        "correct": "For (1,2), x+y=3≤4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. Which point satisfies x+y ≤ 4?",
+      "options": [
+        "(5, 0)",
+        "(4, 2)",
+        "(1, 2)",
+        "(3, 3)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For (1,2), x+y=3≤4.",
+        "correct": "For (1,2), x+y=3≤4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? Which point satisfies x+y ≤ 4?",
+      "options": [
+        "(1, 2)",
+        "(3, 3)",
+        "(5, 0)",
+        "(4, 2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For (1,2), x+y=3≤4.",
+        "correct": "For (1,2), x+y=3≤4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-19",
+      "sourceRow": 20,
+      "question": "The graph of x > 2 uses which boundary line?",
+      "options": [
+        "A solid vertical line x=2",
+        "A dashed vertical line x=2",
+        "A solid horizontal line y=2",
+        "A dashed horizontal line y=2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A strict inequality excludes its boundary, so the line is dashed.",
+        "correct": "A strict inequality excludes its boundary, so the line is dashed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. The graph of x > 2 uses which boundary line?",
+      "options": [
+        "A solid vertical line x=2",
+        "A solid horizontal line y=2",
+        "A dashed vertical line x=2",
+        "A dashed horizontal line y=2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A strict inequality excludes its boundary, so the line is dashed.",
+        "correct": "A strict inequality excludes its boundary, so the line is dashed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? The graph of x > 2 uses which boundary line?",
+      "options": [
+        "A dashed vertical line x=2",
+        "A dashed horizontal line y=2",
+        "A solid horizontal line y=2",
+        "A solid vertical line x=2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A strict inequality excludes its boundary, so the line is dashed.",
+        "correct": "A strict inequality excludes its boundary, so the line is dashed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. The graph of x > 2 uses which boundary line?",
+      "options": [
+        "A dashed vertical line x=2",
+        "A solid vertical line x=2",
+        "A solid horizontal line y=2",
+        "A dashed horizontal line y=2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A strict inequality excludes its boundary, so the line is dashed.",
+        "correct": "A strict inequality excludes its boundary, so the line is dashed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. The graph of x > 2 uses which boundary line?",
+      "options": [
+        "A solid vertical line x=2",
+        "A solid horizontal line y=2",
+        "A dashed vertical line x=2",
+        "A dashed horizontal line y=2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A strict inequality excludes its boundary, so the line is dashed.",
+        "correct": "A strict inequality excludes its boundary, so the line is dashed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? The graph of x > 2 uses which boundary line?",
+      "options": [
+        "A solid vertical line x=2",
+        "A dashed vertical line x=2",
+        "A dashed horizontal line y=2",
+        "A solid horizontal line y=2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A strict inequality excludes its boundary, so the line is dashed.",
+        "correct": "A strict inequality excludes its boundary, so the line is dashed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-25",
+      "sourceRow": 26,
+      "question": "Which half-plane represents y ≥ 0?",
+      "options": [
+        "Below the x-axis only",
+        "Right of the y-axis",
+        "On or below the x-axis",
+        "On or above the x-axis"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The y-coordinate is non-negative on or above the x-axis.",
+        "correct": "The y-coordinate is non-negative on or above the x-axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. Which half-plane represents y ≥ 0?",
+      "options": [
+        "On or above the x-axis",
+        "On or below the x-axis",
+        "Right of the y-axis",
+        "Below the x-axis only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The y-coordinate is non-negative on or above the x-axis.",
+        "correct": "The y-coordinate is non-negative on or above the x-axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? Which half-plane represents y ≥ 0?",
+      "options": [
+        "Right of the y-axis",
+        "On or below the x-axis",
+        "On or above the x-axis",
+        "Below the x-axis only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The y-coordinate is non-negative on or above the x-axis.",
+        "correct": "The y-coordinate is non-negative on or above the x-axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. Which half-plane represents y ≥ 0?",
+      "options": [
+        "On or above the x-axis",
+        "On or below the x-axis",
+        "Right of the y-axis",
+        "Below the x-axis only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The y-coordinate is non-negative on or above the x-axis.",
+        "correct": "The y-coordinate is non-negative on or above the x-axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. Which half-plane represents y ≥ 0?",
+      "options": [
+        "On or below the x-axis",
+        "On or above the x-axis",
+        "Right of the y-axis",
+        "Below the x-axis only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The y-coordinate is non-negative on or above the x-axis.",
+        "correct": "The y-coordinate is non-negative on or above the x-axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? Which half-plane represents y ≥ 0?",
+      "options": [
+        "Below the x-axis only",
+        "On or below the x-axis",
+        "On or above the x-axis",
+        "Right of the y-axis"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The y-coordinate is non-negative on or above the x-axis.",
+        "correct": "The y-coordinate is non-negative on or above the x-axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-31",
+      "sourceRow": 32,
+      "question": "Which point satisfies both x≥0 and y≥0?",
+      "options": [
+        "(2, −3)",
+        "(−2, −3)",
+        "(−2, 3)",
+        "(2, 3)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Both coordinates are non-negative in the first quadrant.",
+        "correct": "Both coordinates are non-negative in the first quadrant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. Which point satisfies both x≥0 and y≥0?",
+      "options": [
+        "(−2, −3)",
+        "(−2, 3)",
+        "(2, −3)",
+        "(2, 3)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Both coordinates are non-negative in the first quadrant.",
+        "correct": "Both coordinates are non-negative in the first quadrant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? Which point satisfies both x≥0 and y≥0?",
+      "options": [
+        "(−2, 3)",
+        "(−2, −3)",
+        "(2, −3)",
+        "(2, 3)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Both coordinates are non-negative in the first quadrant.",
+        "correct": "Both coordinates are non-negative in the first quadrant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. Which point satisfies both x≥0 and y≥0?",
+      "options": [
+        "(−2, −3)",
+        "(2, −3)",
+        "(2, 3)",
+        "(−2, 3)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Both coordinates are non-negative in the first quadrant.",
+        "correct": "Both coordinates are non-negative in the first quadrant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. Which point satisfies both x≥0 and y≥0?",
+      "options": [
+        "(2, 3)",
+        "(−2, 3)",
+        "(−2, −3)",
+        "(2, −3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Both coordinates are non-negative in the first quadrant.",
+        "correct": "Both coordinates are non-negative in the first quadrant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? Which point satisfies both x≥0 and y≥0?",
+      "options": [
+        "(2, −3)",
+        "(−2, −3)",
+        "(2, 3)",
+        "(−2, 3)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Both coordinates are non-negative in the first quadrant.",
+        "correct": "Both coordinates are non-negative in the first quadrant."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-37",
+      "sourceRow": 38,
+      "question": "Solve −3x > 12.",
+      "options": [
+        "x < −4",
+        "x > −4",
+        "x < 4",
+        "x > 4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Dividing by −3 reverses the sign, giving x<−4.",
+        "correct": "Dividing by −3 reverses the sign, giving x<−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. Solve −3x > 12.",
+      "options": [
+        "x < −4",
+        "x > −4",
+        "x > 4",
+        "x < 4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Dividing by −3 reverses the sign, giving x<−4.",
+        "correct": "Dividing by −3 reverses the sign, giving x<−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? Solve −3x > 12.",
+      "options": [
+        "x < −4",
+        "x < 4",
+        "x > −4",
+        "x > 4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Dividing by −3 reverses the sign, giving x<−4.",
+        "correct": "Dividing by −3 reverses the sign, giving x<−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. Solve −3x > 12.",
+      "options": [
+        "x > 4",
+        "x > −4",
+        "x < −4",
+        "x < 4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Dividing by −3 reverses the sign, giving x<−4.",
+        "correct": "Dividing by −3 reverses the sign, giving x<−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. Solve −3x > 12.",
+      "options": [
+        "x < −4",
+        "x > 4",
+        "x < 4",
+        "x > −4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Dividing by −3 reverses the sign, giving x<−4.",
+        "correct": "Dividing by −3 reverses the sign, giving x<−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? Solve −3x > 12.",
+      "options": [
+        "x > −4",
+        "x < 4",
+        "x < −4",
+        "x > 4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Dividing by −3 reverses the sign, giving x<−4.",
+        "correct": "Dividing by −3 reverses the sign, giving x<−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-43",
+      "sourceRow": 44,
+      "question": "The solution region of a linear inequality in two variables is generally…",
+      "options": [
+        "a half-plane including or excluding the boundary",
+        "a single point only",
+        "a line segment only",
+        "a circle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A linear inequality describes one side of its boundary line.",
+        "correct": "A linear inequality describes one side of its boundary line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. The solution region of a linear inequality in two variables is generally…",
+      "options": [
+        "a line segment only",
+        "a half-plane including or excluding the boundary",
+        "a circle",
+        "a single point only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A linear inequality describes one side of its boundary line.",
+        "correct": "A linear inequality describes one side of its boundary line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? The solution region of a linear inequality in two variables is generally…",
+      "options": [
+        "a line segment only",
+        "a half-plane including or excluding the boundary",
+        "a circle",
+        "a single point only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A linear inequality describes one side of its boundary line.",
+        "correct": "A linear inequality describes one side of its boundary line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. The solution region of a linear inequality in two variables is generally…",
+      "options": [
+        "a line segment only",
+        "a single point only",
+        "a half-plane including or excluding the boundary",
+        "a circle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A linear inequality describes one side of its boundary line.",
+        "correct": "A linear inequality describes one side of its boundary line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. The solution region of a linear inequality in two variables is generally…",
+      "options": [
+        "a line segment only",
+        "a half-plane including or excluding the boundary",
+        "a single point only",
+        "a circle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A linear inequality describes one side of its boundary line.",
+        "correct": "A linear inequality describes one side of its boundary line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? The solution region of a linear inequality in two variables is generally…",
+      "options": [
+        "a half-plane including or excluding the boundary",
+        "a circle",
+        "a single point only",
+        "a line segment only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A linear inequality describes one side of its boundary line.",
+        "correct": "A linear inequality describes one side of its boundary line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-49",
+      "sourceRow": 50,
+      "question": "Which point lies on the line x+y=5?",
+      "options": [
+        "(2, 2)",
+        "(1, 5)",
+        "(2, 3)",
+        "(0, 4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "2+3=5.",
+        "correct": "2+3=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. Which point lies on the line x+y=5?",
+      "options": [
+        "(1, 5)",
+        "(2, 3)",
+        "(2, 2)",
+        "(0, 4)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "2+3=5.",
+        "correct": "2+3=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? Which point lies on the line x+y=5?",
+      "options": [
+        "(2, 3)",
+        "(2, 2)",
+        "(0, 4)",
+        "(1, 5)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "2+3=5.",
+        "correct": "2+3=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. Which point lies on the line x+y=5?",
+      "options": [
+        "(0, 4)",
+        "(2, 3)",
+        "(2, 2)",
+        "(1, 5)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "2+3=5.",
+        "correct": "2+3=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. Which point lies on the line x+y=5?",
+      "options": [
+        "(1, 5)",
+        "(2, 3)",
+        "(2, 2)",
+        "(0, 4)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "2+3=5.",
+        "correct": "2+3=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? Which point lies on the line x+y=5?",
+      "options": [
+        "(0, 4)",
+        "(2, 3)",
+        "(1, 5)",
+        "(2, 2)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "2+3=5.",
+        "correct": "2+3=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-55",
+      "sourceRow": 56,
+      "question": "If x≥1 and y≥2, what is the least possible value of x+y?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The minimum occurs at x=1 and y=2, giving 3.",
+        "correct": "The minimum occurs at x=1 and y=2, giving 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. If x≥1 and y≥2, what is the least possible value of x+y?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The minimum occurs at x=1 and y=2, giving 3.",
+        "correct": "The minimum occurs at x=1 and y=2, giving 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? If x≥1 and y≥2, what is the least possible value of x+y?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The minimum occurs at x=1 and y=2, giving 3.",
+        "correct": "The minimum occurs at x=1 and y=2, giving 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. If x≥1 and y≥2, what is the least possible value of x+y?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The minimum occurs at x=1 and y=2, giving 3.",
+        "correct": "The minimum occurs at x=1 and y=2, giving 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. If x≥1 and y≥2, what is the least possible value of x+y?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The minimum occurs at x=1 and y=2, giving 3.",
+        "correct": "The minimum occurs at x=1 and y=2, giving 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-linear-inequalities-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? If x≥1 and y≥2, what is the least possible value of x+y?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The minimum occurs at x=1 and y=2, giving 3.",
+        "correct": "The minimum occurs at x=1 and y=2, giving 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Inequalities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

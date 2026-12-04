@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.495Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Mathematics",
+    "topic": "Constructions"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Mathematics/Constructions/Constructions.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-mathematics-constructions-1",
+      "sourceRow": 2,
+      "question": "Which instrument is used to draw an arc with a fixed radius?",
+      "options": [
+        "Protractor",
+        "Ruler only",
+        "Compass",
+        "Set square"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-2",
+      "sourceRow": 3,
+      "question": "Which instrument is commonly used to measure an angle in degrees?",
+      "options": [
+        "Set square only",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-3",
+      "sourceRow": 4,
+      "question": "To construct the perpendicular bisector of a segment, arcs are drawn from which points?",
+      "options": [
+        "A point outside the segment only",
+        "The origin only",
+        "Only the midpoint",
+        "Both endpoints"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-4",
+      "sourceRow": 5,
+      "question": "A perpendicular bisector divides a segment into what parts?",
+      "options": [
+        "Two unequal parts at 45°",
+        "Two equal parts at 90°",
+        "Three equal parts",
+        "Two parallel parts"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-5",
+      "sourceRow": 6,
+      "question": "Which information is sufficient to construct a unique triangle by SSS?",
+      "options": [
+        "One side only",
+        "Two sides with no included information",
+        "Lengths of all three sides satisfying triangle inequalities",
+        "Three angles only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-6",
+      "sourceRow": 7,
+      "question": "Which criterion constructs a right triangle when hypotenuse and one side are known?",
+      "options": [
+        "RHS",
+        "SSA in all cases",
+        "Only ASA",
+        "AAA"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "RHS construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-7",
+      "sourceRow": 8,
+      "question": "What does an angle bisector do?",
+      "options": [
+        "Makes the angle 90° always",
+        "Divides a side into three parts",
+        "Divides an angle into two equal angles",
+        "Doubles the angle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "angle bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-8",
+      "sourceRow": 9,
+      "question": "Which tool helps draw a straight line through two marked points?",
+      "options": [
+        "Compass alone",
+        "Divider",
+        "Protractor alone",
+        "Ruler"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-9",
+      "sourceRow": 10,
+      "question": "A triangle cannot be constructed if the sum of two chosen side lengths is what relative to the third?",
+      "options": [
+        "Exactly twice the third side",
+        "Always equal to the perimeter",
+        "Less than or equal to the third side",
+        "Greater than the third side"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-10",
+      "sourceRow": 11,
+      "question": "Why are construction arcs retained lightly on a geometry diagram?",
+      "options": [
+        "They show the geometric steps used to locate points",
+        "They represent measured area",
+        "They replace the final lines",
+        "They show the scale of the page"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "construction reasoning"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-11",
+      "sourceRow": 12,
+      "question": "Which instrument is used to draw an arc with a fixed radius?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Ruler only",
+        "Set square"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-12",
+      "sourceRow": 13,
+      "question": "Which instrument is commonly used to measure an angle in degrees?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Divider",
+        "Set square only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-13",
+      "sourceRow": 14,
+      "question": "To construct the perpendicular bisector of a segment, arcs are drawn from which points?",
+      "options": [
+        "Both endpoints",
+        "A point outside the segment only",
+        "Only the midpoint",
+        "The origin only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-14",
+      "sourceRow": 15,
+      "question": "A perpendicular bisector divides a segment into what parts?",
+      "options": [
+        "Two equal parts at 90°",
+        "Two parallel parts",
+        "Two unequal parts at 45°",
+        "Three equal parts"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-15",
+      "sourceRow": 16,
+      "question": "Which information is sufficient to construct a unique triangle by SSS?",
+      "options": [
+        "Three angles only",
+        "Lengths of all three sides satisfying triangle inequalities",
+        "Two sides with no included information",
+        "One side only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-16",
+      "sourceRow": 17,
+      "question": "Which criterion constructs a right triangle when hypotenuse and one side are known?",
+      "options": [
+        "SSA in all cases",
+        "AAA",
+        "Only ASA",
+        "RHS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "RHS construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-17",
+      "sourceRow": 18,
+      "question": "What does an angle bisector do?",
+      "options": [
+        "Makes the angle 90° always",
+        "Divides an angle into two equal angles",
+        "Doubles the angle",
+        "Divides a side into three parts"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "angle bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-18",
+      "sourceRow": 19,
+      "question": "Which tool helps draw a straight line through two marked points?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass alone",
+        "Protractor alone"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-19",
+      "sourceRow": 20,
+      "question": "A triangle cannot be constructed if the sum of two chosen side lengths is what relative to the third?",
+      "options": [
+        "Less than or equal to the third side",
+        "Exactly twice the third side",
+        "Greater than the third side",
+        "Always equal to the perimeter"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-20",
+      "sourceRow": 21,
+      "question": "Why are construction arcs retained lightly on a geometry diagram?",
+      "options": [
+        "They replace the final lines",
+        "They show the geometric steps used to locate points",
+        "They show the scale of the page",
+        "They represent measured area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "construction reasoning"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-21",
+      "sourceRow": 22,
+      "question": "Which instrument is used to draw an arc with a fixed radius?",
+      "options": [
+        "Ruler only",
+        "Compass",
+        "Protractor",
+        "Set square"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-22",
+      "sourceRow": 23,
+      "question": "Which instrument is commonly used to measure an angle in degrees?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Divider",
+        "Set square only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-23",
+      "sourceRow": 24,
+      "question": "To construct the perpendicular bisector of a segment, arcs are drawn from which points?",
+      "options": [
+        "Only the midpoint",
+        "Both endpoints",
+        "The origin only",
+        "A point outside the segment only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-24",
+      "sourceRow": 25,
+      "question": "A perpendicular bisector divides a segment into what parts?",
+      "options": [
+        "Three equal parts",
+        "Two parallel parts",
+        "Two unequal parts at 45°",
+        "Two equal parts at 90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-25",
+      "sourceRow": 26,
+      "question": "Which information is sufficient to construct a unique triangle by SSS?",
+      "options": [
+        "Lengths of all three sides satisfying triangle inequalities",
+        "One side only",
+        "Two sides with no included information",
+        "Three angles only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-26",
+      "sourceRow": 27,
+      "question": "Which criterion constructs a right triangle when hypotenuse and one side are known?",
+      "options": [
+        "SSA in all cases",
+        "Only ASA",
+        "RHS",
+        "AAA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "RHS construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-27",
+      "sourceRow": 28,
+      "question": "What does an angle bisector do?",
+      "options": [
+        "Divides a side into three parts",
+        "Divides an angle into two equal angles",
+        "Doubles the angle",
+        "Makes the angle 90° always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "angle bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-28",
+      "sourceRow": 29,
+      "question": "Which tool helps draw a straight line through two marked points?",
+      "options": [
+        "Ruler",
+        "Protractor alone",
+        "Divider",
+        "Compass alone"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-29",
+      "sourceRow": 30,
+      "question": "A triangle cannot be constructed if the sum of two chosen side lengths is what relative to the third?",
+      "options": [
+        "Exactly twice the third side",
+        "Greater than the third side",
+        "Always equal to the perimeter",
+        "Less than or equal to the third side"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-30",
+      "sourceRow": 31,
+      "question": "Why are construction arcs retained lightly on a geometry diagram?",
+      "options": [
+        "They show the scale of the page",
+        "They replace the final lines",
+        "They represent measured area",
+        "They show the geometric steps used to locate points"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "construction reasoning"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-31",
+      "sourceRow": 32,
+      "question": "Which instrument is used to draw an arc with a fixed radius?",
+      "options": [
+        "Ruler only",
+        "Compass",
+        "Set square",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-32",
+      "sourceRow": 33,
+      "question": "Which instrument is commonly used to measure an angle in degrees?",
+      "options": [
+        "Protractor",
+        "Set square only",
+        "Divider",
+        "Compass"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-33",
+      "sourceRow": 34,
+      "question": "To construct the perpendicular bisector of a segment, arcs are drawn from which points?",
+      "options": [
+        "Both endpoints",
+        "A point outside the segment only",
+        "The origin only",
+        "Only the midpoint"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-34",
+      "sourceRow": 35,
+      "question": "A perpendicular bisector divides a segment into what parts?",
+      "options": [
+        "Two parallel parts",
+        "Two equal parts at 90°",
+        "Two unequal parts at 45°",
+        "Three equal parts"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-35",
+      "sourceRow": 36,
+      "question": "Which information is sufficient to construct a unique triangle by SSS?",
+      "options": [
+        "One side only",
+        "Two sides with no included information",
+        "Three angles only",
+        "Lengths of all three sides satisfying triangle inequalities"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-36",
+      "sourceRow": 37,
+      "question": "Which criterion constructs a right triangle when hypotenuse and one side are known?",
+      "options": [
+        "AAA",
+        "RHS",
+        "Only ASA",
+        "SSA in all cases"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "RHS construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-37",
+      "sourceRow": 38,
+      "question": "What does an angle bisector do?",
+      "options": [
+        "Doubles the angle",
+        "Divides an angle into two equal angles",
+        "Divides a side into three parts",
+        "Makes the angle 90° always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "angle bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-38",
+      "sourceRow": 39,
+      "question": "Which tool helps draw a straight line through two marked points?",
+      "options": [
+        "Protractor alone",
+        "Divider",
+        "Ruler",
+        "Compass alone"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-39",
+      "sourceRow": 40,
+      "question": "A triangle cannot be constructed if the sum of two chosen side lengths is what relative to the third?",
+      "options": [
+        "Less than or equal to the third side",
+        "Always equal to the perimeter",
+        "Greater than the third side",
+        "Exactly twice the third side"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-40",
+      "sourceRow": 41,
+      "question": "Why are construction arcs retained lightly on a geometry diagram?",
+      "options": [
+        "They replace the final lines",
+        "They show the geometric steps used to locate points",
+        "They show the scale of the page",
+        "They represent measured area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "construction reasoning"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-41",
+      "sourceRow": 42,
+      "question": "Which instrument is used to draw an arc with a fixed radius?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Ruler only",
+        "Set square"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-42",
+      "sourceRow": 43,
+      "question": "Which instrument is commonly used to measure an angle in degrees?",
+      "options": [
+        "Divider",
+        "Protractor",
+        "Compass",
+        "Set square only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-43",
+      "sourceRow": 44,
+      "question": "To construct the perpendicular bisector of a segment, arcs are drawn from which points?",
+      "options": [
+        "The origin only",
+        "A point outside the segment only",
+        "Only the midpoint",
+        "Both endpoints"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-44",
+      "sourceRow": 45,
+      "question": "A perpendicular bisector divides a segment into what parts?",
+      "options": [
+        "Two equal parts at 90°",
+        "Two parallel parts",
+        "Two unequal parts at 45°",
+        "Three equal parts"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-45",
+      "sourceRow": 46,
+      "question": "Which information is sufficient to construct a unique triangle by SSS?",
+      "options": [
+        "Two sides with no included information",
+        "Three angles only",
+        "One side only",
+        "Lengths of all three sides satisfying triangle inequalities"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-46",
+      "sourceRow": 47,
+      "question": "Which criterion constructs a right triangle when hypotenuse and one side are known?",
+      "options": [
+        "AAA",
+        "RHS",
+        "Only ASA",
+        "SSA in all cases"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "RHS construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-47",
+      "sourceRow": 48,
+      "question": "What does an angle bisector do?",
+      "options": [
+        "Divides an angle into two equal angles",
+        "Makes the angle 90° always",
+        "Doubles the angle",
+        "Divides a side into three parts"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "angle bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-48",
+      "sourceRow": 49,
+      "question": "Which tool helps draw a straight line through two marked points?",
+      "options": [
+        "Protractor alone",
+        "Ruler",
+        "Compass alone",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-49",
+      "sourceRow": 50,
+      "question": "A triangle cannot be constructed if the sum of two chosen side lengths is what relative to the third?",
+      "options": [
+        "Exactly twice the third side",
+        "Less than or equal to the third side",
+        "Greater than the third side",
+        "Always equal to the perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-50",
+      "sourceRow": 51,
+      "question": "Why are construction arcs retained lightly on a geometry diagram?",
+      "options": [
+        "They show the scale of the page",
+        "They show the geometric steps used to locate points",
+        "They replace the final lines",
+        "They represent measured area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "construction reasoning"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-51",
+      "sourceRow": 52,
+      "question": "Which instrument is used to draw an arc with a fixed radius?",
+      "options": [
+        "Compass",
+        "Set square",
+        "Ruler only",
+        "Protractor"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-52",
+      "sourceRow": 53,
+      "question": "Which instrument is commonly used to measure an angle in degrees?",
+      "options": [
+        "Divider",
+        "Compass",
+        "Set square only",
+        "Protractor"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "geometrical instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-53",
+      "sourceRow": 54,
+      "question": "To construct the perpendicular bisector of a segment, arcs are drawn from which points?",
+      "options": [
+        "Both endpoints",
+        "A point outside the segment only",
+        "Only the midpoint",
+        "The origin only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-54",
+      "sourceRow": 55,
+      "question": "A perpendicular bisector divides a segment into what parts?",
+      "options": [
+        "Two unequal parts at 45°",
+        "Two equal parts at 90°",
+        "Two parallel parts",
+        "Three equal parts"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "perpendicular bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-55",
+      "sourceRow": 56,
+      "question": "Which information is sufficient to construct a unique triangle by SSS?",
+      "options": [
+        "Two sides with no included information",
+        "Three angles only",
+        "Lengths of all three sides satisfying triangle inequalities",
+        "One side only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-56",
+      "sourceRow": 57,
+      "question": "Which criterion constructs a right triangle when hypotenuse and one side are known?",
+      "options": [
+        "SSA in all cases",
+        "AAA",
+        "Only ASA",
+        "RHS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "RHS construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-57",
+      "sourceRow": 58,
+      "question": "What does an angle bisector do?",
+      "options": [
+        "Doubles the angle",
+        "Divides an angle into two equal angles",
+        "Makes the angle 90° always",
+        "Divides a side into three parts"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "angle bisector"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-58",
+      "sourceRow": 59,
+      "question": "Which tool helps draw a straight line through two marked points?",
+      "options": [
+        "Divider",
+        "Protractor alone",
+        "Compass alone",
+        "Ruler"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "line construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-59",
+      "sourceRow": 60,
+      "question": "A triangle cannot be constructed if the sum of two chosen side lengths is what relative to the third?",
+      "options": [
+        "Exactly twice the third side",
+        "Greater than the third side",
+        "Less than or equal to the third side",
+        "Always equal to the perimeter"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-constructions-60",
+      "sourceRow": 61,
+      "question": "Why are construction arcs retained lightly on a geometry diagram?",
+      "options": [
+        "They show the scale of the page",
+        "They replace the final lines",
+        "They show the geometric steps used to locate points",
+        "They represent measured area"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Geometrical constructions use accurate instruments and the relevant construction properties."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "construction reasoning"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

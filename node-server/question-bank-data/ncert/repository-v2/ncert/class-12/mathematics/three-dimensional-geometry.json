@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.475Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Three-Dimensional Geometry"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Three-Dimensional Geometry/Three-Dimensional Geometry.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-1",
+      "sourceRow": 2,
+      "question": "The distance between (x₁,y₁,z₁) and (x₂,y₂,z₂) is…",
+      "options": [
+        "the product of coordinate differences",
+        "√(x₁²+y₁²)",
+        "(x₂−x₁)+(y₂−y₁)+(z₂−z₁)",
+        "√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²]"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Use the three-dimensional distance formula.",
+        "correct": "Use the three-dimensional distance formula."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. The distance between (x₁,y₁,z₁) and (x₂,y₂,z₂) is…",
+      "options": [
+        "√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²]",
+        "√(x₁²+y₁²)",
+        "(x₂−x₁)+(y₂−y₁)+(z₂−z₁)",
+        "the product of coordinate differences"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Use the three-dimensional distance formula.",
+        "correct": "Use the three-dimensional distance formula."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? The distance between (x₁,y₁,z₁) and (x₂,y₂,z₂) is…",
+      "options": [
+        "(x₂−x₁)+(y₂−y₁)+(z₂−z₁)",
+        "√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²]",
+        "the product of coordinate differences",
+        "√(x₁²+y₁²)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Use the three-dimensional distance formula.",
+        "correct": "Use the three-dimensional distance formula."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. The distance between (x₁,y₁,z₁) and (x₂,y₂,z₂) is…",
+      "options": [
+        "the product of coordinate differences",
+        "(x₂−x₁)+(y₂−y₁)+(z₂−z₁)",
+        "√(x₁²+y₁²)",
+        "√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²]"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Use the three-dimensional distance formula.",
+        "correct": "Use the three-dimensional distance formula."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. The distance between (x₁,y₁,z₁) and (x₂,y₂,z₂) is…",
+      "options": [
+        "√(x₁²+y₁²)",
+        "√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²]",
+        "(x₂−x₁)+(y₂−y₁)+(z₂−z₁)",
+        "the product of coordinate differences"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Use the three-dimensional distance formula.",
+        "correct": "Use the three-dimensional distance formula."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? The distance between (x₁,y₁,z₁) and (x₂,y₂,z₂) is…",
+      "options": [
+        "the product of coordinate differences",
+        "(x₂−x₁)+(y₂−y₁)+(z₂−z₁)",
+        "√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²]",
+        "√(x₁²+y₁²)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Use the three-dimensional distance formula.",
+        "correct": "Use the three-dimensional distance formula."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-7",
+      "sourceRow": 8,
+      "question": "A line through position vector a parallel to vector b can be written…",
+      "options": [
+        "r=a·b",
+        "r=λ/a",
+        "r=a+λb",
+        "r×a=b"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The vector equation adds a scalar multiple of the direction vector.",
+        "correct": "The vector equation adds a scalar multiple of the direction vector."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. A line through position vector a parallel to vector b can be written…",
+      "options": [
+        "r=a·b",
+        "r=λ/a",
+        "r=a+λb",
+        "r×a=b"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The vector equation adds a scalar multiple of the direction vector.",
+        "correct": "The vector equation adds a scalar multiple of the direction vector."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? A line through position vector a parallel to vector b can be written…",
+      "options": [
+        "r=a+λb",
+        "r=λ/a",
+        "r=a·b",
+        "r×a=b"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The vector equation adds a scalar multiple of the direction vector.",
+        "correct": "The vector equation adds a scalar multiple of the direction vector."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. A line through position vector a parallel to vector b can be written…",
+      "options": [
+        "r=a·b",
+        "r=a+λb",
+        "r×a=b",
+        "r=λ/a"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The vector equation adds a scalar multiple of the direction vector.",
+        "correct": "The vector equation adds a scalar multiple of the direction vector."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. A line through position vector a parallel to vector b can be written…",
+      "options": [
+        "r=a+λb",
+        "r=a·b",
+        "r×a=b",
+        "r=λ/a"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The vector equation adds a scalar multiple of the direction vector.",
+        "correct": "The vector equation adds a scalar multiple of the direction vector."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? A line through position vector a parallel to vector b can be written…",
+      "options": [
+        "r=a·b",
+        "r×a=b",
+        "r=λ/a",
+        "r=a+λb"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The vector equation adds a scalar multiple of the direction vector.",
+        "correct": "The vector equation adds a scalar multiple of the direction vector."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-13",
+      "sourceRow": 14,
+      "question": "The angle between direction vectors a and b satisfies…",
+      "options": [
+        "tanθ=|a||b|",
+        "cosθ=(a·b)/(|a||b|)",
+        "sinθ=a·b",
+        "cosθ=|a×b|"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The dot product gives the cosine of the angle.",
+        "correct": "The dot product gives the cosine of the angle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. The angle between direction vectors a and b satisfies…",
+      "options": [
+        "cosθ=|a×b|",
+        "sinθ=a·b",
+        "cosθ=(a·b)/(|a||b|)",
+        "tanθ=|a||b|"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The dot product gives the cosine of the angle.",
+        "correct": "The dot product gives the cosine of the angle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The angle between direction vectors a and b satisfies…",
+      "options": [
+        "sinθ=a·b",
+        "cosθ=|a×b|",
+        "cosθ=(a·b)/(|a||b|)",
+        "tanθ=|a||b|"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The dot product gives the cosine of the angle.",
+        "correct": "The dot product gives the cosine of the angle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. The angle between direction vectors a and b satisfies…",
+      "options": [
+        "sinθ=a·b",
+        "cosθ=(a·b)/(|a||b|)",
+        "cosθ=|a×b|",
+        "tanθ=|a||b|"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The dot product gives the cosine of the angle.",
+        "correct": "The dot product gives the cosine of the angle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. The angle between direction vectors a and b satisfies…",
+      "options": [
+        "cosθ=(a·b)/(|a||b|)",
+        "sinθ=a·b",
+        "tanθ=|a||b|",
+        "cosθ=|a×b|"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The dot product gives the cosine of the angle.",
+        "correct": "The dot product gives the cosine of the angle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The angle between direction vectors a and b satisfies…",
+      "options": [
+        "cosθ=|a×b|",
+        "tanθ=|a||b|",
+        "sinθ=a·b",
+        "cosθ=(a·b)/(|a||b|)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The dot product gives the cosine of the angle.",
+        "correct": "The dot product gives the cosine of the angle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-19",
+      "sourceRow": 20,
+      "question": "Two lines are skew if they are…",
+      "options": [
+        "non-parallel, non-intersecting and non-coplanar",
+        "parallel and coplanar",
+        "intersecting",
+        "identical"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Skew lines do not lie in a common plane and do not intersect.",
+        "correct": "Skew lines do not lie in a common plane and do not intersect."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. Two lines are skew if they are…",
+      "options": [
+        "identical",
+        "parallel and coplanar",
+        "non-parallel, non-intersecting and non-coplanar",
+        "intersecting"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Skew lines do not lie in a common plane and do not intersect.",
+        "correct": "Skew lines do not lie in a common plane and do not intersect."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? Two lines are skew if they are…",
+      "options": [
+        "parallel and coplanar",
+        "intersecting",
+        "identical",
+        "non-parallel, non-intersecting and non-coplanar"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Skew lines do not lie in a common plane and do not intersect.",
+        "correct": "Skew lines do not lie in a common plane and do not intersect."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. Two lines are skew if they are…",
+      "options": [
+        "intersecting",
+        "identical",
+        "parallel and coplanar",
+        "non-parallel, non-intersecting and non-coplanar"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Skew lines do not lie in a common plane and do not intersect.",
+        "correct": "Skew lines do not lie in a common plane and do not intersect."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. Two lines are skew if they are…",
+      "options": [
+        "parallel and coplanar",
+        "intersecting",
+        "identical",
+        "non-parallel, non-intersecting and non-coplanar"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Skew lines do not lie in a common plane and do not intersect.",
+        "correct": "Skew lines do not lie in a common plane and do not intersect."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? Two lines are skew if they are…",
+      "options": [
+        "identical",
+        "intersecting",
+        "parallel and coplanar",
+        "non-parallel, non-intersecting and non-coplanar"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Skew lines do not lie in a common plane and do not intersect.",
+        "correct": "Skew lines do not lie in a common plane and do not intersect."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-25",
+      "sourceRow": 26,
+      "question": "The shortest distance between two skew lines is measured along a line…",
+      "options": [
+        "parallel to both",
+        "perpendicular to both",
+        "along either line",
+        "perpendicular to only one in every case"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The common perpendicular gives the minimum separation.",
+        "correct": "The common perpendicular gives the minimum separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. The shortest distance between two skew lines is measured along a line…",
+      "options": [
+        "perpendicular to both",
+        "along either line",
+        "perpendicular to only one in every case",
+        "parallel to both"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The common perpendicular gives the minimum separation.",
+        "correct": "The common perpendicular gives the minimum separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? The shortest distance between two skew lines is measured along a line…",
+      "options": [
+        "perpendicular to both",
+        "parallel to both",
+        "perpendicular to only one in every case",
+        "along either line"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The common perpendicular gives the minimum separation.",
+        "correct": "The common perpendicular gives the minimum separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. The shortest distance between two skew lines is measured along a line…",
+      "options": [
+        "parallel to both",
+        "perpendicular to only one in every case",
+        "perpendicular to both",
+        "along either line"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The common perpendicular gives the minimum separation.",
+        "correct": "The common perpendicular gives the minimum separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. The shortest distance between two skew lines is measured along a line…",
+      "options": [
+        "perpendicular to both",
+        "perpendicular to only one in every case",
+        "along either line",
+        "parallel to both"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The common perpendicular gives the minimum separation.",
+        "correct": "The common perpendicular gives the minimum separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? The shortest distance between two skew lines is measured along a line…",
+      "options": [
+        "along either line",
+        "parallel to both",
+        "perpendicular to only one in every case",
+        "perpendicular to both"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The common perpendicular gives the minimum separation.",
+        "correct": "The common perpendicular gives the minimum separation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-31",
+      "sourceRow": 32,
+      "question": "The direction ratios of a line parallel to 2i−j+3k are…",
+      "options": [
+        "2, 1, −3",
+        "−2, −1, −3",
+        "1, 2, 3",
+        "2, −1, 3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Any proportional triple gives direction ratios.",
+        "correct": "Any proportional triple gives direction ratios."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. The direction ratios of a line parallel to 2i−j+3k are…",
+      "options": [
+        "1, 2, 3",
+        "−2, −1, −3",
+        "2, 1, −3",
+        "2, −1, 3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Any proportional triple gives direction ratios.",
+        "correct": "Any proportional triple gives direction ratios."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The direction ratios of a line parallel to 2i−j+3k are…",
+      "options": [
+        "2, 1, −3",
+        "1, 2, 3",
+        "2, −1, 3",
+        "−2, −1, −3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Any proportional triple gives direction ratios.",
+        "correct": "Any proportional triple gives direction ratios."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. The direction ratios of a line parallel to 2i−j+3k are…",
+      "options": [
+        "1, 2, 3",
+        "−2, −1, −3",
+        "2, −1, 3",
+        "2, 1, −3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Any proportional triple gives direction ratios.",
+        "correct": "Any proportional triple gives direction ratios."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. The direction ratios of a line parallel to 2i−j+3k are…",
+      "options": [
+        "1, 2, 3",
+        "2, 1, −3",
+        "−2, −1, −3",
+        "2, −1, 3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Any proportional triple gives direction ratios.",
+        "correct": "Any proportional triple gives direction ratios."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The direction ratios of a line parallel to 2i−j+3k are…",
+      "options": [
+        "1, 2, 3",
+        "2, −1, 3",
+        "−2, −1, −3",
+        "2, 1, −3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Any proportional triple gives direction ratios.",
+        "correct": "Any proportional triple gives direction ratios."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-37",
+      "sourceRow": 38,
+      "question": "The angle between two perpendicular lines is…",
+      "options": [
+        "45°",
+        "0°",
+        "90°",
+        "180°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Perpendicular directions have a right angle.",
+        "correct": "Perpendicular directions have a right angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. The angle between two perpendicular lines is…",
+      "options": [
+        "0°",
+        "45°",
+        "180°",
+        "90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Perpendicular directions have a right angle.",
+        "correct": "Perpendicular directions have a right angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? The angle between two perpendicular lines is…",
+      "options": [
+        "90°",
+        "45°",
+        "180°",
+        "0°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Perpendicular directions have a right angle.",
+        "correct": "Perpendicular directions have a right angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. The angle between two perpendicular lines is…",
+      "options": [
+        "180°",
+        "45°",
+        "0°",
+        "90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Perpendicular directions have a right angle.",
+        "correct": "Perpendicular directions have a right angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. The angle between two perpendicular lines is…",
+      "options": [
+        "45°",
+        "180°",
+        "0°",
+        "90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Perpendicular directions have a right angle.",
+        "correct": "Perpendicular directions have a right angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? The angle between two perpendicular lines is…",
+      "options": [
+        "0°",
+        "90°",
+        "180°",
+        "45°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Perpendicular directions have a right angle.",
+        "correct": "Perpendicular directions have a right angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-43",
+      "sourceRow": 44,
+      "question": "A line parallel to the z-axis has direction ratios…",
+      "options": [
+        "1, 0, 0",
+        "1, 1, 0",
+        "0, 0, 1",
+        "0, 1, 0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Only the z-coordinate changes along that line.",
+        "correct": "Only the z-coordinate changes along that line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. A line parallel to the z-axis has direction ratios…",
+      "options": [
+        "0, 1, 0",
+        "1, 1, 0",
+        "0, 0, 1",
+        "1, 0, 0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Only the z-coordinate changes along that line.",
+        "correct": "Only the z-coordinate changes along that line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? A line parallel to the z-axis has direction ratios…",
+      "options": [
+        "0, 0, 1",
+        "0, 1, 0",
+        "1, 1, 0",
+        "1, 0, 0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Only the z-coordinate changes along that line.",
+        "correct": "Only the z-coordinate changes along that line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. A line parallel to the z-axis has direction ratios…",
+      "options": [
+        "1, 1, 0",
+        "0, 0, 1",
+        "1, 0, 0",
+        "0, 1, 0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Only the z-coordinate changes along that line.",
+        "correct": "Only the z-coordinate changes along that line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. A line parallel to the z-axis has direction ratios…",
+      "options": [
+        "1, 1, 0",
+        "1, 0, 0",
+        "0, 0, 1",
+        "0, 1, 0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Only the z-coordinate changes along that line.",
+        "correct": "Only the z-coordinate changes along that line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? A line parallel to the z-axis has direction ratios…",
+      "options": [
+        "1, 0, 0",
+        "0, 0, 1",
+        "0, 1, 0",
+        "1, 1, 0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Only the z-coordinate changes along that line.",
+        "correct": "Only the z-coordinate changes along that line."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-49",
+      "sourceRow": 50,
+      "question": "If direction vectors are proportional, the lines are…",
+      "options": [
+        "always intersecting at one point",
+        "parallel or coincident",
+        "perpendicular",
+        "necessarily skew"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Proportional direction vectors indicate parallel directions.",
+        "correct": "Proportional direction vectors indicate parallel directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. If direction vectors are proportional, the lines are…",
+      "options": [
+        "necessarily skew",
+        "always intersecting at one point",
+        "perpendicular",
+        "parallel or coincident"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Proportional direction vectors indicate parallel directions.",
+        "correct": "Proportional direction vectors indicate parallel directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? If direction vectors are proportional, the lines are…",
+      "options": [
+        "parallel or coincident",
+        "perpendicular",
+        "necessarily skew",
+        "always intersecting at one point"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Proportional direction vectors indicate parallel directions.",
+        "correct": "Proportional direction vectors indicate parallel directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. If direction vectors are proportional, the lines are…",
+      "options": [
+        "perpendicular",
+        "parallel or coincident",
+        "necessarily skew",
+        "always intersecting at one point"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Proportional direction vectors indicate parallel directions.",
+        "correct": "Proportional direction vectors indicate parallel directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. If direction vectors are proportional, the lines are…",
+      "options": [
+        "perpendicular",
+        "always intersecting at one point",
+        "necessarily skew",
+        "parallel or coincident"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Proportional direction vectors indicate parallel directions.",
+        "correct": "Proportional direction vectors indicate parallel directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? If direction vectors are proportional, the lines are…",
+      "options": [
+        "always intersecting at one point",
+        "perpendicular",
+        "parallel or coincident",
+        "necessarily skew"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Proportional direction vectors indicate parallel directions.",
+        "correct": "Proportional direction vectors indicate parallel directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-55",
+      "sourceRow": 56,
+      "question": "The shortest distance from a point to a line is along…",
+      "options": [
+        "the perpendicular from the point to the line",
+        "any segment",
+        "a parallel segment",
+        "the line's direction vector"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The perpendicular segment minimises the distance.",
+        "correct": "The perpendicular segment minimises the distance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. The shortest distance from a point to a line is along…",
+      "options": [
+        "the line's direction vector",
+        "any segment",
+        "the perpendicular from the point to the line",
+        "a parallel segment"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The perpendicular segment minimises the distance.",
+        "correct": "The perpendicular segment minimises the distance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? The shortest distance from a point to a line is along…",
+      "options": [
+        "a parallel segment",
+        "the perpendicular from the point to the line",
+        "any segment",
+        "the line's direction vector"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The perpendicular segment minimises the distance.",
+        "correct": "The perpendicular segment minimises the distance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. The shortest distance from a point to a line is along…",
+      "options": [
+        "the perpendicular from the point to the line",
+        "the line's direction vector",
+        "any segment",
+        "a parallel segment"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The perpendicular segment minimises the distance.",
+        "correct": "The perpendicular segment minimises the distance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. The shortest distance from a point to a line is along…",
+      "options": [
+        "any segment",
+        "the perpendicular from the point to the line",
+        "the line's direction vector",
+        "a parallel segment"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The perpendicular segment minimises the distance.",
+        "correct": "The perpendicular segment minimises the distance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-three-dimensional-geometry-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? The shortest distance from a point to a line is along…",
+      "options": [
+        "any segment",
+        "the perpendicular from the point to the line",
+        "a parallel segment",
+        "the line's direction vector"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The perpendicular segment minimises the distance.",
+        "correct": "The perpendicular segment minimises the distance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Three-Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

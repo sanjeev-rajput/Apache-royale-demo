@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.589Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Permutations and Combinations"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Permutations and Combinations/Permutations and Combinations.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-1",
+      "sourceRow": 2,
+      "question": "Evaluate 5!.",
+      "options": [
+        "25",
+        "120",
+        "720",
+        "60"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "5! = 5×4×3×2×1 = 120.",
+        "correct": "5! = 5×4×3×2×1 = 120."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. Evaluate 5!.",
+      "options": [
+        "120",
+        "60",
+        "720",
+        "25"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "5! = 5×4×3×2×1 = 120.",
+        "correct": "5! = 5×4×3×2×1 = 120."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? Evaluate 5!.",
+      "options": [
+        "120",
+        "720",
+        "60",
+        "25"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "5! = 5×4×3×2×1 = 120.",
+        "correct": "5! = 5×4×3×2×1 = 120."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. Evaluate 5!.",
+      "options": [
+        "25",
+        "60",
+        "120",
+        "720"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "5! = 5×4×3×2×1 = 120.",
+        "correct": "5! = 5×4×3×2×1 = 120."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. Evaluate 5!.",
+      "options": [
+        "120",
+        "720",
+        "25",
+        "60"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "5! = 5×4×3×2×1 = 120.",
+        "correct": "5! = 5×4×3×2×1 = 120."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? Evaluate 5!.",
+      "options": [
+        "60",
+        "25",
+        "720",
+        "120"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "5! = 5×4×3×2×1 = 120.",
+        "correct": "5! = 5×4×3×2×1 = 120."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-7",
+      "sourceRow": 8,
+      "question": "How many ways can 3 distinct books be arranged on a shelf?",
+      "options": [
+        "12",
+        "3",
+        "9",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. How many ways can 3 distinct books be arranged on a shelf?",
+      "options": [
+        "12",
+        "6",
+        "9",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? How many ways can 3 distinct books be arranged on a shelf?",
+      "options": [
+        "3",
+        "12",
+        "6",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. How many ways can 3 distinct books be arranged on a shelf?",
+      "options": [
+        "3",
+        "9",
+        "12",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. How many ways can 3 distinct books be arranged on a shelf?",
+      "options": [
+        "12",
+        "9",
+        "6",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? How many ways can 3 distinct books be arranged on a shelf?",
+      "options": [
+        "12",
+        "6",
+        "3",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-13",
+      "sourceRow": 14,
+      "question": "Evaluate ⁵P₂.",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "⁵P₂=5×4=20.",
+        "correct": "⁵P₂=5×4=20."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. Evaluate ⁵P₂.",
+      "options": [
+        "15",
+        "25",
+        "10",
+        "20"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "⁵P₂=5×4=20.",
+        "correct": "⁵P₂=5×4=20."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? Evaluate ⁵P₂.",
+      "options": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "⁵P₂=5×4=20.",
+        "correct": "⁵P₂=5×4=20."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. Evaluate ⁵P₂.",
+      "options": [
+        "15",
+        "10",
+        "20",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "⁵P₂=5×4=20.",
+        "correct": "⁵P₂=5×4=20."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. Evaluate ⁵P₂.",
+      "options": [
+        "10",
+        "15",
+        "25",
+        "20"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "⁵P₂=5×4=20.",
+        "correct": "⁵P₂=5×4=20."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? Evaluate ⁵P₂.",
+      "options": [
+        "25",
+        "10",
+        "20",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "⁵P₂=5×4=20.",
+        "correct": "⁵P₂=5×4=20."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-19",
+      "sourceRow": 20,
+      "question": "Evaluate ⁵C₂.",
+      "options": [
+        "25",
+        "5",
+        "10",
+        "20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "⁵C₂=5!/(2!3!)=10.",
+        "correct": "⁵C₂=5!/(2!3!)=10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. Evaluate ⁵C₂.",
+      "options": [
+        "20",
+        "25",
+        "10",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "⁵C₂=5!/(2!3!)=10.",
+        "correct": "⁵C₂=5!/(2!3!)=10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? Evaluate ⁵C₂.",
+      "options": [
+        "25",
+        "10",
+        "5",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "⁵C₂=5!/(2!3!)=10.",
+        "correct": "⁵C₂=5!/(2!3!)=10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. Evaluate ⁵C₂.",
+      "options": [
+        "20",
+        "25",
+        "5",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "⁵C₂=5!/(2!3!)=10.",
+        "correct": "⁵C₂=5!/(2!3!)=10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. Evaluate ⁵C₂.",
+      "options": [
+        "10",
+        "25",
+        "5",
+        "20"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "⁵C₂=5!/(2!3!)=10.",
+        "correct": "⁵C₂=5!/(2!3!)=10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? Evaluate ⁵C₂.",
+      "options": [
+        "10",
+        "5",
+        "25",
+        "20"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "⁵C₂=5!/(2!3!)=10.",
+        "correct": "⁵C₂=5!/(2!3!)=10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-25",
+      "sourceRow": 26,
+      "question": "In how many ways can a president and secretary be chosen from 6 students?",
+      "options": [
+        "36",
+        "30",
+        "15",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The roles are distinct, so 6P2=6×5=30.",
+        "correct": "The roles are distinct, so 6P2=6×5=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. In how many ways can a president and secretary be chosen from 6 students?",
+      "options": [
+        "12",
+        "36",
+        "30",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The roles are distinct, so 6P2=6×5=30.",
+        "correct": "The roles are distinct, so 6P2=6×5=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? In how many ways can a president and secretary be chosen from 6 students?",
+      "options": [
+        "12",
+        "15",
+        "30",
+        "36"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The roles are distinct, so 6P2=6×5=30.",
+        "correct": "The roles are distinct, so 6P2=6×5=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. In how many ways can a president and secretary be chosen from 6 students?",
+      "options": [
+        "12",
+        "36",
+        "30",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The roles are distinct, so 6P2=6×5=30.",
+        "correct": "The roles are distinct, so 6P2=6×5=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. In how many ways can a president and secretary be chosen from 6 students?",
+      "options": [
+        "30",
+        "12",
+        "36",
+        "15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The roles are distinct, so 6P2=6×5=30.",
+        "correct": "The roles are distinct, so 6P2=6×5=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? In how many ways can a president and secretary be chosen from 6 students?",
+      "options": [
+        "15",
+        "36",
+        "12",
+        "30"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The roles are distinct, so 6P2=6×5=30.",
+        "correct": "The roles are distinct, so 6P2=6×5=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-31",
+      "sourceRow": 32,
+      "question": "How many committees of 2 can be formed from 6 people?",
+      "options": [
+        "12",
+        "15",
+        "36",
+        "30"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A committee ignores order, so 6C2=15.",
+        "correct": "A committee ignores order, so 6C2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. How many committees of 2 can be formed from 6 people?",
+      "options": [
+        "36",
+        "30",
+        "12",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A committee ignores order, so 6C2=15.",
+        "correct": "A committee ignores order, so 6C2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? How many committees of 2 can be formed from 6 people?",
+      "options": [
+        "36",
+        "30",
+        "15",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A committee ignores order, so 6C2=15.",
+        "correct": "A committee ignores order, so 6C2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. How many committees of 2 can be formed from 6 people?",
+      "options": [
+        "12",
+        "30",
+        "36",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A committee ignores order, so 6C2=15.",
+        "correct": "A committee ignores order, so 6C2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. How many committees of 2 can be formed from 6 people?",
+      "options": [
+        "30",
+        "36",
+        "15",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A committee ignores order, so 6C2=15.",
+        "correct": "A committee ignores order, so 6C2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? How many committees of 2 can be formed from 6 people?",
+      "options": [
+        "12",
+        "36",
+        "15",
+        "30"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A committee ignores order, so 6C2=15.",
+        "correct": "A committee ignores order, so 6C2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-37",
+      "sourceRow": 38,
+      "question": "Which identity is correct?",
+      "options": [
+        "nPᵣ = nCᵣ always",
+        "nCᵣ = nCₙ₋ᵣ",
+        "nP₀ = 0",
+        "nC₀ = 0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Choosing r items is equivalent to excluding n−r items.",
+        "correct": "Choosing r items is equivalent to excluding n−r items."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. Which identity is correct?",
+      "options": [
+        "nC₀ = 0",
+        "nPᵣ = nCᵣ always",
+        "nCᵣ = nCₙ₋ᵣ",
+        "nP₀ = 0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Choosing r items is equivalent to excluding n−r items.",
+        "correct": "Choosing r items is equivalent to excluding n−r items."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? Which identity is correct?",
+      "options": [
+        "nCᵣ = nCₙ₋ᵣ",
+        "nP₀ = 0",
+        "nPᵣ = nCᵣ always",
+        "nC₀ = 0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Choosing r items is equivalent to excluding n−r items.",
+        "correct": "Choosing r items is equivalent to excluding n−r items."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. Which identity is correct?",
+      "options": [
+        "nPᵣ = nCᵣ always",
+        "nCᵣ = nCₙ₋ᵣ",
+        "nP₀ = 0",
+        "nC₀ = 0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Choosing r items is equivalent to excluding n−r items.",
+        "correct": "Choosing r items is equivalent to excluding n−r items."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. Which identity is correct?",
+      "options": [
+        "nP₀ = 0",
+        "nC₀ = 0",
+        "nPᵣ = nCᵣ always",
+        "nCᵣ = nCₙ₋ᵣ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Choosing r items is equivalent to excluding n−r items.",
+        "correct": "Choosing r items is equivalent to excluding n−r items."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? Which identity is correct?",
+      "options": [
+        "nP₀ = 0",
+        "nPᵣ = nCᵣ always",
+        "nC₀ = 0",
+        "nCᵣ = nCₙ₋ᵣ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Choosing r items is equivalent to excluding n−r items.",
+        "correct": "Choosing r items is equivalent to excluding n−r items."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-43",
+      "sourceRow": 44,
+      "question": "How many 3-digit numbers can be formed using 1,2,3 without repetition?",
+      "options": [
+        "6",
+        "9",
+        "3",
+        "27"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. How many 3-digit numbers can be formed using 1,2,3 without repetition?",
+      "options": [
+        "9",
+        "3",
+        "6",
+        "27"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? How many 3-digit numbers can be formed using 1,2,3 without repetition?",
+      "options": [
+        "9",
+        "6",
+        "3",
+        "27"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. How many 3-digit numbers can be formed using 1,2,3 without repetition?",
+      "options": [
+        "27",
+        "3",
+        "9",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. How many 3-digit numbers can be formed using 1,2,3 without repetition?",
+      "options": [
+        "3",
+        "9",
+        "27",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? How many 3-digit numbers can be formed using 1,2,3 without repetition?",
+      "options": [
+        "9",
+        "27",
+        "6",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are 3! = 6 arrangements.",
+        "correct": "There are 3! = 6 arrangements."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-49",
+      "sourceRow": 50,
+      "question": "How many ways can one student be selected from 8 students?",
+      "options": [
+        "56",
+        "16",
+        "1",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are 8 choices for one selected student.",
+        "correct": "There are 8 choices for one selected student."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. How many ways can one student be selected from 8 students?",
+      "options": [
+        "1",
+        "16",
+        "8",
+        "56"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are 8 choices for one selected student.",
+        "correct": "There are 8 choices for one selected student."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? How many ways can one student be selected from 8 students?",
+      "options": [
+        "16",
+        "56",
+        "1",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are 8 choices for one selected student.",
+        "correct": "There are 8 choices for one selected student."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. How many ways can one student be selected from 8 students?",
+      "options": [
+        "8",
+        "1",
+        "16",
+        "56"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "There are 8 choices for one selected student.",
+        "correct": "There are 8 choices for one selected student."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. How many ways can one student be selected from 8 students?",
+      "options": [
+        "1",
+        "16",
+        "8",
+        "56"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are 8 choices for one selected student.",
+        "correct": "There are 8 choices for one selected student."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? How many ways can one student be selected from 8 students?",
+      "options": [
+        "1",
+        "56",
+        "16",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "There are 8 choices for one selected student.",
+        "correct": "There are 8 choices for one selected student."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-55",
+      "sourceRow": 56,
+      "question": "If order matters, which counting method is generally used?",
+      "options": [
+        "Permutation",
+        "Combination",
+        "Union",
+        "Intersection"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Permutations count ordered arrangements.",
+        "correct": "Permutations count ordered arrangements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. If order matters, which counting method is generally used?",
+      "options": [
+        "Union",
+        "Intersection",
+        "Combination",
+        "Permutation"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Permutations count ordered arrangements.",
+        "correct": "Permutations count ordered arrangements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? If order matters, which counting method is generally used?",
+      "options": [
+        "Permutation",
+        "Intersection",
+        "Combination",
+        "Union"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Permutations count ordered arrangements.",
+        "correct": "Permutations count ordered arrangements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. If order matters, which counting method is generally used?",
+      "options": [
+        "Intersection",
+        "Permutation",
+        "Union",
+        "Combination"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Permutations count ordered arrangements.",
+        "correct": "Permutations count ordered arrangements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. If order matters, which counting method is generally used?",
+      "options": [
+        "Combination",
+        "Union",
+        "Intersection",
+        "Permutation"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Permutations count ordered arrangements.",
+        "correct": "Permutations count ordered arrangements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-permutations-and-combinations-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? If order matters, which counting method is generally used?",
+      "options": [
+        "Combination",
+        "Permutation",
+        "Union",
+        "Intersection"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Permutations count ordered arrangements.",
+        "correct": "Permutations count ordered arrangements."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Permutations and Combinations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

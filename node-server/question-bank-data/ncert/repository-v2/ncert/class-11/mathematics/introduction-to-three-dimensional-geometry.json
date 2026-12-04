@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.546Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Introduction to Three Dimensional Geometry"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Introduction to Three Dimensional Geometry/Introduction to Three Dimensional Geometry.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-1",
+      "sourceRow": 2,
+      "question": "Which coordinate represents a point in three-dimensional space?",
+      "options": [
+        "(4)",
+        "(2, −1, 4)",
+        "(2, −1)",
+        "(2, −1, 4, 5)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A point in 3D is represented by three coordinates.",
+        "correct": "A point in 3D is represented by three coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. Which coordinate represents a point in three-dimensional space?",
+      "options": [
+        "(2, −1, 4)",
+        "(2, −1, 4, 5)",
+        "(4)",
+        "(2, −1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A point in 3D is represented by three coordinates.",
+        "correct": "A point in 3D is represented by three coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? Which coordinate represents a point in three-dimensional space?",
+      "options": [
+        "(4)",
+        "(2, −1, 4)",
+        "(2, −1)",
+        "(2, −1, 4, 5)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A point in 3D is represented by three coordinates.",
+        "correct": "A point in 3D is represented by three coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. Which coordinate represents a point in three-dimensional space?",
+      "options": [
+        "(2, −1, 4)",
+        "(2, −1, 4, 5)",
+        "(4)",
+        "(2, −1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A point in 3D is represented by three coordinates.",
+        "correct": "A point in 3D is represented by three coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. Which coordinate represents a point in three-dimensional space?",
+      "options": [
+        "(2, −1, 4, 5)",
+        "(2, −1)",
+        "(4)",
+        "(2, −1, 4)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A point in 3D is represented by three coordinates.",
+        "correct": "A point in 3D is represented by three coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? Which coordinate represents a point in three-dimensional space?",
+      "options": [
+        "(2, −1)",
+        "(2, −1, 4, 5)",
+        "(2, −1, 4)",
+        "(4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A point in 3D is represented by three coordinates.",
+        "correct": "A point in 3D is represented by three coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-7",
+      "sourceRow": 8,
+      "question": "What is the distance of (2,3,6) from the origin?",
+      "options": [
+        "7",
+        "11",
+        "√13",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Distance=√(2²+3²+6²)=√49=7.",
+        "correct": "Distance=√(2²+3²+6²)=√49=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. What is the distance of (2,3,6) from the origin?",
+      "options": [
+        "6",
+        "√13",
+        "11",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Distance=√(2²+3²+6²)=√49=7.",
+        "correct": "Distance=√(2²+3²+6²)=√49=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? What is the distance of (2,3,6) from the origin?",
+      "options": [
+        "6",
+        "11",
+        "7",
+        "√13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Distance=√(2²+3²+6²)=√49=7.",
+        "correct": "Distance=√(2²+3²+6²)=√49=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. What is the distance of (2,3,6) from the origin?",
+      "options": [
+        "√13",
+        "11",
+        "7",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Distance=√(2²+3²+6²)=√49=7.",
+        "correct": "Distance=√(2²+3²+6²)=√49=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. What is the distance of (2,3,6) from the origin?",
+      "options": [
+        "11",
+        "√13",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Distance=√(2²+3²+6²)=√49=7.",
+        "correct": "Distance=√(2²+3²+6²)=√49=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? What is the distance of (2,3,6) from the origin?",
+      "options": [
+        "√13",
+        "7",
+        "11",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance=√(2²+3²+6²)=√49=7.",
+        "correct": "Distance=√(2²+3²+6²)=√49=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-13",
+      "sourceRow": 14,
+      "question": "Which point lies on the x-axis in 3D?",
+      "options": [
+        "(0,0,4)",
+        "(4,4,0)",
+        "(4,0,0)",
+        "(0,4,0)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "On the x-axis, y and z are zero.",
+        "correct": "On the x-axis, y and z are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. Which point lies on the x-axis in 3D?",
+      "options": [
+        "(0,4,0)",
+        "(4,4,0)",
+        "(4,0,0)",
+        "(0,0,4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "On the x-axis, y and z are zero.",
+        "correct": "On the x-axis, y and z are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? Which point lies on the x-axis in 3D?",
+      "options": [
+        "(4,4,0)",
+        "(4,0,0)",
+        "(0,0,4)",
+        "(0,4,0)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "On the x-axis, y and z are zero.",
+        "correct": "On the x-axis, y and z are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. Which point lies on the x-axis in 3D?",
+      "options": [
+        "(0,4,0)",
+        "(0,0,4)",
+        "(4,0,0)",
+        "(4,4,0)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "On the x-axis, y and z are zero.",
+        "correct": "On the x-axis, y and z are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. Which point lies on the x-axis in 3D?",
+      "options": [
+        "(0,4,0)",
+        "(4,4,0)",
+        "(0,0,4)",
+        "(4,0,0)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "On the x-axis, y and z are zero.",
+        "correct": "On the x-axis, y and z are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? Which point lies on the x-axis in 3D?",
+      "options": [
+        "(4,0,0)",
+        "(0,4,0)",
+        "(4,4,0)",
+        "(0,0,4)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "On the x-axis, y and z are zero.",
+        "correct": "On the x-axis, y and z are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-19",
+      "sourceRow": 20,
+      "question": "What is the midpoint of (0,0,0) and (2,4,6)?",
+      "options": [
+        "(1,2,3)",
+        "(2,4,6)",
+        "(1,4,6)",
+        "(0,2,3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Take the average of corresponding coordinates.",
+        "correct": "Take the average of corresponding coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. What is the midpoint of (0,0,0) and (2,4,6)?",
+      "options": [
+        "(1,4,6)",
+        "(0,2,3)",
+        "(2,4,6)",
+        "(1,2,3)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Take the average of corresponding coordinates.",
+        "correct": "Take the average of corresponding coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? What is the midpoint of (0,0,0) and (2,4,6)?",
+      "options": [
+        "(1,4,6)",
+        "(1,2,3)",
+        "(0,2,3)",
+        "(2,4,6)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Take the average of corresponding coordinates.",
+        "correct": "Take the average of corresponding coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. What is the midpoint of (0,0,0) and (2,4,6)?",
+      "options": [
+        "(1,2,3)",
+        "(2,4,6)",
+        "(0,2,3)",
+        "(1,4,6)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Take the average of corresponding coordinates.",
+        "correct": "Take the average of corresponding coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. What is the midpoint of (0,0,0) and (2,4,6)?",
+      "options": [
+        "(2,4,6)",
+        "(0,2,3)",
+        "(1,2,3)",
+        "(1,4,6)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Take the average of corresponding coordinates.",
+        "correct": "Take the average of corresponding coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? What is the midpoint of (0,0,0) and (2,4,6)?",
+      "options": [
+        "(2,4,6)",
+        "(1,2,3)",
+        "(0,2,3)",
+        "(1,4,6)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Take the average of corresponding coordinates.",
+        "correct": "Take the average of corresponding coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-25",
+      "sourceRow": 26,
+      "question": "Which coordinate plane contains points with z=0?",
+      "options": [
+        "XZ-plane",
+        "All three planes",
+        "XY-plane",
+        "YZ-plane"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The XY-plane consists of points with z-coordinate zero.",
+        "correct": "The XY-plane consists of points with z-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. Which coordinate plane contains points with z=0?",
+      "options": [
+        "YZ-plane",
+        "All three planes",
+        "XZ-plane",
+        "XY-plane"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The XY-plane consists of points with z-coordinate zero.",
+        "correct": "The XY-plane consists of points with z-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? Which coordinate plane contains points with z=0?",
+      "options": [
+        "XY-plane",
+        "XZ-plane",
+        "YZ-plane",
+        "All three planes"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The XY-plane consists of points with z-coordinate zero.",
+        "correct": "The XY-plane consists of points with z-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. Which coordinate plane contains points with z=0?",
+      "options": [
+        "XZ-plane",
+        "XY-plane",
+        "YZ-plane",
+        "All three planes"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The XY-plane consists of points with z-coordinate zero.",
+        "correct": "The XY-plane consists of points with z-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. Which coordinate plane contains points with z=0?",
+      "options": [
+        "All three planes",
+        "YZ-plane",
+        "XZ-plane",
+        "XY-plane"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The XY-plane consists of points with z-coordinate zero.",
+        "correct": "The XY-plane consists of points with z-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? Which coordinate plane contains points with z=0?",
+      "options": [
+        "XZ-plane",
+        "XY-plane",
+        "All three planes",
+        "YZ-plane"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The XY-plane consists of points with z-coordinate zero.",
+        "correct": "The XY-plane consists of points with z-coordinate zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-31",
+      "sourceRow": 32,
+      "question": "What is the distance between (1,2,3) and (1,2,8)?",
+      "options": [
+        "5",
+        "8",
+        "6",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Only the z-coordinate differs, by 5 units.",
+        "correct": "Only the z-coordinate differs, by 5 units."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. What is the distance between (1,2,3) and (1,2,8)?",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Only the z-coordinate differs, by 5 units.",
+        "correct": "Only the z-coordinate differs, by 5 units."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? What is the distance between (1,2,3) and (1,2,8)?",
+      "options": [
+        "5",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Only the z-coordinate differs, by 5 units.",
+        "correct": "Only the z-coordinate differs, by 5 units."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. What is the distance between (1,2,3) and (1,2,8)?",
+      "options": [
+        "8",
+        "3",
+        "6",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Only the z-coordinate differs, by 5 units.",
+        "correct": "Only the z-coordinate differs, by 5 units."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. What is the distance between (1,2,3) and (1,2,8)?",
+      "options": [
+        "6",
+        "3",
+        "8",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Only the z-coordinate differs, by 5 units.",
+        "correct": "Only the z-coordinate differs, by 5 units."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? What is the distance between (1,2,3) and (1,2,8)?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Only the z-coordinate differs, by 5 units.",
+        "correct": "Only the z-coordinate differs, by 5 units."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-37",
+      "sourceRow": 38,
+      "question": "Which point is in the positive octant?",
+      "options": [
+        "(−1,2,3)",
+        "(1,−2,3)",
+        "(1,2,−3)",
+        "(1,2,3)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "All three coordinates are positive in the positive octant.",
+        "correct": "All three coordinates are positive in the positive octant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. Which point is in the positive octant?",
+      "options": [
+        "(−1,2,3)",
+        "(1,2,3)",
+        "(1,2,−3)",
+        "(1,−2,3)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "All three coordinates are positive in the positive octant.",
+        "correct": "All three coordinates are positive in the positive octant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? Which point is in the positive octant?",
+      "options": [
+        "(1,2,−3)",
+        "(−1,2,3)",
+        "(1,2,3)",
+        "(1,−2,3)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "All three coordinates are positive in the positive octant.",
+        "correct": "All three coordinates are positive in the positive octant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. Which point is in the positive octant?",
+      "options": [
+        "(−1,2,3)",
+        "(1,−2,3)",
+        "(1,2,3)",
+        "(1,2,−3)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "All three coordinates are positive in the positive octant.",
+        "correct": "All three coordinates are positive in the positive octant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. Which point is in the positive octant?",
+      "options": [
+        "(1,−2,3)",
+        "(1,2,−3)",
+        "(−1,2,3)",
+        "(1,2,3)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "All three coordinates are positive in the positive octant.",
+        "correct": "All three coordinates are positive in the positive octant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? Which point is in the positive octant?",
+      "options": [
+        "(1,2,3)",
+        "(1,2,−3)",
+        "(−1,2,3)",
+        "(1,−2,3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "All three coordinates are positive in the positive octant.",
+        "correct": "All three coordinates are positive in the positive octant."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-43",
+      "sourceRow": 44,
+      "question": "What is the section formula used to find?",
+      "options": [
+        "The slope of a curve",
+        "Coordinates of a point dividing a line segment in a given ratio",
+        "The volume of a sphere",
+        "The area of a circle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The section formula gives coordinates of an internal or external division point.",
+        "correct": "The section formula gives coordinates of an internal or external division point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. What is the section formula used to find?",
+      "options": [
+        "The volume of a sphere",
+        "Coordinates of a point dividing a line segment in a given ratio",
+        "The slope of a curve",
+        "The area of a circle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The section formula gives coordinates of an internal or external division point.",
+        "correct": "The section formula gives coordinates of an internal or external division point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? What is the section formula used to find?",
+      "options": [
+        "The slope of a curve",
+        "The area of a circle",
+        "The volume of a sphere",
+        "Coordinates of a point dividing a line segment in a given ratio"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The section formula gives coordinates of an internal or external division point.",
+        "correct": "The section formula gives coordinates of an internal or external division point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. What is the section formula used to find?",
+      "options": [
+        "The area of a circle",
+        "The volume of a sphere",
+        "The slope of a curve",
+        "Coordinates of a point dividing a line segment in a given ratio"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The section formula gives coordinates of an internal or external division point.",
+        "correct": "The section formula gives coordinates of an internal or external division point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. What is the section formula used to find?",
+      "options": [
+        "Coordinates of a point dividing a line segment in a given ratio",
+        "The area of a circle",
+        "The volume of a sphere",
+        "The slope of a curve"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The section formula gives coordinates of an internal or external division point.",
+        "correct": "The section formula gives coordinates of an internal or external division point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? What is the section formula used to find?",
+      "options": [
+        "The slope of a curve",
+        "The area of a circle",
+        "The volume of a sphere",
+        "Coordinates of a point dividing a line segment in a given ratio"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The section formula gives coordinates of an internal or external division point.",
+        "correct": "The section formula gives coordinates of an internal or external division point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-49",
+      "sourceRow": 50,
+      "question": "Which point lies on the z-axis?",
+      "options": [
+        "(5,5,0)",
+        "(0,−5,0)",
+        "(−5,0,0)",
+        "(0,0,−5)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "On the z-axis, x and y are zero.",
+        "correct": "On the z-axis, x and y are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. Which point lies on the z-axis?",
+      "options": [
+        "(5,5,0)",
+        "(0,0,−5)",
+        "(0,−5,0)",
+        "(−5,0,0)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "On the z-axis, x and y are zero.",
+        "correct": "On the z-axis, x and y are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? Which point lies on the z-axis?",
+      "options": [
+        "(−5,0,0)",
+        "(0,0,−5)",
+        "(0,−5,0)",
+        "(5,5,0)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "On the z-axis, x and y are zero.",
+        "correct": "On the z-axis, x and y are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. Which point lies on the z-axis?",
+      "options": [
+        "(5,5,0)",
+        "(−5,0,0)",
+        "(0,0,−5)",
+        "(0,−5,0)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "On the z-axis, x and y are zero.",
+        "correct": "On the z-axis, x and y are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. Which point lies on the z-axis?",
+      "options": [
+        "(0,0,−5)",
+        "(−5,0,0)",
+        "(5,5,0)",
+        "(0,−5,0)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "On the z-axis, x and y are zero.",
+        "correct": "On the z-axis, x and y are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? Which point lies on the z-axis?",
+      "options": [
+        "(5,5,0)",
+        "(0,0,−5)",
+        "(−5,0,0)",
+        "(0,−5,0)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "On the z-axis, x and y are zero.",
+        "correct": "On the z-axis, x and y are zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-55",
+      "sourceRow": 56,
+      "question": "What is the distance between (0,0,0) and (0,0,−9)?",
+      "options": [
+        "9",
+        "0",
+        "−9",
+        "81"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Distance is non-negative and equals the absolute difference 9.",
+        "correct": "Distance is non-negative and equals the absolute difference 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. What is the distance between (0,0,0) and (0,0,−9)?",
+      "options": [
+        "9",
+        "0",
+        "−9",
+        "81"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Distance is non-negative and equals the absolute difference 9.",
+        "correct": "Distance is non-negative and equals the absolute difference 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? What is the distance between (0,0,0) and (0,0,−9)?",
+      "options": [
+        "−9",
+        "0",
+        "9",
+        "81"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Distance is non-negative and equals the absolute difference 9.",
+        "correct": "Distance is non-negative and equals the absolute difference 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. What is the distance between (0,0,0) and (0,0,−9)?",
+      "options": [
+        "81",
+        "0",
+        "9",
+        "−9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Distance is non-negative and equals the absolute difference 9.",
+        "correct": "Distance is non-negative and equals the absolute difference 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. What is the distance between (0,0,0) and (0,0,−9)?",
+      "options": [
+        "81",
+        "9",
+        "−9",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance is non-negative and equals the absolute difference 9.",
+        "correct": "Distance is non-negative and equals the absolute difference 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-introduction-to-three-dimensional-geometry-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? What is the distance between (0,0,0) and (0,0,−9)?",
+      "options": [
+        "0",
+        "9",
+        "81",
+        "−9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Distance is non-negative and equals the absolute difference 9.",
+        "correct": "Distance is non-negative and equals the absolute difference 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Introduction to Three Dimensional Geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

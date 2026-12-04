@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.461Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Algebraic Expressions and Identities"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Algebraic Expressions and Identities/Algebraic Expressions and Identities.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-1",
+      "sourceRow": 2,
+      "question": "Simplify 3x + 5x - 2x.",
+      "options": [
+        "4x",
+        "5x",
+        "6x",
+        "10x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Combine coefficients of the like terms.",
+        "correct": "(3 + 5 - 2)x = 6x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-2",
+      "sourceRow": 3,
+      "question": "What is the coefficient of y in -7y + 4?",
+      "options": [
+        "-7",
+        "4",
+        "7",
+        "y"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coefficient is the numerical factor multiplying the variable.",
+        "correct": "The coefficient of y is -7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Terms and coefficients"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-3",
+      "sourceRow": 4,
+      "question": "Expand 3(a + 4).",
+      "options": [
+        "3a + 4",
+        "3a + 7",
+        "3a + 12",
+        "a + 12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Multiply 3 by each term inside the bracket.",
+        "correct": "3a + 12."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-4",
+      "sourceRow": 5,
+      "question": "Which is the correct expansion of (x + 5)²?",
+      "options": [
+        "x² + 25",
+        "x² + 10x + 25",
+        "x² + 5x + 25",
+        "x² + 10x + 5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Use (a+b)² = a² + 2ab + b².",
+        "correct": "x² + 10x + 25."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-5",
+      "sourceRow": 6,
+      "question": "Factorise 6x + 18.",
+      "options": [
+        "6(x + 3)",
+        "3(2x + 18)",
+        "6(x + 18)",
+        "2(3x + 18)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Take out the greatest common factor 6.",
+        "correct": "6x + 18 = 6(x + 3)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-6",
+      "sourceRow": 7,
+      "question": "Evaluate 2a² - 3 when a = -2.",
+      "options": [
+        "1",
+        "5",
+        "-5",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Square -2 before multiplying by 2.",
+        "correct": "2 × 4 - 3 = 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-7",
+      "sourceRow": 8,
+      "question": "Use an identity to calculate 49 × 51.",
+      "options": [
+        "2,399",
+        "2,499",
+        "2,501",
+        "2,599"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Write it as (50−1)(50+1).",
+        "correct": "50² − 1² = 2,499."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-8",
+      "sourceRow": 9,
+      "question": "Simplify 4p - 3q + 2p + 5q.",
+      "options": [
+        "6p + 2q",
+        "6p - 8q",
+        "2p + 2q",
+        "6p + 8q"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Group p-terms and q-terms separately.",
+        "correct": "4p + 2p = 6p and -3q + 5q = 2q."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Adding algebraic expressions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-9",
+      "sourceRow": 10,
+      "question": "Expand (m - 3)(m + 3).",
+      "options": [
+        "m² + 9",
+        "m² - 6m + 9",
+        "m² - 9",
+        "m² + 6m - 9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Use (a−b)(a+b) = a²−b².",
+        "correct": "m² − 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Product of sum and difference"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-10",
+      "sourceRow": 11,
+      "question": "If x + y = 12 and xy = 20, find x² + y².",
+      "options": [
+        "84",
+        "104",
+        "124",
+        "144"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Use x² + y² = (x+y)² − 2xy.",
+        "correct": "144 − 40 = 104."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Using algebraic identities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-11",
+      "sourceRow": 12,
+      "question": "Simplify 2x + 3x - 1x.",
+      "options": [
+        "6x",
+        "5x",
+        "4x",
+        "None of these"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-12",
+      "sourceRow": 13,
+      "question": "Simplify 3x + 4x - 2x.",
+      "options": [
+        "10x",
+        "5x",
+        "9x",
+        "7x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-13",
+      "sourceRow": 14,
+      "question": "Simplify 4x + 5x - 3x.",
+      "options": [
+        "12x",
+        "17x",
+        "9x",
+        "6x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-14",
+      "sourceRow": 15,
+      "question": "Simplify 5x + 6x - 4x.",
+      "options": [
+        "15x",
+        "11x",
+        "26x",
+        "7x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-15",
+      "sourceRow": 16,
+      "question": "Simplify 6x + 7x - 1x.",
+      "options": [
+        "14x",
+        "41x",
+        "12x",
+        "13x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-16",
+      "sourceRow": 17,
+      "question": "Simplify 7x + 8x - 2x.",
+      "options": [
+        "15x",
+        "54x",
+        "13x",
+        "17x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-17",
+      "sourceRow": 18,
+      "question": "Simplify 8x + 3x - 3x.",
+      "options": [
+        "8x",
+        "21x",
+        "11x",
+        "14x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-18",
+      "sourceRow": 19,
+      "question": "Simplify 9x + 4x - 4x.",
+      "options": [
+        "17x",
+        "13x",
+        "32x",
+        "9x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-19",
+      "sourceRow": 20,
+      "question": "Simplify 10x + 5x - 1x.",
+      "options": [
+        "49x",
+        "16x",
+        "14x",
+        "15x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-20",
+      "sourceRow": 21,
+      "question": "Simplify 11x + 6x - 2x.",
+      "options": [
+        "15x",
+        "64x",
+        "19x",
+        "17x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-21",
+      "sourceRow": 22,
+      "question": "Simplify 12x + 7x - 3x.",
+      "options": [
+        "22x",
+        "19x",
+        "81x",
+        "16x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add and subtract the coefficients of like terms."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Combining like terms"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-22",
+      "sourceRow": 23,
+      "question": "Expand 2(x + 2).",
+      "options": [
+        "2x + 2",
+        "2x + 4",
+        "4x",
+        "x + 4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-23",
+      "sourceRow": 24,
+      "question": "Expand 3(x + 3).",
+      "options": [
+        "6x",
+        "3x + 3",
+        "3x + 9",
+        "x + 9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-24",
+      "sourceRow": 25,
+      "question": "Expand 4(x + 4).",
+      "options": [
+        "8x",
+        "x + 16",
+        "4x + 16",
+        "4x + 4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-25",
+      "sourceRow": 26,
+      "question": "Expand 5(x + 5).",
+      "options": [
+        "5x + 25",
+        "10x",
+        "5x + 5",
+        "x + 25"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-26",
+      "sourceRow": 27,
+      "question": "Expand 6(x + 6).",
+      "options": [
+        "12x",
+        "6x + 36",
+        "x + 36",
+        "6x + 6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-27",
+      "sourceRow": 28,
+      "question": "Expand 7(x + 2).",
+      "options": [
+        "7x + 2",
+        "9x",
+        "7x + 14",
+        "x + 14"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-28",
+      "sourceRow": 29,
+      "question": "Expand 8(x + 3).",
+      "options": [
+        "x + 24",
+        "8x + 24",
+        "11x",
+        "8x + 3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-29",
+      "sourceRow": 30,
+      "question": "Expand 9(x + 4).",
+      "options": [
+        "9x + 36",
+        "x + 36",
+        "13x",
+        "9x + 4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-30",
+      "sourceRow": 31,
+      "question": "Expand 10(x + 5).",
+      "options": [
+        "10x + 50",
+        "15x",
+        "x + 50",
+        "10x + 5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-31",
+      "sourceRow": 32,
+      "question": "Expand 11(x + 6).",
+      "options": [
+        "11x + 6",
+        "x + 66",
+        "17x",
+        "11x + 66"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-32",
+      "sourceRow": 33,
+      "question": "Expand 12(x + 2).",
+      "options": [
+        "12x + 2",
+        "14x",
+        "12x + 24",
+        "x + 24"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the outside factor by each term inside the bracket."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distributive property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-33",
+      "sourceRow": 34,
+      "question": "Evaluate 2x + 3 when x = 2.",
+      "options": [
+        "7",
+        "1",
+        "9",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-34",
+      "sourceRow": 35,
+      "question": "Evaluate 3x + 4 when x = 3.",
+      "options": [
+        "15",
+        "13",
+        "5",
+        "21"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-35",
+      "sourceRow": 36,
+      "question": "Evaluate 4x + 5 when x = 4.",
+      "options": [
+        "21",
+        "36",
+        "23",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-36",
+      "sourceRow": 37,
+      "question": "Evaluate 5x + 6 when x = 5.",
+      "options": [
+        "19",
+        "31",
+        "33",
+        "55"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-37",
+      "sourceRow": 38,
+      "question": "Evaluate 6x + 7 when x = 6.",
+      "options": [
+        "29",
+        "78",
+        "43",
+        "45"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-38",
+      "sourceRow": 39,
+      "question": "Evaluate 7x + 3 when x = 7.",
+      "options": [
+        "46",
+        "70",
+        "52",
+        "54"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-39",
+      "sourceRow": 40,
+      "question": "Evaluate 8x + 4 when x = 8.",
+      "options": [
+        "60",
+        "96",
+        "70",
+        "68"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-40",
+      "sourceRow": 41,
+      "question": "Evaluate 9x + 5 when x = 9.",
+      "options": [
+        "86",
+        "88",
+        "76",
+        "126"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-41",
+      "sourceRow": 42,
+      "question": "Evaluate 10x + 6 when x = 10.",
+      "options": [
+        "108",
+        "94",
+        "160",
+        "106"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-42",
+      "sourceRow": 43,
+      "question": "Evaluate 11x + 7 when x = 11.",
+      "options": [
+        "198",
+        "114",
+        "130",
+        "128"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-43",
+      "sourceRow": 44,
+      "question": "Evaluate 12x + 3 when x = 12.",
+      "options": [
+        "141",
+        "149",
+        "147",
+        "180"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Replace x with the given value and calculate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Substitution"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-44",
+      "sourceRow": 45,
+      "question": "Expand (x + 2)².",
+      "options": [
+        "x² + 4x + 4",
+        "x² + 4",
+        "x² + 4x + 2",
+        "x² + 2x + 4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-45",
+      "sourceRow": 46,
+      "question": "Expand (x + 3)².",
+      "options": [
+        "x² + 9",
+        "x² + 3x + 9",
+        "x² + 6x + 9",
+        "x² + 6x + 3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-46",
+      "sourceRow": 47,
+      "question": "Expand (x + 4)².",
+      "options": [
+        "x² + 4x + 16",
+        "x² + 16",
+        "x² + 8x + 4",
+        "x² + 8x + 16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-47",
+      "sourceRow": 48,
+      "question": "Expand (x + 5)².",
+      "options": [
+        "x² + 25",
+        "x² + 10x + 5",
+        "x² + 10x + 25",
+        "x² + 5x + 25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-48",
+      "sourceRow": 49,
+      "question": "Expand (x + 6)².",
+      "options": [
+        "x² + 36",
+        "x² + 6x + 36",
+        "x² + 12x + 6",
+        "x² + 12x + 36"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-49",
+      "sourceRow": 50,
+      "question": "Expand (x + 7)².",
+      "options": [
+        "x² + 14x + 7",
+        "x² + 49",
+        "x² + 14x + 49",
+        "x² + 7x + 49"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-50",
+      "sourceRow": 51,
+      "question": "Expand (x + 8)².",
+      "options": [
+        "x² + 16x + 64",
+        "x² + 16x + 8",
+        "x² + 8x + 64",
+        "x² + 64"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-51",
+      "sourceRow": 52,
+      "question": "Expand (x + 9)².",
+      "options": [
+        "x² + 81",
+        "x² + 9x + 81",
+        "x² + 18x + 9",
+        "x² + 18x + 81"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-52",
+      "sourceRow": 53,
+      "question": "Expand (x + 10)².",
+      "options": [
+        "x² + 20x + 100",
+        "x² + 20x + 10",
+        "x² + 10x + 100",
+        "x² + 100"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-53",
+      "sourceRow": 54,
+      "question": "Expand (x + 11)².",
+      "options": [
+        "x² + 11x + 121",
+        "x² + 22x + 11",
+        "x² + 22x + 121",
+        "x² + 121"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-54",
+      "sourceRow": 55,
+      "question": "Expand (x + 12)².",
+      "options": [
+        "x² + 12x + 144",
+        "x² + 24x + 12",
+        "x² + 24x + 144",
+        "x² + 144"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (x+a)² = x² + 2ax + a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square of a binomial"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-55",
+      "sourceRow": 56,
+      "question": "Use an identity to find 5 × -1.",
+      "options": [
+        "13",
+        "12",
+        "-5",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-56",
+      "sourceRow": 57,
+      "question": "Use an identity to find 7 × -1.",
+      "options": [
+        "-7",
+        "25",
+        "5",
+        "24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-57",
+      "sourceRow": 58,
+      "question": "Use an identity to find 9 × -1.",
+      "options": [
+        "41",
+        "11",
+        "-9",
+        "40"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-58",
+      "sourceRow": 59,
+      "question": "Use an identity to find 11 × -1.",
+      "options": [
+        "-11",
+        "60",
+        "61",
+        "19"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-59",
+      "sourceRow": 60,
+      "question": "Use an identity to find 13 × -1.",
+      "options": [
+        "85",
+        "-13",
+        "29",
+        "84"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-60",
+      "sourceRow": 61,
+      "question": "Use an identity to find 10 × 4.",
+      "options": [
+        "42",
+        "40",
+        "46",
+        "58"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-61",
+      "sourceRow": 62,
+      "question": "Use an identity to find 12 × 4.",
+      "options": [
+        "60",
+        "48",
+        "80",
+        "64"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-62",
+      "sourceRow": 63,
+      "question": "Use an identity to find 14 × 4.",
+      "options": [
+        "106",
+        "90",
+        "76",
+        "56"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-63",
+      "sourceRow": 64,
+      "question": "Use an identity to find 16 × 4.",
+      "options": [
+        "136",
+        "120",
+        "64",
+        "94"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-64",
+      "sourceRow": 65,
+      "question": "Use an identity to find 18 × 4.",
+      "options": [
+        "170",
+        "114",
+        "72",
+        "154"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-algebraic-expressions-and-identities-65",
+      "sourceRow": 66,
+      "question": "Use an identity to find 15 × 9.",
+      "options": [
+        "72",
+        "141",
+        "153",
+        "135"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use (a+b)(a−b) = a²−b²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.786Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Science",
+    "topic": "Force and Laws of Motion"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Science/Force and Laws of Motion/Force and Laws of Motion.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-1",
+      "sourceRow": 2,
+      "question": "Which statement correctly describes force?",
+      "options": [
+        "temperature only",
+        "colour only",
+        "chemical composition always",
+        "force"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A force can change an object's state of motion or shape."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-2",
+      "sourceRow": 3,
+      "question": "Which statement correctly describes inertia?",
+      "options": [
+        "work",
+        "pressure",
+        "inertia",
+        "density"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Inertia is the tendency of an object to resist a change in its state of motion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-3",
+      "sourceRow": 4,
+      "question": "Which statement correctly describes mass and inertia?",
+      "options": [
+        "temperature",
+        "speed",
+        "volume",
+        "mass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is a measure of the inertia of an object."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "inertia"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-4",
+      "sourceRow": 5,
+      "question": "Which statement correctly describes Newton's first law?",
+      "options": [
+        "law of gravitation",
+        "Newton's first law",
+        "Newton's second law",
+        "Newton's third law"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object remains at rest or in uniform straight-line motion unless acted on by a net external force."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-5",
+      "sourceRow": 6,
+      "question": "Which statement correctly describes momentum?",
+      "options": [
+        "force × area",
+        "distance × time",
+        "mass × velocity",
+        "mass × acceleration"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Momentum is the product of mass and velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly describes Newton's second law?",
+      "options": [
+        "F = a/m",
+        "F = mv²",
+        "F = ma",
+        "F = m/a"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The net force on an object equals the rate of change of its momentum; for constant mass, F = ma."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-7",
+      "sourceRow": 8,
+      "question": "Which statement correctly describes action-reaction?",
+      "options": [
+        "equal and same direction on one body",
+        "unequal and same direction",
+        "equal and opposite on different bodies",
+        "both act on the same object only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Action and reaction forces are equal in magnitude and opposite in direction and act on different bodies."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-8",
+      "sourceRow": 9,
+      "question": "Which statement correctly describes conservation of momentum?",
+      "options": [
+        "conservation of speed of each object",
+        "conservation of momentum",
+        "conservation of volume only",
+        "conservation of temperature"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Total momentum of an isolated system remains constant when no net external force acts."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-9",
+      "sourceRow": 10,
+      "question": "Which statement correctly describes balanced forces?",
+      "options": [
+        "zero net force",
+        "maximum acceleration",
+        "automatic rotation",
+        "infinite momentum"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Balanced forces produce zero net force and do not change the state of motion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-10",
+      "sourceRow": 11,
+      "question": "Which statement correctly describes unbalanced forces?",
+      "options": [
+        "acceleration",
+        "mass to become zero",
+        "speed to remain fixed in all cases",
+        "no possible change in motion"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An unbalanced net force causes acceleration."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-11",
+      "sourceRow": 12,
+      "question": "A student is revising force. Which option is scientifically accurate?",
+      "options": [
+        "colour only",
+        "force",
+        "temperature only",
+        "chemical composition always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A force can change an object's state of motion or shape."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-12",
+      "sourceRow": 13,
+      "question": "A student is revising inertia. Which option is scientifically accurate?",
+      "options": [
+        "density",
+        "work",
+        "pressure",
+        "inertia"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Inertia is the tendency of an object to resist a change in its state of motion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-13",
+      "sourceRow": 14,
+      "question": "A student is revising mass and inertia. Which option is scientifically accurate?",
+      "options": [
+        "volume",
+        "temperature",
+        "speed",
+        "mass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is a measure of the inertia of an object."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "inertia"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-14",
+      "sourceRow": 15,
+      "question": "A student is revising Newton's first law. Which option is scientifically accurate?",
+      "options": [
+        "law of gravitation",
+        "Newton's first law",
+        "Newton's third law",
+        "Newton's second law"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object remains at rest or in uniform straight-line motion unless acted on by a net external force."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-15",
+      "sourceRow": 16,
+      "question": "A student is revising momentum. Which option is scientifically accurate?",
+      "options": [
+        "force × area",
+        "mass × acceleration",
+        "distance × time",
+        "mass × velocity"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Momentum is the product of mass and velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-16",
+      "sourceRow": 17,
+      "question": "A student is revising Newton's second law. Which option is scientifically accurate?",
+      "options": [
+        "F = ma",
+        "F = a/m",
+        "F = mv²",
+        "F = m/a"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The net force on an object equals the rate of change of its momentum; for constant mass, F = ma."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-17",
+      "sourceRow": 18,
+      "question": "A student is revising action-reaction. Which option is scientifically accurate?",
+      "options": [
+        "equal and opposite on different bodies",
+        "equal and same direction on one body",
+        "both act on the same object only",
+        "unequal and same direction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Action and reaction forces are equal in magnitude and opposite in direction and act on different bodies."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-18",
+      "sourceRow": 19,
+      "question": "A student is revising conservation of momentum. Which option is scientifically accurate?",
+      "options": [
+        "conservation of momentum",
+        "conservation of speed of each object",
+        "conservation of volume only",
+        "conservation of temperature"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Total momentum of an isolated system remains constant when no net external force acts."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-19",
+      "sourceRow": 20,
+      "question": "A student is revising balanced forces. Which option is scientifically accurate?",
+      "options": [
+        "zero net force",
+        "automatic rotation",
+        "infinite momentum",
+        "maximum acceleration"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Balanced forces produce zero net force and do not change the state of motion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-20",
+      "sourceRow": 21,
+      "question": "A student is revising unbalanced forces. Which option is scientifically accurate?",
+      "options": [
+        "mass to become zero",
+        "speed to remain fixed in all cases",
+        "acceleration",
+        "no possible change in motion"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An unbalanced net force causes acceleration."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-21",
+      "sourceRow": 22,
+      "question": "Which option identifies the key principle involved in force?",
+      "options": [
+        "temperature only",
+        "force",
+        "colour only",
+        "chemical composition always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A force can change an object's state of motion or shape."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-22",
+      "sourceRow": 23,
+      "question": "Which option identifies the key principle involved in inertia?",
+      "options": [
+        "work",
+        "pressure",
+        "density",
+        "inertia"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Inertia is the tendency of an object to resist a change in its state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-23",
+      "sourceRow": 24,
+      "question": "Which option identifies the key principle involved in mass and inertia?",
+      "options": [
+        "volume",
+        "mass",
+        "temperature",
+        "speed"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is a measure of the inertia of an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "inertia"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-24",
+      "sourceRow": 25,
+      "question": "Which option identifies the key principle involved in Newton's first law?",
+      "options": [
+        "Newton's first law",
+        "Newton's third law",
+        "Newton's second law",
+        "law of gravitation"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object remains at rest or in uniform straight-line motion unless acted on by a net external force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-25",
+      "sourceRow": 26,
+      "question": "Which option identifies the key principle involved in momentum?",
+      "options": [
+        "distance × time",
+        "mass × velocity",
+        "force × area",
+        "mass × acceleration"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Momentum is the product of mass and velocity."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-26",
+      "sourceRow": 27,
+      "question": "Which option identifies the key principle involved in Newton's second law?",
+      "options": [
+        "F = a/m",
+        "F = m/a",
+        "F = ma",
+        "F = mv²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The net force on an object equals the rate of change of its momentum; for constant mass, F = ma."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-27",
+      "sourceRow": 28,
+      "question": "Which option identifies the key principle involved in action-reaction?",
+      "options": [
+        "unequal and same direction",
+        "equal and same direction on one body",
+        "both act on the same object only",
+        "equal and opposite on different bodies"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Action and reaction forces are equal in magnitude and opposite in direction and act on different bodies."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-28",
+      "sourceRow": 29,
+      "question": "Which option identifies the key principle involved in conservation of momentum?",
+      "options": [
+        "conservation of volume only",
+        "conservation of speed of each object",
+        "conservation of momentum",
+        "conservation of temperature"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Total momentum of an isolated system remains constant when no net external force acts."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-29",
+      "sourceRow": 30,
+      "question": "Which option identifies the key principle involved in balanced forces?",
+      "options": [
+        "maximum acceleration",
+        "automatic rotation",
+        "zero net force",
+        "infinite momentum"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Balanced forces produce zero net force and do not change the state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-30",
+      "sourceRow": 31,
+      "question": "Which option identifies the key principle involved in unbalanced forces?",
+      "options": [
+        "speed to remain fixed in all cases",
+        "mass to become zero",
+        "acceleration",
+        "no possible change in motion"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An unbalanced net force causes acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-31",
+      "sourceRow": 32,
+      "question": "When explaining force, which statement should be included?",
+      "options": [
+        "temperature only",
+        "chemical composition always",
+        "force",
+        "colour only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A force can change an object's state of motion or shape."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-32",
+      "sourceRow": 33,
+      "question": "When explaining inertia, which statement should be included?",
+      "options": [
+        "pressure",
+        "inertia",
+        "density",
+        "work"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Inertia is the tendency of an object to resist a change in its state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-33",
+      "sourceRow": 34,
+      "question": "When explaining mass and inertia, which statement should be included?",
+      "options": [
+        "volume",
+        "mass",
+        "speed",
+        "temperature"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is a measure of the inertia of an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "inertia"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-34",
+      "sourceRow": 35,
+      "question": "When explaining Newton's first law, which statement should be included?",
+      "options": [
+        "law of gravitation",
+        "Newton's second law",
+        "Newton's third law",
+        "Newton's first law"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object remains at rest or in uniform straight-line motion unless acted on by a net external force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-35",
+      "sourceRow": 36,
+      "question": "When explaining momentum, which statement should be included?",
+      "options": [
+        "mass × velocity",
+        "force × area",
+        "mass × acceleration",
+        "distance × time"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Momentum is the product of mass and velocity."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-36",
+      "sourceRow": 37,
+      "question": "When explaining Newton's second law, which statement should be included?",
+      "options": [
+        "F = a/m",
+        "F = ma",
+        "F = mv²",
+        "F = m/a"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The net force on an object equals the rate of change of its momentum; for constant mass, F = ma."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-37",
+      "sourceRow": 38,
+      "question": "When explaining action-reaction, which statement should be included?",
+      "options": [
+        "both act on the same object only",
+        "equal and opposite on different bodies",
+        "equal and same direction on one body",
+        "unequal and same direction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Action and reaction forces are equal in magnitude and opposite in direction and act on different bodies."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-38",
+      "sourceRow": 39,
+      "question": "When explaining conservation of momentum, which statement should be included?",
+      "options": [
+        "conservation of temperature",
+        "conservation of volume only",
+        "conservation of speed of each object",
+        "conservation of momentum"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Total momentum of an isolated system remains constant when no net external force acts."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-39",
+      "sourceRow": 40,
+      "question": "When explaining balanced forces, which statement should be included?",
+      "options": [
+        "zero net force",
+        "infinite momentum",
+        "maximum acceleration",
+        "automatic rotation"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Balanced forces produce zero net force and do not change the state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-40",
+      "sourceRow": 41,
+      "question": "When explaining unbalanced forces, which statement should be included?",
+      "options": [
+        "speed to remain fixed in all cases",
+        "no possible change in motion",
+        "mass to become zero",
+        "acceleration"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An unbalanced net force causes acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-41",
+      "sourceRow": 42,
+      "question": "Which description best distinguishes force from related ideas?",
+      "options": [
+        "temperature only",
+        "colour only",
+        "force",
+        "chemical composition always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A force can change an object's state of motion or shape."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-42",
+      "sourceRow": 43,
+      "question": "Which description best distinguishes inertia from related ideas?",
+      "options": [
+        "density",
+        "inertia",
+        "work",
+        "pressure"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Inertia is the tendency of an object to resist a change in its state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-43",
+      "sourceRow": 44,
+      "question": "Which description best distinguishes mass and inertia from related ideas?",
+      "options": [
+        "mass",
+        "volume",
+        "speed",
+        "temperature"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is a measure of the inertia of an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "inertia"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-44",
+      "sourceRow": 45,
+      "question": "Which description best distinguishes Newton's first law from related ideas?",
+      "options": [
+        "Newton's third law",
+        "law of gravitation",
+        "Newton's first law",
+        "Newton's second law"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object remains at rest or in uniform straight-line motion unless acted on by a net external force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-45",
+      "sourceRow": 46,
+      "question": "Which description best distinguishes momentum from related ideas?",
+      "options": [
+        "distance × time",
+        "mass × acceleration",
+        "mass × velocity",
+        "force × area"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Momentum is the product of mass and velocity."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-46",
+      "sourceRow": 47,
+      "question": "Which description best distinguishes Newton's second law from related ideas?",
+      "options": [
+        "F = a/m",
+        "F = mv²",
+        "F = m/a",
+        "F = ma"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The net force on an object equals the rate of change of its momentum; for constant mass, F = ma."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-47",
+      "sourceRow": 48,
+      "question": "Which description best distinguishes action-reaction from related ideas?",
+      "options": [
+        "equal and opposite on different bodies",
+        "equal and same direction on one body",
+        "unequal and same direction",
+        "both act on the same object only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Action and reaction forces are equal in magnitude and opposite in direction and act on different bodies."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-48",
+      "sourceRow": 49,
+      "question": "Which description best distinguishes conservation of momentum from related ideas?",
+      "options": [
+        "conservation of momentum",
+        "conservation of volume only",
+        "conservation of speed of each object",
+        "conservation of temperature"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Total momentum of an isolated system remains constant when no net external force acts."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-49",
+      "sourceRow": 50,
+      "question": "Which description best distinguishes balanced forces from related ideas?",
+      "options": [
+        "automatic rotation",
+        "zero net force",
+        "maximum acceleration",
+        "infinite momentum"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Balanced forces produce zero net force and do not change the state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-50",
+      "sourceRow": 51,
+      "question": "Which description best distinguishes unbalanced forces from related ideas?",
+      "options": [
+        "mass to become zero",
+        "no possible change in motion",
+        "acceleration",
+        "speed to remain fixed in all cases"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An unbalanced net force causes acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-51",
+      "sourceRow": 52,
+      "question": "Which statement about force is correct?",
+      "options": [
+        "force",
+        "colour only",
+        "temperature only",
+        "chemical composition always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "A force can change an object's state of motion or shape."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-52",
+      "sourceRow": 53,
+      "question": "Which statement about inertia is correct?",
+      "options": [
+        "pressure",
+        "density",
+        "inertia",
+        "work"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Inertia is the tendency of an object to resist a change in its state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-53",
+      "sourceRow": 54,
+      "question": "Which statement about mass and inertia is correct?",
+      "options": [
+        "mass",
+        "temperature",
+        "volume",
+        "speed"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Mass is a measure of the inertia of an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "inertia"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-54",
+      "sourceRow": 55,
+      "question": "Which statement about Newton's first law is correct?",
+      "options": [
+        "Newton's second law",
+        "Newton's first law",
+        "law of gravitation",
+        "Newton's third law"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object remains at rest or in uniform straight-line motion unless acted on by a net external force."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-55",
+      "sourceRow": 56,
+      "question": "Which statement about momentum is correct?",
+      "options": [
+        "force × area",
+        "mass × acceleration",
+        "distance × time",
+        "mass × velocity"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Momentum is the product of mass and velocity."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-56",
+      "sourceRow": 57,
+      "question": "Which statement about Newton's second law is correct?",
+      "options": [
+        "F = ma",
+        "F = mv²",
+        "F = m/a",
+        "F = a/m"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The net force on an object equals the rate of change of its momentum; for constant mass, F = ma."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-57",
+      "sourceRow": 58,
+      "question": "Which statement about action-reaction is correct?",
+      "options": [
+        "unequal and same direction",
+        "equal and opposite on different bodies",
+        "equal and same direction on one body",
+        "both act on the same object only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Action and reaction forces are equal in magnitude and opposite in direction and act on different bodies."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "Newton's laws"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-58",
+      "sourceRow": 59,
+      "question": "Which statement about conservation of momentum is correct?",
+      "options": [
+        "conservation of speed of each object",
+        "conservation of momentum",
+        "conservation of volume only",
+        "conservation of temperature"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Total momentum of an isolated system remains constant when no net external force acts."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "momentum"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-59",
+      "sourceRow": 60,
+      "question": "Which statement about balanced forces is correct?",
+      "options": [
+        "maximum acceleration",
+        "infinite momentum",
+        "zero net force",
+        "automatic rotation"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Balanced forces produce zero net force and do not change the state of motion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-force-and-laws-of-motion-60",
+      "sourceRow": 61,
+      "question": "Which statement about unbalanced forces is correct?",
+      "options": [
+        "acceleration",
+        "speed to remain fixed in all cases",
+        "no possible change in motion",
+        "mass to become zero"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An unbalanced net force causes acceleration."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "force"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

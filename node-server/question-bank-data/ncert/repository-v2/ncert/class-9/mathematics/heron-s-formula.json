@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.532Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Mathematics",
+    "topic": "Heron's Formula"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Mathematics/Heron's Formula/Heron's Formula.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-1",
+      "sourceRow": 2,
+      "question": "Find the semi-perimeter of a triangle with sides 3 cm, 4 cm and 5 cm.",
+      "options": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-2",
+      "sourceRow": 3,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "πr²",
+        "√[s(s−a)(s−b)(s−c)]",
+        "½ × base × height",
+        "a + b + c"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-3",
+      "sourceRow": 4,
+      "question": "For a triangle with sides 5, 6 and 7 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "11",
+        "9",
+        "7",
+        "9/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-4",
+      "sourceRow": 5,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "Half the perimeter",
+        "The longest side",
+        "The area",
+        "The height"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-5",
+      "sourceRow": 6,
+      "question": "Can a triangle with side lengths 7 cm, 8 cm and 9 cm be used in Heron's formula?",
+      "options": [
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "Only if one angle is 90°",
+        "No, because a side is even",
+        "No, because all sides must be equal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-6",
+      "sourceRow": 7,
+      "question": "Find the semi-perimeter of a triangle with sides 9 cm, 10 cm and 17 cm.",
+      "options": [
+        "18",
+        "17",
+        "12",
+        "19"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-7",
+      "sourceRow": 8,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "√[s(s−a)(s−b)(s−c)]",
+        "½ × base × height",
+        "πr²",
+        "a + b + c"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-8",
+      "sourceRow": 9,
+      "question": "For a triangle with sides 13, 14 and 15 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "23",
+        "21",
+        "19",
+        "21/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-9",
+      "sourceRow": 10,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The longest side",
+        "Half the perimeter",
+        "The height",
+        "The area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-10",
+      "sourceRow": 11,
+      "question": "Can a triangle with side lengths 5 cm, 12 cm and 13 cm be used in Heron's formula?",
+      "options": [
+        "No, because all sides must be equal",
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "No, because a side is even",
+        "Only if one angle is 90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-11",
+      "sourceRow": 12,
+      "question": "Find the semi-perimeter of a triangle with sides 3 cm, 4 cm and 5 cm.",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-12",
+      "sourceRow": 13,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "πr²",
+        "½ × base × height",
+        "√[s(s−a)(s−b)(s−c)]",
+        "a + b + c"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-13",
+      "sourceRow": 14,
+      "question": "For a triangle with sides 5, 6 and 7 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "9/2",
+        "9",
+        "11",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-14",
+      "sourceRow": 15,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The area",
+        "The height",
+        "Half the perimeter",
+        "The longest side"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-15",
+      "sourceRow": 16,
+      "question": "Can a triangle with side lengths 7 cm, 8 cm and 9 cm be used in Heron's formula?",
+      "options": [
+        "Only if one angle is 90°",
+        "No, because all sides must be equal",
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "No, because a side is even"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-16",
+      "sourceRow": 17,
+      "question": "Find the semi-perimeter of a triangle with sides 9 cm, 10 cm and 17 cm.",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-17",
+      "sourceRow": 18,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "√[s(s−a)(s−b)(s−c)]",
+        "½ × base × height",
+        "a + b + c",
+        "πr²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-18",
+      "sourceRow": 19,
+      "question": "For a triangle with sides 13, 14 and 15 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "21",
+        "21/2",
+        "19",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-19",
+      "sourceRow": 20,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The area",
+        "Half the perimeter",
+        "The longest side",
+        "The height"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-20",
+      "sourceRow": 21,
+      "question": "Can a triangle with side lengths 5 cm, 12 cm and 13 cm be used in Heron's formula?",
+      "options": [
+        "Only if one angle is 90°",
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "No, because a side is even",
+        "No, because all sides must be equal"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-21",
+      "sourceRow": 22,
+      "question": "Find the semi-perimeter of a triangle with sides 3 cm, 4 cm and 5 cm.",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-22",
+      "sourceRow": 23,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "πr²",
+        "√[s(s−a)(s−b)(s−c)]",
+        "½ × base × height",
+        "a + b + c"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-23",
+      "sourceRow": 24,
+      "question": "For a triangle with sides 5, 6 and 7 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "11",
+        "7",
+        "9",
+        "9/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-24",
+      "sourceRow": 25,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The height",
+        "Half the perimeter",
+        "The area",
+        "The longest side"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-25",
+      "sourceRow": 26,
+      "question": "Can a triangle with side lengths 7 cm, 8 cm and 9 cm be used in Heron's formula?",
+      "options": [
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "Only if one angle is 90°",
+        "No, because all sides must be equal",
+        "No, because a side is even"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-26",
+      "sourceRow": 27,
+      "question": "Find the semi-perimeter of a triangle with sides 9 cm, 10 cm and 17 cm.",
+      "options": [
+        "18",
+        "12",
+        "19",
+        "17"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-27",
+      "sourceRow": 28,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "½ × base × height",
+        "a + b + c",
+        "πr²",
+        "√[s(s−a)(s−b)(s−c)]"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-28",
+      "sourceRow": 29,
+      "question": "For a triangle with sides 13, 14 and 15 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "21",
+        "21/2",
+        "19",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-29",
+      "sourceRow": 30,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The height",
+        "The longest side",
+        "The area",
+        "Half the perimeter"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-30",
+      "sourceRow": 31,
+      "question": "Can a triangle with side lengths 5 cm, 12 cm and 13 cm be used in Heron's formula?",
+      "options": [
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "No, because a side is even",
+        "Only if one angle is 90°",
+        "No, because all sides must be equal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-31",
+      "sourceRow": 32,
+      "question": "Find the semi-perimeter of a triangle with sides 3 cm, 4 cm and 5 cm.",
+      "options": [
+        "7",
+        "5",
+        "4",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-32",
+      "sourceRow": 33,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "πr²",
+        "√[s(s−a)(s−b)(s−c)]",
+        "½ × base × height",
+        "a + b + c"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-33",
+      "sourceRow": 34,
+      "question": "For a triangle with sides 5, 6 and 7 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "9/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-34",
+      "sourceRow": 35,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The height",
+        "The area",
+        "Half the perimeter",
+        "The longest side"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-35",
+      "sourceRow": 36,
+      "question": "Can a triangle with side lengths 7 cm, 8 cm and 9 cm be used in Heron's formula?",
+      "options": [
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "No, because a side is even",
+        "No, because all sides must be equal",
+        "Only if one angle is 90°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-36",
+      "sourceRow": 37,
+      "question": "Find the semi-perimeter of a triangle with sides 9 cm, 10 cm and 17 cm.",
+      "options": [
+        "17",
+        "18",
+        "12",
+        "19"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-37",
+      "sourceRow": 38,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "√[s(s−a)(s−b)(s−c)]",
+        "½ × base × height",
+        "a + b + c",
+        "πr²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-38",
+      "sourceRow": 39,
+      "question": "For a triangle with sides 13, 14 and 15 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "21",
+        "19",
+        "21/2",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-39",
+      "sourceRow": 40,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "Half the perimeter",
+        "The longest side",
+        "The area",
+        "The height"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-40",
+      "sourceRow": 41,
+      "question": "Can a triangle with side lengths 5 cm, 12 cm and 13 cm be used in Heron's formula?",
+      "options": [
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "Only if one angle is 90°",
+        "No, because all sides must be equal",
+        "No, because a side is even"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-41",
+      "sourceRow": 42,
+      "question": "Find the semi-perimeter of a triangle with sides 3 cm, 4 cm and 5 cm.",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-42",
+      "sourceRow": 43,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "πr²",
+        "½ × base × height",
+        "a + b + c",
+        "√[s(s−a)(s−b)(s−c)]"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-43",
+      "sourceRow": 44,
+      "question": "For a triangle with sides 5, 6 and 7 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "11",
+        "9/2",
+        "9",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-44",
+      "sourceRow": 45,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The longest side",
+        "The area",
+        "Half the perimeter",
+        "The height"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-45",
+      "sourceRow": 46,
+      "question": "Can a triangle with side lengths 7 cm, 8 cm and 9 cm be used in Heron's formula?",
+      "options": [
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "No, because a side is even",
+        "Only if one angle is 90°",
+        "No, because all sides must be equal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-46",
+      "sourceRow": 47,
+      "question": "Find the semi-perimeter of a triangle with sides 9 cm, 10 cm and 17 cm.",
+      "options": [
+        "18",
+        "12",
+        "19",
+        "17"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-47",
+      "sourceRow": 48,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "a + b + c",
+        "½ × base × height",
+        "πr²",
+        "√[s(s−a)(s−b)(s−c)]"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-48",
+      "sourceRow": 49,
+      "question": "For a triangle with sides 13, 14 and 15 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "21/2",
+        "19",
+        "21",
+        "23"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-49",
+      "sourceRow": 50,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The longest side",
+        "The height",
+        "The area",
+        "Half the perimeter"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-50",
+      "sourceRow": 51,
+      "question": "Can a triangle with side lengths 5 cm, 12 cm and 13 cm be used in Heron's formula?",
+      "options": [
+        "Only if one angle is 90°",
+        "No, because all sides must be equal",
+        "No, because a side is even",
+        "Yes, because the side lengths satisfy the triangle inequality"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-51",
+      "sourceRow": 52,
+      "question": "Find the semi-perimeter of a triangle with sides 3 cm, 4 cm and 5 cm.",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-52",
+      "sourceRow": 53,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "a + b + c",
+        "πr²",
+        "√[s(s−a)(s−b)(s−c)]",
+        "½ × base × height"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-53",
+      "sourceRow": 54,
+      "question": "For a triangle with sides 5, 6 and 7 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "9",
+        "9/2",
+        "11",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-54",
+      "sourceRow": 55,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "Half the perimeter",
+        "The longest side",
+        "The area",
+        "The height"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-55",
+      "sourceRow": 56,
+      "question": "Can a triangle with side lengths 7 cm, 8 cm and 9 cm be used in Heron's formula?",
+      "options": [
+        "No, because a side is even",
+        "No, because all sides must be equal",
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "Only if one angle is 90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-56",
+      "sourceRow": 57,
+      "question": "Find the semi-perimeter of a triangle with sides 9 cm, 10 cm and 17 cm.",
+      "options": [
+        "12",
+        "19",
+        "18",
+        "17"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-57",
+      "sourceRow": 58,
+      "question": "Which formula gives the area of a triangle when its three side lengths are known?",
+      "options": [
+        "√[s(s−a)(s−b)(s−c)]",
+        "a + b + c",
+        "πr²",
+        "½ × base × height"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-58",
+      "sourceRow": 59,
+      "question": "For a triangle with sides 13, 14 and 15 cm, what is the value of s in Heron's formula?",
+      "options": [
+        "23",
+        "19",
+        "21/2",
+        "21"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "semi-perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-59",
+      "sourceRow": 60,
+      "question": "In Heron's formula, what does s represent?",
+      "options": [
+        "The height",
+        "The area",
+        "Half the perimeter",
+        "The longest side"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "Heron's formula"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-heron-s-formula-60",
+      "sourceRow": 61,
+      "question": "Can a triangle with side lengths 5 cm, 12 cm and 13 cm be used in Heron's formula?",
+      "options": [
+        "Yes, because the side lengths satisfy the triangle inequality",
+        "No, because a side is even",
+        "Only if one angle is 90°",
+        "No, because all sides must be equal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Heron's formula uses s=(a+b+c)/2 and area √(s(s−a)(s−b)(s−c))."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle inequality"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

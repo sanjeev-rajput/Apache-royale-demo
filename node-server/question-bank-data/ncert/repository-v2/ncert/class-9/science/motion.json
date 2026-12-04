@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.861Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Science",
+    "topic": "Motion"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Science/Motion/Motion.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-science-motion-1",
+      "sourceRow": 2,
+      "question": "Which statement correctly describes distance?",
+      "options": [
+        "displacement",
+        "distance",
+        "velocity",
+        "acceleration"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Distance is the total length of the actual path travelled by an object."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-2",
+      "sourceRow": 3,
+      "question": "Which statement correctly describes displacement?",
+      "options": [
+        "speed",
+        "displacement",
+        "distance travelled",
+        "time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Displacement is the shortest directed change in position from initial to final point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-3",
+      "sourceRow": 4,
+      "question": "Which statement correctly describes speed?",
+      "options": [
+        "change in velocity per unit time",
+        "force per unit mass",
+        "displacement per unit time",
+        "distance per unit time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Speed is distance travelled per unit time."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-4",
+      "sourceRow": 5,
+      "question": "Which statement correctly describes velocity?",
+      "options": [
+        "mass per unit volume",
+        "distance per unit time only",
+        "force per unit area",
+        "displacement per unit time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Velocity is displacement per unit time and has direction."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-5",
+      "sourceRow": 6,
+      "question": "Which statement correctly describes acceleration?",
+      "options": [
+        "velocity multiplied by time",
+        "distance divided by mass",
+        "change in position only",
+        "rate of change of velocity"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Acceleration is the rate of change of velocity with time."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly describes uniform motion?",
+      "options": [
+        "equal distances in equal time intervals",
+        "zero displacement at all times",
+        "constant acceleration only",
+        "unequal distances in equal intervals"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object has uniform motion when it covers equal distances in equal intervals of time."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-7",
+      "sourceRow": 8,
+      "question": "Which statement correctly describes uniform acceleration?",
+      "options": [
+        "zero velocity always",
+        "equal velocity changes in equal time intervals",
+        "constant position",
+        "equal distances in all intervals"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Uniform acceleration means velocity changes by equal amounts in equal time intervals."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-8",
+      "sourceRow": 9,
+      "question": "Which statement correctly describes distance-time graph?",
+      "options": [
+        "speed",
+        "momentum",
+        "acceleration",
+        "force"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The slope of a distance-time graph represents speed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-9",
+      "sourceRow": 10,
+      "question": "Which statement correctly describes velocity-time graph?",
+      "options": [
+        "displacement",
+        "mass",
+        "acceleration",
+        "speed"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The area under a velocity-time graph represents displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-10",
+      "sourceRow": 11,
+      "question": "Which statement correctly describes circular motion?",
+      "options": [
+        "direction changes",
+        "its mass changes",
+        "its speed must increase",
+        "its acceleration is always zero"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object moving in a circle at constant speed has changing velocity because its direction changes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "circular motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-11",
+      "sourceRow": 12,
+      "question": "A student is revising distance. Which option is scientifically accurate?",
+      "options": [
+        "distance",
+        "velocity",
+        "displacement",
+        "acceleration"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Distance is the total length of the actual path travelled by an object."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-12",
+      "sourceRow": 13,
+      "question": "A student is revising displacement. Which option is scientifically accurate?",
+      "options": [
+        "distance travelled",
+        "time",
+        "speed",
+        "displacement"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Displacement is the shortest directed change in position from initial to final point."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-13",
+      "sourceRow": 14,
+      "question": "A student is revising speed. Which option is scientifically accurate?",
+      "options": [
+        "displacement per unit time",
+        "force per unit mass",
+        "distance per unit time",
+        "change in velocity per unit time"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Speed is distance travelled per unit time."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-14",
+      "sourceRow": 15,
+      "question": "A student is revising velocity. Which option is scientifically accurate?",
+      "options": [
+        "mass per unit volume",
+        "distance per unit time only",
+        "force per unit area",
+        "displacement per unit time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Velocity is displacement per unit time and has direction."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-15",
+      "sourceRow": 16,
+      "question": "A student is revising acceleration. Which option is scientifically accurate?",
+      "options": [
+        "distance divided by mass",
+        "rate of change of velocity",
+        "velocity multiplied by time",
+        "change in position only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Acceleration is the rate of change of velocity with time."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-16",
+      "sourceRow": 17,
+      "question": "A student is revising uniform motion. Which option is scientifically accurate?",
+      "options": [
+        "unequal distances in equal intervals",
+        "constant acceleration only",
+        "equal distances in equal time intervals",
+        "zero displacement at all times"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object has uniform motion when it covers equal distances in equal intervals of time."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-17",
+      "sourceRow": 18,
+      "question": "A student is revising uniform acceleration. Which option is scientifically accurate?",
+      "options": [
+        "zero velocity always",
+        "equal velocity changes in equal time intervals",
+        "constant position",
+        "equal distances in all intervals"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Uniform acceleration means velocity changes by equal amounts in equal time intervals."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-18",
+      "sourceRow": 19,
+      "question": "A student is revising distance-time graph. Which option is scientifically accurate?",
+      "options": [
+        "acceleration",
+        "speed",
+        "force",
+        "momentum"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The slope of a distance-time graph represents speed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-19",
+      "sourceRow": 20,
+      "question": "A student is revising velocity-time graph. Which option is scientifically accurate?",
+      "options": [
+        "speed",
+        "acceleration",
+        "mass",
+        "displacement"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The area under a velocity-time graph represents displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-20",
+      "sourceRow": 21,
+      "question": "A student is revising circular motion. Which option is scientifically accurate?",
+      "options": [
+        "its speed must increase",
+        "its mass changes",
+        "its acceleration is always zero",
+        "direction changes"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object moving in a circle at constant speed has changing velocity because its direction changes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "circular motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-21",
+      "sourceRow": 22,
+      "question": "Which option identifies the key principle involved in distance?",
+      "options": [
+        "displacement",
+        "velocity",
+        "distance",
+        "acceleration"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Distance is the total length of the actual path travelled by an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-22",
+      "sourceRow": 23,
+      "question": "Which option identifies the key principle involved in displacement?",
+      "options": [
+        "displacement",
+        "speed",
+        "time",
+        "distance travelled"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Displacement is the shortest directed change in position from initial to final point."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-23",
+      "sourceRow": 24,
+      "question": "Which option identifies the key principle involved in speed?",
+      "options": [
+        "displacement per unit time",
+        "force per unit mass",
+        "change in velocity per unit time",
+        "distance per unit time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Speed is distance travelled per unit time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-24",
+      "sourceRow": 25,
+      "question": "Which option identifies the key principle involved in velocity?",
+      "options": [
+        "mass per unit volume",
+        "force per unit area",
+        "distance per unit time only",
+        "displacement per unit time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Velocity is displacement per unit time and has direction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-25",
+      "sourceRow": 26,
+      "question": "Which option identifies the key principle involved in acceleration?",
+      "options": [
+        "change in position only",
+        "rate of change of velocity",
+        "distance divided by mass",
+        "velocity multiplied by time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Acceleration is the rate of change of velocity with time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-26",
+      "sourceRow": 27,
+      "question": "Which option identifies the key principle involved in uniform motion?",
+      "options": [
+        "constant acceleration only",
+        "zero displacement at all times",
+        "equal distances in equal time intervals",
+        "unequal distances in equal intervals"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object has uniform motion when it covers equal distances in equal intervals of time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-27",
+      "sourceRow": 28,
+      "question": "Which option identifies the key principle involved in uniform acceleration?",
+      "options": [
+        "constant position",
+        "equal velocity changes in equal time intervals",
+        "equal distances in all intervals",
+        "zero velocity always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Uniform acceleration means velocity changes by equal amounts in equal time intervals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-28",
+      "sourceRow": 29,
+      "question": "Which option identifies the key principle involved in distance-time graph?",
+      "options": [
+        "force",
+        "acceleration",
+        "speed",
+        "momentum"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The slope of a distance-time graph represents speed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-29",
+      "sourceRow": 30,
+      "question": "Which option identifies the key principle involved in velocity-time graph?",
+      "options": [
+        "displacement",
+        "mass",
+        "speed",
+        "acceleration"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The area under a velocity-time graph represents displacement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-30",
+      "sourceRow": 31,
+      "question": "Which option identifies the key principle involved in circular motion?",
+      "options": [
+        "its acceleration is always zero",
+        "its mass changes",
+        "direction changes",
+        "its speed must increase"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object moving in a circle at constant speed has changing velocity because its direction changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "circular motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-31",
+      "sourceRow": 32,
+      "question": "When explaining distance, which statement should be included?",
+      "options": [
+        "velocity",
+        "distance",
+        "acceleration",
+        "displacement"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Distance is the total length of the actual path travelled by an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-32",
+      "sourceRow": 33,
+      "question": "When explaining displacement, which statement should be included?",
+      "options": [
+        "time",
+        "speed",
+        "displacement",
+        "distance travelled"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Displacement is the shortest directed change in position from initial to final point."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-33",
+      "sourceRow": 34,
+      "question": "When explaining speed, which statement should be included?",
+      "options": [
+        "displacement per unit time",
+        "distance per unit time",
+        "change in velocity per unit time",
+        "force per unit mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Speed is distance travelled per unit time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-34",
+      "sourceRow": 35,
+      "question": "When explaining velocity, which statement should be included?",
+      "options": [
+        "force per unit area",
+        "displacement per unit time",
+        "distance per unit time only",
+        "mass per unit volume"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Velocity is displacement per unit time and has direction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-35",
+      "sourceRow": 36,
+      "question": "When explaining acceleration, which statement should be included?",
+      "options": [
+        "rate of change of velocity",
+        "distance divided by mass",
+        "change in position only",
+        "velocity multiplied by time"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Acceleration is the rate of change of velocity with time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-36",
+      "sourceRow": 37,
+      "question": "When explaining uniform motion, which statement should be included?",
+      "options": [
+        "equal distances in equal time intervals",
+        "unequal distances in equal intervals",
+        "constant acceleration only",
+        "zero displacement at all times"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object has uniform motion when it covers equal distances in equal intervals of time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-37",
+      "sourceRow": 38,
+      "question": "When explaining uniform acceleration, which statement should be included?",
+      "options": [
+        "zero velocity always",
+        "equal velocity changes in equal time intervals",
+        "equal distances in all intervals",
+        "constant position"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Uniform acceleration means velocity changes by equal amounts in equal time intervals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-38",
+      "sourceRow": 39,
+      "question": "When explaining distance-time graph, which statement should be included?",
+      "options": [
+        "acceleration",
+        "force",
+        "momentum",
+        "speed"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The slope of a distance-time graph represents speed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-39",
+      "sourceRow": 40,
+      "question": "When explaining velocity-time graph, which statement should be included?",
+      "options": [
+        "acceleration",
+        "speed",
+        "displacement",
+        "mass"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The area under a velocity-time graph represents displacement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-40",
+      "sourceRow": 41,
+      "question": "When explaining circular motion, which statement should be included?",
+      "options": [
+        "its acceleration is always zero",
+        "its speed must increase",
+        "its mass changes",
+        "direction changes"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object moving in a circle at constant speed has changing velocity because its direction changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "circular motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-41",
+      "sourceRow": 42,
+      "question": "Which description best distinguishes distance from related ideas?",
+      "options": [
+        "velocity",
+        "acceleration",
+        "distance",
+        "displacement"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Distance is the total length of the actual path travelled by an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-42",
+      "sourceRow": 43,
+      "question": "Which description best distinguishes displacement from related ideas?",
+      "options": [
+        "distance travelled",
+        "displacement",
+        "time",
+        "speed"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Displacement is the shortest directed change in position from initial to final point."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-43",
+      "sourceRow": 44,
+      "question": "Which description best distinguishes speed from related ideas?",
+      "options": [
+        "force per unit mass",
+        "change in velocity per unit time",
+        "displacement per unit time",
+        "distance per unit time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Speed is distance travelled per unit time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-44",
+      "sourceRow": 45,
+      "question": "Which description best distinguishes velocity from related ideas?",
+      "options": [
+        "distance per unit time only",
+        "force per unit area",
+        "displacement per unit time",
+        "mass per unit volume"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Velocity is displacement per unit time and has direction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-45",
+      "sourceRow": 46,
+      "question": "Which description best distinguishes acceleration from related ideas?",
+      "options": [
+        "change in position only",
+        "rate of change of velocity",
+        "velocity multiplied by time",
+        "distance divided by mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Acceleration is the rate of change of velocity with time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-46",
+      "sourceRow": 47,
+      "question": "Which description best distinguishes uniform motion from related ideas?",
+      "options": [
+        "unequal distances in equal intervals",
+        "constant acceleration only",
+        "zero displacement at all times",
+        "equal distances in equal time intervals"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object has uniform motion when it covers equal distances in equal intervals of time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-47",
+      "sourceRow": 48,
+      "question": "Which description best distinguishes uniform acceleration from related ideas?",
+      "options": [
+        "equal distances in all intervals",
+        "zero velocity always",
+        "constant position",
+        "equal velocity changes in equal time intervals"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Uniform acceleration means velocity changes by equal amounts in equal time intervals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-48",
+      "sourceRow": 49,
+      "question": "Which description best distinguishes distance-time graph from related ideas?",
+      "options": [
+        "speed",
+        "acceleration",
+        "momentum",
+        "force"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The slope of a distance-time graph represents speed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-49",
+      "sourceRow": 50,
+      "question": "Which description best distinguishes velocity-time graph from related ideas?",
+      "options": [
+        "acceleration",
+        "displacement",
+        "speed",
+        "mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The area under a velocity-time graph represents displacement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-50",
+      "sourceRow": 51,
+      "question": "Which description best distinguishes circular motion from related ideas?",
+      "options": [
+        "its acceleration is always zero",
+        "direction changes",
+        "its speed must increase",
+        "its mass changes"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object moving in a circle at constant speed has changing velocity because its direction changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "circular motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-51",
+      "sourceRow": 52,
+      "question": "Which statement about distance is correct?",
+      "options": [
+        "displacement",
+        "acceleration",
+        "distance",
+        "velocity"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Distance is the total length of the actual path travelled by an object."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-52",
+      "sourceRow": 53,
+      "question": "Which statement about displacement is correct?",
+      "options": [
+        "displacement",
+        "time",
+        "distance travelled",
+        "speed"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Displacement is the shortest directed change in position from initial to final point."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "kinematics"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-53",
+      "sourceRow": 54,
+      "question": "Which statement about speed is correct?",
+      "options": [
+        "displacement per unit time",
+        "distance per unit time",
+        "change in velocity per unit time",
+        "force per unit mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Speed is distance travelled per unit time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-54",
+      "sourceRow": 55,
+      "question": "Which statement about velocity is correct?",
+      "options": [
+        "mass per unit volume",
+        "force per unit area",
+        "displacement per unit time",
+        "distance per unit time only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Velocity is displacement per unit time and has direction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-55",
+      "sourceRow": 56,
+      "question": "Which statement about acceleration is correct?",
+      "options": [
+        "change in position only",
+        "rate of change of velocity",
+        "velocity multiplied by time",
+        "distance divided by mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Acceleration is the rate of change of velocity with time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion quantities"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-56",
+      "sourceRow": 57,
+      "question": "Which statement about uniform motion is correct?",
+      "options": [
+        "equal distances in equal time intervals",
+        "unequal distances in equal intervals",
+        "constant acceleration only",
+        "zero displacement at all times"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object has uniform motion when it covers equal distances in equal intervals of time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-57",
+      "sourceRow": 58,
+      "question": "Which statement about uniform acceleration is correct?",
+      "options": [
+        "equal distances in all intervals",
+        "constant position",
+        "zero velocity always",
+        "equal velocity changes in equal time intervals"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Uniform acceleration means velocity changes by equal amounts in equal time intervals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-58",
+      "sourceRow": 59,
+      "question": "Which statement about distance-time graph is correct?",
+      "options": [
+        "acceleration",
+        "speed",
+        "momentum",
+        "force"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The slope of a distance-time graph represents speed."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-59",
+      "sourceRow": 60,
+      "question": "Which statement about velocity-time graph is correct?",
+      "options": [
+        "mass",
+        "displacement",
+        "speed",
+        "acceleration"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The area under a velocity-time graph represents displacement."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "graphs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-motion-60",
+      "sourceRow": 61,
+      "question": "Which statement about circular motion is correct?",
+      "options": [
+        "its speed must increase",
+        "its mass changes",
+        "its acceleration is always zero",
+        "direction changes"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An object moving in a circle at constant speed has changing velocity because its direction changes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "circular motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

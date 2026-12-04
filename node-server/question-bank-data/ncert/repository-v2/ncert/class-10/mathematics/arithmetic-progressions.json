@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:03.575Z",
+  "classification": {
+    "class": "Class 10",
+    "subject": "Mathematics",
+    "topic": "Arithmetic Progressions"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 10/Mathematics/Arithmetic Progressions/Arithmetic Progressions.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-1",
+      "sourceRow": 2,
+      "question": "The common difference of 5, 9, 13, 17, ... is:",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Each term increases by 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common difference"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-2",
+      "sourceRow": 3,
+      "question": "Choose the correct result for this mathematical prompt: The common difference of 5, 9, 13, 17, ... is:",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Each term increases by 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common difference"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-3",
+      "sourceRow": 4,
+      "question": "Solve the following and select the correct answer: The common difference of 5, 9, 13, 17, ... is:",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Each term increases by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common difference"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-4",
+      "sourceRow": 5,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The common difference of 5, 9, 13, 17, ... is:",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Each term increases by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common difference"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-5",
+      "sourceRow": 6,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The common difference of 5, 9, 13, 17, ... is:",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Each term increases by 4."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common difference"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-6",
+      "sourceRow": 7,
+      "question": "Select the correct mathematical conclusion: The common difference of 5, 9, 13, 17, ... is:",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Each term increases by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common difference"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-7",
+      "sourceRow": 8,
+      "question": "The nth term of an AP is:",
+      "options": [
+        "a+(n−1)d",
+        "n(a+d)",
+        "a+nd",
+        "ad+n"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The nth term is a+(n−1)d."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-8",
+      "sourceRow": 9,
+      "question": "Choose the correct result for this mathematical prompt: The nth term of an AP is:",
+      "options": [
+        "a+nd",
+        "a+(n−1)d",
+        "n(a+d)",
+        "ad+n"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The nth term is a+(n−1)d."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-9",
+      "sourceRow": 10,
+      "question": "Solve the following and select the correct answer: The nth term of an AP is:",
+      "options": [
+        "a+nd",
+        "ad+n",
+        "a+(n−1)d",
+        "n(a+d)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The nth term is a+(n−1)d."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-10",
+      "sourceRow": 11,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The nth term of an AP is:",
+      "options": [
+        "a+(n−1)d",
+        "ad+n",
+        "a+nd",
+        "n(a+d)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The nth term is a+(n−1)d."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-11",
+      "sourceRow": 12,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The nth term of an AP is:",
+      "options": [
+        "a+nd",
+        "a+(n−1)d",
+        "n(a+d)",
+        "ad+n"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The nth term is a+(n−1)d."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-12",
+      "sourceRow": 13,
+      "question": "Select the correct mathematical conclusion: The nth term of an AP is:",
+      "options": [
+        "ad+n",
+        "a+nd",
+        "a+(n−1)d",
+        "n(a+d)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The nth term is a+(n−1)d."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-13",
+      "sourceRow": 14,
+      "question": "The 10th term of 2, 5, 8, 11, ... is:",
+      "options": [
+        "26",
+        "32",
+        "27",
+        "29"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a₁₀=2+9×3=29."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-14",
+      "sourceRow": 15,
+      "question": "Choose the correct result for this mathematical prompt: The 10th term of 2, 5, 8, 11, ... is:",
+      "options": [
+        "29",
+        "26",
+        "32",
+        "27"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a₁₀=2+9×3=29."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-15",
+      "sourceRow": 16,
+      "question": "Solve the following and select the correct answer: The 10th term of 2, 5, 8, 11, ... is:",
+      "options": [
+        "32",
+        "29",
+        "26",
+        "27"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a₁₀=2+9×3=29."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-16",
+      "sourceRow": 17,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The 10th term of 2, 5, 8, 11, ... is:",
+      "options": [
+        "27",
+        "26",
+        "29",
+        "32"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a₁₀=2+9×3=29."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-17",
+      "sourceRow": 18,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The 10th term of 2, 5, 8, 11, ... is:",
+      "options": [
+        "27",
+        "29",
+        "26",
+        "32"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a₁₀=2+9×3=29."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-18",
+      "sourceRow": 19,
+      "question": "Select the correct mathematical conclusion: The 10th term of 2, 5, 8, 11, ... is:",
+      "options": [
+        "27",
+        "32",
+        "26",
+        "29"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a₁₀=2+9×3=29."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-19",
+      "sourceRow": 20,
+      "question": "The sum of the first n terms of an AP is:",
+      "options": [
+        "n(a+d)",
+        "n/2[2a+(n−1)d]",
+        "a+(n−1)d",
+        "nd/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The standard sum formula is n/2[2a+(n−1)d]."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum of AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-20",
+      "sourceRow": 21,
+      "question": "Choose the correct result for this mathematical prompt: The sum of the first n terms of an AP is:",
+      "options": [
+        "a+(n−1)d",
+        "n(a+d)",
+        "nd/2",
+        "n/2[2a+(n−1)d]"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The standard sum formula is n/2[2a+(n−1)d]."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum of AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-21",
+      "sourceRow": 22,
+      "question": "Solve the following and select the correct answer: The sum of the first n terms of an AP is:",
+      "options": [
+        "n(a+d)",
+        "n/2[2a+(n−1)d]",
+        "a+(n−1)d",
+        "nd/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The standard sum formula is n/2[2a+(n−1)d]."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum of AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-22",
+      "sourceRow": 23,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The sum of the first n terms of an AP is:",
+      "options": [
+        "n(a+d)",
+        "a+(n−1)d",
+        "nd/2",
+        "n/2[2a+(n−1)d]"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The standard sum formula is n/2[2a+(n−1)d]."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum of AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-23",
+      "sourceRow": 24,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The sum of the first n terms of an AP is:",
+      "options": [
+        "n/2[2a+(n−1)d]",
+        "n(a+d)",
+        "nd/2",
+        "a+(n−1)d"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The standard sum formula is n/2[2a+(n−1)d]."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum of AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-24",
+      "sourceRow": 25,
+      "question": "Select the correct mathematical conclusion: The sum of the first n terms of an AP is:",
+      "options": [
+        "n/2[2a+(n−1)d]",
+        "n(a+d)",
+        "a+(n−1)d",
+        "nd/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The standard sum formula is n/2[2a+(n−1)d]."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum of AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-25",
+      "sourceRow": 26,
+      "question": "If a=7 and d=0, the AP is:",
+      "options": [
+        "Strictly decreasing",
+        "Constant",
+        "Strictly increasing",
+        "Alternating"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A zero common difference makes every term equal to 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Constant AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-26",
+      "sourceRow": 27,
+      "question": "Choose the correct result for this mathematical prompt: If a=7 and d=0, the AP is:",
+      "options": [
+        "Strictly decreasing",
+        "Strictly increasing",
+        "Alternating",
+        "Constant"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A zero common difference makes every term equal to 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Constant AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-27",
+      "sourceRow": 28,
+      "question": "Solve the following and select the correct answer: If a=7 and d=0, the AP is:",
+      "options": [
+        "Strictly decreasing",
+        "Alternating",
+        "Strictly increasing",
+        "Constant"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A zero common difference makes every term equal to 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Constant AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-28",
+      "sourceRow": 29,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If a=7 and d=0, the AP is:",
+      "options": [
+        "Strictly increasing",
+        "Strictly decreasing",
+        "Constant",
+        "Alternating"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A zero common difference makes every term equal to 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Constant AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-29",
+      "sourceRow": 30,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If a=7 and d=0, the AP is:",
+      "options": [
+        "Strictly decreasing",
+        "Constant",
+        "Alternating",
+        "Strictly increasing"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A zero common difference makes every term equal to 7."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Constant AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-30",
+      "sourceRow": 31,
+      "question": "Select the correct mathematical conclusion: If a=7 and d=0, the AP is:",
+      "options": [
+        "Strictly decreasing",
+        "Constant",
+        "Strictly increasing",
+        "Alternating"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A zero common difference makes every term equal to 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Constant AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-31",
+      "sourceRow": 32,
+      "question": "Which sequence is an AP?",
+      "options": [
+        "1, 2, 4, 7",
+        "5, 10, 20, 40",
+        "2, 4, 8, 16",
+        "3, 7, 11, 15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The second sequence has a constant difference of 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Identifying AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-32",
+      "sourceRow": 33,
+      "question": "Choose the correct result for this mathematical prompt: Which sequence is an AP?",
+      "options": [
+        "2, 4, 8, 16",
+        "5, 10, 20, 40",
+        "1, 2, 4, 7",
+        "3, 7, 11, 15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The second sequence has a constant difference of 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Identifying AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-33",
+      "sourceRow": 34,
+      "question": "Solve the following and select the correct answer: Which sequence is an AP?",
+      "options": [
+        "3, 7, 11, 15",
+        "2, 4, 8, 16",
+        "5, 10, 20, 40",
+        "1, 2, 4, 7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The second sequence has a constant difference of 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Identifying AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-34",
+      "sourceRow": 35,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? Which sequence is an AP?",
+      "options": [
+        "5, 10, 20, 40",
+        "1, 2, 4, 7",
+        "3, 7, 11, 15",
+        "2, 4, 8, 16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The second sequence has a constant difference of 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Identifying AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-35",
+      "sourceRow": 36,
+      "question": "A learner is checking this result. Which answer is mathematically valid? Which sequence is an AP?",
+      "options": [
+        "3, 7, 11, 15",
+        "1, 2, 4, 7",
+        "2, 4, 8, 16",
+        "5, 10, 20, 40"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The second sequence has a constant difference of 4."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Identifying AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-36",
+      "sourceRow": 37,
+      "question": "Select the correct mathematical conclusion: Which sequence is an AP?",
+      "options": [
+        "3, 7, 11, 15",
+        "1, 2, 4, 7",
+        "2, 4, 8, 16",
+        "5, 10, 20, 40"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The second sequence has a constant difference of 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Identifying AP"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-37",
+      "sourceRow": 38,
+      "question": "If the nth term is 4n+1, the first term is:",
+      "options": [
+        "1",
+        "5",
+        "8",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For n=1, the term is 4(1)+1=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-38",
+      "sourceRow": 39,
+      "question": "Choose the correct result for this mathematical prompt: If the nth term is 4n+1, the first term is:",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For n=1, the term is 4(1)+1=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-39",
+      "sourceRow": 40,
+      "question": "Solve the following and select the correct answer: If the nth term is 4n+1, the first term is:",
+      "options": [
+        "1",
+        "5",
+        "4",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For n=1, the term is 4(1)+1=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-40",
+      "sourceRow": 41,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If the nth term is 4n+1, the first term is:",
+      "options": [
+        "1",
+        "8",
+        "5",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For n=1, the term is 4(1)+1=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-41",
+      "sourceRow": 42,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If the nth term is 4n+1, the first term is:",
+      "options": [
+        "5",
+        "8",
+        "1",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For n=1, the term is 4(1)+1=5."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-42",
+      "sourceRow": 43,
+      "question": "Select the correct mathematical conclusion: If the nth term is 4n+1, the first term is:",
+      "options": [
+        "8",
+        "5",
+        "1",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For n=1, the term is 4(1)+1=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Nth term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-43",
+      "sourceRow": 44,
+      "question": "The arithmetic mean between 8 and 14 is:",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The arithmetic mean is (8+14)/2=11."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-44",
+      "sourceRow": 45,
+      "question": "Choose the correct result for this mathematical prompt: The arithmetic mean between 8 and 14 is:",
+      "options": [
+        "13",
+        "10",
+        "12",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The arithmetic mean is (8+14)/2=11."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-45",
+      "sourceRow": 46,
+      "question": "Solve the following and select the correct answer: The arithmetic mean between 8 and 14 is:",
+      "options": [
+        "10",
+        "13",
+        "11",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The arithmetic mean is (8+14)/2=11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-46",
+      "sourceRow": 47,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The arithmetic mean between 8 and 14 is:",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The arithmetic mean is (8+14)/2=11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-47",
+      "sourceRow": 48,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The arithmetic mean between 8 and 14 is:",
+      "options": [
+        "13",
+        "12",
+        "11",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The arithmetic mean is (8+14)/2=11."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-48",
+      "sourceRow": 49,
+      "question": "Select the correct mathematical conclusion: The arithmetic mean between 8 and 14 is:",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The arithmetic mean is (8+14)/2=11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Arithmetic mean"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-49",
+      "sourceRow": 50,
+      "question": "If the 3rd term is 11 and common difference is 4, the first term is:",
+      "options": [
+        "7",
+        "3",
+        "15",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a+2d=11, so a=11−8=3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding first term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-50",
+      "sourceRow": 51,
+      "question": "Choose the correct result for this mathematical prompt: If the 3rd term is 11 and common difference is 4, the first term is:",
+      "options": [
+        "7",
+        "15",
+        "11",
+        "3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a+2d=11, so a=11−8=3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding first term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-51",
+      "sourceRow": 52,
+      "question": "Solve the following and select the correct answer: If the 3rd term is 11 and common difference is 4, the first term is:",
+      "options": [
+        "15",
+        "7",
+        "3",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a+2d=11, so a=11−8=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding first term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-52",
+      "sourceRow": 53,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If the 3rd term is 11 and common difference is 4, the first term is:",
+      "options": [
+        "11",
+        "3",
+        "15",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a+2d=11, so a=11−8=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding first term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-53",
+      "sourceRow": 54,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If the 3rd term is 11 and common difference is 4, the first term is:",
+      "options": [
+        "11",
+        "3",
+        "7",
+        "15"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a+2d=11, so a=11−8=3."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding first term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-54",
+      "sourceRow": 55,
+      "question": "Select the correct mathematical conclusion: If the 3rd term is 11 and common difference is 4, the first term is:",
+      "options": [
+        "11",
+        "3",
+        "15",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "a+2d=11, so a=11−8=3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding first term"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-55",
+      "sourceRow": 56,
+      "question": "The sum of the first 5 positive even integers is:",
+      "options": [
+        "25",
+        "20",
+        "30",
+        "35"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-56",
+      "sourceRow": 57,
+      "question": "Choose the correct result for this mathematical prompt: The sum of the first 5 positive even integers is:",
+      "options": [
+        "20",
+        "30",
+        "25",
+        "35"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "2+4+6+8+10=30."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-57",
+      "sourceRow": 58,
+      "question": "Solve the following and select the correct answer: The sum of the first 5 positive even integers is:",
+      "options": [
+        "35",
+        "30",
+        "20",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "2+4+6+8+10=30."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-58",
+      "sourceRow": 59,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The sum of the first 5 positive even integers is:",
+      "options": [
+        "35",
+        "30",
+        "25",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "2+4+6+8+10=30."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-59",
+      "sourceRow": 60,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The sum of the first 5 positive even integers is:",
+      "options": [
+        "25",
+        "35",
+        "20",
+        "30"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "2+4+6+8+10=30."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-arithmetic-progressions-60",
+      "sourceRow": 61,
+      "question": "Select the correct mathematical conclusion: The sum of the first 5 positive even integers is:",
+      "options": [
+        "20",
+        "30",
+        "25",
+        "35"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "2+4+6+8+10=30."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sum"
+      ],
+      "resource": "Class 10 Mathematics – Arithmetic Progressions",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    }
+  ]
+}

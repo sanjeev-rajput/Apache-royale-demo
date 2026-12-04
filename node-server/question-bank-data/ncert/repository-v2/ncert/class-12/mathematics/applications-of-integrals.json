@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.326Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Applications of Integrals"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Applications of Integrals/Applications of Integrals.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-1",
+      "sourceRow": 2,
+      "question": "The area under y=f(x) above the x-axis from a to b is…",
+      "options": [
+        "∫ₐᵇ f(x)dx",
+        "∫ f'(x)dx only",
+        "f'(b)−f'(a)",
+        "the maximum of f"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For a non-negative function, the definite integral gives the area.",
+        "correct": "For a non-negative function, the definite integral gives the area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. The area under y=f(x) above the x-axis from a to b is…",
+      "options": [
+        "the maximum of f",
+        "f'(b)−f'(a)",
+        "∫ f'(x)dx only",
+        "∫ₐᵇ f(x)dx"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For a non-negative function, the definite integral gives the area.",
+        "correct": "For a non-negative function, the definite integral gives the area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? The area under y=f(x) above the x-axis from a to b is…",
+      "options": [
+        "the maximum of f",
+        "∫ₐᵇ f(x)dx",
+        "f'(b)−f'(a)",
+        "∫ f'(x)dx only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For a non-negative function, the definite integral gives the area.",
+        "correct": "For a non-negative function, the definite integral gives the area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. The area under y=f(x) above the x-axis from a to b is…",
+      "options": [
+        "the maximum of f",
+        "∫ f'(x)dx only",
+        "∫ₐᵇ f(x)dx",
+        "f'(b)−f'(a)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For a non-negative function, the definite integral gives the area.",
+        "correct": "For a non-negative function, the definite integral gives the area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. The area under y=f(x) above the x-axis from a to b is…",
+      "options": [
+        "∫ f'(x)dx only",
+        "the maximum of f",
+        "f'(b)−f'(a)",
+        "∫ₐᵇ f(x)dx"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For a non-negative function, the definite integral gives the area.",
+        "correct": "For a non-negative function, the definite integral gives the area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? The area under y=f(x) above the x-axis from a to b is…",
+      "options": [
+        "the maximum of f",
+        "f'(b)−f'(a)",
+        "∫ₐᵇ f(x)dx",
+        "∫ f'(x)dx only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For a non-negative function, the definite integral gives the area.",
+        "correct": "For a non-negative function, the definite integral gives the area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-7",
+      "sourceRow": 8,
+      "question": "The area between y=f(x) and y=g(x), where f≥g, is…",
+      "options": [
+        "f(b)−g(a)",
+        "∫ₐᵇ [f(x)−g(x)]dx",
+        "∫ₐᵇ [f(x)+g(x)]dx",
+        "the product of their slopes"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Area between curves is upper function minus lower function.",
+        "correct": "Area between curves is upper function minus lower function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. The area between y=f(x) and y=g(x), where f≥g, is…",
+      "options": [
+        "∫ₐᵇ [f(x)+g(x)]dx",
+        "∫ₐᵇ [f(x)−g(x)]dx",
+        "f(b)−g(a)",
+        "the product of their slopes"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Area between curves is upper function minus lower function.",
+        "correct": "Area between curves is upper function minus lower function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? The area between y=f(x) and y=g(x), where f≥g, is…",
+      "options": [
+        "∫ₐᵇ [f(x)−g(x)]dx",
+        "the product of their slopes",
+        "∫ₐᵇ [f(x)+g(x)]dx",
+        "f(b)−g(a)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Area between curves is upper function minus lower function.",
+        "correct": "Area between curves is upper function minus lower function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. The area between y=f(x) and y=g(x), where f≥g, is…",
+      "options": [
+        "∫ₐᵇ [f(x)+g(x)]dx",
+        "the product of their slopes",
+        "∫ₐᵇ [f(x)−g(x)]dx",
+        "f(b)−g(a)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Area between curves is upper function minus lower function.",
+        "correct": "Area between curves is upper function minus lower function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. The area between y=f(x) and y=g(x), where f≥g, is…",
+      "options": [
+        "the product of their slopes",
+        "f(b)−g(a)",
+        "∫ₐᵇ [f(x)+g(x)]dx",
+        "∫ₐᵇ [f(x)−g(x)]dx"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Area between curves is upper function minus lower function.",
+        "correct": "Area between curves is upper function minus lower function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? The area between y=f(x) and y=g(x), where f≥g, is…",
+      "options": [
+        "∫ₐᵇ [f(x)+g(x)]dx",
+        "∫ₐᵇ [f(x)−g(x)]dx",
+        "the product of their slopes",
+        "f(b)−g(a)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Area between curves is upper function minus lower function.",
+        "correct": "Area between curves is upper function minus lower function."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-13",
+      "sourceRow": 14,
+      "question": "The area under y=x from x=0 to x=2 is…",
+      "options": [
+        "2 square units",
+        "8 square units",
+        "4 square units",
+        "1 square unit"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The triangular area is one-half×2×2=2.",
+        "correct": "The triangular area is one-half×2×2=2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. The area under y=x from x=0 to x=2 is…",
+      "options": [
+        "2 square units",
+        "1 square unit",
+        "4 square units",
+        "8 square units"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The triangular area is one-half×2×2=2.",
+        "correct": "The triangular area is one-half×2×2=2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The area under y=x from x=0 to x=2 is…",
+      "options": [
+        "1 square unit",
+        "4 square units",
+        "2 square units",
+        "8 square units"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The triangular area is one-half×2×2=2.",
+        "correct": "The triangular area is one-half×2×2=2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. The area under y=x from x=0 to x=2 is…",
+      "options": [
+        "4 square units",
+        "2 square units",
+        "8 square units",
+        "1 square unit"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The triangular area is one-half×2×2=2.",
+        "correct": "The triangular area is one-half×2×2=2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. The area under y=x from x=0 to x=2 is…",
+      "options": [
+        "8 square units",
+        "2 square units",
+        "4 square units",
+        "1 square unit"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The triangular area is one-half×2×2=2.",
+        "correct": "The triangular area is one-half×2×2=2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The area under y=x from x=0 to x=2 is…",
+      "options": [
+        "8 square units",
+        "1 square unit",
+        "2 square units",
+        "4 square units"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The triangular area is one-half×2×2=2.",
+        "correct": "The triangular area is one-half×2×2=2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-19",
+      "sourceRow": 20,
+      "question": "The area enclosed by y=x² and y=0 from x=0 to x=1 is…",
+      "options": [
+        "2/3 square unit",
+        "1/3 square unit",
+        "1/2 square unit",
+        "1 square unit"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Integrate x² from 0 to 1 to obtain 1/3.",
+        "correct": "Integrate x² from 0 to 1 to obtain 1/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. The area enclosed by y=x² and y=0 from x=0 to x=1 is…",
+      "options": [
+        "1 square unit",
+        "1/2 square unit",
+        "2/3 square unit",
+        "1/3 square unit"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Integrate x² from 0 to 1 to obtain 1/3.",
+        "correct": "Integrate x² from 0 to 1 to obtain 1/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? The area enclosed by y=x² and y=0 from x=0 to x=1 is…",
+      "options": [
+        "1 square unit",
+        "1/2 square unit",
+        "1/3 square unit",
+        "2/3 square unit"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate x² from 0 to 1 to obtain 1/3.",
+        "correct": "Integrate x² from 0 to 1 to obtain 1/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. The area enclosed by y=x² and y=0 from x=0 to x=1 is…",
+      "options": [
+        "1 square unit",
+        "1/2 square unit",
+        "1/3 square unit",
+        "2/3 square unit"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate x² from 0 to 1 to obtain 1/3.",
+        "correct": "Integrate x² from 0 to 1 to obtain 1/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. The area enclosed by y=x² and y=0 from x=0 to x=1 is…",
+      "options": [
+        "1/2 square unit",
+        "1/3 square unit",
+        "1 square unit",
+        "2/3 square unit"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Integrate x² from 0 to 1 to obtain 1/3.",
+        "correct": "Integrate x² from 0 to 1 to obtain 1/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? The area enclosed by y=x² and y=0 from x=0 to x=1 is…",
+      "options": [
+        "2/3 square unit",
+        "1 square unit",
+        "1/3 square unit",
+        "1/2 square unit"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate x² from 0 to 1 to obtain 1/3.",
+        "correct": "Integrate x² from 0 to 1 to obtain 1/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-25",
+      "sourceRow": 26,
+      "question": "When integrating with respect to y, a horizontal strip has area element…",
+      "options": [
+        "(top y − bottom y)dx",
+        "xy dx",
+        "(right x − left x)dy",
+        "f'(x)dy"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Horizontal strips use horizontal width multiplied by dy.",
+        "correct": "Horizontal strips use horizontal width multiplied by dy."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. When integrating with respect to y, a horizontal strip has area element…",
+      "options": [
+        "f'(x)dy",
+        "(top y − bottom y)dx",
+        "xy dx",
+        "(right x − left x)dy"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Horizontal strips use horizontal width multiplied by dy.",
+        "correct": "Horizontal strips use horizontal width multiplied by dy."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? When integrating with respect to y, a horizontal strip has area element…",
+      "options": [
+        "f'(x)dy",
+        "(right x − left x)dy",
+        "xy dx",
+        "(top y − bottom y)dx"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Horizontal strips use horizontal width multiplied by dy.",
+        "correct": "Horizontal strips use horizontal width multiplied by dy."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. When integrating with respect to y, a horizontal strip has area element…",
+      "options": [
+        "xy dx",
+        "(top y − bottom y)dx",
+        "f'(x)dy",
+        "(right x − left x)dy"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Horizontal strips use horizontal width multiplied by dy.",
+        "correct": "Horizontal strips use horizontal width multiplied by dy."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. When integrating with respect to y, a horizontal strip has area element…",
+      "options": [
+        "(right x − left x)dy",
+        "(top y − bottom y)dx",
+        "f'(x)dy",
+        "xy dx"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Horizontal strips use horizontal width multiplied by dy.",
+        "correct": "Horizontal strips use horizontal width multiplied by dy."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? When integrating with respect to y, a horizontal strip has area element…",
+      "options": [
+        "(right x − left x)dy",
+        "xy dx",
+        "(top y − bottom y)dx",
+        "f'(x)dy"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Horizontal strips use horizontal width multiplied by dy.",
+        "correct": "Horizontal strips use horizontal width multiplied by dy."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-31",
+      "sourceRow": 32,
+      "question": "The area under a curve may be evaluated using…",
+      "options": [
+        "only differentiation",
+        "vertical or horizontal strips",
+        "only limits of sequences",
+        "only matrix inverse"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Choose strips that simplify the boundary expressions.",
+        "correct": "Choose strips that simplify the boundary expressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. The area under a curve may be evaluated using…",
+      "options": [
+        "only differentiation",
+        "only limits of sequences",
+        "vertical or horizontal strips",
+        "only matrix inverse"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Choose strips that simplify the boundary expressions.",
+        "correct": "Choose strips that simplify the boundary expressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The area under a curve may be evaluated using…",
+      "options": [
+        "only differentiation",
+        "only limits of sequences",
+        "vertical or horizontal strips",
+        "only matrix inverse"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Choose strips that simplify the boundary expressions.",
+        "correct": "Choose strips that simplify the boundary expressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. The area under a curve may be evaluated using…",
+      "options": [
+        "only matrix inverse",
+        "only differentiation",
+        "vertical or horizontal strips",
+        "only limits of sequences"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Choose strips that simplify the boundary expressions.",
+        "correct": "Choose strips that simplify the boundary expressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. The area under a curve may be evaluated using…",
+      "options": [
+        "only differentiation",
+        "vertical or horizontal strips",
+        "only matrix inverse",
+        "only limits of sequences"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Choose strips that simplify the boundary expressions.",
+        "correct": "Choose strips that simplify the boundary expressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The area under a curve may be evaluated using…",
+      "options": [
+        "vertical or horizontal strips",
+        "only limits of sequences",
+        "only differentiation",
+        "only matrix inverse"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Choose strips that simplify the boundary expressions.",
+        "correct": "Choose strips that simplify the boundary expressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-37",
+      "sourceRow": 38,
+      "question": "The area between y=x and y=x² on [0,1] is…",
+      "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6.",
+        "correct": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. The area between y=x and y=x² on [0,1] is…",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6.",
+        "correct": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? The area between y=x and y=x² on [0,1] is…",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6.",
+        "correct": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. The area between y=x and y=x² on [0,1] is…",
+      "options": [
+        "1/3",
+        "1/6",
+        "2/3",
+        "1/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6.",
+        "correct": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. The area between y=x and y=x² on [0,1] is…",
+      "options": [
+        "2/3",
+        "1/3",
+        "1/6",
+        "1/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6.",
+        "correct": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? The area between y=x and y=x² on [0,1] is…",
+      "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6.",
+        "correct": "Integrate x−x² from 0 to 1: 1/2−1/3=1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-43",
+      "sourceRow": 44,
+      "question": "The area bounded by x=0, y=0 and x+y=2 in the first quadrant is…",
+      "options": [
+        "1 square unit",
+        "8 square units",
+        "2 square units",
+        "4 square units"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The region is a right triangle with legs 2 and 2.",
+        "correct": "The region is a right triangle with legs 2 and 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. The area bounded by x=0, y=0 and x+y=2 in the first quadrant is…",
+      "options": [
+        "4 square units",
+        "1 square unit",
+        "8 square units",
+        "2 square units"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The region is a right triangle with legs 2 and 2.",
+        "correct": "The region is a right triangle with legs 2 and 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? The area bounded by x=0, y=0 and x+y=2 in the first quadrant is…",
+      "options": [
+        "4 square units",
+        "2 square units",
+        "8 square units",
+        "1 square unit"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The region is a right triangle with legs 2 and 2.",
+        "correct": "The region is a right triangle with legs 2 and 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. The area bounded by x=0, y=0 and x+y=2 in the first quadrant is…",
+      "options": [
+        "8 square units",
+        "1 square unit",
+        "2 square units",
+        "4 square units"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The region is a right triangle with legs 2 and 2.",
+        "correct": "The region is a right triangle with legs 2 and 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. The area bounded by x=0, y=0 and x+y=2 in the first quadrant is…",
+      "options": [
+        "4 square units",
+        "2 square units",
+        "1 square unit",
+        "8 square units"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The region is a right triangle with legs 2 and 2.",
+        "correct": "The region is a right triangle with legs 2 and 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? The area bounded by x=0, y=0 and x+y=2 in the first quadrant is…",
+      "options": [
+        "4 square units",
+        "1 square unit",
+        "2 square units",
+        "8 square units"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The region is a right triangle with legs 2 and 2.",
+        "correct": "The region is a right triangle with legs 2 and 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-49",
+      "sourceRow": 50,
+      "question": "For a curve below the x-axis, the definite integral gives…",
+      "options": [
+        "positive area automatically",
+        "the curve length",
+        "zero always",
+        "negative signed area"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The integral accounts for sign; geometric area uses absolute value.",
+        "correct": "The integral accounts for sign; geometric area uses absolute value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. For a curve below the x-axis, the definite integral gives…",
+      "options": [
+        "zero always",
+        "negative signed area",
+        "the curve length",
+        "positive area automatically"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The integral accounts for sign; geometric area uses absolute value.",
+        "correct": "The integral accounts for sign; geometric area uses absolute value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? For a curve below the x-axis, the definite integral gives…",
+      "options": [
+        "negative signed area",
+        "the curve length",
+        "zero always",
+        "positive area automatically"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The integral accounts for sign; geometric area uses absolute value.",
+        "correct": "The integral accounts for sign; geometric area uses absolute value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. For a curve below the x-axis, the definite integral gives…",
+      "options": [
+        "negative signed area",
+        "the curve length",
+        "zero always",
+        "positive area automatically"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The integral accounts for sign; geometric area uses absolute value.",
+        "correct": "The integral accounts for sign; geometric area uses absolute value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. For a curve below the x-axis, the definite integral gives…",
+      "options": [
+        "the curve length",
+        "positive area automatically",
+        "negative signed area",
+        "zero always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The integral accounts for sign; geometric area uses absolute value.",
+        "correct": "The integral accounts for sign; geometric area uses absolute value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? For a curve below the x-axis, the definite integral gives…",
+      "options": [
+        "zero always",
+        "negative signed area",
+        "the curve length",
+        "positive area automatically"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The integral accounts for sign; geometric area uses absolute value.",
+        "correct": "The integral accounts for sign; geometric area uses absolute value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-55",
+      "sourceRow": 56,
+      "question": "The intersection points of two curves are found by…",
+      "options": [
+        "multiplying their y-values",
+        "adding their derivatives",
+        "integrating both without limits",
+        "equating their expressions"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "At intersections both curves have the same coordinates.",
+        "correct": "At intersections both curves have the same coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. The intersection points of two curves are found by…",
+      "options": [
+        "adding their derivatives",
+        "multiplying their y-values",
+        "integrating both without limits",
+        "equating their expressions"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "At intersections both curves have the same coordinates.",
+        "correct": "At intersections both curves have the same coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? The intersection points of two curves are found by…",
+      "options": [
+        "integrating both without limits",
+        "adding their derivatives",
+        "multiplying their y-values",
+        "equating their expressions"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "At intersections both curves have the same coordinates.",
+        "correct": "At intersections both curves have the same coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. The intersection points of two curves are found by…",
+      "options": [
+        "integrating both without limits",
+        "multiplying their y-values",
+        "equating their expressions",
+        "adding their derivatives"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "At intersections both curves have the same coordinates.",
+        "correct": "At intersections both curves have the same coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. The intersection points of two curves are found by…",
+      "options": [
+        "adding their derivatives",
+        "equating their expressions",
+        "integrating both without limits",
+        "multiplying their y-values"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "At intersections both curves have the same coordinates.",
+        "correct": "At intersections both curves have the same coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-applications-of-integrals-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? The intersection points of two curves are found by…",
+      "options": [
+        "integrating both without limits",
+        "equating their expressions",
+        "adding their derivatives",
+        "multiplying their y-values"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "At intersections both curves have the same coordinates.",
+        "correct": "At intersections both curves have the same coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Applications of Integrals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

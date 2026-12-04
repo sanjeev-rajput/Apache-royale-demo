@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.637Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Squares and Square Roots"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Squares and Square Roots/Squares and Square Roots.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-1",
+      "sourceRow": 2,
+      "question": "What is 17²?",
+      "options": [
+        "279",
+        "289",
+        "299",
+        "309"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Multiply 17 by 17.",
+        "correct": "17 × 17 = 289."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-2",
+      "sourceRow": 3,
+      "question": "What is √196?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the number whose square is 196.",
+        "correct": "14² = 196."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-3",
+      "sourceRow": 4,
+      "question": "Which of these is a perfect square?",
+      "options": [
+        "180",
+        "196",
+        "210",
+        "250"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check whether each number is the square of an integer.",
+        "correct": "196 = 14²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recognising perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-4",
+      "sourceRow": 5,
+      "question": "What is the smallest number by which 72 must be multiplied to make a perfect square?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Use prime factorisation and make every exponent even.",
+        "correct": "72 = 2³ × 3²; multiplying by 2 gives 2⁴ × 3²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-5",
+      "sourceRow": 6,
+      "question": "What is √0.81?",
+      "options": [
+        "0.09",
+        "0.9",
+        "9",
+        "90"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Find the positive number whose square is 0.81.",
+        "correct": "0.9 × 0.9 = 0.81."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots of decimals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-6",
+      "sourceRow": 7,
+      "question": "Which is the Pythagorean triple with 8 as one member?",
+      "options": [
+        "6, 8, 10",
+        "8, 10, 12",
+        "5, 8, 11",
+        "7, 8, 9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check whether the sum of the squares of the two smaller numbers equals the square of the largest.",
+        "correct": "6² + 8² = 10²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square number patterns"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-7",
+      "sourceRow": 8,
+      "question": "A square has area 225 cm². What is its perimeter?",
+      "options": [
+        "45 cm",
+        "50 cm",
+        "60 cm",
+        "75 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the side using the square root of the area, then multiply by 4.",
+        "correct": "Side = 15 cm; perimeter = 60 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots in geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-8",
+      "sourceRow": 9,
+      "question": "What is the unit digit of 43²?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The unit digit depends on the square of the unit digit 3.",
+        "correct": "3² = 9, so the unit digit is 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Patterns in squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-9",
+      "sourceRow": 10,
+      "question": "Between which two consecutive integers does √50 lie?",
+      "options": [
+        "5 and 6",
+        "6 and 7",
+        "7 and 8",
+        "8 and 9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Compare 50 with nearby perfect squares.",
+        "correct": "49 < 50 < 64, so √50 lies between 7 and 8."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-10",
+      "sourceRow": 11,
+      "question": "What is the least perfect square divisible by 6, 10 and 15?",
+      "options": [
+        "30",
+        "60",
+        "90",
+        "900"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Find the LCM, then make its prime exponents even.",
+        "correct": "LCM = 30 = 2 × 3 × 5; the least square multiple is 2²×3²×5² = 900."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "LCM and perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-11",
+      "sourceRow": 12,
+      "question": "Find 12².",
+      "options": [
+        "169",
+        "145",
+        "121",
+        "144"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-12",
+      "sourceRow": 13,
+      "question": "Find 13².",
+      "options": [
+        "196",
+        "170",
+        "169",
+        "144"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-13",
+      "sourceRow": 14,
+      "question": "Find 14².",
+      "options": [
+        "169",
+        "197",
+        "225",
+        "196"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-14",
+      "sourceRow": 15,
+      "question": "Find 15².",
+      "options": [
+        "226",
+        "256",
+        "225",
+        "196"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-15",
+      "sourceRow": 16,
+      "question": "Find 16².",
+      "options": [
+        "225",
+        "257",
+        "289",
+        "256"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-16",
+      "sourceRow": 17,
+      "question": "Find 17².",
+      "options": [
+        "289",
+        "256",
+        "290",
+        "324"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-17",
+      "sourceRow": 18,
+      "question": "Find 18².",
+      "options": [
+        "325",
+        "324",
+        "361",
+        "289"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-18",
+      "sourceRow": 19,
+      "question": "Find 19².",
+      "options": [
+        "324",
+        "400",
+        "361",
+        "362"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-19",
+      "sourceRow": 20,
+      "question": "Find 20².",
+      "options": [
+        "361",
+        "441",
+        "401",
+        "400"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-20",
+      "sourceRow": 21,
+      "question": "Find 21².",
+      "options": [
+        "442",
+        "400",
+        "484",
+        "441"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-21",
+      "sourceRow": 22,
+      "question": "Find 22².",
+      "options": [
+        "484",
+        "485",
+        "529",
+        "441"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Square the number by multiplying it by itself."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Squares of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-22",
+      "sourceRow": 23,
+      "question": "Find √100.",
+      "options": [
+        "9",
+        "11",
+        "100",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-23",
+      "sourceRow": 24,
+      "question": "Find √121.",
+      "options": [
+        "12",
+        "10",
+        "121",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-24",
+      "sourceRow": 25,
+      "question": "Find √144.",
+      "options": [
+        "11",
+        "144",
+        "13",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-25",
+      "sourceRow": 26,
+      "question": "Find √169.",
+      "options": [
+        "12",
+        "14",
+        "169",
+        "13"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-26",
+      "sourceRow": 27,
+      "question": "Find √196.",
+      "options": [
+        "14",
+        "13",
+        "196",
+        "15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-27",
+      "sourceRow": 28,
+      "question": "Find √225.",
+      "options": [
+        "14",
+        "15",
+        "225",
+        "16"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-28",
+      "sourceRow": 29,
+      "question": "Find √256.",
+      "options": [
+        "256",
+        "17",
+        "15",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-29",
+      "sourceRow": 30,
+      "question": "Find √289.",
+      "options": [
+        "289",
+        "18",
+        "17",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-30",
+      "sourceRow": 31,
+      "question": "Find √324.",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "324"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-31",
+      "sourceRow": 32,
+      "question": "Find √361.",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "361"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-32",
+      "sourceRow": 33,
+      "question": "Find √400.",
+      "options": [
+        "20",
+        "400",
+        "21",
+        "19"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The square root is the non-negative number whose square is the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-33",
+      "sourceRow": 34,
+      "question": "Between which consecutive integers does √440 lie?",
+      "options": [
+        "21 and 22",
+        "18 and 19",
+        "20 and 21",
+        "19 and 20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-34",
+      "sourceRow": 35,
+      "question": "Between which consecutive integers does √483 lie?",
+      "options": [
+        "22 and 23",
+        "19 and 20",
+        "20 and 21",
+        "21 and 22"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-35",
+      "sourceRow": 36,
+      "question": "Between which consecutive integers does √528 lie?",
+      "options": [
+        "23 and 24",
+        "22 and 23",
+        "21 and 22",
+        "20 and 21"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-36",
+      "sourceRow": 37,
+      "question": "Between which consecutive integers does √575 lie?",
+      "options": [
+        "21 and 22",
+        "23 and 24",
+        "24 and 25",
+        "22 and 23"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-37",
+      "sourceRow": 38,
+      "question": "Between which consecutive integers does √624 lie?",
+      "options": [
+        "24 and 25",
+        "22 and 23",
+        "25 and 26",
+        "23 and 24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-38",
+      "sourceRow": 39,
+      "question": "Between which consecutive integers does √675 lie?",
+      "options": [
+        "24 and 25",
+        "26 and 27",
+        "23 and 24",
+        "25 and 26"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-39",
+      "sourceRow": 40,
+      "question": "Between which consecutive integers does √728 lie?",
+      "options": [
+        "27 and 28",
+        "25 and 26",
+        "26 and 27",
+        "24 and 25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-40",
+      "sourceRow": 41,
+      "question": "Between which consecutive integers does √783 lie?",
+      "options": [
+        "28 and 29",
+        "27 and 28",
+        "26 and 27",
+        "25 and 26"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-41",
+      "sourceRow": 42,
+      "question": "Between which consecutive integers does √840 lie?",
+      "options": [
+        "27 and 28",
+        "26 and 27",
+        "29 and 30",
+        "28 and 29"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-42",
+      "sourceRow": 43,
+      "question": "Between which consecutive integers does √899 lie?",
+      "options": [
+        "27 and 28",
+        "30 and 31",
+        "29 and 30",
+        "28 and 29"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-43",
+      "sourceRow": 44,
+      "question": "Between which consecutive integers does √960 lie?",
+      "options": [
+        "30 and 31",
+        "28 and 29",
+        "29 and 30",
+        "31 and 32"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Compare the number with n² and (n+1)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Estimating square roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-44",
+      "sourceRow": 45,
+      "question": "What is the least positive integer by which 288 must be multiplied to make a perfect square?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-45",
+      "sourceRow": 46,
+      "question": "What is the least positive integer by which 507 must be multiplied to make a perfect square?",
+      "options": [
+        "3",
+        "1",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-46",
+      "sourceRow": 47,
+      "question": "What is the least positive integer by which 980 must be multiplied to make a perfect square?",
+      "options": [
+        "10",
+        "6",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-47",
+      "sourceRow": 48,
+      "question": "What is the least positive integer by which 1575 must be multiplied to make a perfect square?",
+      "options": [
+        "8",
+        "7",
+        "14",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-48",
+      "sourceRow": 49,
+      "question": "What is the least positive integer by which 2816 must be multiplied to make a perfect square?",
+      "options": [
+        "22",
+        "1",
+        "11",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-49",
+      "sourceRow": 50,
+      "question": "What is the least positive integer by which 578 must be multiplied to make a perfect square?",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-50",
+      "sourceRow": 51,
+      "question": "What is the least positive integer by which 972 must be multiplied to make a perfect square?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-51",
+      "sourceRow": 52,
+      "question": "What is the least positive integer by which 1805 must be multiplied to make a perfect square?",
+      "options": [
+        "10",
+        "6",
+        "5",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-52",
+      "sourceRow": 53,
+      "question": "What is the least positive integer by which 2800 must be multiplied to make a perfect square?",
+      "options": [
+        "8",
+        "7",
+        "14",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-53",
+      "sourceRow": 54,
+      "question": "What is the least positive integer by which 4851 must be multiplied to make a perfect square?",
+      "options": [
+        "1",
+        "12",
+        "22",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-54",
+      "sourceRow": 55,
+      "question": "What is the least positive integer by which 968 must be multiplied to make a perfect square?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Prime factorisation requires even exponents for a perfect square."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-55",
+      "sourceRow": 56,
+      "question": "A square has side 5 cm. What is its area?",
+      "options": [
+        "30 cm²",
+        "20 cm²",
+        "24 cm²",
+        "25 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-56",
+      "sourceRow": 57,
+      "question": "A square has side 6 cm. What is its area?",
+      "options": [
+        "24 cm²",
+        "42 cm²",
+        "35 cm²",
+        "36 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-57",
+      "sourceRow": 58,
+      "question": "A square has side 7 cm. What is its area?",
+      "options": [
+        "49 cm²",
+        "48 cm²",
+        "28 cm²",
+        "56 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-58",
+      "sourceRow": 59,
+      "question": "A square has side 8 cm. What is its area?",
+      "options": [
+        "32 cm²",
+        "63 cm²",
+        "72 cm²",
+        "64 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-59",
+      "sourceRow": 60,
+      "question": "A square has side 9 cm. What is its area?",
+      "options": [
+        "80 cm²",
+        "36 cm²",
+        "90 cm²",
+        "81 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-60",
+      "sourceRow": 61,
+      "question": "A square has side 10 cm. What is its area?",
+      "options": [
+        "99 cm²",
+        "100 cm²",
+        "110 cm²",
+        "40 cm²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-61",
+      "sourceRow": 62,
+      "question": "A square has side 11 cm. What is its area?",
+      "options": [
+        "121 cm²",
+        "132 cm²",
+        "120 cm²",
+        "44 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-62",
+      "sourceRow": 63,
+      "question": "A square has side 12 cm. What is its area?",
+      "options": [
+        "48 cm²",
+        "143 cm²",
+        "144 cm²",
+        "156 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-63",
+      "sourceRow": 64,
+      "question": "A square has side 13 cm. What is its area?",
+      "options": [
+        "168 cm²",
+        "182 cm²",
+        "52 cm²",
+        "169 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-64",
+      "sourceRow": 65,
+      "question": "A square has side 14 cm. What is its area?",
+      "options": [
+        "195 cm²",
+        "56 cm²",
+        "210 cm²",
+        "196 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-squares-and-square-roots-65",
+      "sourceRow": 66,
+      "question": "A square has side 15 cm. What is its area?",
+      "options": [
+        "240 cm²",
+        "224 cm²",
+        "60 cm²",
+        "225 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = side × side."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of a square"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.342Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Continuity and Differentiability"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Continuity and Differentiability/Continuity and Differentiability.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-1",
+      "sourceRow": 2,
+      "question": "A function is continuous at x=a if…",
+      "options": [
+        "the limit is infinite",
+        "the derivative is zero",
+        "f(a)=0",
+        "lim(x→a) f(x)=f(a)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Continuity requires the limit to exist and equal the function value.",
+        "correct": "Continuity requires the limit to exist and equal the function value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. A function is continuous at x=a if…",
+      "options": [
+        "the limit is infinite",
+        "the derivative is zero",
+        "lim(x→a) f(x)=f(a)",
+        "f(a)=0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Continuity requires the limit to exist and equal the function value.",
+        "correct": "Continuity requires the limit to exist and equal the function value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? A function is continuous at x=a if…",
+      "options": [
+        "the derivative is zero",
+        "lim(x→a) f(x)=f(a)",
+        "f(a)=0",
+        "the limit is infinite"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Continuity requires the limit to exist and equal the function value.",
+        "correct": "Continuity requires the limit to exist and equal the function value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. A function is continuous at x=a if…",
+      "options": [
+        "lim(x→a) f(x)=f(a)",
+        "the derivative is zero",
+        "the limit is infinite",
+        "f(a)=0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Continuity requires the limit to exist and equal the function value.",
+        "correct": "Continuity requires the limit to exist and equal the function value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. A function is continuous at x=a if…",
+      "options": [
+        "the derivative is zero",
+        "f(a)=0",
+        "lim(x→a) f(x)=f(a)",
+        "the limit is infinite"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Continuity requires the limit to exist and equal the function value.",
+        "correct": "Continuity requires the limit to exist and equal the function value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? A function is continuous at x=a if…",
+      "options": [
+        "f(a)=0",
+        "the limit is infinite",
+        "lim(x→a) f(x)=f(a)",
+        "the derivative is zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Continuity requires the limit to exist and equal the function value.",
+        "correct": "Continuity requires the limit to exist and equal the function value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-7",
+      "sourceRow": 8,
+      "question": "Differentiability at a point implies…",
+      "options": [
+        "the function is constant",
+        "continuity at that point",
+        "the derivative is infinite",
+        "discontinuity at that point"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Differentiability implies continuity, though the converse need not hold.",
+        "correct": "Differentiability implies continuity, though the converse need not hold."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. Differentiability at a point implies…",
+      "options": [
+        "continuity at that point",
+        "the derivative is infinite",
+        "discontinuity at that point",
+        "the function is constant"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Differentiability implies continuity, though the converse need not hold.",
+        "correct": "Differentiability implies continuity, though the converse need not hold."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? Differentiability at a point implies…",
+      "options": [
+        "continuity at that point",
+        "discontinuity at that point",
+        "the derivative is infinite",
+        "the function is constant"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Differentiability implies continuity, though the converse need not hold.",
+        "correct": "Differentiability implies continuity, though the converse need not hold."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. Differentiability at a point implies…",
+      "options": [
+        "the function is constant",
+        "discontinuity at that point",
+        "the derivative is infinite",
+        "continuity at that point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Differentiability implies continuity, though the converse need not hold.",
+        "correct": "Differentiability implies continuity, though the converse need not hold."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. Differentiability at a point implies…",
+      "options": [
+        "continuity at that point",
+        "the function is constant",
+        "discontinuity at that point",
+        "the derivative is infinite"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Differentiability implies continuity, though the converse need not hold.",
+        "correct": "Differentiability implies continuity, though the converse need not hold."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? Differentiability at a point implies…",
+      "options": [
+        "continuity at that point",
+        "discontinuity at that point",
+        "the function is constant",
+        "the derivative is infinite"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Differentiability implies continuity, though the converse need not hold.",
+        "correct": "Differentiability implies continuity, though the converse need not hold."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-13",
+      "sourceRow": 14,
+      "question": "The derivative of xⁿ with respect to x is…",
+      "options": [
+        "xⁿ⁺¹",
+        "xⁿ/n",
+        "n xⁿ",
+        "nxⁿ⁻¹"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "This is the power rule.",
+        "correct": "This is the power rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. The derivative of xⁿ with respect to x is…",
+      "options": [
+        "nxⁿ⁻¹",
+        "xⁿ⁺¹",
+        "xⁿ/n",
+        "n xⁿ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "This is the power rule.",
+        "correct": "This is the power rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The derivative of xⁿ with respect to x is…",
+      "options": [
+        "n xⁿ",
+        "nxⁿ⁻¹",
+        "xⁿ⁺¹",
+        "xⁿ/n"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the power rule.",
+        "correct": "This is the power rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. The derivative of xⁿ with respect to x is…",
+      "options": [
+        "xⁿ/n",
+        "nxⁿ⁻¹",
+        "n xⁿ",
+        "xⁿ⁺¹"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the power rule.",
+        "correct": "This is the power rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. The derivative of xⁿ with respect to x is…",
+      "options": [
+        "nxⁿ⁻¹",
+        "xⁿ⁺¹",
+        "xⁿ/n",
+        "n xⁿ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "This is the power rule.",
+        "correct": "This is the power rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The derivative of xⁿ with respect to x is…",
+      "options": [
+        "xⁿ⁺¹",
+        "nxⁿ⁻¹",
+        "xⁿ/n",
+        "n xⁿ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the power rule.",
+        "correct": "This is the power rule."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-19",
+      "sourceRow": 20,
+      "question": "The derivative of sin x is…",
+      "options": [
+        "sin x",
+        "−sin x",
+        "−cos x",
+        "cos x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The derivative of sine is cosine.",
+        "correct": "The derivative of sine is cosine."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. The derivative of sin x is…",
+      "options": [
+        "−sin x",
+        "cos x",
+        "−cos x",
+        "sin x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The derivative of sine is cosine.",
+        "correct": "The derivative of sine is cosine."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? The derivative of sin x is…",
+      "options": [
+        "cos x",
+        "−sin x",
+        "−cos x",
+        "sin x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of sine is cosine.",
+        "correct": "The derivative of sine is cosine."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. The derivative of sin x is…",
+      "options": [
+        "cos x",
+        "−cos x",
+        "sin x",
+        "−sin x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of sine is cosine.",
+        "correct": "The derivative of sine is cosine."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. The derivative of sin x is…",
+      "options": [
+        "−cos x",
+        "−sin x",
+        "cos x",
+        "sin x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of sine is cosine.",
+        "correct": "The derivative of sine is cosine."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? The derivative of sin x is…",
+      "options": [
+        "cos x",
+        "−cos x",
+        "−sin x",
+        "sin x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of sine is cosine.",
+        "correct": "The derivative of sine is cosine."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-25",
+      "sourceRow": 26,
+      "question": "The derivative of eˣ is…",
+      "options": [
+        "ln x",
+        "eˣ",
+        "xeˣ",
+        "1/eˣ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The exponential function is its own derivative.",
+        "correct": "The exponential function is its own derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. The derivative of eˣ is…",
+      "options": [
+        "1/eˣ",
+        "eˣ",
+        "xeˣ",
+        "ln x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The exponential function is its own derivative.",
+        "correct": "The exponential function is its own derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? The derivative of eˣ is…",
+      "options": [
+        "1/eˣ",
+        "xeˣ",
+        "ln x",
+        "eˣ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The exponential function is its own derivative.",
+        "correct": "The exponential function is its own derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. The derivative of eˣ is…",
+      "options": [
+        "eˣ",
+        "xeˣ",
+        "1/eˣ",
+        "ln x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The exponential function is its own derivative.",
+        "correct": "The exponential function is its own derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. The derivative of eˣ is…",
+      "options": [
+        "eˣ",
+        "ln x",
+        "xeˣ",
+        "1/eˣ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The exponential function is its own derivative.",
+        "correct": "The exponential function is its own derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? The derivative of eˣ is…",
+      "options": [
+        "eˣ",
+        "xeˣ",
+        "1/eˣ",
+        "ln x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The exponential function is its own derivative.",
+        "correct": "The exponential function is its own derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-31",
+      "sourceRow": 32,
+      "question": "The derivative of ln x for x>0 is…",
+      "options": [
+        "ln x",
+        "1/x",
+        "x",
+        "eˣ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The derivative of natural logarithm is reciprocal x.",
+        "correct": "The derivative of natural logarithm is reciprocal x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. The derivative of ln x for x>0 is…",
+      "options": [
+        "1/x",
+        "ln x",
+        "x",
+        "eˣ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of natural logarithm is reciprocal x.",
+        "correct": "The derivative of natural logarithm is reciprocal x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? The derivative of ln x for x>0 is…",
+      "options": [
+        "ln x",
+        "x",
+        "1/x",
+        "eˣ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of natural logarithm is reciprocal x.",
+        "correct": "The derivative of natural logarithm is reciprocal x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. The derivative of ln x for x>0 is…",
+      "options": [
+        "eˣ",
+        "x",
+        "1/x",
+        "ln x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of natural logarithm is reciprocal x.",
+        "correct": "The derivative of natural logarithm is reciprocal x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. The derivative of ln x for x>0 is…",
+      "options": [
+        "eˣ",
+        "1/x",
+        "ln x",
+        "x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The derivative of natural logarithm is reciprocal x.",
+        "correct": "The derivative of natural logarithm is reciprocal x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? The derivative of ln x for x>0 is…",
+      "options": [
+        "ln x",
+        "x",
+        "1/x",
+        "eˣ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of natural logarithm is reciprocal x.",
+        "correct": "The derivative of natural logarithm is reciprocal x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-37",
+      "sourceRow": 38,
+      "question": "If y=u(x)v(x), then dy/dx is…",
+      "options": [
+        "u/v",
+        "u'v+uv'",
+        "uv",
+        "u'v'"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the product rule.",
+        "correct": "This is the product rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. If y=u(x)v(x), then dy/dx is…",
+      "options": [
+        "u'v+uv'",
+        "u/v",
+        "u'v'",
+        "uv"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "This is the product rule.",
+        "correct": "This is the product rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? If y=u(x)v(x), then dy/dx is…",
+      "options": [
+        "uv",
+        "u'v+uv'",
+        "u/v",
+        "u'v'"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the product rule.",
+        "correct": "This is the product rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. If y=u(x)v(x), then dy/dx is…",
+      "options": [
+        "uv",
+        "u'v+uv'",
+        "u'v'",
+        "u/v"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the product rule.",
+        "correct": "This is the product rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. If y=u(x)v(x), then dy/dx is…",
+      "options": [
+        "uv",
+        "u'v+uv'",
+        "u'v'",
+        "u/v"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "This is the product rule.",
+        "correct": "This is the product rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? If y=u(x)v(x), then dy/dx is…",
+      "options": [
+        "u'v+uv'",
+        "u'v'",
+        "u/v",
+        "uv"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "This is the product rule.",
+        "correct": "This is the product rule."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-43",
+      "sourceRow": 44,
+      "question": "If y=f(g(x)), then dy/dx is…",
+      "options": [
+        "f(g'(x))",
+        "f'(g(x))/g'(x)",
+        "f'(x)+g'(x)",
+        "f'(g(x))g'(x)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The chain rule multiplies the outer derivative by the inner derivative.",
+        "correct": "The chain rule multiplies the outer derivative by the inner derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. If y=f(g(x)), then dy/dx is…",
+      "options": [
+        "f'(g(x))g'(x)",
+        "f'(g(x))/g'(x)",
+        "f(g'(x))",
+        "f'(x)+g'(x)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The chain rule multiplies the outer derivative by the inner derivative.",
+        "correct": "The chain rule multiplies the outer derivative by the inner derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? If y=f(g(x)), then dy/dx is…",
+      "options": [
+        "f'(g(x))g'(x)",
+        "f'(x)+g'(x)",
+        "f(g'(x))",
+        "f'(g(x))/g'(x)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The chain rule multiplies the outer derivative by the inner derivative.",
+        "correct": "The chain rule multiplies the outer derivative by the inner derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. If y=f(g(x)), then dy/dx is…",
+      "options": [
+        "f'(g(x))/g'(x)",
+        "f'(x)+g'(x)",
+        "f'(g(x))g'(x)",
+        "f(g'(x))"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The chain rule multiplies the outer derivative by the inner derivative.",
+        "correct": "The chain rule multiplies the outer derivative by the inner derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. If y=f(g(x)), then dy/dx is…",
+      "options": [
+        "f'(x)+g'(x)",
+        "f'(g(x))/g'(x)",
+        "f'(g(x))g'(x)",
+        "f(g'(x))"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The chain rule multiplies the outer derivative by the inner derivative.",
+        "correct": "The chain rule multiplies the outer derivative by the inner derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? If y=f(g(x)), then dy/dx is…",
+      "options": [
+        "f'(g(x))/g'(x)",
+        "f'(g(x))g'(x)",
+        "f'(x)+g'(x)",
+        "f(g'(x))"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The chain rule multiplies the outer derivative by the inner derivative.",
+        "correct": "The chain rule multiplies the outer derivative by the inner derivative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-49",
+      "sourceRow": 50,
+      "question": "The derivative of tan x is…",
+      "options": [
+        "−sec²x",
+        "sec²x",
+        "cosec²x",
+        "cot²x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The standard trigonometric derivative is secant squared.",
+        "correct": "The standard trigonometric derivative is secant squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. The derivative of tan x is…",
+      "options": [
+        "sec²x",
+        "cot²x",
+        "cosec²x",
+        "−sec²x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The standard trigonometric derivative is secant squared.",
+        "correct": "The standard trigonometric derivative is secant squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? The derivative of tan x is…",
+      "options": [
+        "−sec²x",
+        "cot²x",
+        "sec²x",
+        "cosec²x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The standard trigonometric derivative is secant squared.",
+        "correct": "The standard trigonometric derivative is secant squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. The derivative of tan x is…",
+      "options": [
+        "cot²x",
+        "sec²x",
+        "−sec²x",
+        "cosec²x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The standard trigonometric derivative is secant squared.",
+        "correct": "The standard trigonometric derivative is secant squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. The derivative of tan x is…",
+      "options": [
+        "cosec²x",
+        "sec²x",
+        "cot²x",
+        "−sec²x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The standard trigonometric derivative is secant squared.",
+        "correct": "The standard trigonometric derivative is secant squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? The derivative of tan x is…",
+      "options": [
+        "cot²x",
+        "−sec²x",
+        "sec²x",
+        "cosec²x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The standard trigonometric derivative is secant squared.",
+        "correct": "The standard trigonometric derivative is secant squared."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-55",
+      "sourceRow": 56,
+      "question": "A function with a sharp corner may be…",
+      "options": [
+        "continuous but not differentiable there",
+        "always discontinuous",
+        "differentiable with zero derivative",
+        "undefined everywhere"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives.",
+        "correct": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. A function with a sharp corner may be…",
+      "options": [
+        "continuous but not differentiable there",
+        "undefined everywhere",
+        "always discontinuous",
+        "differentiable with zero derivative"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives.",
+        "correct": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? A function with a sharp corner may be…",
+      "options": [
+        "differentiable with zero derivative",
+        "always discontinuous",
+        "undefined everywhere",
+        "continuous but not differentiable there"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives.",
+        "correct": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. A function with a sharp corner may be…",
+      "options": [
+        "always discontinuous",
+        "undefined everywhere",
+        "continuous but not differentiable there",
+        "differentiable with zero derivative"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives.",
+        "correct": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. A function with a sharp corner may be…",
+      "options": [
+        "always discontinuous",
+        "continuous but not differentiable there",
+        "undefined everywhere",
+        "differentiable with zero derivative"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives.",
+        "correct": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-continuity-and-differentiability-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? A function with a sharp corner may be…",
+      "options": [
+        "always discontinuous",
+        "differentiable with zero derivative",
+        "undefined everywhere",
+        "continuous but not differentiable there"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives.",
+        "correct": "A corner such as |x| at zero is continuous but has unequal one-sided derivatives."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Continuity and Differentiability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

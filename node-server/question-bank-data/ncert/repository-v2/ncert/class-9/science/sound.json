@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.893Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Science",
+    "topic": "Sound"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Science/Sound/Sound.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-science-sound-1",
+      "sourceRow": 2,
+      "question": "Which statement correctly describes sound production?",
+      "options": [
+        "vibrating objects",
+        "objects with no particles",
+        "objects at absolute rest",
+        "only objects that emit light"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound is produced by vibrating objects."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-2",
+      "sourceRow": 3,
+      "question": "Which statement correctly describes sound medium?",
+      "options": [
+        "magnetic field alone",
+        "vacuum",
+        "light",
+        "material medium"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound requires a material medium and cannot travel through a vacuum."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "propagation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-3",
+      "sourceRow": 4,
+      "question": "Which statement correctly describes longitudinal wave?",
+      "options": [
+        "parallel",
+        "without vibration",
+        "perpendicular",
+        "in circular paths only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "In a longitudinal wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave types"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-4",
+      "sourceRow": 5,
+      "question": "Which statement correctly describes frequency?",
+      "options": [
+        "oscillations per second",
+        "time for one metre",
+        "distance per oscillation",
+        "maximum displacement"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Frequency is the number of complete oscillations per second."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-5",
+      "sourceRow": 6,
+      "question": "Which statement correctly describes amplitude?",
+      "options": [
+        "distance travelled by sound in one second",
+        "time period",
+        "number of vibrations per second",
+        "maximum displacement"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Amplitude is the maximum displacement of a vibrating particle from its mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly describes wavelength?",
+      "options": [
+        "number of oscillations",
+        "time taken for an echo",
+        "maximum displacement",
+        "distance between successive points in same phase"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Wavelength is the distance between two successive points in the same phase, such as adjacent compressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-7",
+      "sourceRow": 8,
+      "question": "Which statement correctly describes speed of sound?",
+      "options": [
+        "frequency × wavelength",
+        "amplitude × time",
+        "wavelength divided by amplitude",
+        "frequency divided by wavelength"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The speed of a wave equals frequency multiplied by wavelength."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-8",
+      "sourceRow": 9,
+      "question": "Which statement correctly describes echo?",
+      "options": [
+        "absorbed sound",
+        "reflected sound",
+        "electric discharge",
+        "refracted light"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An echo is reflected sound heard separately from the original sound."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "reflection of sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-9",
+      "sourceRow": 10,
+      "question": "Which statement correctly describes ultrasound?",
+      "options": [
+        "exactly 20 Hz",
+        "greater than 20,000 Hz",
+        "below 20 Hz",
+        "between 20 and 100 Hz only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Ultrasound has a frequency greater than 20,000 Hz, above the typical human hearing range."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "hearing"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-10",
+      "sourceRow": 11,
+      "question": "Which statement correctly describes SONAR?",
+      "options": [
+        "magnetic induction",
+        "radioactive decay",
+        "visible light",
+        "reflected sound waves"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "SONAR uses reflected sound waves to detect underwater objects and measure distances."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "applications"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-11",
+      "sourceRow": 12,
+      "question": "A student is revising sound production. Which option is scientifically accurate?",
+      "options": [
+        "objects with no particles",
+        "vibrating objects",
+        "objects at absolute rest",
+        "only objects that emit light"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound is produced by vibrating objects."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-12",
+      "sourceRow": 13,
+      "question": "A student is revising sound medium. Which option is scientifically accurate?",
+      "options": [
+        "light",
+        "vacuum",
+        "magnetic field alone",
+        "material medium"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound requires a material medium and cannot travel through a vacuum."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "propagation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-13",
+      "sourceRow": 14,
+      "question": "A student is revising longitudinal wave. Which option is scientifically accurate?",
+      "options": [
+        "in circular paths only",
+        "perpendicular",
+        "without vibration",
+        "parallel"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "In a longitudinal wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave types"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-14",
+      "sourceRow": 15,
+      "question": "A student is revising frequency. Which option is scientifically accurate?",
+      "options": [
+        "distance per oscillation",
+        "maximum displacement",
+        "time for one metre",
+        "oscillations per second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Frequency is the number of complete oscillations per second."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-15",
+      "sourceRow": 16,
+      "question": "A student is revising amplitude. Which option is scientifically accurate?",
+      "options": [
+        "distance travelled by sound in one second",
+        "time period",
+        "maximum displacement",
+        "number of vibrations per second"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Amplitude is the maximum displacement of a vibrating particle from its mean position."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-16",
+      "sourceRow": 17,
+      "question": "A student is revising wavelength. Which option is scientifically accurate?",
+      "options": [
+        "number of oscillations",
+        "distance between successive points in same phase",
+        "time taken for an echo",
+        "maximum displacement"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Wavelength is the distance between two successive points in the same phase, such as adjacent compressions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-17",
+      "sourceRow": 18,
+      "question": "A student is revising speed of sound. Which option is scientifically accurate?",
+      "options": [
+        "wavelength divided by amplitude",
+        "amplitude × time",
+        "frequency × wavelength",
+        "frequency divided by wavelength"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The speed of a wave equals frequency multiplied by wavelength."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-18",
+      "sourceRow": 19,
+      "question": "A student is revising echo. Which option is scientifically accurate?",
+      "options": [
+        "refracted light",
+        "electric discharge",
+        "absorbed sound",
+        "reflected sound"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An echo is reflected sound heard separately from the original sound."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "reflection of sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-19",
+      "sourceRow": 20,
+      "question": "A student is revising ultrasound. Which option is scientifically accurate?",
+      "options": [
+        "between 20 and 100 Hz only",
+        "exactly 20 Hz",
+        "below 20 Hz",
+        "greater than 20,000 Hz"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Ultrasound has a frequency greater than 20,000 Hz, above the typical human hearing range."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "hearing"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-20",
+      "sourceRow": 21,
+      "question": "A student is revising SONAR. Which option is scientifically accurate?",
+      "options": [
+        "magnetic induction",
+        "reflected sound waves",
+        "radioactive decay",
+        "visible light"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "SONAR uses reflected sound waves to detect underwater objects and measure distances."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "applications"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-21",
+      "sourceRow": 22,
+      "question": "Which option identifies the key principle involved in sound production?",
+      "options": [
+        "objects with no particles",
+        "only objects that emit light",
+        "objects at absolute rest",
+        "vibrating objects"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound is produced by vibrating objects."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-22",
+      "sourceRow": 23,
+      "question": "Which option identifies the key principle involved in sound medium?",
+      "options": [
+        "vacuum",
+        "light",
+        "material medium",
+        "magnetic field alone"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound requires a material medium and cannot travel through a vacuum."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "propagation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-23",
+      "sourceRow": 24,
+      "question": "Which option identifies the key principle involved in longitudinal wave?",
+      "options": [
+        "parallel",
+        "perpendicular",
+        "in circular paths only",
+        "without vibration"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "In a longitudinal wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave types"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-24",
+      "sourceRow": 25,
+      "question": "Which option identifies the key principle involved in frequency?",
+      "options": [
+        "distance per oscillation",
+        "oscillations per second",
+        "maximum displacement",
+        "time for one metre"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Frequency is the number of complete oscillations per second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-25",
+      "sourceRow": 26,
+      "question": "Which option identifies the key principle involved in amplitude?",
+      "options": [
+        "maximum displacement",
+        "distance travelled by sound in one second",
+        "number of vibrations per second",
+        "time period"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Amplitude is the maximum displacement of a vibrating particle from its mean position."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-26",
+      "sourceRow": 27,
+      "question": "Which option identifies the key principle involved in wavelength?",
+      "options": [
+        "maximum displacement",
+        "time taken for an echo",
+        "distance between successive points in same phase",
+        "number of oscillations"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Wavelength is the distance between two successive points in the same phase, such as adjacent compressions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-27",
+      "sourceRow": 28,
+      "question": "Which option identifies the key principle involved in speed of sound?",
+      "options": [
+        "amplitude × time",
+        "frequency divided by wavelength",
+        "frequency × wavelength",
+        "wavelength divided by amplitude"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The speed of a wave equals frequency multiplied by wavelength."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "wave equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-28",
+      "sourceRow": 29,
+      "question": "Which option identifies the key principle involved in echo?",
+      "options": [
+        "reflected sound",
+        "refracted light",
+        "electric discharge",
+        "absorbed sound"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An echo is reflected sound heard separately from the original sound."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "reflection of sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-29",
+      "sourceRow": 30,
+      "question": "Which option identifies the key principle involved in ultrasound?",
+      "options": [
+        "greater than 20,000 Hz",
+        "between 20 and 100 Hz only",
+        "exactly 20 Hz",
+        "below 20 Hz"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Ultrasound has a frequency greater than 20,000 Hz, above the typical human hearing range."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "hearing"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-30",
+      "sourceRow": 31,
+      "question": "Which option identifies the key principle involved in SONAR?",
+      "options": [
+        "magnetic induction",
+        "reflected sound waves",
+        "radioactive decay",
+        "visible light"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "SONAR uses reflected sound waves to detect underwater objects and measure distances."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Knowledge",
+      "concepts": [
+        "applications"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-31",
+      "sourceRow": 32,
+      "question": "When explaining sound production, which statement should be included?",
+      "options": [
+        "only objects that emit light",
+        "vibrating objects",
+        "objects with no particles",
+        "objects at absolute rest"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound is produced by vibrating objects."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-32",
+      "sourceRow": 33,
+      "question": "When explaining sound medium, which statement should be included?",
+      "options": [
+        "material medium",
+        "vacuum",
+        "light",
+        "magnetic field alone"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound requires a material medium and cannot travel through a vacuum."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "propagation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-33",
+      "sourceRow": 34,
+      "question": "When explaining longitudinal wave, which statement should be included?",
+      "options": [
+        "without vibration",
+        "in circular paths only",
+        "parallel",
+        "perpendicular"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "In a longitudinal wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave types"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-34",
+      "sourceRow": 35,
+      "question": "When explaining frequency, which statement should be included?",
+      "options": [
+        "oscillations per second",
+        "time for one metre",
+        "maximum displacement",
+        "distance per oscillation"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Frequency is the number of complete oscillations per second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-35",
+      "sourceRow": 36,
+      "question": "When explaining amplitude, which statement should be included?",
+      "options": [
+        "maximum displacement",
+        "time period",
+        "distance travelled by sound in one second",
+        "number of vibrations per second"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Amplitude is the maximum displacement of a vibrating particle from its mean position."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-36",
+      "sourceRow": 37,
+      "question": "When explaining wavelength, which statement should be included?",
+      "options": [
+        "maximum displacement",
+        "number of oscillations",
+        "distance between successive points in same phase",
+        "time taken for an echo"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Wavelength is the distance between two successive points in the same phase, such as adjacent compressions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-37",
+      "sourceRow": 38,
+      "question": "When explaining speed of sound, which statement should be included?",
+      "options": [
+        "wavelength divided by amplitude",
+        "frequency × wavelength",
+        "frequency divided by wavelength",
+        "amplitude × time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The speed of a wave equals frequency multiplied by wavelength."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-38",
+      "sourceRow": 39,
+      "question": "When explaining echo, which statement should be included?",
+      "options": [
+        "electric discharge",
+        "reflected sound",
+        "absorbed sound",
+        "refracted light"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An echo is reflected sound heard separately from the original sound."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "reflection of sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-39",
+      "sourceRow": 40,
+      "question": "When explaining ultrasound, which statement should be included?",
+      "options": [
+        "below 20 Hz",
+        "exactly 20 Hz",
+        "between 20 and 100 Hz only",
+        "greater than 20,000 Hz"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Ultrasound has a frequency greater than 20,000 Hz, above the typical human hearing range."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "hearing"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-40",
+      "sourceRow": 41,
+      "question": "When explaining SONAR, which statement should be included?",
+      "options": [
+        "magnetic induction",
+        "radioactive decay",
+        "reflected sound waves",
+        "visible light"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "SONAR uses reflected sound waves to detect underwater objects and measure distances."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "applications"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-41",
+      "sourceRow": 42,
+      "question": "Which description best distinguishes sound production from related ideas?",
+      "options": [
+        "vibrating objects",
+        "objects at absolute rest",
+        "objects with no particles",
+        "only objects that emit light"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound is produced by vibrating objects."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-42",
+      "sourceRow": 43,
+      "question": "Which description best distinguishes sound medium from related ideas?",
+      "options": [
+        "magnetic field alone",
+        "light",
+        "vacuum",
+        "material medium"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound requires a material medium and cannot travel through a vacuum."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "propagation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-43",
+      "sourceRow": 44,
+      "question": "Which description best distinguishes longitudinal wave from related ideas?",
+      "options": [
+        "parallel",
+        "without vibration",
+        "in circular paths only",
+        "perpendicular"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "In a longitudinal wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave types"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-44",
+      "sourceRow": 45,
+      "question": "Which description best distinguishes frequency from related ideas?",
+      "options": [
+        "time for one metre",
+        "oscillations per second",
+        "maximum displacement",
+        "distance per oscillation"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Frequency is the number of complete oscillations per second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-45",
+      "sourceRow": 46,
+      "question": "Which description best distinguishes amplitude from related ideas?",
+      "options": [
+        "number of vibrations per second",
+        "maximum displacement",
+        "distance travelled by sound in one second",
+        "time period"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Amplitude is the maximum displacement of a vibrating particle from its mean position."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-46",
+      "sourceRow": 47,
+      "question": "Which description best distinguishes wavelength from related ideas?",
+      "options": [
+        "number of oscillations",
+        "maximum displacement",
+        "distance between successive points in same phase",
+        "time taken for an echo"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Wavelength is the distance between two successive points in the same phase, such as adjacent compressions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-47",
+      "sourceRow": 48,
+      "question": "Which description best distinguishes speed of sound from related ideas?",
+      "options": [
+        "frequency divided by wavelength",
+        "frequency × wavelength",
+        "amplitude × time",
+        "wavelength divided by amplitude"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The speed of a wave equals frequency multiplied by wavelength."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-48",
+      "sourceRow": 49,
+      "question": "Which description best distinguishes echo from related ideas?",
+      "options": [
+        "reflected sound",
+        "electric discharge",
+        "absorbed sound",
+        "refracted light"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An echo is reflected sound heard separately from the original sound."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "reflection of sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-49",
+      "sourceRow": 50,
+      "question": "Which description best distinguishes ultrasound from related ideas?",
+      "options": [
+        "exactly 20 Hz",
+        "greater than 20,000 Hz",
+        "below 20 Hz",
+        "between 20 and 100 Hz only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Ultrasound has a frequency greater than 20,000 Hz, above the typical human hearing range."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "hearing"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-50",
+      "sourceRow": 51,
+      "question": "Which description best distinguishes SONAR from related ideas?",
+      "options": [
+        "magnetic induction",
+        "radioactive decay",
+        "reflected sound waves",
+        "visible light"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "SONAR uses reflected sound waves to detect underwater objects and measure distances."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "applications"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-51",
+      "sourceRow": 52,
+      "question": "Which statement about sound production is correct?",
+      "options": [
+        "only objects that emit light",
+        "vibrating objects",
+        "objects with no particles",
+        "objects at absolute rest"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound is produced by vibrating objects."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-52",
+      "sourceRow": 53,
+      "question": "Which statement about sound medium is correct?",
+      "options": [
+        "light",
+        "magnetic field alone",
+        "vacuum",
+        "material medium"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Sound requires a material medium and cannot travel through a vacuum."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "propagation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-53",
+      "sourceRow": 54,
+      "question": "Which statement about longitudinal wave is correct?",
+      "options": [
+        "without vibration",
+        "perpendicular",
+        "in circular paths only",
+        "parallel"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "In a longitudinal wave, particles of the medium vibrate parallel to the direction of wave propagation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave types"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-54",
+      "sourceRow": 55,
+      "question": "Which statement about frequency is correct?",
+      "options": [
+        "oscillations per second",
+        "distance per oscillation",
+        "time for one metre",
+        "maximum displacement"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Frequency is the number of complete oscillations per second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-55",
+      "sourceRow": 56,
+      "question": "Which statement about amplitude is correct?",
+      "options": [
+        "number of vibrations per second",
+        "maximum displacement",
+        "distance travelled by sound in one second",
+        "time period"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Amplitude is the maximum displacement of a vibrating particle from its mean position."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-56",
+      "sourceRow": 57,
+      "question": "Which statement about wavelength is correct?",
+      "options": [
+        "maximum displacement",
+        "distance between successive points in same phase",
+        "time taken for an echo",
+        "number of oscillations"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Wavelength is the distance between two successive points in the same phase, such as adjacent compressions."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave properties"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-57",
+      "sourceRow": 58,
+      "question": "Which statement about speed of sound is correct?",
+      "options": [
+        "wavelength divided by amplitude",
+        "amplitude × time",
+        "frequency × wavelength",
+        "frequency divided by wavelength"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "The speed of a wave equals frequency multiplied by wavelength."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "wave equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-58",
+      "sourceRow": 59,
+      "question": "Which statement about echo is correct?",
+      "options": [
+        "refracted light",
+        "absorbed sound",
+        "reflected sound",
+        "electric discharge"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "An echo is reflected sound heard separately from the original sound."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "reflection of sound"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-59",
+      "sourceRow": 60,
+      "question": "Which statement about ultrasound is correct?",
+      "options": [
+        "greater than 20,000 Hz",
+        "below 20 Hz",
+        "exactly 20 Hz",
+        "between 20 and 100 Hz only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "Ultrasound has a frequency greater than 20,000 Hz, above the typical human hearing range."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "hearing"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-science-sound-60",
+      "sourceRow": 61,
+      "question": "Which statement about SONAR is correct?",
+      "options": [
+        "magnetic induction",
+        "visible light",
+        "reflected sound waves",
+        "radioactive decay"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the scientific definition or principle, then distinguish it from the related processes or structures.",
+        "correct": "SONAR uses reflected sound waves to detect underwater objects and measure distances."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Understanding",
+      "concepts": [
+        "applications"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.467Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Mathematics",
+    "topic": "Areas of Parallelograms and Triangles"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Mathematics/Areas of Parallelograms and Triangles/Areas of Parallelograms and Triangles.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-1",
+      "sourceRow": 2,
+      "question": "Find the area of a parallelogram with base 15 cm and height 5 cm.",
+      "options": [
+        "75",
+        "20",
+        "150",
+        "37.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-2",
+      "sourceRow": 3,
+      "question": "Find the area of a triangle with base 13 cm and height 8 cm.",
+      "options": [
+        "21",
+        "52",
+        "104",
+        "26"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-3",
+      "sourceRow": 4,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal perimeters",
+        "Equal diagonals",
+        "Equal angles only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-4",
+      "sourceRow": 5,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal angle measures",
+        "Equal areas",
+        "Equal perimeters",
+        "Equal side lengths"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-5",
+      "sourceRow": 6,
+      "question": "A parallelogram has area 224 cm² and base 16 cm. Find its height.",
+      "options": [
+        "14",
+        "16",
+        "13",
+        "15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-6",
+      "sourceRow": 7,
+      "question": "Find the area of a parallelogram with base 19 cm and height 9 cm.",
+      "options": [
+        "342",
+        "28",
+        "85.5",
+        "171"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-7",
+      "sourceRow": 8,
+      "question": "Find the area of a triangle with base 6 cm and height 14 cm.",
+      "options": [
+        "20",
+        "21",
+        "84",
+        "42"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-8",
+      "sourceRow": 9,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal perimeters",
+        "Equal diagonals",
+        "Equal angles only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-9",
+      "sourceRow": 10,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal side lengths",
+        "Equal angle measures",
+        "Equal perimeters",
+        "Equal areas"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-10",
+      "sourceRow": 11,
+      "question": "A parallelogram has area 160 cm² and base 20 cm. Find its height.",
+      "options": [
+        "8",
+        "20",
+        "9",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-11",
+      "sourceRow": 12,
+      "question": "Find the area of a parallelogram with base 18 cm and height 9 cm.",
+      "options": [
+        "27",
+        "324",
+        "162",
+        "81"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-12",
+      "sourceRow": 13,
+      "question": "Find the area of a triangle with base 5 cm and height 13 cm.",
+      "options": [
+        "65",
+        "65/4",
+        "65/2",
+        "18"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-13",
+      "sourceRow": 14,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal diagonals",
+        "Equal perimeters",
+        "Equal angles only",
+        "Equal areas"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-14",
+      "sourceRow": 15,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal perimeters",
+        "Equal areas",
+        "Equal angle measures",
+        "Equal side lengths"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-15",
+      "sourceRow": 16,
+      "question": "A parallelogram has area 98 cm² and base 14 cm. Find its height.",
+      "options": [
+        "7",
+        "8",
+        "14",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-16",
+      "sourceRow": 17,
+      "question": "Find the area of a parallelogram with base 5 cm and height 12 cm.",
+      "options": [
+        "120",
+        "30",
+        "60",
+        "17"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-17",
+      "sourceRow": 18,
+      "question": "Find the area of a triangle with base 10 cm and height 9 cm.",
+      "options": [
+        "45/2",
+        "90",
+        "19",
+        "45"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-18",
+      "sourceRow": 19,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal angles only",
+        "Equal perimeters",
+        "Equal areas",
+        "Equal diagonals"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-19",
+      "sourceRow": 20,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal side lengths",
+        "Equal angle measures",
+        "Equal areas",
+        "Equal perimeters"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-20",
+      "sourceRow": 21,
+      "question": "A parallelogram has area 54 cm² and base 6 cm. Find its height.",
+      "options": [
+        "8",
+        "6",
+        "10",
+        "9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-21",
+      "sourceRow": 22,
+      "question": "Find the area of a parallelogram with base 16 cm and height 8 cm.",
+      "options": [
+        "24",
+        "256",
+        "128",
+        "64"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-22",
+      "sourceRow": 23,
+      "question": "Find the area of a triangle with base 15 cm and height 14 cm.",
+      "options": [
+        "105/2",
+        "29",
+        "105",
+        "210"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-23",
+      "sourceRow": 24,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal angles only",
+        "Equal perimeters",
+        "Equal diagonals"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-24",
+      "sourceRow": 25,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal perimeters",
+        "Equal angle measures",
+        "Equal areas",
+        "Equal side lengths"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-25",
+      "sourceRow": 26,
+      "question": "A parallelogram has area 165 cm² and base 11 cm. Find its height.",
+      "options": [
+        "14",
+        "11",
+        "15",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-26",
+      "sourceRow": 27,
+      "question": "Find the area of a parallelogram with base 7 cm and height 15 cm.",
+      "options": [
+        "210",
+        "22",
+        "105",
+        "52.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-27",
+      "sourceRow": 28,
+      "question": "Find the area of a triangle with base 9 cm and height 3 cm.",
+      "options": [
+        "27/2",
+        "27/4",
+        "12",
+        "27"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-28",
+      "sourceRow": 29,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal diagonals",
+        "Equal perimeters",
+        "Equal angles only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-29",
+      "sourceRow": 30,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal angle measures",
+        "Equal areas",
+        "Equal perimeters",
+        "Equal side lengths"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-30",
+      "sourceRow": 31,
+      "question": "A parallelogram has area 40 cm² and base 10 cm. Find its height.",
+      "options": [
+        "3",
+        "10",
+        "4",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-31",
+      "sourceRow": 32,
+      "question": "Find the area of a parallelogram with base 8 cm and height 15 cm.",
+      "options": [
+        "240",
+        "120",
+        "23",
+        "60"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-32",
+      "sourceRow": 33,
+      "question": "Find the area of a triangle with base 13 cm and height 6 cm.",
+      "options": [
+        "78",
+        "39",
+        "39/2",
+        "19"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-33",
+      "sourceRow": 34,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal angles only",
+        "Equal diagonals",
+        "Equal perimeters"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-34",
+      "sourceRow": 35,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal side lengths",
+        "Equal perimeters",
+        "Equal areas",
+        "Equal angle measures"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-35",
+      "sourceRow": 36,
+      "question": "A parallelogram has area 70 cm² and base 5 cm. Find its height.",
+      "options": [
+        "15",
+        "13",
+        "5",
+        "14"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-36",
+      "sourceRow": 37,
+      "question": "Find the area of a parallelogram with base 4 cm and height 13 cm.",
+      "options": [
+        "104",
+        "52",
+        "17",
+        "26"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-37",
+      "sourceRow": 38,
+      "question": "Find the area of a triangle with base 8 cm and height 12 cm.",
+      "options": [
+        "96",
+        "48",
+        "20",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-38",
+      "sourceRow": 39,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal perimeters",
+        "Equal areas",
+        "Equal diagonals",
+        "Equal angles only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-39",
+      "sourceRow": 40,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal angle measures",
+        "Equal side lengths",
+        "Equal perimeters"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-40",
+      "sourceRow": 41,
+      "question": "A parallelogram has area 169 cm² and base 13 cm. Find its height.",
+      "options": [
+        "16",
+        "12",
+        "14",
+        "13"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-41",
+      "sourceRow": 42,
+      "question": "Find the area of a parallelogram with base 12 cm and height 10 cm.",
+      "options": [
+        "240",
+        "120",
+        "22",
+        "60"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-42",
+      "sourceRow": 43,
+      "question": "Find the area of a triangle with base 19 cm and height 15 cm.",
+      "options": [
+        "285/4",
+        "285",
+        "34",
+        "285/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-43",
+      "sourceRow": 44,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal perimeters",
+        "Equal angles only",
+        "Equal diagonals",
+        "Equal areas"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-44",
+      "sourceRow": 45,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal side lengths",
+        "Equal perimeters",
+        "Equal areas",
+        "Equal angle measures"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-45",
+      "sourceRow": 46,
+      "question": "A parallelogram has area 45 cm² and base 9 cm. Find its height.",
+      "options": [
+        "5",
+        "9",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-46",
+      "sourceRow": 47,
+      "question": "Find the area of a parallelogram with base 19 cm and height 9 cm.",
+      "options": [
+        "342",
+        "171",
+        "85.5",
+        "28"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-47",
+      "sourceRow": 48,
+      "question": "Find the area of a triangle with base 18 cm and height 6 cm.",
+      "options": [
+        "108",
+        "54",
+        "27",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-48",
+      "sourceRow": 49,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal perimeters",
+        "Equal diagonals",
+        "Equal angles only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-49",
+      "sourceRow": 50,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal angle measures",
+        "Equal side lengths",
+        "Equal perimeters"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-50",
+      "sourceRow": 51,
+      "question": "A parallelogram has area 68 cm² and base 17 cm. Find its height.",
+      "options": [
+        "17",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-51",
+      "sourceRow": 52,
+      "question": "Find the area of a parallelogram with base 13 cm and height 6 cm.",
+      "options": [
+        "78",
+        "39",
+        "19",
+        "156"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-52",
+      "sourceRow": 53,
+      "question": "Find the area of a triangle with base 4 cm and height 8 cm.",
+      "options": [
+        "32",
+        "12",
+        "8",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-53",
+      "sourceRow": 54,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal perimeters",
+        "Equal areas",
+        "Equal angles only",
+        "Equal diagonals"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-54",
+      "sourceRow": 55,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal side lengths",
+        "Equal angle measures",
+        "Equal areas",
+        "Equal perimeters"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-55",
+      "sourceRow": 56,
+      "question": "A parallelogram has area 36 cm² and base 12 cm. Find its height.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-56",
+      "sourceRow": 57,
+      "question": "Find the area of a parallelogram with base 10 cm and height 8 cm.",
+      "options": [
+        "80",
+        "18",
+        "160",
+        "40"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of parallelogram"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-57",
+      "sourceRow": 58,
+      "question": "Find the area of a triangle with base 8 cm and height 11 cm.",
+      "options": [
+        "19",
+        "44",
+        "88",
+        "22"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-58",
+      "sourceRow": 59,
+      "question": "Parallelograms on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal angles only",
+        "Equal areas",
+        "Equal diagonals",
+        "Equal perimeters"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-59",
+      "sourceRow": 60,
+      "question": "Triangles on the same base and between the same parallels have what relationship?",
+      "options": [
+        "Equal areas",
+        "Equal side lengths",
+        "Equal perimeters",
+        "Equal angle measures"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "area theorems"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-areas-of-parallelograms-and-triangles-60",
+      "sourceRow": 61,
+      "question": "A parallelogram has area 104 cm² and base 8 cm. Find its height.",
+      "options": [
+        "8",
+        "13",
+        "14",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Use area = base × perpendicular height for a parallelogram and half that for a triangle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "base and height"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

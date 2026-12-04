@@ -4,8 +4,8 @@ import { getAdaptiveAssessmentQuestionRange } from "../adaptive/assessment/adapt
 import { createAdaptiveAssessment, submitAdaptiveAssessment } from "../adaptive/assessment/adaptiveAssessmentService.js";
 import { adaptiveAssessmentAttemptManager } from "../adaptive/assessment/adaptiveAssessmentAttemptManager.js";
 import { reserveAdaptiveAttempt, isAdaptiveAttemptReservationCurrent, releaseAdaptiveAttemptReservation } from "../adaptive/assessment/adaptiveAttemptReservation.js";
-import { listQuestionBankTopics, submitQuestionBankAssessment } from "./questionBank/questionBankAssessmentService.js";
-import { questionBankRepository } from "./questionBank/questionBankRepository.js";
+import { listQuestionBankTopics, listNcertQuestionBankTopics, submitQuestionBankAssessment, submitNcertQuestionBankAssessment } from "./questionBank/questionBankAssessmentService.js";
+import { questionBankRepository, ncertQuestionBankRepository, isNcertQuestionBankEnabled } from "./questionBank/questionBankRepository.js";
 import { questionBankAttemptManager } from "./questionBank/questionBankAttemptManager.js";
 import { selectUnseenQuestionBankQuestions } from "./questionBank/questionBankSelection.js";
 import { sessions, requireSession, serviceError, SESSION_TTL_MS } from "./adaptiveSessionRegistry.js";
@@ -39,11 +39,11 @@ export function normalizeAdaptiveAssessmentResult(source, attemptId, result, top
     answered: item.selectedOptionId != null,
     correctOptionId: item.correctOptionId,
     isCorrect: item.isCorrect === true,
-    score: source === "question_bank" ? Number(item.score || 0) : (item.isCorrect === true ? 1 : 0),
-    totalMarks: source === "question_bank" ? Number(item.totalMarks || 0) : 1,
-    earnedMarks: source === "question_bank" ? Number(item.score || 0) : (item.isCorrect === true ? 1 : 0),
-    availableMarks: source === "question_bank" ? Number(item.totalMarks || 0) : 1,
-    feedback: source === "question_bank" ? (item.feedback || "") : (item.explanation || "")
+    score: source !== "ai" ? Number(item.score || 0) : (item.isCorrect === true ? 1 : 0),
+    totalMarks: source !== "ai" ? Number(item.totalMarks || 0) : 1,
+    earnedMarks: source !== "ai" ? Number(item.score || 0) : (item.isCorrect === true ? 1 : 0),
+    availableMarks: source !== "ai" ? Number(item.totalMarks || 0) : 1,
+    feedback: source !== "ai" ? (item.feedback || "") : (item.explanation || "")
   }));
   return {
     source,
@@ -61,7 +61,7 @@ export function attachAssessmentQuestionDetails(normalized, attempt = {}) {
   const questionDetails = new Map((attempt.questions || []).map(question => [question.questionId, question]));
   return {
     ...normalized,
-    title: attempt.title || normalized.title || `${normalized.topic} — ${normalized.source === "ai" ? "AI" : "Question Bank"} Practice`,
+    title: attempt.title || normalized.title || `${normalized.topic} — ${normalized.source === "ai" ? "AI" : (normalized.source === "ncert_question_bank" ? "NCERT Question Bank" : "Question Bank")} Practice`,
     context: { ...(attempt.context || {}), topic: normalized.topic },
     questions: (normalized.questions || []).map(question => {
       const detail = questionDetails.get(question.questionId) || {};
@@ -95,7 +95,19 @@ function comparableLearningValue(value) {
   return normalized;
 }
 
-async function startQuestionBank(session, input = {}, reservation) {
+async function startQuestionBank(session, input = {}, reservation, provider = "publisher") {
+  if (provider !== "publisher" && provider !== "ncert") {
+    throw serviceError("Unsupported Question Bank provider.", 400, "INVALID_QUESTION_BANK_PROVIDER");
+  }
+  if (provider === "ncert" && !isNcertQuestionBankEnabled()) {
+    throw serviceError("NCERT Question Practice is currently unavailable.", 503, "NCERT_QUESTION_BANK_DISABLED");
+  }
+
+  const repository = provider === "ncert" ? ncertQuestionBankRepository : questionBankRepository;
+  if (provider === "ncert" && repository.dataDir === questionBankRepository.dataDir) {
+    throw serviceError("NCERT and publisher Question Bank repositories must use separate data directories.", 500, "QUESTION_BANK_REPOSITORIES_NOT_SEPARATE");
+  }
+
   const selection = {
     classId: String(input.classId || "").trim(),
     subjectId: String(input.subjectId || "").trim(),
@@ -104,8 +116,8 @@ async function startQuestionBank(session, input = {}, reservation) {
   if (!selection.classId || !selection.subjectId || !selection.topicId) {
     throw serviceError("Choose a class, subject, and Question Bank topic.");
   }
-  const topic = await questionBankRepository.getTopicQuestions(selection);
-  const manifest = await questionBankRepository.getManifest();
+  const topic = await repository.getTopicQuestions(selection);
+  const manifest = await repository.getManifest();
   const classEntry = manifest.classes?.[selection.classId];
   const subjectEntry = classEntry?.subjects?.[selection.subjectId];
   const selectedTopicName = String(topic.classification?.topic || selection.topicId);
@@ -126,7 +138,7 @@ async function startQuestionBank(session, input = {}, reservation) {
     );
   }
 
-  const key = topicKey(selection);
+  const key = `${provider}|${topicKey(selection)}`;
   const seenIds = session.seenQuestionIds[key] || [];
   const requestedCount = getAdaptiveAssessmentQuestionRange().min;
   const selected = selectUnseenQuestionBankQuestions(topic.questions, seenIds, requestedCount);
@@ -139,8 +151,10 @@ async function startQuestionBank(session, input = {}, reservation) {
       "INSUFFICIENT_UNSEEN_QUESTIONS"
     );
   }
+  const source = provider === "ncert" ? "ncert_question_bank" : "question_bank";
+  const practiceName = provider === "ncert" ? "NCERT Question Practice" : "Adaptive Question Bank Practice";
   const assessment = {
-    title: `${topic.classification?.topic || selection.topicId} — Adaptive Question Bank Practice`,
+    title: `${topic.classification?.topic || selection.topicId} — ${practiceName}`,
     instructions: "Choose one answer for each question, then submit your answers.",
     questions: selected.map(question => ({
       id: question.id,
@@ -155,13 +169,17 @@ async function startQuestionBank(session, input = {}, reservation) {
     throw serviceError("This learning session is no longer available. Start a new session.", 404, "SESSION_NOT_FOUND");
   }
 
-  const attempt = questionBankAttemptManager.create({ assessment, context: { ...selection, publisher: topic.publisher || null } });
+  const attempt = questionBankAttemptManager.create({
+    assessment,
+    context: { ...selection, publisher: topic.publisher || null, provider }
+  });
   session.seenQuestionIds[key] = [...seenIds, ...selected.map(question => question.id)];
   session.activeAttempt = {
-    source: "question_bank",
+    source,
     attemptId: attempt.attemptId,
     title: assessment.title,
     context: {
+      provider,
       classId: selection.classId,
       subjectId: selection.subjectId,
       topicId: selection.topicId,
@@ -178,7 +196,7 @@ async function startQuestionBank(session, input = {}, reservation) {
   return {
     attemptId: attempt.attemptId,
     expiresAt: attempt.expiresAt,
-    source: "question_bank",
+    source,
     assessment: {
       title: assessment.title,
       instructions: assessment.instructions,
@@ -258,12 +276,15 @@ export async function performAdaptiveAction(sessionId, action, input = {}) {
       break;
     }
     case "choose_question_bank":
-      result = { questionBankTopics: await listQuestionBankTopics() };
+      result = { questionBankTopics: await listQuestionBankTopics(), questionBankProvider: "publisher" };
+      break;
+    case "choose_ncert_question_bank":
+      result = { questionBankTopics: await listNcertQuestionBankTopics(), questionBankProvider: "ncert" };
       break;
     case "start_question_bank": {
       const reservation = reserveAdaptiveAttempt(session);
       try {
-        result = await startQuestionBank(session, input, reservation);
+        result = await startQuestionBank(session, input, reservation, String(input.provider || "publisher"));
       } catch (error) {
         releaseAdaptiveAttemptReservation(session, reservation);
         throw error;
@@ -281,7 +302,9 @@ export async function performAdaptiveAction(sessionId, action, input = {}) {
         ? submitAdaptiveAssessment({ attemptId, answers: input.answers })
         : source === "question_bank"
           ? submitQuestionBankAssessment({ attemptId, answers: input.answers })
-          : null;
+          : source === "ncert_question_bank"
+            ? submitNcertQuestionBankAssessment({ attemptId, answers: input.answers })
+            : null;
       if (!submitted) throw serviceError("Unsupported assessment type.");
 
       const normalized = attachAssessmentQuestionDetails(

@@ -1,0 +1,4204 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.335Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Lines and Angles"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Lines and Angles/Lines and Angles.xlsx",
+    "sheet": "Lines and Angles"
+  },
+  "questionType": "MCQ",
+  "questionCount": 161,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-1",
+      "sourceRow": 2,
+      "question": "An angle measuring 90° is called a:",
+      "options": [
+        "Right angle",
+        "Acute angle",
+        "Straight angle",
+        "Obtuse angle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Right angle. A right angle measures exactly 90°.",
+        "correct": "Correct! A right angle measures exactly 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-2",
+      "sourceRow": 3,
+      "question": "An angle measuring 125° is:",
+      "options": [
+        "Acute",
+        "Obtuse",
+        "Reflex less than 180°",
+        "Right"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Obtuse. An obtuse angle is greater than 90° and less than 180°.",
+        "correct": "Correct! An obtuse angle is greater than 90° and less than 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-3",
+      "sourceRow": 4,
+      "question": "What is the complement of 35°?",
+      "options": [
+        "55°",
+        "35°",
+        "145°",
+        "65°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 55°. Complementary angles sum to 90°; 90° − 35° = 55°.",
+        "correct": "Correct! Complementary angles sum to 90°; 90° − 35° = 55°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-4",
+      "sourceRow": 5,
+      "question": "What is the supplement of 118°?",
+      "options": [
+        "62°",
+        "118°",
+        "72°",
+        "242°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 62°. Supplementary angles sum to 180°.",
+        "correct": "Correct! Supplementary angles sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Supplementary angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-5",
+      "sourceRow": 6,
+      "question": "Two angles form a linear pair. One is 72°. Find the other.",
+      "options": [
+        "72°",
+        "108°",
+        "98°",
+        "118°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 108°. A linear pair sums to 180°.",
+        "correct": "Correct! A linear pair sums to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-6",
+      "sourceRow": 7,
+      "question": "Vertically opposite angles are:",
+      "options": [
+        "Always supplementary",
+        "Complementary",
+        "Equal",
+        "Always acute"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Equal. Vertically opposite angles have equal measures.",
+        "correct": "Correct! Vertically opposite angles have equal measures."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Vertically opposite angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-7",
+      "sourceRow": 8,
+      "question": "If two parallel lines are cut by a transversal, corresponding angles are:",
+      "options": [
+        "Always supplementary",
+        "Equal",
+        "Always complementary",
+        "Unequal"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Equal. Corresponding angles are equal for parallel lines.",
+        "correct": "Correct! Corresponding angles are equal for parallel lines."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Parallel lines and transversal"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-8",
+      "sourceRow": 9,
+      "question": "If an angle is 64°, what is its vertically opposite angle?",
+      "options": [
+        "26°",
+        "116°",
+        "90°",
+        "64°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 64°. Vertically opposite angles are equal.",
+        "correct": "Correct! Vertically opposite angles are equal."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Vertically opposite angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-9",
+      "sourceRow": 10,
+      "question": "An angle greater than 180° but less than 360° is:",
+      "options": [
+        "Acute angle",
+        "Right angle",
+        "Straight angle",
+        "Reflex angle"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Reflex angle. A reflex angle lies between 180° and 360°.",
+        "correct": "Correct! A reflex angle lies between 180° and 360°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-10",
+      "sourceRow": 11,
+      "question": "If one angle of a linear pair is x and the other is 3x, find x.",
+      "options": [
+        "45°",
+        "90°",
+        "30°",
+        "60°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 45°. x + 3x = 180°, so x = 45°.",
+        "correct": "Correct! x + 3x = 180°, so x = 45°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-11",
+      "sourceRow": 12,
+      "question": "Which pair of angles has a sum of 180°?",
+      "options": [
+        "Equal angles only",
+        "Supplementary angles",
+        "Complementary angles",
+        "Vertically opposite angles"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Supplementary angles. Supplementary angles add up to 180°.",
+        "correct": "Correct! Supplementary angles add up to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle relationships"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-12",
+      "sourceRow": 13,
+      "question": "A straight angle measures:",
+      "options": [
+        "90°",
+        "180°",
+        "360°",
+        "45°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 180°. A straight angle forms a straight line and measures 180°.",
+        "correct": "Correct! A straight angle forms a straight line and measures 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-13",
+      "sourceRow": 14,
+      "question": "Two angles form a linear pair. One angle is 19°. Find the other.",
+      "options": [
+        "199°",
+        "161°",
+        "19°",
+        "71°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 161°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-14",
+      "sourceRow": 15,
+      "question": "Two angles form a linear pair. One angle is 61°. Find the other.",
+      "options": [
+        "119°",
+        "29°",
+        "241°",
+        "61°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 119°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-15",
+      "sourceRow": 16,
+      "question": "Two angles form a linear pair. One angle is 74°. Find the other.",
+      "options": [
+        "106°",
+        "254°",
+        "74°",
+        "16°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 106°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-16",
+      "sourceRow": 17,
+      "question": "Two angles form a linear pair. One angle is 55°. Find the other.",
+      "options": [
+        "235°",
+        "55°",
+        "35°",
+        "125°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 125°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-17",
+      "sourceRow": 18,
+      "question": "Two angles form a linear pair. One angle is 44°. Find the other.",
+      "options": [
+        "224°",
+        "46°",
+        "136°",
+        "44°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 136°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-18",
+      "sourceRow": 19,
+      "question": "Two angles form a linear pair. One angle is 25°. Find the other.",
+      "options": [
+        "155°",
+        "25°",
+        "205°",
+        "65°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 155°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-19",
+      "sourceRow": 20,
+      "question": "Two angles form a linear pair. One angle is 41°. Find the other.",
+      "options": [
+        "221°",
+        "41°",
+        "139°",
+        "49°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 139°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-20",
+      "sourceRow": 21,
+      "question": "Two angles form a linear pair. One angle is 68°. Find the other.",
+      "options": [
+        "112°",
+        "68°",
+        "248°",
+        "22°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 112°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-21",
+      "sourceRow": 22,
+      "question": "Two angles form a linear pair. One angle is 57°. Find the other.",
+      "options": [
+        "237°",
+        "123°",
+        "33°",
+        "57°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 123°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-22",
+      "sourceRow": 23,
+      "question": "Two angles form a linear pair. One angle is 50°. Find the other.",
+      "options": [
+        "40°",
+        "230°",
+        "130°",
+        "50°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 130°. Angles in a linear pair sum to 180°.",
+        "correct": "Correct! Angles in a linear pair sum to 180°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Linear pair"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-23",
+      "sourceRow": 24,
+      "question": "Find the complement of an angle of 42°.",
+      "options": [
+        "138°",
+        "48°",
+        "42°",
+        "132°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 48°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-24",
+      "sourceRow": 25,
+      "question": "Find the complement of an angle of 17°.",
+      "options": [
+        "163°",
+        "107°",
+        "17°",
+        "73°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 73°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-25",
+      "sourceRow": 26,
+      "question": "Find the complement of an angle of 64°.",
+      "options": [
+        "154°",
+        "116°",
+        "64°",
+        "26°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 26°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-26",
+      "sourceRow": 27,
+      "question": "Find the complement of an angle of 24°.",
+      "options": [
+        "114°",
+        "66°",
+        "24°",
+        "156°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 66°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-27",
+      "sourceRow": 28,
+      "question": "Find the complement of an angle of 51°.",
+      "options": [
+        "39°",
+        "51°",
+        "141°",
+        "129°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 39°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-28",
+      "sourceRow": 29,
+      "question": "Find the complement of an angle of 33°.",
+      "options": [
+        "57°",
+        "147°",
+        "123°",
+        "33°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 57°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-29",
+      "sourceRow": 30,
+      "question": "Find the complement of an angle of 12°.",
+      "options": [
+        "168°",
+        "102°",
+        "78°",
+        "12°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 78°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-30",
+      "sourceRow": 31,
+      "question": "Find the complement of an angle of 40°.",
+      "options": [
+        "50°",
+        "130°",
+        "40°",
+        "140°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 50°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-31",
+      "sourceRow": 32,
+      "question": "Find the complement of an angle of 52°.",
+      "options": [
+        "38°",
+        "128°",
+        "142°",
+        "52°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 38°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-32",
+      "sourceRow": 33,
+      "question": "Find the complement of an angle of 16°.",
+      "options": [
+        "106°",
+        "16°",
+        "164°",
+        "74°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 74°. Complementary angles sum to 90°.",
+        "correct": "Correct! Complementary angles sum to 90°."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Complementary angles"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-33",
+      "sourceRow": 34,
+      "question": "One angle of a linear pair is 32°. Find the other angle.",
+      "options": [
+        "212°",
+        "148°",
+        "58°",
+        "32°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-34",
+      "sourceRow": 35,
+      "question": "An angle is 39°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "141°",
+        "90°",
+        "78°",
+        "39°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-35",
+      "sourceRow": 36,
+      "question": "One angle of a linear pair is 46°. Find the other angle.",
+      "options": [
+        "46°",
+        "134°",
+        "44°",
+        "226°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-36",
+      "sourceRow": 37,
+      "question": "An angle is 53°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "90°",
+        "106°",
+        "53°",
+        "127°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-37",
+      "sourceRow": 38,
+      "question": "One angle of a linear pair is 60°. Find the other angle.",
+      "options": [
+        "120°",
+        "60°",
+        "240°",
+        "30°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-38",
+      "sourceRow": 39,
+      "question": "An angle is 67°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "90°",
+        "134°",
+        "113°",
+        "67°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-39",
+      "sourceRow": 40,
+      "question": "One angle of a linear pair is 74°. Find the other angle.",
+      "options": [
+        "106°",
+        "254°",
+        "74°",
+        "16°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-40",
+      "sourceRow": 41,
+      "question": "An angle is 81°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "162°",
+        "99°",
+        "81°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-41",
+      "sourceRow": 42,
+      "question": "One angle of a linear pair is 28°. Find the other angle.",
+      "options": [
+        "28°",
+        "152°",
+        "62°",
+        "208°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-42",
+      "sourceRow": 43,
+      "question": "An angle is 35°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "90°",
+        "70°",
+        "35°",
+        "145°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-43",
+      "sourceRow": 44,
+      "question": "One angle of a linear pair is 42°. Find the other angle.",
+      "options": [
+        "138°",
+        "42°",
+        "222°",
+        "48°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-44",
+      "sourceRow": 45,
+      "question": "An angle is 49°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "90°",
+        "98°",
+        "131°",
+        "49°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-45",
+      "sourceRow": 46,
+      "question": "One angle of a linear pair is 56°. Find the other angle.",
+      "options": [
+        "124°",
+        "236°",
+        "56°",
+        "34°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-46",
+      "sourceRow": 47,
+      "question": "An angle is 63°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "126°",
+        "117°",
+        "63°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-47",
+      "sourceRow": 48,
+      "question": "One angle of a linear pair is 70°. Find the other angle.",
+      "options": [
+        "250°",
+        "110°",
+        "70°",
+        "20°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-48",
+      "sourceRow": 49,
+      "question": "An angle is 77°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "103°",
+        "77°",
+        "154°",
+        "90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-49",
+      "sourceRow": 50,
+      "question": "One angle of a linear pair is 84°. Find the other angle.",
+      "options": [
+        "96°",
+        "84°",
+        "6°",
+        "264°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-50",
+      "sourceRow": 51,
+      "question": "An angle is 31°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "149°",
+        "62°",
+        "31°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-51",
+      "sourceRow": 52,
+      "question": "One angle of a linear pair is 38°. Find the other angle.",
+      "options": [
+        "142°",
+        "218°",
+        "38°",
+        "52°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-52",
+      "sourceRow": 53,
+      "question": "An angle is 45°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "90°",
+        "135°",
+        "45°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-53",
+      "sourceRow": 54,
+      "question": "One angle of a linear pair is 52°. Find the other angle.",
+      "options": [
+        "232°",
+        "128°",
+        "52°",
+        "38°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-54",
+      "sourceRow": 55,
+      "question": "An angle is 59°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "121°",
+        "59°",
+        "118°",
+        "90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-55",
+      "sourceRow": 56,
+      "question": "One angle of a linear pair is 66°. Find the other angle.",
+      "options": [
+        "114°",
+        "66°",
+        "24°",
+        "246°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-56",
+      "sourceRow": 57,
+      "question": "An angle is 73°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "107°",
+        "73°",
+        "146°",
+        "90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-57",
+      "sourceRow": 58,
+      "question": "One angle of a linear pair is 80°. Find the other angle.",
+      "options": [
+        "10°",
+        "80°",
+        "100°",
+        "260°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-58",
+      "sourceRow": 59,
+      "question": "An angle is 27°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "54°",
+        "153°",
+        "27°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-59",
+      "sourceRow": 60,
+      "question": "One angle of a linear pair is 34°. Find the other angle.",
+      "options": [
+        "214°",
+        "146°",
+        "34°",
+        "56°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-60",
+      "sourceRow": 61,
+      "question": "An angle is 41°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "139°",
+        "82°",
+        "41°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-61",
+      "sourceRow": 62,
+      "question": "One angle of a linear pair is 48°. Find the other angle.",
+      "options": [
+        "132°",
+        "48°",
+        "42°",
+        "228°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-62",
+      "sourceRow": 63,
+      "question": "An angle is 55°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "125°",
+        "55°",
+        "110°",
+        "90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-63",
+      "sourceRow": 64,
+      "question": "One angle of a linear pair is 62°. Find the other angle.",
+      "options": [
+        "28°",
+        "62°",
+        "118°",
+        "242°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-64",
+      "sourceRow": 65,
+      "question": "An angle is 69°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "90°",
+        "69°",
+        "111°",
+        "138°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-65",
+      "sourceRow": 66,
+      "question": "One angle of a linear pair is 76°. Find the other angle.",
+      "options": [
+        "14°",
+        "256°",
+        "76°",
+        "104°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-66",
+      "sourceRow": 67,
+      "question": "An angle is 83°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "83°",
+        "166°",
+        "90°",
+        "97°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-67",
+      "sourceRow": 68,
+      "question": "One angle of a linear pair is 30°. Find the other angle.",
+      "options": [
+        "210°",
+        "30°",
+        "150°",
+        "60°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-68",
+      "sourceRow": 69,
+      "question": "An angle is 37°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "143°",
+        "37°",
+        "74°",
+        "90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-69",
+      "sourceRow": 70,
+      "question": "One angle of a linear pair is 44°. Find the other angle.",
+      "options": [
+        "46°",
+        "44°",
+        "136°",
+        "224°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-70",
+      "sourceRow": 71,
+      "question": "An angle is 51°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "90°",
+        "51°",
+        "129°",
+        "102°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-71",
+      "sourceRow": 72,
+      "question": "One angle of a linear pair is 58°. Find the other angle.",
+      "options": [
+        "32°",
+        "238°",
+        "58°",
+        "122°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-72",
+      "sourceRow": 73,
+      "question": "An angle is 65°. What is the measure of its vertically opposite angle?",
+      "options": [
+        "65°",
+        "130°",
+        "90°",
+        "115°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines and angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-73",
+      "sourceRow": 74,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 38°, find the other.",
+      "options": [
+        "218°",
+        "38°",
+        "52°",
+        "142°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-74",
+      "sourceRow": 75,
+      "question": "Two vertically opposite angles are formed. One is 45°. Find the other.",
+      "options": [
+        "90°",
+        "90°",
+        "45°",
+        "135°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-75",
+      "sourceRow": 76,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 52°, find the other.",
+      "options": [
+        "52°",
+        "232°",
+        "128°",
+        "38°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-76",
+      "sourceRow": 77,
+      "question": "Two vertically opposite angles are formed. One is 59°. Find the other.",
+      "options": [
+        "59°",
+        "121°",
+        "118°",
+        "90°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-77",
+      "sourceRow": 78,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 66°, find the other.",
+      "options": [
+        "24°",
+        "246°",
+        "66°",
+        "114°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-78",
+      "sourceRow": 79,
+      "question": "Two vertically opposite angles are formed. One is 73°. Find the other.",
+      "options": [
+        "146°",
+        "73°",
+        "90°",
+        "107°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-79",
+      "sourceRow": 80,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 80°, find the other.",
+      "options": [
+        "260°",
+        "80°",
+        "10°",
+        "100°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-80",
+      "sourceRow": 81,
+      "question": "Two vertically opposite angles are formed. One is 87°. Find the other.",
+      "options": [
+        "93°",
+        "174°",
+        "87°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-81",
+      "sourceRow": 82,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 94°, find the other.",
+      "options": [
+        "-4°",
+        "274°",
+        "94°",
+        "86°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-82",
+      "sourceRow": 83,
+      "question": "Two vertically opposite angles are formed. One is 101°. Find the other.",
+      "options": [
+        "90°",
+        "79°",
+        "202°",
+        "101°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-83",
+      "sourceRow": 84,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 108°, find the other.",
+      "options": [
+        "288°",
+        "72°",
+        "108°",
+        "-18°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-84",
+      "sourceRow": 85,
+      "question": "Two vertically opposite angles are formed. One is 115°. Find the other.",
+      "options": [
+        "65°",
+        "230°",
+        "115°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-85",
+      "sourceRow": 86,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 122°, find the other.",
+      "options": [
+        "302°",
+        "122°",
+        "-32°",
+        "58°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-86",
+      "sourceRow": 87,
+      "question": "Two vertically opposite angles are formed. One is 129°. Find the other.",
+      "options": [
+        "129°",
+        "51°",
+        "258°",
+        "90°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-87",
+      "sourceRow": 88,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 136°, find the other.",
+      "options": [
+        "136°",
+        "316°",
+        "44°",
+        "-46°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-88",
+      "sourceRow": 89,
+      "question": "Two vertically opposite angles are formed. One is 33°. Find the other.",
+      "options": [
+        "66°",
+        "90°",
+        "33°",
+        "147°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-89",
+      "sourceRow": 90,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 40°, find the other.",
+      "options": [
+        "140°",
+        "40°",
+        "220°",
+        "50°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-90",
+      "sourceRow": 91,
+      "question": "Two vertically opposite angles are formed. One is 47°. Find the other.",
+      "options": [
+        "133°",
+        "47°",
+        "90°",
+        "94°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-91",
+      "sourceRow": 92,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 54°, find the other.",
+      "options": [
+        "234°",
+        "54°",
+        "126°",
+        "36°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-92",
+      "sourceRow": 93,
+      "question": "Two vertically opposite angles are formed. One is 61°. Find the other.",
+      "options": [
+        "61°",
+        "122°",
+        "90°",
+        "119°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-93",
+      "sourceRow": 94,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 68°, find the other.",
+      "options": [
+        "248°",
+        "112°",
+        "68°",
+        "22°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-94",
+      "sourceRow": 95,
+      "question": "Two vertically opposite angles are formed. One is 75°. Find the other.",
+      "options": [
+        "75°",
+        "150°",
+        "90°",
+        "105°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-95",
+      "sourceRow": 96,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 82°, find the other.",
+      "options": [
+        "98°",
+        "262°",
+        "82°",
+        "8°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-96",
+      "sourceRow": 97,
+      "question": "Two vertically opposite angles are formed. One is 89°. Find the other.",
+      "options": [
+        "90°",
+        "89°",
+        "91°",
+        "178°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-97",
+      "sourceRow": 98,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 96°, find the other.",
+      "options": [
+        "96°",
+        "276°",
+        "-6°",
+        "84°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-98",
+      "sourceRow": 99,
+      "question": "Two vertically opposite angles are formed. One is 103°. Find the other.",
+      "options": [
+        "206°",
+        "77°",
+        "103°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-99",
+      "sourceRow": 100,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 110°, find the other.",
+      "options": [
+        "-20°",
+        "70°",
+        "290°",
+        "110°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-100",
+      "sourceRow": 101,
+      "question": "Two vertically opposite angles are formed. One is 117°. Find the other.",
+      "options": [
+        "90°",
+        "63°",
+        "117°",
+        "234°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-101",
+      "sourceRow": 102,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 124°, find the other.",
+      "options": [
+        "-34°",
+        "124°",
+        "56°",
+        "304°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-102",
+      "sourceRow": 103,
+      "question": "Two vertically opposite angles are formed. One is 131°. Find the other.",
+      "options": [
+        "262°",
+        "49°",
+        "131°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-103",
+      "sourceRow": 104,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 138°, find the other.",
+      "options": [
+        "-48°",
+        "138°",
+        "318°",
+        "42°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-104",
+      "sourceRow": 105,
+      "question": "Two vertically opposite angles are formed. One is 35°. Find the other.",
+      "options": [
+        "145°",
+        "90°",
+        "35°",
+        "70°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-105",
+      "sourceRow": 106,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 42°, find the other.",
+      "options": [
+        "48°",
+        "138°",
+        "222°",
+        "42°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-106",
+      "sourceRow": 107,
+      "question": "Two vertically opposite angles are formed. One is 49°. Find the other.",
+      "options": [
+        "90°",
+        "131°",
+        "98°",
+        "49°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-107",
+      "sourceRow": 108,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 56°, find the other.",
+      "options": [
+        "236°",
+        "56°",
+        "34°",
+        "124°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-108",
+      "sourceRow": 109,
+      "question": "Two vertically opposite angles are formed. One is 63°. Find the other.",
+      "options": [
+        "126°",
+        "90°",
+        "63°",
+        "117°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-109",
+      "sourceRow": 110,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 70°, find the other.",
+      "options": [
+        "70°",
+        "250°",
+        "110°",
+        "20°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-110",
+      "sourceRow": 111,
+      "question": "Two vertically opposite angles are formed. One is 77°. Find the other.",
+      "options": [
+        "77°",
+        "103°",
+        "154°",
+        "90°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-111",
+      "sourceRow": 112,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 84°, find the other.",
+      "options": [
+        "6°",
+        "264°",
+        "84°",
+        "96°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-112",
+      "sourceRow": 113,
+      "question": "Two vertically opposite angles are formed. One is 91°. Find the other.",
+      "options": [
+        "182°",
+        "91°",
+        "90°",
+        "89°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-113",
+      "sourceRow": 114,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 98°, find the other.",
+      "options": [
+        "98°",
+        "-8°",
+        "278°",
+        "82°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-114",
+      "sourceRow": 115,
+      "question": "Two vertically opposite angles are formed. One is 105°. Find the other.",
+      "options": [
+        "210°",
+        "75°",
+        "105°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-115",
+      "sourceRow": 116,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 112°, find the other.",
+      "options": [
+        "68°",
+        "292°",
+        "-22°",
+        "112°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-116",
+      "sourceRow": 117,
+      "question": "Two vertically opposite angles are formed. One is 119°. Find the other.",
+      "options": [
+        "238°",
+        "90°",
+        "61°",
+        "119°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-117",
+      "sourceRow": 118,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 126°, find the other.",
+      "options": [
+        "306°",
+        "54°",
+        "126°",
+        "-36°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-118",
+      "sourceRow": 119,
+      "question": "Two vertically opposite angles are formed. One is 133°. Find the other.",
+      "options": [
+        "47°",
+        "266°",
+        "133°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-119",
+      "sourceRow": 120,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 140°, find the other.",
+      "options": [
+        "320°",
+        "140°",
+        "-50°",
+        "40°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-120",
+      "sourceRow": 121,
+      "question": "Two vertically opposite angles are formed. One is 37°. Find the other.",
+      "options": [
+        "74°",
+        "37°",
+        "90°",
+        "143°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-121",
+      "sourceRow": 122,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 44°, find the other.",
+      "options": [
+        "224°",
+        "44°",
+        "46°",
+        "136°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-122",
+      "sourceRow": 123,
+      "question": "Two vertically opposite angles are formed. One is 51°. Find the other.",
+      "options": [
+        "102°",
+        "90°",
+        "51°",
+        "129°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-123",
+      "sourceRow": 124,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 58°, find the other.",
+      "options": [
+        "32°",
+        "238°",
+        "58°",
+        "122°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-124",
+      "sourceRow": 125,
+      "question": "Two vertically opposite angles are formed. One is 65°. Find the other.",
+      "options": [
+        "115°",
+        "65°",
+        "90°",
+        "130°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-125",
+      "sourceRow": 126,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 72°, find the other.",
+      "options": [
+        "252°",
+        "72°",
+        "108°",
+        "18°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-126",
+      "sourceRow": 127,
+      "question": "Two vertically opposite angles are formed. One is 79°. Find the other.",
+      "options": [
+        "90°",
+        "158°",
+        "79°",
+        "101°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-127",
+      "sourceRow": 128,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 86°, find the other.",
+      "options": [
+        "266°",
+        "94°",
+        "86°",
+        "4°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-128",
+      "sourceRow": 129,
+      "question": "Two vertically opposite angles are formed. One is 93°. Find the other.",
+      "options": [
+        "93°",
+        "186°",
+        "90°",
+        "87°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-129",
+      "sourceRow": 130,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 100°, find the other.",
+      "options": [
+        "280°",
+        "-10°",
+        "100°",
+        "80°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-130",
+      "sourceRow": 131,
+      "question": "Two vertically opposite angles are formed. One is 107°. Find the other.",
+      "options": [
+        "90°",
+        "107°",
+        "73°",
+        "214°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-131",
+      "sourceRow": 132,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 114°, find the other.",
+      "options": [
+        "294°",
+        "66°",
+        "-24°",
+        "114°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-132",
+      "sourceRow": 133,
+      "question": "Two vertically opposite angles are formed. One is 121°. Find the other.",
+      "options": [
+        "242°",
+        "59°",
+        "121°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-133",
+      "sourceRow": 134,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 128°, find the other.",
+      "options": [
+        "128°",
+        "308°",
+        "-38°",
+        "52°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-134",
+      "sourceRow": 135,
+      "question": "Two vertically opposite angles are formed. One is 135°. Find the other.",
+      "options": [
+        "90°",
+        "45°",
+        "135°",
+        "270°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-135",
+      "sourceRow": 136,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 32°, find the other.",
+      "options": [
+        "58°",
+        "148°",
+        "32°",
+        "212°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-136",
+      "sourceRow": 137,
+      "question": "Two vertically opposite angles are formed. One is 39°. Find the other.",
+      "options": [
+        "39°",
+        "78°",
+        "90°",
+        "141°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-137",
+      "sourceRow": 138,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 46°, find the other.",
+      "options": [
+        "134°",
+        "226°",
+        "46°",
+        "44°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-138",
+      "sourceRow": 139,
+      "question": "Two vertically opposite angles are formed. One is 53°. Find the other.",
+      "options": [
+        "127°",
+        "90°",
+        "53°",
+        "106°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-139",
+      "sourceRow": 140,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 60°, find the other.",
+      "options": [
+        "30°",
+        "120°",
+        "240°",
+        "60°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-140",
+      "sourceRow": 141,
+      "question": "Two vertically opposite angles are formed. One is 67°. Find the other.",
+      "options": [
+        "90°",
+        "113°",
+        "134°",
+        "67°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-141",
+      "sourceRow": 142,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 74°, find the other.",
+      "options": [
+        "254°",
+        "74°",
+        "16°",
+        "106°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-142",
+      "sourceRow": 143,
+      "question": "Two vertically opposite angles are formed. One is 81°. Find the other.",
+      "options": [
+        "162°",
+        "90°",
+        "81°",
+        "99°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-143",
+      "sourceRow": 144,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 88°, find the other.",
+      "options": [
+        "88°",
+        "268°",
+        "2°",
+        "92°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-144",
+      "sourceRow": 145,
+      "question": "Two vertically opposite angles are formed. One is 95°. Find the other.",
+      "options": [
+        "95°",
+        "85°",
+        "190°",
+        "90°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-145",
+      "sourceRow": 146,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 102°, find the other.",
+      "options": [
+        "102°",
+        "78°",
+        "282°",
+        "-12°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-146",
+      "sourceRow": 147,
+      "question": "Two vertically opposite angles are formed. One is 109°. Find the other.",
+      "options": [
+        "109°",
+        "71°",
+        "90°",
+        "218°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-147",
+      "sourceRow": 148,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 116°, find the other.",
+      "options": [
+        "116°",
+        "-26°",
+        "64°",
+        "296°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-148",
+      "sourceRow": 149,
+      "question": "Two vertically opposite angles are formed. One is 123°. Find the other.",
+      "options": [
+        "246°",
+        "57°",
+        "123°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-149",
+      "sourceRow": 150,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 130°, find the other.",
+      "options": [
+        "50°",
+        "310°",
+        "-40°",
+        "130°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-150",
+      "sourceRow": 151,
+      "question": "Two vertically opposite angles are formed. One is 137°. Find the other.",
+      "options": [
+        "274°",
+        "90°",
+        "43°",
+        "137°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-151",
+      "sourceRow": 152,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 34°, find the other.",
+      "options": [
+        "34°",
+        "214°",
+        "146°",
+        "56°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-152",
+      "sourceRow": 153,
+      "question": "Two vertically opposite angles are formed. One is 41°. Find the other.",
+      "options": [
+        "82°",
+        "90°",
+        "41°",
+        "139°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-153",
+      "sourceRow": 154,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 48°, find the other.",
+      "options": [
+        "42°",
+        "228°",
+        "48°",
+        "132°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-154",
+      "sourceRow": 155,
+      "question": "Two vertically opposite angles are formed. One is 55°. Find the other.",
+      "options": [
+        "110°",
+        "55°",
+        "90°",
+        "125°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-155",
+      "sourceRow": 156,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 62°, find the other.",
+      "options": [
+        "242°",
+        "62°",
+        "28°",
+        "118°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-156",
+      "sourceRow": 157,
+      "question": "Two vertically opposite angles are formed. One is 69°. Find the other.",
+      "options": [
+        "111°",
+        "138°",
+        "69°",
+        "90°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-157",
+      "sourceRow": 158,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 76°, find the other.",
+      "options": [
+        "14°",
+        "256°",
+        "76°",
+        "104°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-158",
+      "sourceRow": 159,
+      "question": "Two vertically opposite angles are formed. One is 83°. Find the other.",
+      "options": [
+        "97°",
+        "83°",
+        "90°",
+        "166°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-159",
+      "sourceRow": 160,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 90°, find the other.",
+      "options": [
+        "270°",
+        "90°",
+        "90°",
+        "0°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-160",
+      "sourceRow": 161,
+      "question": "Two vertically opposite angles are formed. One is 97°. Find the other.",
+      "options": [
+        "90°",
+        "194°",
+        "97°",
+        "83°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-lines-and-angles-161",
+      "sourceRow": 162,
+      "question": "An angle and its adjacent angle on a straight line form a linear pair. If one is 104°, find the other.",
+      "options": [
+        "284°",
+        "104°",
+        "-14°",
+        "76°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle relationships"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

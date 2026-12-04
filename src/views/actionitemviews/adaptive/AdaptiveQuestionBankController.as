@@ -21,8 +21,9 @@ package views.actionitemviews.adaptive
             _owner = owner;
         }
 
-        public function renderQuestionBankSelection(data:Object):void
+        public function renderQuestionBankSelection(data:Object, provider:String = "publisher"):void
         {
+            _owner.context.questionBankProvider = provider == "ncert" ? "ncert" : "publisher";
             _owner.context.questionBankClasses = data != null ? data.classes as Array : null;
             _owner.context.selectedQBClass = null;
             _owner.context.selectedQBSubject = null;
@@ -31,7 +32,7 @@ package views.actionitemviews.adaptive
 
             if (_owner.context.questionBankClasses == null || _owner.context.questionBankClasses.length == 0)
             {
-                _owner.addContentMessage("No publisher Question Bank topics are currently available.");
+                _owner.addContentMessage("No " + (_owner.context.questionBankProvider == "ncert" ? "NCERT" : "publisher") + " Question Bank topics are currently available.");
                 _owner.addLearningChoices();
                 return;
             }
@@ -206,7 +207,7 @@ package views.actionitemviews.adaptive
             _owner.addQBBreadcrumb();
             _owner.addQBHeading("How would you like to continue with " + String(item.topicName) + "?");
             _owner.addQBBackChoice("Learn this topic", _owner.switchToSelectedQBTopic);
-            _owner.addQBBackChoice("Practise Question Bank questions", _owner.startSelectedQBPractice);
+            _owner.addQBBackChoice(_owner.context.questionBankProvider == "ncert" ? "Practise NCERT questions" : "Practise Question Bank questions", _owner.startSelectedQBPractice);
             _owner.addQBBackChoice("Back to topics", _owner.renderQBTopicsForCurrentContext);
         }
 
@@ -227,7 +228,8 @@ package views.actionitemviews.adaptive
             var input:Object = {
                 classId: String(_owner.context.selectedQBClass.classId),
                 subjectId: String(_owner.context.selectedQBSubject.subjectId),
-                topicId: String(_owner.context.selectedQBTopic.topicId)
+                topicId: String(_owner.context.selectedQBTopic.topicId),
+                provider: _owner.context.questionBankProvider
             };
             if (!_owner.isSelectedQBTopicCurrent())
             {
@@ -235,7 +237,7 @@ package views.actionitemviews.adaptive
                 _owner.showTopicChangeConfirmation(true);
                 return;
             }
-            _owner.addQBHeading("Preparing publisher questions...");
+            _owner.addQBHeading(_owner.context.questionBankProvider == "ncert" ? "Preparing NCERT questions..." : "Preparing publisher questions...");
             _owner.performAction("start_question_bank", input);
         }
 

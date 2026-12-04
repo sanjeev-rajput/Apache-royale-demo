@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.417Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Linear Programming"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Linear Programming/Linear Programming.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-1",
+      "sourceRow": 2,
+      "question": "A linear programming problem optimises…",
+      "options": [
+        "a linear objective function subject to linear constraints",
+        "an unconstrained polynomial",
+        "a trigonometric function",
+        "a quadratic objective only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "LPP uses a linear objective and linear inequalities/equalities.",
+        "correct": "LPP uses a linear objective and linear inequalities/equalities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. A linear programming problem optimises…",
+      "options": [
+        "a linear objective function subject to linear constraints",
+        "an unconstrained polynomial",
+        "a trigonometric function",
+        "a quadratic objective only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "LPP uses a linear objective and linear inequalities/equalities.",
+        "correct": "LPP uses a linear objective and linear inequalities/equalities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? A linear programming problem optimises…",
+      "options": [
+        "a trigonometric function",
+        "an unconstrained polynomial",
+        "a quadratic objective only",
+        "a linear objective function subject to linear constraints"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "LPP uses a linear objective and linear inequalities/equalities.",
+        "correct": "LPP uses a linear objective and linear inequalities/equalities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. A linear programming problem optimises…",
+      "options": [
+        "a trigonometric function",
+        "an unconstrained polynomial",
+        "a quadratic objective only",
+        "a linear objective function subject to linear constraints"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "LPP uses a linear objective and linear inequalities/equalities.",
+        "correct": "LPP uses a linear objective and linear inequalities/equalities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. A linear programming problem optimises…",
+      "options": [
+        "a quadratic objective only",
+        "a linear objective function subject to linear constraints",
+        "a trigonometric function",
+        "an unconstrained polynomial"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "LPP uses a linear objective and linear inequalities/equalities.",
+        "correct": "LPP uses a linear objective and linear inequalities/equalities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? A linear programming problem optimises…",
+      "options": [
+        "a linear objective function subject to linear constraints",
+        "an unconstrained polynomial",
+        "a quadratic objective only",
+        "a trigonometric function"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "LPP uses a linear objective and linear inequalities/equalities.",
+        "correct": "LPP uses a linear objective and linear inequalities/equalities."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-7",
+      "sourceRow": 8,
+      "question": "The feasible region is the set of points that…",
+      "options": [
+        "satisfy all constraints",
+        "lie outside every constraint",
+        "make every variable negative",
+        "maximise the objective automatically"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The feasible region is the intersection of all constraint half-planes.",
+        "correct": "The feasible region is the intersection of all constraint half-planes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. The feasible region is the set of points that…",
+      "options": [
+        "lie outside every constraint",
+        "satisfy all constraints",
+        "make every variable negative",
+        "maximise the objective automatically"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The feasible region is the intersection of all constraint half-planes.",
+        "correct": "The feasible region is the intersection of all constraint half-planes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? The feasible region is the set of points that…",
+      "options": [
+        "satisfy all constraints",
+        "lie outside every constraint",
+        "make every variable negative",
+        "maximise the objective automatically"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The feasible region is the intersection of all constraint half-planes.",
+        "correct": "The feasible region is the intersection of all constraint half-planes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. The feasible region is the set of points that…",
+      "options": [
+        "maximise the objective automatically",
+        "lie outside every constraint",
+        "satisfy all constraints",
+        "make every variable negative"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The feasible region is the intersection of all constraint half-planes.",
+        "correct": "The feasible region is the intersection of all constraint half-planes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. The feasible region is the set of points that…",
+      "options": [
+        "satisfy all constraints",
+        "make every variable negative",
+        "lie outside every constraint",
+        "maximise the objective automatically"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The feasible region is the intersection of all constraint half-planes.",
+        "correct": "The feasible region is the intersection of all constraint half-planes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? The feasible region is the set of points that…",
+      "options": [
+        "satisfy all constraints",
+        "lie outside every constraint",
+        "make every variable negative",
+        "maximise the objective automatically"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The feasible region is the intersection of all constraint half-planes.",
+        "correct": "The feasible region is the intersection of all constraint half-planes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-13",
+      "sourceRow": 14,
+      "question": "In a graphical LPP with two variables, constraints define…",
+      "options": [
+        "circles",
+        "half-planes",
+        "parabolas only",
+        "ellipses"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each linear inequality represents a half-plane.",
+        "correct": "Each linear inequality represents a half-plane."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. In a graphical LPP with two variables, constraints define…",
+      "options": [
+        "ellipses",
+        "half-planes",
+        "parabolas only",
+        "circles"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each linear inequality represents a half-plane.",
+        "correct": "Each linear inequality represents a half-plane."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? In a graphical LPP with two variables, constraints define…",
+      "options": [
+        "parabolas only",
+        "ellipses",
+        "half-planes",
+        "circles"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Each linear inequality represents a half-plane.",
+        "correct": "Each linear inequality represents a half-plane."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. In a graphical LPP with two variables, constraints define…",
+      "options": [
+        "circles",
+        "parabolas only",
+        "ellipses",
+        "half-planes"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Each linear inequality represents a half-plane.",
+        "correct": "Each linear inequality represents a half-plane."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. In a graphical LPP with two variables, constraints define…",
+      "options": [
+        "ellipses",
+        "circles",
+        "half-planes",
+        "parabolas only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Each linear inequality represents a half-plane.",
+        "correct": "Each linear inequality represents a half-plane."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? In a graphical LPP with two variables, constraints define…",
+      "options": [
+        "ellipses",
+        "half-planes",
+        "parabolas only",
+        "circles"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Each linear inequality represents a half-plane.",
+        "correct": "Each linear inequality represents a half-plane."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-19",
+      "sourceRow": 20,
+      "question": "If a feasible region is bounded, an optimum (if it exists) occurs at…",
+      "options": [
+        "a corner point",
+        "a point outside the region",
+        "every interior point only",
+        "the origin always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The fundamental theorem of linear programming places an optimum at a vertex.",
+        "correct": "The fundamental theorem of linear programming places an optimum at a vertex."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. If a feasible region is bounded, an optimum (if it exists) occurs at…",
+      "options": [
+        "the origin always",
+        "a point outside the region",
+        "a corner point",
+        "every interior point only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The fundamental theorem of linear programming places an optimum at a vertex.",
+        "correct": "The fundamental theorem of linear programming places an optimum at a vertex."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? If a feasible region is bounded, an optimum (if it exists) occurs at…",
+      "options": [
+        "every interior point only",
+        "a corner point",
+        "a point outside the region",
+        "the origin always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The fundamental theorem of linear programming places an optimum at a vertex.",
+        "correct": "The fundamental theorem of linear programming places an optimum at a vertex."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. If a feasible region is bounded, an optimum (if it exists) occurs at…",
+      "options": [
+        "a point outside the region",
+        "every interior point only",
+        "a corner point",
+        "the origin always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The fundamental theorem of linear programming places an optimum at a vertex.",
+        "correct": "The fundamental theorem of linear programming places an optimum at a vertex."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. If a feasible region is bounded, an optimum (if it exists) occurs at…",
+      "options": [
+        "every interior point only",
+        "a corner point",
+        "a point outside the region",
+        "the origin always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The fundamental theorem of linear programming places an optimum at a vertex.",
+        "correct": "The fundamental theorem of linear programming places an optimum at a vertex."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? If a feasible region is bounded, an optimum (if it exists) occurs at…",
+      "options": [
+        "every interior point only",
+        "the origin always",
+        "a point outside the region",
+        "a corner point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The fundamental theorem of linear programming places an optimum at a vertex.",
+        "correct": "The fundamental theorem of linear programming places an optimum at a vertex."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-25",
+      "sourceRow": 26,
+      "question": "The objective function in an LPP may be…",
+      "options": [
+        "Z=x²+y²",
+        "Z=ax+by",
+        "Z=xy only",
+        "Z=sin x+cos y"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A linear objective is a linear combination of decision variables.",
+        "correct": "A linear objective is a linear combination of decision variables."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. The objective function in an LPP may be…",
+      "options": [
+        "Z=xy only",
+        "Z=x²+y²",
+        "Z=ax+by",
+        "Z=sin x+cos y"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A linear objective is a linear combination of decision variables.",
+        "correct": "A linear objective is a linear combination of decision variables."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? The objective function in an LPP may be…",
+      "options": [
+        "Z=ax+by",
+        "Z=sin x+cos y",
+        "Z=x²+y²",
+        "Z=xy only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A linear objective is a linear combination of decision variables.",
+        "correct": "A linear objective is a linear combination of decision variables."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. The objective function in an LPP may be…",
+      "options": [
+        "Z=xy only",
+        "Z=ax+by",
+        "Z=sin x+cos y",
+        "Z=x²+y²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A linear objective is a linear combination of decision variables.",
+        "correct": "A linear objective is a linear combination of decision variables."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. The objective function in an LPP may be…",
+      "options": [
+        "Z=xy only",
+        "Z=ax+by",
+        "Z=sin x+cos y",
+        "Z=x²+y²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A linear objective is a linear combination of decision variables.",
+        "correct": "A linear objective is a linear combination of decision variables."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? The objective function in an LPP may be…",
+      "options": [
+        "Z=x²+y²",
+        "Z=sin x+cos y",
+        "Z=ax+by",
+        "Z=xy only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A linear objective is a linear combination of decision variables.",
+        "correct": "A linear objective is a linear combination of decision variables."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-31",
+      "sourceRow": 32,
+      "question": "A constraint x≥0 is called…",
+      "options": [
+        "redundant variable",
+        "objective function",
+        "non-negativity restriction",
+        "unbounded objective"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Decision variables are often restricted to non-negative values.",
+        "correct": "Decision variables are often restricted to non-negative values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. A constraint x≥0 is called…",
+      "options": [
+        "redundant variable",
+        "objective function",
+        "non-negativity restriction",
+        "unbounded objective"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Decision variables are often restricted to non-negative values.",
+        "correct": "Decision variables are often restricted to non-negative values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? A constraint x≥0 is called…",
+      "options": [
+        "non-negativity restriction",
+        "unbounded objective",
+        "redundant variable",
+        "objective function"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Decision variables are often restricted to non-negative values.",
+        "correct": "Decision variables are often restricted to non-negative values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. A constraint x≥0 is called…",
+      "options": [
+        "objective function",
+        "redundant variable",
+        "unbounded objective",
+        "non-negativity restriction"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Decision variables are often restricted to non-negative values.",
+        "correct": "Decision variables are often restricted to non-negative values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. A constraint x≥0 is called…",
+      "options": [
+        "objective function",
+        "non-negativity restriction",
+        "unbounded objective",
+        "redundant variable"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Decision variables are often restricted to non-negative values.",
+        "correct": "Decision variables are often restricted to non-negative values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? A constraint x≥0 is called…",
+      "options": [
+        "objective function",
+        "unbounded objective",
+        "redundant variable",
+        "non-negativity restriction"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Decision variables are often restricted to non-negative values.",
+        "correct": "Decision variables are often restricted to non-negative values."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-37",
+      "sourceRow": 38,
+      "question": "If the feasible region is empty, the LPP is…",
+      "options": [
+        "infeasible",
+        "optimal",
+        "unbounded",
+        "degenerate"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "No point satisfies all constraints simultaneously.",
+        "correct": "No point satisfies all constraints simultaneously."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. If the feasible region is empty, the LPP is…",
+      "options": [
+        "unbounded",
+        "infeasible",
+        "degenerate",
+        "optimal"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "No point satisfies all constraints simultaneously.",
+        "correct": "No point satisfies all constraints simultaneously."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? If the feasible region is empty, the LPP is…",
+      "options": [
+        "unbounded",
+        "infeasible",
+        "degenerate",
+        "optimal"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "No point satisfies all constraints simultaneously.",
+        "correct": "No point satisfies all constraints simultaneously."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. If the feasible region is empty, the LPP is…",
+      "options": [
+        "infeasible",
+        "unbounded",
+        "degenerate",
+        "optimal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "No point satisfies all constraints simultaneously.",
+        "correct": "No point satisfies all constraints simultaneously."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. If the feasible region is empty, the LPP is…",
+      "options": [
+        "degenerate",
+        "infeasible",
+        "optimal",
+        "unbounded"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "No point satisfies all constraints simultaneously.",
+        "correct": "No point satisfies all constraints simultaneously."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? If the feasible region is empty, the LPP is…",
+      "options": [
+        "unbounded",
+        "degenerate",
+        "infeasible",
+        "optimal"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "No point satisfies all constraints simultaneously.",
+        "correct": "No point satisfies all constraints simultaneously."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-43",
+      "sourceRow": 44,
+      "question": "A feasible region is unbounded when it…",
+      "options": [
+        "is always a rectangle",
+        "extends indefinitely in at least one direction",
+        "contains no point",
+        "is a single vertex"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "An unbounded region is not enclosed in all directions.",
+        "correct": "An unbounded region is not enclosed in all directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. A feasible region is unbounded when it…",
+      "options": [
+        "extends indefinitely in at least one direction",
+        "is a single vertex",
+        "contains no point",
+        "is always a rectangle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An unbounded region is not enclosed in all directions.",
+        "correct": "An unbounded region is not enclosed in all directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? A feasible region is unbounded when it…",
+      "options": [
+        "contains no point",
+        "is a single vertex",
+        "extends indefinitely in at least one direction",
+        "is always a rectangle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "An unbounded region is not enclosed in all directions.",
+        "correct": "An unbounded region is not enclosed in all directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. A feasible region is unbounded when it…",
+      "options": [
+        "is always a rectangle",
+        "contains no point",
+        "extends indefinitely in at least one direction",
+        "is a single vertex"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "An unbounded region is not enclosed in all directions.",
+        "correct": "An unbounded region is not enclosed in all directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. A feasible region is unbounded when it…",
+      "options": [
+        "extends indefinitely in at least one direction",
+        "is always a rectangle",
+        "contains no point",
+        "is a single vertex"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An unbounded region is not enclosed in all directions.",
+        "correct": "An unbounded region is not enclosed in all directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? A feasible region is unbounded when it…",
+      "options": [
+        "extends indefinitely in at least one direction",
+        "is always a rectangle",
+        "contains no point",
+        "is a single vertex"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An unbounded region is not enclosed in all directions.",
+        "correct": "An unbounded region is not enclosed in all directions."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-49",
+      "sourceRow": 50,
+      "question": "To test an objective function at vertices, one should…",
+      "options": [
+        "differentiate the constraints",
+        "ignore the inequalities",
+        "evaluate only outside the region",
+        "evaluate it at each feasible corner point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Compare objective values at feasible vertices.",
+        "correct": "Compare objective values at feasible vertices."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. To test an objective function at vertices, one should…",
+      "options": [
+        "ignore the inequalities",
+        "evaluate only outside the region",
+        "differentiate the constraints",
+        "evaluate it at each feasible corner point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Compare objective values at feasible vertices.",
+        "correct": "Compare objective values at feasible vertices."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? To test an objective function at vertices, one should…",
+      "options": [
+        "evaluate only outside the region",
+        "differentiate the constraints",
+        "ignore the inequalities",
+        "evaluate it at each feasible corner point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Compare objective values at feasible vertices.",
+        "correct": "Compare objective values at feasible vertices."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. To test an objective function at vertices, one should…",
+      "options": [
+        "differentiate the constraints",
+        "evaluate only outside the region",
+        "ignore the inequalities",
+        "evaluate it at each feasible corner point"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Compare objective values at feasible vertices.",
+        "correct": "Compare objective values at feasible vertices."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. To test an objective function at vertices, one should…",
+      "options": [
+        "differentiate the constraints",
+        "evaluate it at each feasible corner point",
+        "evaluate only outside the region",
+        "ignore the inequalities"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Compare objective values at feasible vertices.",
+        "correct": "Compare objective values at feasible vertices."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? To test an objective function at vertices, one should…",
+      "options": [
+        "ignore the inequalities",
+        "differentiate the constraints",
+        "evaluate it at each feasible corner point",
+        "evaluate only outside the region"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Compare objective values at feasible vertices.",
+        "correct": "Compare objective values at feasible vertices."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-55",
+      "sourceRow": 56,
+      "question": "If the objective function has the same optimum at two adjacent vertices, it may be optimal…",
+      "options": [
+        "only outside the region",
+        "only at the origin",
+        "nowhere in the feasible region",
+        "along the segment joining them"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A linear objective is constant along an edge when its level line is parallel to that edge.",
+        "correct": "A linear objective is constant along an edge when its level line is parallel to that edge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. If the objective function has the same optimum at two adjacent vertices, it may be optimal…",
+      "options": [
+        "along the segment joining them",
+        "nowhere in the feasible region",
+        "only outside the region",
+        "only at the origin"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A linear objective is constant along an edge when its level line is parallel to that edge.",
+        "correct": "A linear objective is constant along an edge when its level line is parallel to that edge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? If the objective function has the same optimum at two adjacent vertices, it may be optimal…",
+      "options": [
+        "along the segment joining them",
+        "only at the origin",
+        "nowhere in the feasible region",
+        "only outside the region"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A linear objective is constant along an edge when its level line is parallel to that edge.",
+        "correct": "A linear objective is constant along an edge when its level line is parallel to that edge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. If the objective function has the same optimum at two adjacent vertices, it may be optimal…",
+      "options": [
+        "nowhere in the feasible region",
+        "only outside the region",
+        "along the segment joining them",
+        "only at the origin"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A linear objective is constant along an edge when its level line is parallel to that edge.",
+        "correct": "A linear objective is constant along an edge when its level line is parallel to that edge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. If the objective function has the same optimum at two adjacent vertices, it may be optimal…",
+      "options": [
+        "nowhere in the feasible region",
+        "only outside the region",
+        "only at the origin",
+        "along the segment joining them"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A linear objective is constant along an edge when its level line is parallel to that edge.",
+        "correct": "A linear objective is constant along an edge when its level line is parallel to that edge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-linear-programming-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? If the objective function has the same optimum at two adjacent vertices, it may be optimal…",
+      "options": [
+        "nowhere in the feasible region",
+        "only outside the region",
+        "along the segment joining them",
+        "only at the origin"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A linear objective is constant along an edge when its level line is parallel to that edge.",
+        "correct": "A linear objective is constant along an edge when its level line is parallel to that edge."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear Programming"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:03.604Z",
+  "classification": {
+    "class": "Class 10",
+    "subject": "Mathematics",
+    "topic": "Coordinate Geometry"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 10/Mathematics/Coordinate Geometry/Coordinate Geometry.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-1",
+      "sourceRow": 2,
+      "question": "The distance between (0,0) and (3,4) is:",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-2",
+      "sourceRow": 3,
+      "question": "Choose the correct result for this mathematical prompt: The distance between (0,0) and (3,4) is:",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-3",
+      "sourceRow": 4,
+      "question": "Solve the following and select the correct answer: The distance between (0,0) and (3,4) is:",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-4",
+      "sourceRow": 5,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The distance between (0,0) and (3,4) is:",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-5",
+      "sourceRow": 6,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The distance between (0,0) and (3,4) is:",
+      "options": [
+        "5",
+        "4",
+        "7",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-6",
+      "sourceRow": 7,
+      "question": "Select the correct mathematical conclusion: The distance between (0,0) and (3,4) is:",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Distance=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-7",
+      "sourceRow": 8,
+      "question": "The midpoint of (2,4) and (6,8) is:",
+      "options": [
+        "(4,6)",
+        "(6,4)",
+        "(2,2)",
+        "(8,12)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Midpoint=((2+6)/2,(4+8)/2)=(4,6)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-8",
+      "sourceRow": 9,
+      "question": "Choose the correct result for this mathematical prompt: The midpoint of (2,4) and (6,8) is:",
+      "options": [
+        "(4,6)",
+        "(2,2)",
+        "(6,4)",
+        "(8,12)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Midpoint=((2+6)/2,(4+8)/2)=(4,6)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-9",
+      "sourceRow": 10,
+      "question": "Solve the following and select the correct answer: The midpoint of (2,4) and (6,8) is:",
+      "options": [
+        "(2,2)",
+        "(4,6)",
+        "(6,4)",
+        "(8,12)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Midpoint=((2+6)/2,(4+8)/2)=(4,6)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-10",
+      "sourceRow": 11,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The midpoint of (2,4) and (6,8) is:",
+      "options": [
+        "(6,4)",
+        "(4,6)",
+        "(2,2)",
+        "(8,12)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Midpoint=((2+6)/2,(4+8)/2)=(4,6)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-11",
+      "sourceRow": 12,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The midpoint of (2,4) and (6,8) is:",
+      "options": [
+        "(2,2)",
+        "(8,12)",
+        "(4,6)",
+        "(6,4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Midpoint=((2+6)/2,(4+8)/2)=(4,6)."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-12",
+      "sourceRow": 13,
+      "question": "Select the correct mathematical conclusion: The midpoint of (2,4) and (6,8) is:",
+      "options": [
+        "(2,2)",
+        "(6,4)",
+        "(4,6)",
+        "(8,12)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Midpoint=((2+6)/2,(4+8)/2)=(4,6)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-13",
+      "sourceRow": 14,
+      "question": "The distance of point (−3,4) from the origin is:",
+      "options": [
+        "7",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "√[(-3)²+4²]=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance from origin"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-14",
+      "sourceRow": 15,
+      "question": "Choose the correct result for this mathematical prompt: The distance of point (−3,4) from the origin is:",
+      "options": [
+        "4",
+        "3",
+        "7",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "√[(-3)²+4²]=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance from origin"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-15",
+      "sourceRow": 16,
+      "question": "Solve the following and select the correct answer: The distance of point (−3,4) from the origin is:",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "√[(-3)²+4²]=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance from origin"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-16",
+      "sourceRow": 17,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The distance of point (−3,4) from the origin is:",
+      "options": [
+        "7",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "√[(-3)²+4²]=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance from origin"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-17",
+      "sourceRow": 18,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The distance of point (−3,4) from the origin is:",
+      "options": [
+        "3",
+        "7",
+        "5",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "√[(-3)²+4²]=5."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance from origin"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-18",
+      "sourceRow": 19,
+      "question": "Select the correct mathematical conclusion: The distance of point (−3,4) from the origin is:",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "√[(-3)²+4²]=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance from origin"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-19",
+      "sourceRow": 20,
+      "question": "The section formula for internal division in ratio m:n gives x-coordinate:",
+      "options": [
+        "m+n",
+        "(mx₂+nx₁)/(m+n)",
+        "(x₁+x₂)/mn",
+        "(mx₁+nx₂)/(m+n)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The point is weighted by the opposite segment lengths: (mx₂+nx₁)/(m+n) when AP:PB=m:n. Note convention depends on point labels; use formula carefully."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Section formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-20",
+      "sourceRow": 21,
+      "question": "Choose the correct result for this mathematical prompt: The section formula for internal division in ratio m:n gives x-coordinate:",
+      "options": [
+        "m+n",
+        "(mx₂+nx₁)/(m+n)",
+        "(mx₁+nx₂)/(m+n)",
+        "(x₁+x₂)/mn"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The point is weighted by the opposite segment lengths: (mx₂+nx₁)/(m+n) when AP:PB=m:n. Note convention depends on point labels; use formula carefully."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Section formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-21",
+      "sourceRow": 22,
+      "question": "Solve the following and select the correct answer: The section formula for internal division in ratio m:n gives x-coordinate:",
+      "options": [
+        "m+n",
+        "(x₁+x₂)/mn",
+        "(mx₂+nx₁)/(m+n)",
+        "(mx₁+nx₂)/(m+n)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The point is weighted by the opposite segment lengths: (mx₂+nx₁)/(m+n) when AP:PB=m:n. Note convention depends on point labels; use formula carefully."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Section formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-22",
+      "sourceRow": 23,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The section formula for internal division in ratio m:n gives x-coordinate:",
+      "options": [
+        "(x₁+x₂)/mn",
+        "(mx₂+nx₁)/(m+n)",
+        "m+n",
+        "(mx₁+nx₂)/(m+n)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The point is weighted by the opposite segment lengths: (mx₂+nx₁)/(m+n) when AP:PB=m:n. Note convention depends on point labels; use formula carefully."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Section formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-23",
+      "sourceRow": 24,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The section formula for internal division in ratio m:n gives x-coordinate:",
+      "options": [
+        "m+n",
+        "(x₁+x₂)/mn",
+        "(mx₁+nx₂)/(m+n)",
+        "(mx₂+nx₁)/(m+n)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The point is weighted by the opposite segment lengths: (mx₂+nx₁)/(m+n) when AP:PB=m:n. Note convention depends on point labels; use formula carefully."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Section formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-24",
+      "sourceRow": 25,
+      "question": "Select the correct mathematical conclusion: The section formula for internal division in ratio m:n gives x-coordinate:",
+      "options": [
+        "(mx₁+nx₂)/(m+n)",
+        "(mx₂+nx₁)/(m+n)",
+        "m+n",
+        "(x₁+x₂)/mn"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The point is weighted by the opposite segment lengths: (mx₂+nx₁)/(m+n) when AP:PB=m:n. Note convention depends on point labels; use formula carefully."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Section formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-25",
+      "sourceRow": 26,
+      "question": "The midpoint of a line segment joining (−2,5) and (4,−1) is:",
+      "options": [
+        "(1,2)",
+        "(2,1)",
+        "(−1,2)",
+        "(1,−2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is ((−2+4)/2,(5−1)/2)=(1,2)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-26",
+      "sourceRow": 27,
+      "question": "Choose the correct result for this mathematical prompt: The midpoint of a line segment joining (−2,5) and (4,−1) is:",
+      "options": [
+        "(1,−2)",
+        "(−1,2)",
+        "(1,2)",
+        "(2,1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is ((−2+4)/2,(5−1)/2)=(1,2)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-27",
+      "sourceRow": 28,
+      "question": "Solve the following and select the correct answer: The midpoint of a line segment joining (−2,5) and (4,−1) is:",
+      "options": [
+        "(1,−2)",
+        "(−1,2)",
+        "(1,2)",
+        "(2,1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is ((−2+4)/2,(5−1)/2)=(1,2)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-28",
+      "sourceRow": 29,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The midpoint of a line segment joining (−2,5) and (4,−1) is:",
+      "options": [
+        "(1,−2)",
+        "(−1,2)",
+        "(2,1)",
+        "(1,2)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is ((−2+4)/2,(5−1)/2)=(1,2)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-29",
+      "sourceRow": 30,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The midpoint of a line segment joining (−2,5) and (4,−1) is:",
+      "options": [
+        "(−1,2)",
+        "(1,−2)",
+        "(1,2)",
+        "(2,1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is ((−2+4)/2,(5−1)/2)=(1,2)."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-30",
+      "sourceRow": 31,
+      "question": "Select the correct mathematical conclusion: The midpoint of a line segment joining (−2,5) and (4,−1) is:",
+      "options": [
+        "(−1,2)",
+        "(1,−2)",
+        "(2,1)",
+        "(1,2)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is ((−2+4)/2,(5−1)/2)=(1,2)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-31",
+      "sourceRow": 32,
+      "question": "If the distance between (x,0) and (0,0) is 7, then x can be:",
+      "options": [
+        "−7 only",
+        "7 or −7",
+        "7 only",
+        "0 only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance is |x|, so x=±7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-32",
+      "sourceRow": 33,
+      "question": "Choose the correct result for this mathematical prompt: If the distance between (x,0) and (0,0) is 7, then x can be:",
+      "options": [
+        "0 only",
+        "7 only",
+        "−7 only",
+        "7 or −7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance is |x|, so x=±7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-33",
+      "sourceRow": 34,
+      "question": "Solve the following and select the correct answer: If the distance between (x,0) and (0,0) is 7, then x can be:",
+      "options": [
+        "7 or −7",
+        "0 only",
+        "−7 only",
+        "7 only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance is |x|, so x=±7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-34",
+      "sourceRow": 35,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If the distance between (x,0) and (0,0) is 7, then x can be:",
+      "options": [
+        "−7 only",
+        "0 only",
+        "7 only",
+        "7 or −7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance is |x|, so x=±7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-35",
+      "sourceRow": 36,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If the distance between (x,0) and (0,0) is 7, then x can be:",
+      "options": [
+        "7 or −7",
+        "7 only",
+        "0 only",
+        "−7 only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance is |x|, so x=±7."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-36",
+      "sourceRow": 37,
+      "question": "Select the correct mathematical conclusion: If the distance between (x,0) and (0,0) is 7, then x can be:",
+      "options": [
+        "−7 only",
+        "0 only",
+        "7 or −7",
+        "7 only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance is |x|, so x=±7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-37",
+      "sourceRow": 38,
+      "question": "The points (1,2), (3,4), (5,6) are:",
+      "options": [
+        "Non-collinear always",
+        "Vertices of an equilateral triangle",
+        "Coincident",
+        "Collinear"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "All three points lie on y=x+1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Collinearity"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-38",
+      "sourceRow": 39,
+      "question": "Choose the correct result for this mathematical prompt: The points (1,2), (3,4), (5,6) are:",
+      "options": [
+        "Collinear",
+        "Coincident",
+        "Vertices of an equilateral triangle",
+        "Non-collinear always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "All three points lie on y=x+1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Collinearity"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-39",
+      "sourceRow": 40,
+      "question": "Solve the following and select the correct answer: The points (1,2), (3,4), (5,6) are:",
+      "options": [
+        "Coincident",
+        "Non-collinear always",
+        "Vertices of an equilateral triangle",
+        "Collinear"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "All three points lie on y=x+1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Collinearity"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-40",
+      "sourceRow": 41,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The points (1,2), (3,4), (5,6) are:",
+      "options": [
+        "Coincident",
+        "Non-collinear always",
+        "Collinear",
+        "Vertices of an equilateral triangle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "All three points lie on y=x+1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Collinearity"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-41",
+      "sourceRow": 42,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The points (1,2), (3,4), (5,6) are:",
+      "options": [
+        "Collinear",
+        "Coincident",
+        "Non-collinear always",
+        "Vertices of an equilateral triangle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "All three points lie on y=x+1."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Collinearity"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-42",
+      "sourceRow": 43,
+      "question": "Select the correct mathematical conclusion: The points (1,2), (3,4), (5,6) are:",
+      "options": [
+        "Non-collinear always",
+        "Collinear",
+        "Vertices of an equilateral triangle",
+        "Coincident"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "All three points lie on y=x+1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Collinearity"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-43",
+      "sourceRow": 44,
+      "question": "The coordinates of the origin are:",
+      "options": [
+        "(0,0)",
+        "(1,0)",
+        "(0,1)",
+        "(1,1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The origin is the intersection of the coordinate axes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Coordinate plane"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-44",
+      "sourceRow": 45,
+      "question": "Choose the correct result for this mathematical prompt: The coordinates of the origin are:",
+      "options": [
+        "(0,0)",
+        "(0,1)",
+        "(1,0)",
+        "(1,1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The origin is the intersection of the coordinate axes."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Coordinate plane"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-45",
+      "sourceRow": 46,
+      "question": "Solve the following and select the correct answer: The coordinates of the origin are:",
+      "options": [
+        "(1,0)",
+        "(1,1)",
+        "(0,0)",
+        "(0,1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The origin is the intersection of the coordinate axes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Coordinate plane"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-46",
+      "sourceRow": 47,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The coordinates of the origin are:",
+      "options": [
+        "(1,0)",
+        "(0,0)",
+        "(0,1)",
+        "(1,1)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The origin is the intersection of the coordinate axes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Coordinate plane"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-47",
+      "sourceRow": 48,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The coordinates of the origin are:",
+      "options": [
+        "(1,0)",
+        "(0,0)",
+        "(0,1)",
+        "(1,1)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The origin is the intersection of the coordinate axes."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Coordinate plane"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-48",
+      "sourceRow": 49,
+      "question": "Select the correct mathematical conclusion: The coordinates of the origin are:",
+      "options": [
+        "(0,1)",
+        "(1,0)",
+        "(1,1)",
+        "(0,0)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The origin is the intersection of the coordinate axes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Coordinate plane"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-49",
+      "sourceRow": 50,
+      "question": "The distance formula is based on:",
+      "options": [
+        "Area of a circle",
+        "Quadratic formula",
+        "Thales' theorem only",
+        "Pythagoras' theorem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance formula follows from the Pythagorean theorem."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-50",
+      "sourceRow": 51,
+      "question": "Choose the correct result for this mathematical prompt: The distance formula is based on:",
+      "options": [
+        "Pythagoras' theorem",
+        "Thales' theorem only",
+        "Quadratic formula",
+        "Area of a circle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance formula follows from the Pythagorean theorem."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-51",
+      "sourceRow": 52,
+      "question": "Solve the following and select the correct answer: The distance formula is based on:",
+      "options": [
+        "Pythagoras' theorem",
+        "Quadratic formula",
+        "Thales' theorem only",
+        "Area of a circle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance formula follows from the Pythagorean theorem."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-52",
+      "sourceRow": 53,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The distance formula is based on:",
+      "options": [
+        "Area of a circle",
+        "Quadratic formula",
+        "Thales' theorem only",
+        "Pythagoras' theorem"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance formula follows from the Pythagorean theorem."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-53",
+      "sourceRow": 54,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The distance formula is based on:",
+      "options": [
+        "Quadratic formula",
+        "Pythagoras' theorem",
+        "Area of a circle",
+        "Thales' theorem only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance formula follows from the Pythagorean theorem."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-54",
+      "sourceRow": 55,
+      "question": "Select the correct mathematical conclusion: The distance formula is based on:",
+      "options": [
+        "Pythagoras' theorem",
+        "Quadratic formula",
+        "Area of a circle",
+        "Thales' theorem only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The distance formula follows from the Pythagorean theorem."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Distance formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-55",
+      "sourceRow": 56,
+      "question": "The midpoint of (a,b) and (c,d) is:",
+      "options": [
+        "(ac,bd)",
+        "((a+c)/2,(b+d)/2)",
+        "(a+c,b+d)",
+        "((a−c)/2,(b−d)/2)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is the average of the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-56",
+      "sourceRow": 57,
+      "question": "Choose the correct result for this mathematical prompt: The midpoint of (a,b) and (c,d) is:",
+      "options": [
+        "((a+c)/2,(b+d)/2)",
+        "(a+c,b+d)",
+        "((a−c)/2,(b−d)/2)",
+        "(ac,bd)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is the average of the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-57",
+      "sourceRow": 58,
+      "question": "Solve the following and select the correct answer: The midpoint of (a,b) and (c,d) is:",
+      "options": [
+        "((a−c)/2,(b−d)/2)",
+        "(ac,bd)",
+        "((a+c)/2,(b+d)/2)",
+        "(a+c,b+d)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is the average of the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-58",
+      "sourceRow": 59,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The midpoint of (a,b) and (c,d) is:",
+      "options": [
+        "(ac,bd)",
+        "((a+c)/2,(b+d)/2)",
+        "((a−c)/2,(b−d)/2)",
+        "(a+c,b+d)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is the average of the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-59",
+      "sourceRow": 60,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The midpoint of (a,b) and (c,d) is:",
+      "options": [
+        "(ac,bd)",
+        "((a−c)/2,(b−d)/2)",
+        "((a+c)/2,(b+d)/2)",
+        "(a+c,b+d)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is the average of the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-coordinate-geometry-60",
+      "sourceRow": 61,
+      "question": "Select the correct mathematical conclusion: The midpoint of (a,b) and (c,d) is:",
+      "options": [
+        "(ac,bd)",
+        "(a+c,b+d)",
+        "((a−c)/2,(b−d)/2)",
+        "((a+c)/2,(b+d)/2)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The midpoint is the average of the x-coordinates and y-coordinates."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Midpoint formula"
+      ],
+      "resource": "Class 10 Mathematics – Coordinate Geometry",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    }
+  ]
+}

@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.475Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Comparing Quantities"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Comparing Quantities/Comparing Quantities.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-1",
+      "sourceRow": 2,
+      "question": "Convert 3/5 into a percentage.",
+      "options": [
+        "30%",
+        "40%",
+        "50%",
+        "60%"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Multiply the fraction by 100.",
+        "correct": "3/5 × 100 = 60%."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Fractions and percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-2",
+      "sourceRow": 3,
+      "question": "A shirt marked at ₹800 is sold at a 10% discount. What is the sale price?",
+      "options": [
+        "₹700",
+        "₹710",
+        "₹720",
+        "₹780"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find 10% of ₹800 and subtract it from the marked price.",
+        "correct": "Discount = ₹80; sale price = ₹720."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-3",
+      "sourceRow": 4,
+      "question": "Find 15% of 240.",
+      "options": [
+        "24",
+        "30",
+        "36",
+        "40"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Multiply 240 by 15/100.",
+        "correct": "36."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-4",
+      "sourceRow": 5,
+      "question": "An item bought for ₹500 is sold for ₹575. What is the profit percentage?",
+      "options": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Profit is ₹75; divide by cost price and multiply by 100.",
+        "correct": "75/500 × 100 = 15%."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-5",
+      "sourceRow": 6,
+      "question": "A price rises from ₹400 to ₹460. What is the percentage increase?",
+      "options": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Increase is ₹60; compare it with the original price.",
+        "correct": "60/400 × 100 = 15%."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-6",
+      "sourceRow": 7,
+      "question": "Find the simple interest on ₹2,000 at 5% per annum for 3 years.",
+      "options": [
+        "₹200",
+        "₹250",
+        "₹300",
+        "₹350"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Use SI = P × R × T / 100.",
+        "correct": "2000 × 5 × 3 / 100 = ₹300."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-7",
+      "sourceRow": 8,
+      "question": "A sum earns ₹240 simple interest in 2 years at 6% per annum. Find the principal.",
+      "options": [
+        "₹1,500",
+        "₹1,800",
+        "₹2,000",
+        "₹2,400"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rearrange SI = PRT/100 to find P.",
+        "correct": "P = 240 × 100/(6 × 2) = ₹2,000."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding principal from simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-8",
+      "sourceRow": 9,
+      "question": "A shop gives successive discounts of 10% and 10% on ₹1,000. What is the final price?",
+      "options": [
+        "₹800",
+        "₹810",
+        "₹820",
+        "₹900"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Apply the second discount to the already reduced price.",
+        "correct": "₹1,000 × 0.9 × 0.9 = ₹810."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Successive discounts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-9",
+      "sourceRow": 10,
+      "question": "An article is sold at 20% loss for ₹640. Find its cost price.",
+      "options": [
+        "₹768",
+        "₹780",
+        "₹800",
+        "₹820"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A 20% loss means the selling price is 80% of cost price.",
+        "correct": "CP = 640/0.8 = ₹800."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding cost price"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-10",
+      "sourceRow": 11,
+      "question": "A population of 5,000 increases by 4%. What is the new population?",
+      "options": [
+        "5,040",
+        "5,100",
+        "5,200",
+        "5,400"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Calculate 4% of 5,000 and add it.",
+        "correct": "Increase = 200; new population = 5,200."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage change in context"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-11",
+      "sourceRow": 12,
+      "question": "Find 10% of 120.",
+      "options": [
+        "22.0",
+        "12.0",
+        "2.0",
+        "24.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-12",
+      "sourceRow": 13,
+      "question": "Find 15% of 150.",
+      "options": [
+        "45.0",
+        "22.5",
+        "12.5",
+        "32.5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-13",
+      "sourceRow": 14,
+      "question": "Find 20% of 180.",
+      "options": [
+        "72.0",
+        "46.0",
+        "36.0",
+        "26.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-14",
+      "sourceRow": 15,
+      "question": "Find 25% of 210.",
+      "options": [
+        "42.5",
+        "62.5",
+        "105.0",
+        "52.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-15",
+      "sourceRow": 16,
+      "question": "Find 30% of 240.",
+      "options": [
+        "62.0",
+        "144.0",
+        "82.0",
+        "72.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-16",
+      "sourceRow": 17,
+      "question": "Find 10% of 270.",
+      "options": [
+        "54.0",
+        "37.0",
+        "27.0",
+        "17.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-17",
+      "sourceRow": 18,
+      "question": "Find 15% of 300.",
+      "options": [
+        "35.0",
+        "55.0",
+        "90.0",
+        "45.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-18",
+      "sourceRow": 19,
+      "question": "Find 20% of 330.",
+      "options": [
+        "56.0",
+        "66.0",
+        "76.0",
+        "132.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-19",
+      "sourceRow": 20,
+      "question": "Find 25% of 360.",
+      "options": [
+        "90.0",
+        "80.0",
+        "180.0",
+        "100.0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-20",
+      "sourceRow": 21,
+      "question": "Find 30% of 390.",
+      "options": [
+        "127.0",
+        "234.0",
+        "107.0",
+        "117.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-21",
+      "sourceRow": 22,
+      "question": "Find 10% of 420.",
+      "options": [
+        "84.0",
+        "32.0",
+        "42.0",
+        "52.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the quantity by the percentage and divide by 100."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentages"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-22",
+      "sourceRow": 23,
+      "question": "An article costs ₹200 and is sold at a profit of 10%. Find its selling price.",
+      "options": [
+        "₹240.0",
+        "₹220.0",
+        "₹210",
+        "₹180.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-23",
+      "sourceRow": 24,
+      "question": "An article costs ₹250 and is sold at a profit of 15%. Find its selling price.",
+      "options": [
+        "₹307.5",
+        "₹265",
+        "₹287.5",
+        "₹212.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-24",
+      "sourceRow": 25,
+      "question": "An article costs ₹300 and is sold at a profit of 20%. Find its selling price.",
+      "options": [
+        "₹320",
+        "₹380.0",
+        "₹360.0",
+        "₹240.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-25",
+      "sourceRow": 26,
+      "question": "An article costs ₹350 and is sold at a profit of 25%. Find its selling price.",
+      "options": [
+        "₹437.5",
+        "₹375",
+        "₹262.5",
+        "₹457.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-26",
+      "sourceRow": 27,
+      "question": "An article costs ₹400 and is sold at a profit of 10%. Find its selling price.",
+      "options": [
+        "₹360.0",
+        "₹460.0",
+        "₹440.0",
+        "₹410"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-27",
+      "sourceRow": 28,
+      "question": "An article costs ₹450 and is sold at a profit of 15%. Find its selling price.",
+      "options": [
+        "₹517.5",
+        "₹537.5",
+        "₹465",
+        "₹382.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-28",
+      "sourceRow": 29,
+      "question": "An article costs ₹500 and is sold at a profit of 20%. Find its selling price.",
+      "options": [
+        "₹620.0",
+        "₹600.0",
+        "₹400.0",
+        "₹520"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-29",
+      "sourceRow": 30,
+      "question": "An article costs ₹550 and is sold at a profit of 25%. Find its selling price.",
+      "options": [
+        "₹575",
+        "₹412.5",
+        "₹687.5",
+        "₹707.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-30",
+      "sourceRow": 31,
+      "question": "An article costs ₹600 and is sold at a profit of 10%. Find its selling price.",
+      "options": [
+        "₹680.0",
+        "₹610",
+        "₹540.0",
+        "₹660.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-31",
+      "sourceRow": 32,
+      "question": "An article costs ₹650 and is sold at a profit of 15%. Find its selling price.",
+      "options": [
+        "₹665",
+        "₹552.5",
+        "₹767.5",
+        "₹747.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-32",
+      "sourceRow": 33,
+      "question": "An article costs ₹700 and is sold at a profit of 20%. Find its selling price.",
+      "options": [
+        "₹860.0",
+        "₹720",
+        "₹560.0",
+        "₹840.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Selling price = cost price × (100 + profit rate)/100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Profit and loss"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-33",
+      "sourceRow": 34,
+      "question": "A product marked at ₹500 has a discount of 5%. Find its sale price.",
+      "options": [
+        "₹525.0",
+        "₹25.0",
+        "₹495.0",
+        "₹475.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-34",
+      "sourceRow": 35,
+      "question": "A product marked at ₹600 has a discount of 10%. Find its sale price.",
+      "options": [
+        "₹560.0",
+        "₹540.0",
+        "₹60.0",
+        "₹660.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-35",
+      "sourceRow": 36,
+      "question": "A product marked at ₹700 has a discount of 15%. Find its sale price.",
+      "options": [
+        "₹615.0",
+        "₹595.0",
+        "₹105.0",
+        "₹805.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-36",
+      "sourceRow": 37,
+      "question": "A product marked at ₹800 has a discount of 20%. Find its sale price.",
+      "options": [
+        "₹960.0",
+        "₹160.0",
+        "₹660.0",
+        "₹640.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-37",
+      "sourceRow": 38,
+      "question": "A product marked at ₹900 has a discount of 25%. Find its sale price.",
+      "options": [
+        "₹695.0",
+        "₹675.0",
+        "₹225.0",
+        "₹1125.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-38",
+      "sourceRow": 39,
+      "question": "A product marked at ₹1000 has a discount of 5%. Find its sale price.",
+      "options": [
+        "₹1050.0",
+        "₹50.0",
+        "₹970.0",
+        "₹950.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-39",
+      "sourceRow": 40,
+      "question": "A product marked at ₹1100 has a discount of 10%. Find its sale price.",
+      "options": [
+        "₹1010.0",
+        "₹110.0",
+        "₹990.0",
+        "₹1210.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-40",
+      "sourceRow": 41,
+      "question": "A product marked at ₹1200 has a discount of 15%. Find its sale price.",
+      "options": [
+        "₹1020.0",
+        "₹180.0",
+        "₹1380.0",
+        "₹1040.0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-41",
+      "sourceRow": 42,
+      "question": "A product marked at ₹1300 has a discount of 20%. Find its sale price.",
+      "options": [
+        "₹260.0",
+        "₹1060.0",
+        "₹1040.0",
+        "₹1560.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-42",
+      "sourceRow": 43,
+      "question": "A product marked at ₹1400 has a discount of 25%. Find its sale price.",
+      "options": [
+        "₹350.0",
+        "₹1050.0",
+        "₹1070.0",
+        "₹1750.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-43",
+      "sourceRow": 44,
+      "question": "A product marked at ₹1500 has a discount of 5%. Find its sale price.",
+      "options": [
+        "₹75.0",
+        "₹1575.0",
+        "₹1425.0",
+        "₹1445.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Sale price = marked price minus discount."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discount"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-44",
+      "sourceRow": 45,
+      "question": "Find the simple interest on ₹1000 at 4% per annum for 2 years.",
+      "options": [
+        "₹20.0",
+        "₹40.0",
+        "₹80.0",
+        "₹100.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-45",
+      "sourceRow": 46,
+      "question": "Find the simple interest on ₹1500 at 5% per annum for 3 years.",
+      "options": [
+        "₹45.0",
+        "₹225.0",
+        "₹245.0",
+        "₹75.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-46",
+      "sourceRow": 47,
+      "question": "Find the simple interest on ₹2000 at 6% per annum for 4 years.",
+      "options": [
+        "₹120.0",
+        "₹80.0",
+        "₹480.0",
+        "₹500.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-47",
+      "sourceRow": 48,
+      "question": "Find the simple interest on ₹2500 at 7% per annum for 2 years.",
+      "options": [
+        "₹370.0",
+        "₹175.0",
+        "₹350.0",
+        "₹50.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-48",
+      "sourceRow": 49,
+      "question": "Find the simple interest on ₹3000 at 8% per annum for 3 years.",
+      "options": [
+        "₹240.0",
+        "₹90.0",
+        "₹720.0",
+        "₹740.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-49",
+      "sourceRow": 50,
+      "question": "Find the simple interest on ₹3500 at 4% per annum for 4 years.",
+      "options": [
+        "None of these",
+        "₹580.0",
+        "₹140.0",
+        "₹560.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-50",
+      "sourceRow": 51,
+      "question": "Find the simple interest on ₹4000 at 5% per annum for 2 years.",
+      "options": [
+        "₹80.0",
+        "₹400.0",
+        "₹420.0",
+        "₹200.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-51",
+      "sourceRow": 52,
+      "question": "Find the simple interest on ₹4500 at 6% per annum for 3 years.",
+      "options": [
+        "₹135.0",
+        "₹810.0",
+        "₹270.0",
+        "₹830.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-52",
+      "sourceRow": 53,
+      "question": "Find the simple interest on ₹5000 at 7% per annum for 4 years.",
+      "options": [
+        "₹1400.0",
+        "₹200.0",
+        "₹1420.0",
+        "₹350.0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-53",
+      "sourceRow": 54,
+      "question": "Find the simple interest on ₹5500 at 8% per annum for 2 years.",
+      "options": [
+        "₹440.0",
+        "₹110.0",
+        "₹900.0",
+        "₹880.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-54",
+      "sourceRow": 55,
+      "question": "Find the simple interest on ₹6000 at 4% per annum for 3 years.",
+      "options": [
+        "₹740.0",
+        "₹180.0",
+        "₹240.0",
+        "₹720.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use SI = P × R × T / 100."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Simple interest"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-55",
+      "sourceRow": 56,
+      "question": "A value of 300 increases by 10%. What is the new value?",
+      "options": [
+        "340.0",
+        "270.0",
+        "310",
+        "330.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-56",
+      "sourceRow": 57,
+      "question": "A value of 340 increases by 15%. What is the new value?",
+      "options": [
+        "355",
+        "391.0",
+        "289.0",
+        "406.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-57",
+      "sourceRow": 58,
+      "question": "A value of 380 increases by 20%. What is the new value?",
+      "options": [
+        "400",
+        "476.0",
+        "456.0",
+        "304.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-58",
+      "sourceRow": 59,
+      "question": "A value of 420 increases by 25%. What is the new value?",
+      "options": [
+        "445",
+        "525.0",
+        "550.0",
+        "315.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-59",
+      "sourceRow": 60,
+      "question": "A value of 460 increases by 10%. What is the new value?",
+      "options": [
+        "516.0",
+        "506.0",
+        "414.0",
+        "470"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-60",
+      "sourceRow": 61,
+      "question": "A value of 500 increases by 15%. What is the new value?",
+      "options": [
+        "515",
+        "425.0",
+        "590.0",
+        "575.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-61",
+      "sourceRow": 62,
+      "question": "A value of 540 increases by 20%. What is the new value?",
+      "options": [
+        "560",
+        "648.0",
+        "668.0",
+        "432.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-62",
+      "sourceRow": 63,
+      "question": "A value of 580 increases by 25%. What is the new value?",
+      "options": [
+        "750.0",
+        "605",
+        "435.0",
+        "725.0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-63",
+      "sourceRow": 64,
+      "question": "A value of 620 increases by 10%. What is the new value?",
+      "options": [
+        "692.0",
+        "682.0",
+        "558.0",
+        "630"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-64",
+      "sourceRow": 65,
+      "question": "A value of 660 increases by 15%. What is the new value?",
+      "options": [
+        "774.0",
+        "675",
+        "759.0",
+        "561.0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-comparing-quantities-65",
+      "sourceRow": 66,
+      "question": "A value of 700 increases by 20%. What is the new value?",
+      "options": [
+        "720",
+        "840.0",
+        "860.0",
+        "560.0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add the calculated percentage increase to the original value."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Percentage increase"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

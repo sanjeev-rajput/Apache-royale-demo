@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.556Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Factorisation"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Factorisation/Factorisation.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-factorisation-1",
+      "sourceRow": 2,
+      "question": "Factorise 8x + 12.",
+      "options": [
+        "4(2x + 3)",
+        "2(4x + 12)",
+        "8(x + 12)",
+        "4(2x + 12)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Take out the greatest common factor 4.",
+        "correct": "8x + 12 = 4(2x + 3)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-2",
+      "sourceRow": 3,
+      "question": "Factorise x² + 7x.",
+      "options": [
+        "x(x + 7)",
+        "7(x + 1)",
+        "x²(1 + 7)",
+        "(x + 1)(x + 7)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Both terms contain x.",
+        "correct": "x² + 7x = x(x + 7)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Taking common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-3",
+      "sourceRow": 4,
+      "question": "Factorise 9a² - 16.",
+      "options": [
+        "(9a - 4)(a + 4)",
+        "(3a - 4)(3a + 4)",
+        "(9a - 16)(a + 1)",
+        "(3a - 4)²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recognise 9a² and 16 as perfect squares.",
+        "correct": "(3a)² − 4² = (3a−4)(3a+4)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-4",
+      "sourceRow": 5,
+      "question": "Factorise x² + 5x + 6.",
+      "options": [
+        "(x + 1)(x + 6)",
+        "(x + 2)(x + 3)",
+        "(x - 2)(x - 3)",
+        "(x + 5)(x + 1)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Find two numbers with product 6 and sum 5.",
+        "correct": "2 and 3 give (x+2)(x+3)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-5",
+      "sourceRow": 6,
+      "question": "Factorise 12p²q + 18pq².",
+      "options": [
+        "6pq(2p + 3q)",
+        "3pq(4p + 6q)",
+        "6p(2pq + 3q)",
+        "pq(12p + 18q²)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Take the greatest common numerical and variable factor.",
+        "correct": "The common factor is 6pq."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common monomial factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-6",
+      "sourceRow": 7,
+      "question": "Which expression is a factorisation of 4x² - 25?",
+      "options": [
+        "(2x - 5)(2x + 5)",
+        "(4x - 5)(x + 5)",
+        "(2x - 5)²",
+        "(4x + 5)(x - 5)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Use a² − b² = (a−b)(a+b).",
+        "correct": "4x² − 25 = (2x−5)(2x+5)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-7",
+      "sourceRow": 8,
+      "question": "Factorise 3m + 3n + am + an by grouping.",
+      "options": [
+        "(a + 3)(m + n)",
+        "(a + m)(3 + n)",
+        "(a + 3m)(n + 1)",
+        "(a + n)(m + 3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Group terms as 3(m+n) + a(m+n).",
+        "correct": "The common binomial is (m+n), giving (a+3)(m+n)."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-8",
+      "sourceRow": 9,
+      "question": "Factorise y² - 10y + 25.",
+      "options": [
+        "(y - 5)²",
+        "(y + 5)²",
+        "(y - 10)(y + 5)",
+        "(y - 25)(y + 1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recognise a² − 2ab + b².",
+        "correct": "y² − 10y + 25 = (y−5)²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Perfect square trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-9",
+      "sourceRow": 10,
+      "question": "If 15x + 20 = 5(3x + k), find k.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Expand the right side and compare constants.",
+        "correct": "5k = 20, so k = 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Checking factorisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-10",
+      "sourceRow": 11,
+      "question": "Which is the fully factorised form of 6x² + 9x?",
+      "options": [
+        "3x(2x + 3)",
+        "6x(x + 9)",
+        "x(6x + 9x)",
+        "3(2x² + 9x)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Take out the greatest common factor of both terms.",
+        "correct": "3x(2x+3) is fully factorised."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complete factorisation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-11",
+      "sourceRow": 12,
+      "question": "Factorise 2x + 6.",
+      "options": [
+        "x(2 + 3)",
+        "2(x + 3)",
+        "3(x + 2)",
+        "2(x + 6)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-12",
+      "sourceRow": 13,
+      "question": "Factorise 3x + 12.",
+      "options": [
+        "3(x + 4)",
+        "x(3 + 4)",
+        "3(x + 12)",
+        "4(x + 3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-13",
+      "sourceRow": 14,
+      "question": "Factorise 4x + 20.",
+      "options": [
+        "x(4 + 5)",
+        "4(x + 20)",
+        "4(x + 5)",
+        "5(x + 4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-14",
+      "sourceRow": 15,
+      "question": "Factorise 5x + 30.",
+      "options": [
+        "5(x + 6)",
+        "5(x + 30)",
+        "6(x + 5)",
+        "x(5 + 6)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-15",
+      "sourceRow": 16,
+      "question": "Factorise 6x + 42.",
+      "options": [
+        "6(x + 7)",
+        "x(6 + 7)",
+        "6(x + 42)",
+        "7(x + 6)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-16",
+      "sourceRow": 17,
+      "question": "Factorise 7x + 56.",
+      "options": [
+        "7(x + 56)",
+        "x(7 + 8)",
+        "7(x + 8)",
+        "8(x + 7)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-17",
+      "sourceRow": 18,
+      "question": "Factorise 8x + 24.",
+      "options": [
+        "x(8 + 3)",
+        "8(x + 24)",
+        "8(x + 3)",
+        "3(x + 8)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-18",
+      "sourceRow": 19,
+      "question": "Factorise 9x + 36.",
+      "options": [
+        "9(x + 36)",
+        "x(9 + 4)",
+        "4(x + 9)",
+        "9(x + 4)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-19",
+      "sourceRow": 20,
+      "question": "Factorise 10x + 50.",
+      "options": [
+        "5(x + 10)",
+        "10(x + 50)",
+        "x(10 + 5)",
+        "10(x + 5)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-20",
+      "sourceRow": 21,
+      "question": "Factorise 11x + 66.",
+      "options": [
+        "6(x + 11)",
+        "11(x + 6)",
+        "11(x + 66)",
+        "x(11 + 6)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-21",
+      "sourceRow": 22,
+      "question": "Factorise 12x + 84.",
+      "options": [
+        "7(x + 12)",
+        "12(x + 7)",
+        "12(x + 84)",
+        "x(12 + 7)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the greatest common numerical factor."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-22",
+      "sourceRow": 23,
+      "question": "Factorise 2x² + 4x.",
+      "options": [
+        "2x(x - 2)",
+        "2x(x + 2)",
+        "2(x² + 2)",
+        "x(2x + 2)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-23",
+      "sourceRow": 24,
+      "question": "Factorise 3x² + 9x.",
+      "options": [
+        "3x(x + 3)",
+        "3(x² + 3)",
+        "3x(x - 3)",
+        "x(3x + 3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-24",
+      "sourceRow": 25,
+      "question": "Factorise 4x² + 16x.",
+      "options": [
+        "x(4x + 4)",
+        "4x(x + 4)",
+        "4x(x - 4)",
+        "4(x² + 4)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-25",
+      "sourceRow": 26,
+      "question": "Factorise 5x² + 25x.",
+      "options": [
+        "5(x² + 5)",
+        "x(5x + 5)",
+        "5x(x + 5)",
+        "5x(x - 5)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-26",
+      "sourceRow": 27,
+      "question": "Factorise 6x² + 36x.",
+      "options": [
+        "6x(x - 6)",
+        "6x(x + 6)",
+        "6(x² + 6)",
+        "x(6x + 6)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-27",
+      "sourceRow": 28,
+      "question": "Factorise 7x² + 14x.",
+      "options": [
+        "7x(x + 2)",
+        "x(7x + 2)",
+        "7(x² + 2)",
+        "7x(x - 2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-28",
+      "sourceRow": 29,
+      "question": "Factorise 8x² + 24x.",
+      "options": [
+        "8x(x + 3)",
+        "x(8x + 3)",
+        "8x(x - 3)",
+        "8(x² + 3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-29",
+      "sourceRow": 30,
+      "question": "Factorise 9x² + 36x.",
+      "options": [
+        "x(9x + 4)",
+        "9x(x + 4)",
+        "9(x² + 4)",
+        "9x(x - 4)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-30",
+      "sourceRow": 31,
+      "question": "Factorise 10x² + 50x.",
+      "options": [
+        "10x(x - 5)",
+        "x(10x + 5)",
+        "10(x² + 5)",
+        "10x(x + 5)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-31",
+      "sourceRow": 32,
+      "question": "Factorise 11x² + 66x.",
+      "options": [
+        "11x(x + 6)",
+        "11x(x - 6)",
+        "x(11x + 6)",
+        "11(x² + 6)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-32",
+      "sourceRow": 33,
+      "question": "Factorise 12x² + 24x.",
+      "options": [
+        "12(x² + 2)",
+        "x(12x + 2)",
+        "12x(x - 2)",
+        "12x(x + 2)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Take out the common factor ax."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Common variable factor"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-33",
+      "sourceRow": 34,
+      "question": "Factorise x² + 6x + 8.",
+      "options": [
+        "(x + 4)(x + 2)",
+        "(x - 4)(x - 2)",
+        "(x + 6)(x + 1)",
+        "(x + 4)(x - 2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-34",
+      "sourceRow": 35,
+      "question": "Factorise x² + 8x + 15.",
+      "options": [
+        "(x + 5)(x - 3)",
+        "(x - 5)(x - 3)",
+        "(x + 8)(x + 1)",
+        "(x + 5)(x + 3)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-35",
+      "sourceRow": 36,
+      "question": "Factorise x² + 10x + 24.",
+      "options": [
+        "(x - 6)(x - 4)",
+        "(x + 10)(x + 1)",
+        "(x + 6)(x - 4)",
+        "(x + 6)(x + 4)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-36",
+      "sourceRow": 37,
+      "question": "Factorise x² + 12x + 35.",
+      "options": [
+        "(x + 7)(x - 5)",
+        "(x - 7)(x - 5)",
+        "(x + 12)(x + 1)",
+        "(x + 7)(x + 5)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-37",
+      "sourceRow": 38,
+      "question": "Factorise x² + 14x + 48.",
+      "options": [
+        "(x + 8)(x + 6)",
+        "(x + 14)(x + 1)",
+        "(x - 8)(x - 6)",
+        "(x + 8)(x - 6)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-38",
+      "sourceRow": 39,
+      "question": "Factorise x² + 11x + 18.",
+      "options": [
+        "(x + 11)(x + 1)",
+        "(x + 9)(x + 2)",
+        "(x + 9)(x - 2)",
+        "(x - 9)(x - 2)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-39",
+      "sourceRow": 40,
+      "question": "Factorise x² + 13x + 30.",
+      "options": [
+        "(x - 10)(x - 3)",
+        "(x + 10)(x + 3)",
+        "(x + 10)(x - 3)",
+        "(x + 13)(x + 1)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-40",
+      "sourceRow": 41,
+      "question": "Factorise x² + 15x + 44.",
+      "options": [
+        "(x + 11)(x - 4)",
+        "(x + 15)(x + 1)",
+        "(x - 11)(x - 4)",
+        "(x + 11)(x + 4)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-41",
+      "sourceRow": 42,
+      "question": "Factorise x² + 17x + 60.",
+      "options": [
+        "(x + 12)(x - 5)",
+        "(x + 17)(x + 1)",
+        "(x - 12)(x - 5)",
+        "(x + 12)(x + 5)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-42",
+      "sourceRow": 43,
+      "question": "Factorise x² + 19x + 78.",
+      "options": [
+        "(x - 13)(x - 6)",
+        "(x + 13)(x - 6)",
+        "(x + 19)(x + 1)",
+        "(x + 13)(x + 6)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-43",
+      "sourceRow": 44,
+      "question": "Factorise x² + 16x + 28.",
+      "options": [
+        "(x + 14)(x - 2)",
+        "(x - 14)(x - 2)",
+        "(x + 14)(x + 2)",
+        "(x + 16)(x + 1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Find two numbers whose sum is the middle coefficient and product is the constant term."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorising quadratic trinomials"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-44",
+      "sourceRow": 45,
+      "question": "Factorise 4x² - 9.",
+      "options": [
+        "(2x + 3)²",
+        "(2x - 3)(2x + 3)",
+        "(4x - 3)(x + 3)",
+        "(2x - 3)²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-45",
+      "sourceRow": 46,
+      "question": "Factorise 9x² - 16.",
+      "options": [
+        "(3x - 4)²",
+        "(9x - 4)(x + 4)",
+        "(3x - 4)(3x + 4)",
+        "(3x + 4)²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-46",
+      "sourceRow": 47,
+      "question": "Factorise 16x² - 25.",
+      "options": [
+        "(16x - 5)(x + 5)",
+        "(4x - 5)(4x + 5)",
+        "(4x - 5)²",
+        "(4x + 5)²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-47",
+      "sourceRow": 48,
+      "question": "Factorise 25x² - 36.",
+      "options": [
+        "(5x - 6)(5x + 6)",
+        "(5x + 6)²",
+        "(25x - 6)(x + 6)",
+        "(5x - 6)²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-48",
+      "sourceRow": 49,
+      "question": "Factorise 36x² - 49.",
+      "options": [
+        "(6x + 7)²",
+        "(6x - 7)(6x + 7)",
+        "(6x - 7)²",
+        "(36x - 7)(x + 7)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-49",
+      "sourceRow": 50,
+      "question": "Factorise 49x² - 9.",
+      "options": [
+        "(7x - 3)(7x + 3)",
+        "(7x + 3)²",
+        "(7x - 3)²",
+        "(49x - 3)(x + 3)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-50",
+      "sourceRow": 51,
+      "question": "Factorise 64x² - 16.",
+      "options": [
+        "(8x + 4)²",
+        "(8x - 4)(8x + 4)",
+        "(64x - 4)(x + 4)",
+        "(8x - 4)²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-51",
+      "sourceRow": 52,
+      "question": "Factorise 81x² - 25.",
+      "options": [
+        "(9x - 5)²",
+        "(9x + 5)²",
+        "(9x - 5)(9x + 5)",
+        "(81x - 5)(x + 5)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-52",
+      "sourceRow": 53,
+      "question": "Factorise 100x² - 36.",
+      "options": [
+        "(100x - 6)(x + 6)",
+        "(10x - 6)(10x + 6)",
+        "(10x - 6)²",
+        "(10x + 6)²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-53",
+      "sourceRow": 54,
+      "question": "Factorise 121x² - 49.",
+      "options": [
+        "(11x - 7)²",
+        "(121x - 7)(x + 7)",
+        "(11x + 7)²",
+        "(11x - 7)(11x + 7)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-54",
+      "sourceRow": 55,
+      "question": "Factorise 144x² - 9.",
+      "options": [
+        "(12x + 3)²",
+        "(12x - 3)(12x + 3)",
+        "(144x - 3)(x + 3)",
+        "(12x - 3)²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use A² − B² = (A−B)(A+B)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Difference of two squares"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-55",
+      "sourceRow": 56,
+      "question": "Factorise 2x + 2y + 3x + 3y by grouping.",
+      "options": [
+        "(2x+3)(y+1)",
+        "(-1)(x+y)",
+        "(5)(x-y)",
+        "(5)(x + y)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-56",
+      "sourceRow": 57,
+      "question": "Factorise 3x + 3y + 4x + 4y by grouping.",
+      "options": [
+        "(3x+4)(y+1)",
+        "(7)(x-y)",
+        "(7)(x + y)",
+        "(-1)(x+y)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-57",
+      "sourceRow": 58,
+      "question": "Factorise 4x + 4y + 5x + 5y by grouping.",
+      "options": [
+        "(9)(x-y)",
+        "(-1)(x+y)",
+        "(9)(x + y)",
+        "(4x+5)(y+1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-58",
+      "sourceRow": 59,
+      "question": "Factorise 5x + 5y + 6x + 6y by grouping.",
+      "options": [
+        "(11)(x-y)",
+        "(11)(x + y)",
+        "(5x+6)(y+1)",
+        "(-1)(x+y)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-59",
+      "sourceRow": 60,
+      "question": "Factorise 6x + 6y + 3x + 3y by grouping.",
+      "options": [
+        "(3)(x+y)",
+        "(9)(x-y)",
+        "(9)(x + y)",
+        "(6x+3)(y+1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-60",
+      "sourceRow": 61,
+      "question": "Factorise 7x + 7y + 4x + 4y by grouping.",
+      "options": [
+        "(11)(x + y)",
+        "(3)(x+y)",
+        "(11)(x-y)",
+        "(7x+4)(y+1)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-61",
+      "sourceRow": 62,
+      "question": "Factorise 8x + 8y + 5x + 5y by grouping.",
+      "options": [
+        "(3)(x+y)",
+        "(13)(x + y)",
+        "(13)(x-y)",
+        "(8x+5)(y+1)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-62",
+      "sourceRow": 63,
+      "question": "Factorise 9x + 9y + 6x + 6y by grouping.",
+      "options": [
+        "(15)(x + y)",
+        "(9x+6)(y+1)",
+        "(15)(x-y)",
+        "(3)(x+y)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-63",
+      "sourceRow": 64,
+      "question": "Factorise 10x + 10y + 3x + 3y by grouping.",
+      "options": [
+        "(13)(x-y)",
+        "(13)(x + y)",
+        "(7)(x+y)",
+        "(10x+3)(y+1)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-64",
+      "sourceRow": 65,
+      "question": "Factorise 11x + 11y + 4x + 4y by grouping.",
+      "options": [
+        "(11x+4)(y+1)",
+        "(7)(x+y)",
+        "(15)(x + y)",
+        "(15)(x-y)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-factorisation-65",
+      "sourceRow": 66,
+      "question": "Factorise 12x + 12y + 5x + 5y by grouping.",
+      "options": [
+        "(17)(x-y)",
+        "(7)(x+y)",
+        "(12x+5)(y+1)",
+        "(17)(x + y)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Group x-terms and y-terms to identify the common binomial."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation by grouping"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

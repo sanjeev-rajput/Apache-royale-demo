@@ -35,6 +35,7 @@ package views.actionitemviews.adaptive
         public var practiceSource:String;
         public var practiceAttemptId:String;
         public var questionBankClasses:Array = [];
+        public var questionBankProvider:String = "publisher";
         public var selectedQBClass:Object;
         public var selectedQBSubject:Object;
         public var selectedQBTopic:Object;

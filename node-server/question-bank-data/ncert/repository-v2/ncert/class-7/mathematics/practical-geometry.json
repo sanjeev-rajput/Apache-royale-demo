@@ -1,0 +1,3554 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.376Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Practical Geometry"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Practical Geometry/Practical Geometry.xlsx",
+    "sheet": "Practical Geometry"
+  },
+  "questionType": "MCQ",
+  "questionCount": 136,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-1",
+      "sourceRow": 2,
+      "question": "Which instrument is used to draw a circle of a given radius?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Ruler only",
+        "Set square"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws circles and arcs.",
+        "correct": "Correct! A compass draws circles and arcs."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical instruments"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-2",
+      "sourceRow": 3,
+      "question": "Which instrument measures an angle?",
+      "options": [
+        "Set square only",
+        "Protractor",
+        "Divider",
+        "Compass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Protractor. A protractor measures angles in degrees.",
+        "correct": "Correct! A protractor measures angles in degrees."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Measuring angles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-3",
+      "sourceRow": 4,
+      "question": "How many measurements are generally needed to construct a unique triangle using SSS?",
+      "options": [
+        "1 side length",
+        "3 side lengths",
+        "2 angles only",
+        "1 angle only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3 side lengths. Three side lengths satisfying triangle inequality determine a triangle up to congruence.",
+        "correct": "Correct! Three side lengths satisfying triangle inequality determine a triangle up to congruence."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle construction"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-4",
+      "sourceRow": 5,
+      "question": "Which set of data can construct a triangle by SAS?",
+      "options": [
+        "One side only",
+        "Two sides and the included angle",
+        "Three angles only",
+        "Two sides and a non-included angle always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Two sides and the included angle. SAS requires two sides and the included angle.",
+        "correct": "Correct! SAS requires two sides and the included angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle construction"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-5",
+      "sourceRow": 6,
+      "question": "A line segment is 6.5 cm long. Which instrument is suitable for drawing it accurately?",
+      "options": [
+        "Ruler",
+        "Divider only",
+        "Compass only",
+        "Protractor only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and draws a specified length.",
+        "correct": "Correct! A ruler measures and draws a specified length."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Constructing line segments"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-6",
+      "sourceRow": 7,
+      "question": "What is the first step to construct an angle of 60° using compass and ruler?",
+      "options": [
+        "Draw a ray",
+        "Measure 60° with a ruler",
+        "Draw a circle of any radius only",
+        "Draw two parallel lines"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Draw a ray. Start with a ray as one arm of the angle.",
+        "correct": "Correct! Start with a ray as one arm of the angle."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Angle construction"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-7",
+      "sourceRow": 8,
+      "question": "Can a triangle be constructed with sides 3 cm, 4 cm and 8 cm?",
+      "options": [
+        "Only if equilateral",
+        "Yes",
+        "Only with a right angle",
+        "No"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. 3 + 4 is less than 8, so the triangle inequality fails.",
+        "correct": "Correct! 3 + 4 is less than 8, so the triangle inequality fails."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle construction"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-8",
+      "sourceRow": 9,
+      "question": "Which construction data is sufficient for RHS?",
+      "options": [
+        "A right angle, hypotenuse and one side",
+        "Two acute angles only",
+        "Three angles",
+        "One side only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is A right angle, hypotenuse and one side. RHS applies to right triangles with equal hypotenuse and one corresponding side.",
+        "correct": "Correct! RHS applies to right triangles with equal hypotenuse and one corresponding side."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "RHS construction"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-9",
+      "sourceRow": 10,
+      "question": "What does the perpendicular bisector of a segment do?",
+      "options": [
+        "Meets it at any angle",
+        "Doubles its length",
+        "Cuts it into three equal parts",
+        "Cuts it into two equal parts at 90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Cuts it into two equal parts at 90°. It passes through the midpoint and is perpendicular to the segment.",
+        "correct": "Correct! It passes through the midpoint and is perpendicular to the segment."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perpendicular bisector"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-10",
+      "sourceRow": 11,
+      "question": "Which instrument pair is traditionally used for exact geometric constructions?",
+      "options": [
+        "Protractor and calculator only",
+        "Calculator and ruler",
+        "Compass and ruler",
+        "Set square and calculator"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass and ruler. Compass and unmarked ruler are the classical construction tools.",
+        "correct": "Correct! Compass and unmarked ruler are the classical construction tools."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-11",
+      "sourceRow": 12,
+      "question": "If a triangle has sides 5 cm, 5 cm and 8 cm, it is:",
+      "options": [
+        "Scalene",
+        "Isosceles",
+        "Equilateral",
+        "Right-angled"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Isosceles. Two sides are equal, so it is isosceles.",
+        "correct": "Correct! Two sides are equal, so it is isosceles."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Classifying constructed triangles"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-12",
+      "sourceRow": 13,
+      "question": "Which information is insufficient to construct a unique triangle in general?",
+      "options": [
+        "Two sides and included angle",
+        "Three sides",
+        "Two angles and one corresponding side",
+        "Three angles only"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Three angles only. Three angles fix shape but not size.",
+        "correct": "Correct! Three angles fix shape but not size."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Triangle construction criteria"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-13",
+      "sourceRow": 14,
+      "question": "Which instrument draws an arc with a fixed radius of 2 cm?",
+      "options": [
+        "Ruler only",
+        "Set square",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws arcs and circles at a chosen radius.",
+        "correct": "Correct! A compass draws arcs and circles at a chosen radius."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-14",
+      "sourceRow": 15,
+      "question": "Which instrument draws an arc with a fixed radius of 3 cm?",
+      "options": [
+        "Set square",
+        "Protractor",
+        "Compass",
+        "Ruler only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws arcs and circles at a chosen radius.",
+        "correct": "Correct! A compass draws arcs and circles at a chosen radius."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-15",
+      "sourceRow": 16,
+      "question": "Which instrument draws an arc with a fixed radius of 4 cm?",
+      "options": [
+        "Ruler only",
+        "Protractor",
+        "Compass",
+        "Set square"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws arcs and circles at a chosen radius.",
+        "correct": "Correct! A compass draws arcs and circles at a chosen radius."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-16",
+      "sourceRow": 17,
+      "question": "Which instrument draws an arc with a fixed radius of 5 cm?",
+      "options": [
+        "Ruler only",
+        "Protractor",
+        "Compass",
+        "Set square"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws arcs and circles at a chosen radius.",
+        "correct": "Correct! A compass draws arcs and circles at a chosen radius."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-17",
+      "sourceRow": 18,
+      "question": "Which instrument draws an arc with a fixed radius of 6 cm?",
+      "options": [
+        "Protractor",
+        "Ruler only",
+        "Set square",
+        "Compass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws arcs and circles at a chosen radius.",
+        "correct": "Correct! A compass draws arcs and circles at a chosen radius."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-18",
+      "sourceRow": 19,
+      "question": "Which instrument draws an arc with a fixed radius of 7 cm?",
+      "options": [
+        "Compass",
+        "Ruler only",
+        "Set square",
+        "Protractor"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws arcs and circles at a chosen radius.",
+        "correct": "Correct! A compass draws arcs and circles at a chosen radius."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-19",
+      "sourceRow": 20,
+      "question": "Which instrument draws an arc with a fixed radius of 8 cm?",
+      "options": [
+        "Set square",
+        "Protractor",
+        "Compass",
+        "Ruler only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Compass. A compass draws arcs and circles at a chosen radius.",
+        "correct": "Correct! A compass draws arcs and circles at a chosen radius."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-20",
+      "sourceRow": 21,
+      "question": "Which instrument is used to measure and mark a line segment of 10 cm?",
+      "options": [
+        "Compass",
+        "Ruler",
+        "Protractor",
+        "Divider only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and marks a specified length.",
+        "correct": "Correct! A ruler measures and marks a specified length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-21",
+      "sourceRow": 22,
+      "question": "Which instrument is used to measure and mark a line segment of 11 cm?",
+      "options": [
+        "Divider only",
+        "Compass",
+        "Protractor",
+        "Ruler"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and marks a specified length.",
+        "correct": "Correct! A ruler measures and marks a specified length."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-22",
+      "sourceRow": 23,
+      "question": "Which instrument is used to measure and mark a line segment of 12 cm?",
+      "options": [
+        "Divider only",
+        "Compass",
+        "Ruler",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and marks a specified length.",
+        "correct": "Correct! A ruler measures and marks a specified length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-23",
+      "sourceRow": 24,
+      "question": "Which instrument is used to measure and mark a line segment of 13 cm?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Divider only",
+        "Ruler"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and marks a specified length.",
+        "correct": "Correct! A ruler measures and marks a specified length."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-24",
+      "sourceRow": 25,
+      "question": "Which instrument is used to measure and mark a line segment of 14 cm?",
+      "options": [
+        "Divider only",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and marks a specified length.",
+        "correct": "Correct! A ruler measures and marks a specified length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-25",
+      "sourceRow": 26,
+      "question": "Which instrument is used to measure and mark a line segment of 15 cm?",
+      "options": [
+        "Ruler",
+        "Compass",
+        "Protractor",
+        "Divider only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and marks a specified length.",
+        "correct": "Correct! A ruler measures and marks a specified length."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-26",
+      "sourceRow": 27,
+      "question": "Which instrument is used to measure and mark a line segment of 16 cm?",
+      "options": [
+        "Compass",
+        "Divider only",
+        "Ruler",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Ruler. A ruler measures and marks a specified length.",
+        "correct": "Correct! A ruler measures and marks a specified length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-27",
+      "sourceRow": 28,
+      "question": "Can lengths 6 cm, 9 cm and 16 cm form a triangle?",
+      "options": [
+        "No",
+        "Only an equilateral triangle",
+        "Only a right triangle",
+        "Yes"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. The two shorter sides total 15 cm, which is less than 16 cm.",
+        "correct": "Correct! The two shorter sides total 15 cm, which is less than 16 cm."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-28",
+      "sourceRow": 29,
+      "question": "Can lengths 7 cm, 10 cm and 18 cm form a triangle?",
+      "options": [
+        "No",
+        "Only a right triangle",
+        "Yes",
+        "Only an equilateral triangle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. The two shorter sides total 17 cm, which is less than 18 cm.",
+        "correct": "Correct! The two shorter sides total 17 cm, which is less than 18 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-29",
+      "sourceRow": 30,
+      "question": "Can lengths 8 cm, 11 cm and 20 cm form a triangle?",
+      "options": [
+        "Yes",
+        "No",
+        "Only a right triangle",
+        "Only an equilateral triangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. The two shorter sides total 19 cm, which is less than 20 cm.",
+        "correct": "Correct! The two shorter sides total 19 cm, which is less than 20 cm."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-30",
+      "sourceRow": 31,
+      "question": "Can lengths 9 cm, 12 cm and 22 cm form a triangle?",
+      "options": [
+        "Only an equilateral triangle",
+        "No",
+        "Yes",
+        "Only a right triangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. The two shorter sides total 21 cm, which is less than 22 cm.",
+        "correct": "Correct! The two shorter sides total 21 cm, which is less than 22 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-31",
+      "sourceRow": 32,
+      "question": "Can lengths 10 cm, 13 cm and 24 cm form a triangle?",
+      "options": [
+        "Yes",
+        "No",
+        "Only a right triangle",
+        "Only an equilateral triangle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. The two shorter sides total 23 cm, which is less than 24 cm.",
+        "correct": "Correct! The two shorter sides total 23 cm, which is less than 24 cm."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-32",
+      "sourceRow": 33,
+      "question": "Can lengths 11 cm, 14 cm and 26 cm form a triangle?",
+      "options": [
+        "Only a right triangle",
+        "No",
+        "Only an equilateral triangle",
+        "Yes"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No. The two shorter sides total 25 cm, which is less than 26 cm.",
+        "correct": "Correct! The two shorter sides total 25 cm, which is less than 26 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Geometrical constructions"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-33",
+      "sourceRow": 34,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-34",
+      "sourceRow": 35,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-35",
+      "sourceRow": 36,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-36",
+      "sourceRow": 37,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-37",
+      "sourceRow": 38,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-38",
+      "sourceRow": 39,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-39",
+      "sourceRow": 40,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-40",
+      "sourceRow": 41,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-41",
+      "sourceRow": 42,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-42",
+      "sourceRow": 43,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-43",
+      "sourceRow": 44,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-44",
+      "sourceRow": 45,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-45",
+      "sourceRow": 46,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-46",
+      "sourceRow": 47,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-47",
+      "sourceRow": 48,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-48",
+      "sourceRow": 49,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-49",
+      "sourceRow": 50,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-50",
+      "sourceRow": 51,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-51",
+      "sourceRow": 52,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-52",
+      "sourceRow": 53,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-53",
+      "sourceRow": 54,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-54",
+      "sourceRow": 55,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-55",
+      "sourceRow": 56,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-56",
+      "sourceRow": 57,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-57",
+      "sourceRow": 58,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-58",
+      "sourceRow": 59,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-59",
+      "sourceRow": 60,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-60",
+      "sourceRow": 61,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-61",
+      "sourceRow": 62,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-62",
+      "sourceRow": 63,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-63",
+      "sourceRow": 64,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-64",
+      "sourceRow": 65,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-65",
+      "sourceRow": 66,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-66",
+      "sourceRow": 67,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-67",
+      "sourceRow": 68,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-68",
+      "sourceRow": 69,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-69",
+      "sourceRow": 70,
+      "question": "Which instrument is used to draw a circle with a specified radius?",
+      "options": [
+        "Set square",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-70",
+      "sourceRow": 71,
+      "question": "Which instrument is used to measure an angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-71",
+      "sourceRow": 72,
+      "question": "When constructing a triangle with three given side lengths, what is commonly drawn first?",
+      "options": [
+        "An angle bisector",
+        "One given side as the base",
+        "A circle only",
+        "The perimeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "triangle construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-72",
+      "sourceRow": 73,
+      "question": "Which instrument is used to draw a line segment of a specified length?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-73",
+      "sourceRow": 74,
+      "question": "Which instrument is most suitable for constructing an angle of 60° accurately?",
+      "options": [
+        "Compass and ruler",
+        "Only a divider",
+        "Only a set square",
+        "Only a scale"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "geometrical construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-74",
+      "sourceRow": 75,
+      "question": "Which instrument is used to copy a given length?",
+      "options": [
+        "Protractor",
+        "Set square",
+        "Graph paper",
+        "Compass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "geometrical construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-75",
+      "sourceRow": 76,
+      "question": "What is the purpose of an arc when constructing an angle with a compass?",
+      "options": [
+        "To measure mass",
+        "To mark points at equal distances from the vertex",
+        "To draw parallel lines only",
+        "To find area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "geometrical construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-76",
+      "sourceRow": 77,
+      "question": "Which tool helps measure an angle in degrees?",
+      "options": [
+        "Protractor",
+        "Divider",
+        "Ruler",
+        "Compass"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-77",
+      "sourceRow": 78,
+      "question": "To construct a line segment of length 11 cm, which instrument should be used to measure the length?",
+      "options": [
+        "Protractor",
+        "Divider",
+        "Compass",
+        "Ruler"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-78",
+      "sourceRow": 79,
+      "question": "A student needs to draw an angle of 40°. Which instrument directly measures this angle?",
+      "options": [
+        "Protractor",
+        "Compass",
+        "Divider",
+        "Ruler"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-79",
+      "sourceRow": 80,
+      "question": "When copying a line segment AB without measuring its numerical length, which instrument transfers the distance?",
+      "options": [
+        "Protractor",
+        "Graph paper",
+        "Set square",
+        "Compass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying a length"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-80",
+      "sourceRow": 81,
+      "question": "During a compass construction, why should the compass opening remain unchanged while drawing an arc?",
+      "options": [
+        "To change the radius continuously",
+        "To make the arc a straight line",
+        "To keep all points on the arc at the same distance from the centre",
+        "To measure an angle in degrees"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass construction"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-81",
+      "sourceRow": 82,
+      "question": "Which pair of instruments is commonly used for basic ruler-and-compass constructions?",
+      "options": [
+        "Protractor and graph paper",
+        "Set square and calculator",
+        "Divider and calculator",
+        "Ruler and compass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "construction instruments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-82",
+      "sourceRow": 83,
+      "question": "A student needs to draw an angle of 65°. Which instrument directly measures this angle?",
+      "options": [
+        "Divider",
+        "Compass",
+        "Ruler",
+        "Protractor"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-83",
+      "sourceRow": 84,
+      "question": "A student needs to draw an angle of 30°. Which instrument directly measures this angle?",
+      "options": [
+        "Protractor",
+        "Compass",
+        "Divider",
+        "Ruler"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-84",
+      "sourceRow": 85,
+      "question": "A student needs to draw an angle of 55°. Which instrument directly measures this angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Divider",
+        "Compass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-85",
+      "sourceRow": 86,
+      "question": "A student needs to draw an angle of 80°. Which instrument directly measures this angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-86",
+      "sourceRow": 87,
+      "question": "A student needs to draw an angle of 45°. Which instrument directly measures this angle?",
+      "options": [
+        "Protractor",
+        "Divider",
+        "Ruler",
+        "Compass"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-87",
+      "sourceRow": 88,
+      "question": "A student needs to draw an angle of 70°. Which instrument directly measures this angle?",
+      "options": [
+        "Protractor",
+        "Divider",
+        "Compass",
+        "Ruler"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-88",
+      "sourceRow": 89,
+      "question": "A student needs to draw an angle of 35°. Which instrument directly measures this angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Compass",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-89",
+      "sourceRow": 90,
+      "question": "A student needs to draw an angle of 60°. Which instrument directly measures this angle?",
+      "options": [
+        "Ruler",
+        "Divider",
+        "Protractor",
+        "Compass"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-90",
+      "sourceRow": 91,
+      "question": "A student needs to draw an angle of 85°. Which instrument directly measures this angle?",
+      "options": [
+        "Ruler",
+        "Divider",
+        "Protractor",
+        "Compass"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-91",
+      "sourceRow": 92,
+      "question": "A student needs to draw an angle of 50°. Which instrument directly measures this angle?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Ruler",
+        "Divider"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-92",
+      "sourceRow": 93,
+      "question": "A student needs to draw an angle of 75°. Which instrument directly measures this angle?",
+      "options": [
+        "Compass",
+        "Ruler",
+        "Divider",
+        "Protractor"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "angle measurement"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-93",
+      "sourceRow": 94,
+      "question": "A learner must draw a line segment exactly 5 cm long. Which instrument gives the required length?",
+      "options": [
+        "Ruler",
+        "Compass",
+        "Divider",
+        "Protractor"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-94",
+      "sourceRow": 95,
+      "question": "A learner is asked to construct an angle of 40°. Which instrument is used to measure this angle?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Divider",
+        "Compass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-95",
+      "sourceRow": 96,
+      "question": "While copying a segment of length 7 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Protractor",
+        "Set square",
+        "Calculator",
+        "Compass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-96",
+      "sourceRow": 97,
+      "question": "A compass is opened to a fixed width of 8 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The length of a chord",
+        "The angle of the arc",
+        "The radius of the arc",
+        "The diameter of every circle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-97",
+      "sourceRow": 98,
+      "question": "A learner must draw a line segment exactly 9 cm long. Which instrument gives the required length?",
+      "options": [
+        "Compass",
+        "Ruler",
+        "Divider",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-98",
+      "sourceRow": 99,
+      "question": "A learner is asked to construct an angle of 80°. Which instrument is used to measure this angle?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-99",
+      "sourceRow": 100,
+      "question": "While copying a segment of length 11 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Calculator",
+        "Set square"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-100",
+      "sourceRow": 101,
+      "question": "A compass is opened to a fixed width of 12 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The diameter of every circle",
+        "The length of a chord",
+        "The angle of the arc",
+        "The radius of the arc"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-101",
+      "sourceRow": 102,
+      "question": "A learner must draw a line segment exactly 13 cm long. Which instrument gives the required length?",
+      "options": [
+        "Divider",
+        "Compass",
+        "Ruler",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-102",
+      "sourceRow": 103,
+      "question": "A learner is asked to construct an angle of 120°. Which instrument is used to measure this angle?",
+      "options": [
+        "Compass",
+        "Ruler",
+        "Protractor",
+        "Divider"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-103",
+      "sourceRow": 104,
+      "question": "While copying a segment of length 15 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Set square",
+        "Compass",
+        "Calculator",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-104",
+      "sourceRow": 105,
+      "question": "A compass is opened to a fixed width of 16 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The diameter of every circle",
+        "The angle of the arc",
+        "The length of a chord",
+        "The radius of the arc"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-105",
+      "sourceRow": 106,
+      "question": "A learner must draw a line segment exactly 17 cm long. Which instrument gives the required length?",
+      "options": [
+        "Divider",
+        "Protractor",
+        "Ruler",
+        "Compass"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-106",
+      "sourceRow": 107,
+      "question": "A learner is asked to construct an angle of 20°. Which instrument is used to measure this angle?",
+      "options": [
+        "Ruler",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-107",
+      "sourceRow": 108,
+      "question": "While copying a segment of length 19 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Calculator",
+        "Protractor",
+        "Compass",
+        "Set square"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-108",
+      "sourceRow": 109,
+      "question": "A compass is opened to a fixed width of 20 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The angle of the arc",
+        "The radius of the arc",
+        "The diameter of every circle",
+        "The length of a chord"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-109",
+      "sourceRow": 110,
+      "question": "A learner must draw a line segment exactly 21 cm long. Which instrument gives the required length?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Divider",
+        "Ruler"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-110",
+      "sourceRow": 111,
+      "question": "A learner is asked to construct an angle of 60°. Which instrument is used to measure this angle?",
+      "options": [
+        "Compass",
+        "Ruler",
+        "Divider",
+        "Protractor"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-111",
+      "sourceRow": 112,
+      "question": "While copying a segment of length 23 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Calculator",
+        "Set square",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-112",
+      "sourceRow": 113,
+      "question": "A compass is opened to a fixed width of 24 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The length of a chord",
+        "The angle of the arc",
+        "The diameter of every circle",
+        "The radius of the arc"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-113",
+      "sourceRow": 114,
+      "question": "A learner must draw a line segment exactly 25 cm long. Which instrument gives the required length?",
+      "options": [
+        "Ruler",
+        "Compass",
+        "Protractor",
+        "Divider"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-114",
+      "sourceRow": 115,
+      "question": "A learner is asked to construct an angle of 100°. Which instrument is used to measure this angle?",
+      "options": [
+        "Divider",
+        "Compass",
+        "Protractor",
+        "Ruler"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-115",
+      "sourceRow": 116,
+      "question": "While copying a segment of length 27 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Calculator",
+        "Compass",
+        "Set square",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-116",
+      "sourceRow": 117,
+      "question": "A compass is opened to a fixed width of 28 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The radius of the arc",
+        "The length of a chord",
+        "The diameter of every circle",
+        "The angle of the arc"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-117",
+      "sourceRow": 118,
+      "question": "A learner must draw a line segment exactly 29 cm long. Which instrument gives the required length?",
+      "options": [
+        "Ruler",
+        "Compass",
+        "Protractor",
+        "Divider"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-118",
+      "sourceRow": 119,
+      "question": "A learner is asked to construct an angle of 140°. Which instrument is used to measure this angle?",
+      "options": [
+        "Divider",
+        "Ruler",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring angles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-119",
+      "sourceRow": 120,
+      "question": "While copying a segment of length 4 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Calculator",
+        "Protractor",
+        "Compass",
+        "Set square"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-120",
+      "sourceRow": 121,
+      "question": "A compass is opened to a fixed width of 5 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The length of a chord",
+        "The angle of the arc",
+        "The diameter of every circle",
+        "The radius of the arc"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-121",
+      "sourceRow": 122,
+      "question": "A learner must draw a line segment exactly 6 cm long. Which instrument gives the required length?",
+      "options": [
+        "Protractor",
+        "Compass",
+        "Ruler",
+        "Divider"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-122",
+      "sourceRow": 123,
+      "question": "While copying a segment of length 8 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Protractor",
+        "Calculator",
+        "Set square",
+        "Compass"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-123",
+      "sourceRow": 124,
+      "question": "A compass is opened to a fixed width of 9 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The angle of the arc",
+        "The radius of the arc",
+        "The length of a chord",
+        "The diameter of every circle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-124",
+      "sourceRow": 125,
+      "question": "A learner must draw a line segment exactly 10 cm long. Which instrument gives the required length?",
+      "options": [
+        "Divider",
+        "Compass",
+        "Protractor",
+        "Ruler"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-125",
+      "sourceRow": 126,
+      "question": "While copying a segment of length 12 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Compass",
+        "Set square",
+        "Calculator",
+        "Protractor"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-126",
+      "sourceRow": 127,
+      "question": "A compass is opened to a fixed width of 13 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The radius of the arc",
+        "The length of a chord",
+        "The angle of the arc",
+        "The diameter of every circle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-127",
+      "sourceRow": 128,
+      "question": "A learner must draw a line segment exactly 14 cm long. Which instrument gives the required length?",
+      "options": [
+        "Ruler",
+        "Protractor",
+        "Divider",
+        "Compass"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-128",
+      "sourceRow": 129,
+      "question": "While copying a segment of length 16 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Calculator",
+        "Set square"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-129",
+      "sourceRow": 130,
+      "question": "A compass is opened to a fixed width of 17 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The diameter of every circle",
+        "The angle of the arc",
+        "The radius of the arc",
+        "The length of a chord"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-130",
+      "sourceRow": 131,
+      "question": "A learner must draw a line segment exactly 18 cm long. Which instrument gives the required length?",
+      "options": [
+        "Ruler",
+        "Divider",
+        "Compass",
+        "Protractor"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-131",
+      "sourceRow": 132,
+      "question": "While copying a segment of length 20 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Compass",
+        "Protractor",
+        "Calculator",
+        "Set square"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-132",
+      "sourceRow": 133,
+      "question": "A compass is opened to a fixed width of 21 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The diameter of every circle",
+        "The length of a chord",
+        "The angle of the arc",
+        "The radius of the arc"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-133",
+      "sourceRow": 134,
+      "question": "A learner must draw a line segment exactly 22 cm long. Which instrument gives the required length?",
+      "options": [
+        "Divider",
+        "Compass",
+        "Ruler",
+        "Protractor"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-134",
+      "sourceRow": 135,
+      "question": "While copying a segment of length 24 cm, which instrument can transfer the same opening from one point to another?",
+      "options": [
+        "Set square",
+        "Compass",
+        "Calculator",
+        "Protractor"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "copying lengths"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-135",
+      "sourceRow": 136,
+      "question": "A compass is opened to a fixed width of 25 cm. What does this width represent while drawing an arc?",
+      "options": [
+        "The diameter of every circle",
+        "The angle of the arc",
+        "The length of a chord",
+        "The radius of the arc"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "compass and arcs"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-practical-geometry-136",
+      "sourceRow": 137,
+      "question": "A learner must draw a line segment exactly 26 cm long. Which instrument gives the required length?",
+      "options": [
+        "Divider",
+        "Protractor",
+        "Ruler",
+        "Compass"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring line segments"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

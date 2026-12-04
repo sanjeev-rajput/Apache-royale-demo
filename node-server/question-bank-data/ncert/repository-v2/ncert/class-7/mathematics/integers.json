@@ -1,0 +1,3866 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.307Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Integers"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Integers/Integers.xlsx",
+    "sheet": "Integers"
+  },
+  "questionType": "MCQ",
+  "questionCount": 148,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-integers-1",
+      "sourceRow": 2,
+      "question": "What is -8 − (5)?",
+      "options": [
+        "-16",
+        "-11",
+        "-13",
+        "-3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -13. Subtracting 5 is adding its opposite: -8 + (-5) = -13.",
+        "correct": "Correct! Subtracting 5 is adding its opposite: -8 + (-5) = -13."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-2",
+      "sourceRow": 3,
+      "question": "What is 7 − (-3)?",
+      "options": [
+        "10",
+        "7",
+        "4",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 10. Subtracting -3 is adding its opposite: 7 + (3) = 10.",
+        "correct": "Correct! Subtracting -3 is adding its opposite: 7 + (3) = 10."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-3",
+      "sourceRow": 4,
+      "question": "What is -12 − (-4)?",
+      "options": [
+        "-11",
+        "-16",
+        "-6",
+        "-8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -8. Subtracting -4 is adding its opposite: -12 + (4) = -8.",
+        "correct": "Correct! Subtracting -4 is adding its opposite: -12 + (4) = -8."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-4",
+      "sourceRow": 5,
+      "question": "What is 0 − (-9)?",
+      "options": [
+        "11",
+        "6",
+        "9",
+        "-9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9. Subtracting -9 is adding its opposite: 0 + (9) = 9.",
+        "correct": "Correct! Subtracting -9 is adding its opposite: 0 + (9) = 9."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-5",
+      "sourceRow": 6,
+      "question": "What is -15 − (6)?",
+      "options": [
+        "-9",
+        "-21",
+        "-19",
+        "-24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -21. Subtracting 6 is adding its opposite: -15 + (-6) = -21.",
+        "correct": "Correct! Subtracting 6 is adding its opposite: -15 + (-6) = -21."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-6",
+      "sourceRow": 7,
+      "question": "What is 11 − (-14)?",
+      "options": [
+        "27",
+        "25",
+        "-3",
+        "22"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 25. Subtracting -14 is adding its opposite: 11 + (14) = 25.",
+        "correct": "Correct! Subtracting -14 is adding its opposite: 11 + (14) = 25."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-7",
+      "sourceRow": 8,
+      "question": "What is -2 − (9)?",
+      "options": [
+        "-11",
+        "7",
+        "-14",
+        "-9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -11. Subtracting 9 is adding its opposite: -2 + (-9) = -11.",
+        "correct": "Correct! Subtracting 9 is adding its opposite: -2 + (-9) = -11."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-8",
+      "sourceRow": 9,
+      "question": "What is -20 − (-17)?",
+      "options": [
+        "-3",
+        "-6",
+        "-1",
+        "-37"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -3. Subtracting -17 is adding its opposite: -20 + (17) = -3.",
+        "correct": "Correct! Subtracting -17 is adding its opposite: -20 + (17) = -3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-9",
+      "sourceRow": 10,
+      "question": "What is 4 − (-10)?",
+      "options": [
+        "11",
+        "16",
+        "-6",
+        "14"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14. Subtracting -10 is adding its opposite: 4 + (10) = 14.",
+        "correct": "Correct! Subtracting -10 is adding its opposite: 4 + (10) = 14."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-10",
+      "sourceRow": 11,
+      "question": "What is -6 − (0)?",
+      "options": [
+        "-9",
+        "12",
+        "-4",
+        "-6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -6. Subtracting 0 is adding its opposite: -6 + (0) = -6.",
+        "correct": "Correct! Subtracting 0 is adding its opposite: -6 + (0) = -6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-11",
+      "sourceRow": 12,
+      "question": "What is -13 − (2)?",
+      "options": [
+        "-13",
+        "-11",
+        "-15",
+        "-18"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -15. Subtracting 2 is adding its opposite: -13 + (-2) = -15.",
+        "correct": "Correct! Subtracting 2 is adding its opposite: -13 + (-2) = -15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-12",
+      "sourceRow": 13,
+      "question": "What is 18 − (-21)?",
+      "options": [
+        "39",
+        "-3",
+        "36",
+        "41"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 39. Subtracting -21 is adding its opposite: 18 + (21) = 39.",
+        "correct": "Correct! Subtracting -21 is adding its opposite: 18 + (21) = 39."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-13",
+      "sourceRow": 14,
+      "question": "What is -1 − (14)?",
+      "options": [
+        "-15",
+        "-18",
+        "13",
+        "-13"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -15. Subtracting 14 is adding its opposite: -1 + (-14) = -15.",
+        "correct": "Correct! Subtracting 14 is adding its opposite: -1 + (-14) = -15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-14",
+      "sourceRow": 15,
+      "question": "What is -25 − (-19)?",
+      "options": [
+        "-44",
+        "-4",
+        "-6",
+        "-9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -6. Subtracting -19 is adding its opposite: -25 + (19) = -6.",
+        "correct": "Correct! Subtracting -19 is adding its opposite: -25 + (19) = -6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-15",
+      "sourceRow": 16,
+      "question": "What is 3 − (-16)?",
+      "options": [
+        "-13",
+        "21",
+        "19",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 19. Subtracting -16 is adding its opposite: 3 + (16) = 19.",
+        "correct": "Correct! Subtracting -16 is adding its opposite: 3 + (16) = 19."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition and subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-16",
+      "sourceRow": 17,
+      "question": "What is the absolute value of -2?",
+      "options": [
+        "0",
+        "-2",
+        "2",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2. Absolute value is distance from zero, so |-2| = 2.",
+        "correct": "Correct! Absolute value is distance from zero, so |-2| = 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-17",
+      "sourceRow": 18,
+      "question": "What is the absolute value of -11?",
+      "options": [
+        "11",
+        "12",
+        "0",
+        "-11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 11. Absolute value is distance from zero, so |-11| = 11.",
+        "correct": "Correct! Absolute value is distance from zero, so |-11| = 11."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-18",
+      "sourceRow": 19,
+      "question": "What is the absolute value of -23?",
+      "options": [
+        "-23",
+        "23",
+        "24",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 23. Absolute value is distance from zero, so |-23| = 23.",
+        "correct": "Correct! Absolute value is distance from zero, so |-23| = 23."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-19",
+      "sourceRow": 20,
+      "question": "What is the absolute value of 0?",
+      "options": [
+        "1",
+        "19",
+        "18",
+        "0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Absolute value is distance from zero, so |0| = 0.",
+        "correct": "Correct! Absolute value is distance from zero, so |0| = 0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-20",
+      "sourceRow": 21,
+      "question": "What is the absolute value of 17?",
+      "options": [
+        "18",
+        "17",
+        "-17",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 17. Absolute value is distance from zero, so |17| = 17.",
+        "correct": "Correct! Absolute value is distance from zero, so |17| = 17."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-21",
+      "sourceRow": 22,
+      "question": "What is the absolute value of -8?",
+      "options": [
+        "-8",
+        "0",
+        "9",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. Absolute value is distance from zero, so |-8| = 8.",
+        "correct": "Correct! Absolute value is distance from zero, so |-8| = 8."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-22",
+      "sourceRow": 23,
+      "question": "What is the absolute value of 6?",
+      "options": [
+        "6",
+        "0",
+        "7",
+        "-6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6. Absolute value is distance from zero, so |6| = 6.",
+        "correct": "Correct! Absolute value is distance from zero, so |6| = 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-23",
+      "sourceRow": 24,
+      "question": "What is the absolute value of -19?",
+      "options": [
+        "-19",
+        "20",
+        "19",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 19. Absolute value is distance from zero, so |-19| = 19.",
+        "correct": "Correct! Absolute value is distance from zero, so |-19| = 19."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-24",
+      "sourceRow": 25,
+      "question": "What is the absolute value of 12?",
+      "options": [
+        "13",
+        "12",
+        "-12",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 12. Absolute value is distance from zero, so |12| = 12.",
+        "correct": "Correct! Absolute value is distance from zero, so |12| = 12."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-25",
+      "sourceRow": 26,
+      "question": "What is the absolute value of -4?",
+      "options": [
+        "4",
+        "-4",
+        "5",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4. Absolute value is distance from zero, so |-4| = 4.",
+        "correct": "Correct! Absolute value is distance from zero, so |-4| = 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-26",
+      "sourceRow": 27,
+      "question": "Which integer is greatest?",
+      "options": [
+        "-3",
+        "-8",
+        "-2",
+        "-5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -2. The integer farther right on the number line is greater.",
+        "correct": "Correct! The integer farther right on the number line is greater."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Comparing integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-27",
+      "sourceRow": 28,
+      "question": "Which integer is smallest?",
+      "options": [
+        "-7",
+        "0",
+        "-2",
+        "-11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -11. Negative integers farther from zero are smaller.",
+        "correct": "Correct! Negative integers farther from zero are smaller."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Comparing integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-28",
+      "sourceRow": 29,
+      "question": "What is the additive inverse of −18?",
+      "options": [
+        "18",
+        "-1",
+        "0",
+        "-18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 18. A number and its additive inverse sum to zero.",
+        "correct": "Correct! A number and its additive inverse sum to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-29",
+      "sourceRow": 30,
+      "question": "What is the additive inverse of 0?",
+      "options": [
+        "-1",
+        "0",
+        "10",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Zero is its own additive inverse.",
+        "correct": "Correct! Zero is its own additive inverse."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-30",
+      "sourceRow": 31,
+      "question": "Which statement is true?",
+      "options": [
+        "−2 < −6",
+        "−6 < −2",
+        "−6 = −2",
+        "−6 > −2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −6 < −2. Among negative integers, the one closer to zero is greater.",
+        "correct": "Correct! Among negative integers, the one closer to zero is greater."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Comparing integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-31",
+      "sourceRow": 32,
+      "question": "A point is 4 units left of zero on a number line. What is its value?",
+      "options": [
+        "-5",
+        "0",
+        "-4",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -4. Positions left of zero are negative.",
+        "correct": "Correct! Positions left of zero are negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers on the number line"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-32",
+      "sourceRow": 33,
+      "question": "Which pair consists of opposite integers?",
+      "options": [
+        "−9 and 1",
+        "−9 and −9",
+        "−9 and 9",
+        "9 and 0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −9 and 9. Opposite integers have equal absolute values and opposite signs.",
+        "correct": "Correct! Opposite integers have equal absolute values and opposite signs."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Opposite integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-33",
+      "sourceRow": 34,
+      "question": "How many integers lie strictly between −2 and 3?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4. The integers are −1, 0, 1 and 2.",
+        "correct": "Correct! The integers are −1, 0, 1 and 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Ordering integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-34",
+      "sourceRow": 35,
+      "question": "Which list is in ascending order?",
+      "options": [
+        "−7, −3, 0, 4",
+        "−3, −7, 0, 4",
+        "4, 0, −3, −7",
+        "−7, 0, −3, 4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −7, −3, 0, 4. Ascending order runs from the smallest value to the greatest.",
+        "correct": "Correct! Ascending order runs from the smallest value to the greatest."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Ordering integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-35",
+      "sourceRow": 36,
+      "question": "What is the distance between −6 and 5 on a number line?",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 11. Distance is |5 − (−6)| = 11.",
+        "correct": "Correct! Distance is |5 − (−6)| = 11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Distance on the number line"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-36",
+      "sourceRow": 37,
+      "question": "If |x| = 7, which set contains all possible integer values of x?",
+      "options": [
+        "{−7, 0, 7}",
+        "{−7, 7}",
+        "{−7}",
+        "{7}"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is {−7, 7}. Both −7 and 7 are seven units from zero.",
+        "correct": "Correct! Both −7 and 7 are seven units from zero."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Absolute value"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-37",
+      "sourceRow": 38,
+      "question": "Which integer is 5 less than −3?",
+      "options": [
+        "8",
+        "-2",
+        "2",
+        "-8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -8. Five less means −3 − 5 = −8.",
+        "correct": "Correct! Five less means −3 − 5 = −8."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-38",
+      "sourceRow": 39,
+      "question": "Evaluate (-13) + (8).",
+      "options": [
+        "-2",
+        "-9",
+        "-21",
+        "-5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -5. Add the signed integers: -13 + (8) = -5.",
+        "correct": "Correct! Add the signed integers: -13 + (8) = -5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-39",
+      "sourceRow": 40,
+      "question": "Evaluate (16) + (-9).",
+      "options": [
+        "25",
+        "10",
+        "7",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7. Add the signed integers: 16 + (-9) = 7.",
+        "correct": "Correct! Add the signed integers: 16 + (-9) = 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-40",
+      "sourceRow": 41,
+      "question": "Evaluate (-7) + (-12).",
+      "options": [
+        "-16",
+        "-23",
+        "5",
+        "-19"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -19. Add the signed integers: -7 + (-12) = -19.",
+        "correct": "Correct! Add the signed integers: -7 + (-12) = -19."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-41",
+      "sourceRow": 42,
+      "question": "Evaluate (24) + (-31).",
+      "options": [
+        "-7",
+        "55",
+        "-4",
+        "-11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -7. Add the signed integers: 24 + (-31) = -7.",
+        "correct": "Correct! Add the signed integers: 24 + (-31) = -7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-42",
+      "sourceRow": 43,
+      "question": "Evaluate (-18) + (18).",
+      "options": [
+        "-36",
+        "0",
+        "3",
+        "-4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Add the signed integers: -18 + (18) = 0.",
+        "correct": "Correct! Add the signed integers: -18 + (18) = 0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-43",
+      "sourceRow": 44,
+      "question": "Evaluate (0) + (-14).",
+      "options": [
+        "14",
+        "-14",
+        "-18",
+        "-11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -14. Add the signed integers: 0 + (-14) = -14.",
+        "correct": "Correct! Add the signed integers: 0 + (-14) = -14."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-44",
+      "sourceRow": 45,
+      "question": "Evaluate (-25) + (6).",
+      "options": [
+        "-23",
+        "-31",
+        "-19",
+        "-16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -19. Add the signed integers: -25 + (6) = -19.",
+        "correct": "Correct! Add the signed integers: -25 + (6) = -19."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-45",
+      "sourceRow": 46,
+      "question": "Evaluate (9) + (-17).",
+      "options": [
+        "-12",
+        "26",
+        "-5",
+        "-8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -8. Add the signed integers: 9 + (-17) = -8.",
+        "correct": "Correct! Add the signed integers: 9 + (-17) = -8."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-46",
+      "sourceRow": 47,
+      "question": "Evaluate (-4) + (-19).",
+      "options": [
+        "-20",
+        "-23",
+        "15",
+        "-27"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -23. Add the signed integers: -4 + (-19) = -23.",
+        "correct": "Correct! Add the signed integers: -4 + (-19) = -23."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-47",
+      "sourceRow": 48,
+      "question": "Evaluate (32) + (-15).",
+      "options": [
+        "47",
+        "13",
+        "17",
+        "20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 17. Add the signed integers: 32 + (-15) = 17.",
+        "correct": "Correct! Add the signed integers: 32 + (-15) = 17."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-48",
+      "sourceRow": 49,
+      "question": "Evaluate (-21) + (13).",
+      "options": [
+        "-8",
+        "-12",
+        "-5",
+        "-34"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -8. Add the signed integers: -21 + (13) = -8.",
+        "correct": "Correct! Add the signed integers: -21 + (13) = -8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-49",
+      "sourceRow": 50,
+      "question": "Evaluate (14) + (27).",
+      "options": [
+        "-13",
+        "44",
+        "37",
+        "41"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 41. Add the signed integers: 14 + (27) = 41.",
+        "correct": "Correct! Add the signed integers: 14 + (27) = 41."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-50",
+      "sourceRow": 51,
+      "question": "Evaluate (-36) + (-8).",
+      "options": [
+        "-44",
+        "-28",
+        "-48",
+        "-41"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -44. Add the signed integers: -36 + (-8) = -44.",
+        "correct": "Correct! Add the signed integers: -36 + (-8) = -44."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-51",
+      "sourceRow": 52,
+      "question": "Evaluate (45) + (-52).",
+      "options": [
+        "-11",
+        "-7",
+        "-4",
+        "97"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -7. Add the signed integers: 45 + (-52) = -7.",
+        "correct": "Correct! Add the signed integers: 45 + (-52) = -7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-52",
+      "sourceRow": 53,
+      "question": "Evaluate (-11) + (0).",
+      "options": [
+        "-11",
+        "-8",
+        "7",
+        "-15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -11. Add the signed integers: -11 + (0) = -11.",
+        "correct": "Correct! Add the signed integers: -11 + (0) = -11."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-53",
+      "sourceRow": 54,
+      "question": "Evaluate (-17) + (22).",
+      "options": [
+        "-39",
+        "1",
+        "8",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5. Add the signed integers: -17 + (22) = 5.",
+        "correct": "Correct! Add the signed integers: -17 + (22) = 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-54",
+      "sourceRow": 55,
+      "question": "Evaluate (28) + (-34).",
+      "options": [
+        "-10",
+        "62",
+        "-3",
+        "-6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -6. Add the signed integers: 28 + (-34) = -6.",
+        "correct": "Correct! Add the signed integers: 28 + (-34) = -6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-55",
+      "sourceRow": 56,
+      "question": "Evaluate (-41) + (19).",
+      "options": [
+        "-60",
+        "-22",
+        "-19",
+        "-26"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -22. Add the signed integers: -41 + (19) = -22.",
+        "correct": "Correct! Add the signed integers: -41 + (19) = -22."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-56",
+      "sourceRow": 57,
+      "question": "Evaluate (6) + (-29).",
+      "options": [
+        "-27",
+        "-23",
+        "-20",
+        "35"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -23. Add the signed integers: 6 + (-29) = -23.",
+        "correct": "Correct! Add the signed integers: 6 + (-29) = -23."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-57",
+      "sourceRow": 58,
+      "question": "Evaluate (-33) + (-12).",
+      "options": [
+        "-45",
+        "-21",
+        "-42",
+        "-49"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -45. Add the signed integers: -33 + (-12) = -45.",
+        "correct": "Correct! Add the signed integers: -33 + (-12) = -45."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-58",
+      "sourceRow": 59,
+      "question": "Evaluate (19) + (0).",
+      "options": [
+        "22",
+        "15",
+        "19",
+        "37"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 19. Add the signed integers: 19 + (0) = 19.",
+        "correct": "Correct! Add the signed integers: 19 + (0) = 19."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-59",
+      "sourceRow": 60,
+      "question": "Evaluate (-5) + (-26).",
+      "options": [
+        "-28",
+        "21",
+        "-35",
+        "-31"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -31. Add the signed integers: -5 + (-26) = -31.",
+        "correct": "Correct! Add the signed integers: -5 + (-26) = -31."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-60",
+      "sourceRow": 61,
+      "question": "Evaluate (37) + (-18).",
+      "options": [
+        "55",
+        "22",
+        "19",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 19. Add the signed integers: 37 + (-18) = 19.",
+        "correct": "Correct! Add the signed integers: 37 + (-18) = 19."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-61",
+      "sourceRow": 62,
+      "question": "Evaluate (-24) + (39).",
+      "options": [
+        "15",
+        "18",
+        "-63",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 15. Add the signed integers: -24 + (39) = 15.",
+        "correct": "Correct! Add the signed integers: -24 + (39) = 15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-62",
+      "sourceRow": 63,
+      "question": "Evaluate (52) + (-67).",
+      "options": [
+        "-19",
+        "-12",
+        "119",
+        "-15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -15. Add the signed integers: 52 + (-67) = -15.",
+        "correct": "Correct! Add the signed integers: 52 + (-67) = -15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-63",
+      "sourceRow": 64,
+      "question": "Which property is shown by (−8) + 5 = 5 + (−8)?",
+      "options": [
+        "Associative property",
+        "Commutative property",
+        "Closure under division",
+        "Distributive property"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Commutative property. Changing the order of addends does not change their sum.",
+        "correct": "Correct! Changing the order of addends does not change their sum."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Properties of addition"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-64",
+      "sourceRow": 65,
+      "question": "What is the additive identity for integers?",
+      "options": [
+        "0",
+        "1",
+        "10",
+        "-1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Adding zero leaves any integer unchanged.",
+        "correct": "Correct! Adding zero leaves any integer unchanged."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Properties of addition"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-65",
+      "sourceRow": 66,
+      "question": "Find the missing integer: (−9) + □ = 4.",
+      "options": [
+        "13",
+        "-13",
+        "-5",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 13. The missing integer is 4 − (−9) = 13.",
+        "correct": "Correct! The missing integer is 4 − (−9) = 13."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Unknown addends"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-66",
+      "sourceRow": 67,
+      "question": "Two integers sum to −5. One integer is 8. What is the other?",
+      "options": [
+        "13",
+        "3",
+        "-3",
+        "-13"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -13. The other integer is −5 − 8 = −13.",
+        "correct": "Correct! The other integer is −5 − 8 = −13."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Unknown addends"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-67",
+      "sourceRow": 68,
+      "question": "Which sum equals zero?",
+      "options": [
+        "(−27) + 0",
+        "(−27) + 27",
+        "27 + 27",
+        "−27 + (−27)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is (−27) + 27. A number plus its additive inverse equals zero.",
+        "correct": "Correct! A number plus its additive inverse equals zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-68",
+      "sourceRow": 69,
+      "question": "A diver is 18 m below sea level and rises 7 m. What is the new position?",
+      "options": [
+        "11 m",
+        "−11 m",
+        "25 m",
+        "−25 m"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −11 m. −18 + 7 = −11 m relative to sea level.",
+        "correct": "Correct! −18 + 7 = −11 m relative to sea level."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-69",
+      "sourceRow": 70,
+      "question": "Evaluate (-6) × (7).",
+      "options": [
+        "-35",
+        "-50",
+        "-42",
+        "42"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -42. Apply the sign rule for multiplication: -6 × (7) = -42.",
+        "correct": "Correct! Apply the sign rule for multiplication: -6 × (7) = -42."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-70",
+      "sourceRow": 71,
+      "question": "Evaluate (-8) × (-5).",
+      "options": [
+        "49",
+        "40",
+        "34",
+        "-40"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 40. Apply the sign rule for multiplication: -8 × (-5) = 40.",
+        "correct": "Correct! Apply the sign rule for multiplication: -8 × (-5) = 40."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-71",
+      "sourceRow": 72,
+      "question": "Evaluate (9) × (-4).",
+      "options": [
+        "-41",
+        "36",
+        "-26",
+        "-36"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -36. Apply the sign rule for multiplication: 9 × (-4) = -36.",
+        "correct": "Correct! Apply the sign rule for multiplication: 9 × (-4) = -36."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-72",
+      "sourceRow": 73,
+      "question": "Evaluate (12) × (3).",
+      "options": [
+        "49",
+        "32",
+        "-36",
+        "36"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 36. Apply the sign rule for multiplication: 12 × (3) = 36.",
+        "correct": "Correct! Apply the sign rule for multiplication: 12 × (3) = 36."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-73",
+      "sourceRow": 74,
+      "question": "Evaluate (-11) × (6).",
+      "options": [
+        "-73",
+        "-66",
+        "-54",
+        "66"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -66. Apply the sign rule for multiplication: -11 × (6) = -66.",
+        "correct": "Correct! Apply the sign rule for multiplication: -11 × (6) = -66."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-74",
+      "sourceRow": 75,
+      "question": "Evaluate (-7) × (-9).",
+      "options": [
+        "71",
+        "63",
+        "53",
+        "-63"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 63. Apply the sign rule for multiplication: -7 × (-9) = 63.",
+        "correct": "Correct! Apply the sign rule for multiplication: -7 × (-9) = 63."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-75",
+      "sourceRow": 76,
+      "question": "Evaluate (15) × (-2).",
+      "options": [
+        "-30",
+        "30",
+        "-14",
+        "-33"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -30. Apply the sign rule for multiplication: 15 × (-2) = -30.",
+        "correct": "Correct! Apply the sign rule for multiplication: 15 × (-2) = -30."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-76",
+      "sourceRow": 77,
+      "question": "Evaluate (-3) × (13).",
+      "options": [
+        "-35",
+        "39",
+        "-53",
+        "-39"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -39. Apply the sign rule for multiplication: -3 × (13) = -39.",
+        "correct": "Correct! Apply the sign rule for multiplication: -3 × (13) = -39."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-77",
+      "sourceRow": 78,
+      "question": "Evaluate (0) × (-8).",
+      "options": [
+        "1",
+        "-9",
+        "0",
+        "18"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Apply the sign rule for multiplication: 0 × (-8) = 0.",
+        "correct": "Correct! Apply the sign rule for multiplication: 0 × (-8) = 0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-78",
+      "sourceRow": 79,
+      "question": "Evaluate (-12) × (-4).",
+      "options": [
+        "43",
+        "-48",
+        "48",
+        "61"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 48. Apply the sign rule for multiplication: -12 × (-4) = 48.",
+        "correct": "Correct! Apply the sign rule for multiplication: -12 × (-4) = 48."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-79",
+      "sourceRow": 80,
+      "question": "Evaluate (8) × (-7).",
+      "options": [
+        "-56",
+        "-47",
+        "56",
+        "-64"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -56. Apply the sign rule for multiplication: 8 × (-7) = -56.",
+        "correct": "Correct! Apply the sign rule for multiplication: 8 × (-7) = -56."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-80",
+      "sourceRow": 81,
+      "question": "Evaluate (-9) × (-6).",
+      "options": [
+        "-54",
+        "54",
+        "64",
+        "47"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 54. Apply the sign rule for multiplication: -9 × (-6) = 54.",
+        "correct": "Correct! Apply the sign rule for multiplication: -9 × (-6) = 54."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-81",
+      "sourceRow": 82,
+      "question": "Evaluate (14) × (-3).",
+      "options": [
+        "-46",
+        "-42",
+        "42",
+        "-27"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -42. Apply the sign rule for multiplication: 14 × (-3) = -42.",
+        "correct": "Correct! Apply the sign rule for multiplication: 14 × (-3) = -42."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-82",
+      "sourceRow": 83,
+      "question": "Evaluate (-5) × (11).",
+      "options": [
+        "55",
+        "-49",
+        "-67",
+        "-55"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -55. Apply the sign rule for multiplication: -5 × (11) = -55.",
+        "correct": "Correct! Apply the sign rule for multiplication: -5 × (11) = -55."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-83",
+      "sourceRow": 84,
+      "question": "Evaluate (16) × (-4).",
+      "options": [
+        "-47",
+        "-69",
+        "64",
+        "-64"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -64. Apply the sign rule for multiplication: 16 × (-4) = -64.",
+        "correct": "Correct! Apply the sign rule for multiplication: 16 × (-4) = -64."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-84",
+      "sourceRow": 85,
+      "question": "Evaluate (-48) ÷ (6).",
+      "options": [
+        "8",
+        "-10",
+        "-6",
+        "-8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -8. Since -8 × (6) = -48, the quotient is -8.",
+        "correct": "Correct! Since -8 × (6) = -48, the quotient is -8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-85",
+      "sourceRow": 86,
+      "question": "Evaluate (63) ÷ (-9).",
+      "options": [
+        "-5",
+        "-9",
+        "-7",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -7. Since -7 × (-9) = 63, the quotient is -7.",
+        "correct": "Correct! Since -7 × (-9) = 63, the quotient is -7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-86",
+      "sourceRow": 87,
+      "question": "Evaluate (-72) ÷ (-8).",
+      "options": [
+        "9",
+        "7",
+        "-9",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9. Since 9 × (-8) = -72, the quotient is 9.",
+        "correct": "Correct! Since 9 × (-8) = -72, the quotient is 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-87",
+      "sourceRow": 88,
+      "question": "Evaluate (0) ÷ (7).",
+      "options": [
+        "-2",
+        "2",
+        "18",
+        "0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Since 0 × (7) = 0, the quotient is 0.",
+        "correct": "Correct! Since 0 × (7) = 0, the quotient is 0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-88",
+      "sourceRow": 89,
+      "question": "Evaluate (96) ÷ (12).",
+      "options": [
+        "6",
+        "-8",
+        "8",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. Since 8 × (12) = 96, the quotient is 8.",
+        "correct": "Correct! Since 8 × (12) = 96, the quotient is 8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-89",
+      "sourceRow": 90,
+      "question": "Evaluate (-105) ÷ (15).",
+      "options": [
+        "-5",
+        "-7",
+        "7",
+        "-9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -7. Since -7 × (15) = -105, the quotient is -7.",
+        "correct": "Correct! Since -7 × (15) = -105, the quotient is -7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-90",
+      "sourceRow": 91,
+      "question": "Evaluate (84) ÷ (-7).",
+      "options": [
+        "-12",
+        "-10",
+        "12",
+        "-14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -12. Since -12 × (-7) = 84, the quotient is -12.",
+        "correct": "Correct! Since -12 × (-7) = 84, the quotient is -12."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-91",
+      "sourceRow": 92,
+      "question": "Evaluate (-144) ÷ (-12).",
+      "options": [
+        "-12",
+        "12",
+        "10",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 12. Since 12 × (-12) = -144, the quotient is 12.",
+        "correct": "Correct! Since 12 × (-12) = -144, the quotient is 12."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-92",
+      "sourceRow": 93,
+      "question": "Evaluate (54) ÷ (-6).",
+      "options": [
+        "-9",
+        "-11",
+        "9",
+        "-7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -9. Since -9 × (-6) = 54, the quotient is -9.",
+        "correct": "Correct! Since -9 × (-6) = 54, the quotient is -9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-93",
+      "sourceRow": 94,
+      "question": "Evaluate (121) ÷ (11).",
+      "options": [
+        "-11",
+        "9",
+        "11",
+        "13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 11. Since 11 × (11) = 121, the quotient is 11.",
+        "correct": "Correct! Since 11 × (11) = 121, the quotient is 11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-94",
+      "sourceRow": 95,
+      "question": "The product of three negative integers is:",
+      "options": [
+        "zero",
+        "negative",
+        "not an integer",
+        "positive"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is negative. An odd number of negative factors gives a negative product.",
+        "correct": "Correct! An odd number of negative factors gives a negative product."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Sign rules for multiplication"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-95",
+      "sourceRow": 96,
+      "question": "The quotient of a negative integer and a positive integer (when divisible) is:",
+      "options": [
+        "positive",
+        "zero",
+        "always a fraction",
+        "negative"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is negative. A negative divided by a positive gives a negative quotient.",
+        "correct": "Correct! A negative divided by a positive gives a negative quotient."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Sign rules for division"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-96",
+      "sourceRow": 97,
+      "question": "Which statement is always true for integers a and b?",
+      "options": [
+        "a × b = b × a",
+        "a − b = b − a",
+        "a ÷ 0 is defined",
+        "a ÷ b = b ÷ a"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is a × b = b × a. Integer multiplication is commutative; subtraction and division are not.",
+        "correct": "Correct! Integer multiplication is commutative; subtraction and division are not."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Properties of multiplication"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-97",
+      "sourceRow": 98,
+      "question": "What is the multiplicative identity for integers?",
+      "options": [
+        "1",
+        "0",
+        "-1",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1. Multiplying an integer by 1 leaves it unchanged.",
+        "correct": "Correct! Multiplying an integer by 1 leaves it unchanged."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Properties of multiplication"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-98",
+      "sourceRow": 99,
+      "question": "Does 5 have a multiplicative inverse within the integers?",
+      "options": [
+        "1",
+        "−5",
+        "5",
+        "No integer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is No integer. Its reciprocal 1/5 is not an integer.",
+        "correct": "Correct! Its reciprocal 1/5 is not an integer."
+      },
+      "difficulty": "Difficult",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplicative inverse"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-99",
+      "sourceRow": 100,
+      "question": "Evaluate (−4) × 0 × 9.",
+      "options": [
+        "36",
+        "-13",
+        "0",
+        "-36"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Any product with a zero factor is zero.",
+        "correct": "Correct! Any product with a zero factor is zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-100",
+      "sourceRow": 101,
+      "question": "Which operation is not commutative for integers?",
+      "options": [
+        "Both addition and multiplication",
+        "Addition",
+        "Multiplication",
+        "Subtraction"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Subtraction. In general, a − b is not equal to b − a.",
+        "correct": "Correct! In general, a − b is not equal to b − a."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Commutative property"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-101",
+      "sourceRow": 102,
+      "question": "Which operation is associative for integers?",
+      "options": [
+        "Addition",
+        "Division",
+        "Neither addition nor multiplication",
+        "Subtraction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Addition. Integer addition is associative.",
+        "correct": "Correct! Integer addition is associative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Associative property"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-102",
+      "sourceRow": 103,
+      "question": "Evaluate −3 + 4 × 5.",
+      "options": [
+        "5",
+        "-35",
+        "17",
+        "35"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 17. Multiply first: 4 × 5 = 20; then −3 + 20 = 17.",
+        "correct": "Correct! Multiply first: 4 × 5 = 20; then −3 + 20 = 17."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-103",
+      "sourceRow": 104,
+      "question": "Evaluate 24 ÷ (−6) + 7.",
+      "options": [
+        "-3",
+        "11",
+        "3",
+        "-11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3. Divide first: −4 + 7 = 3.",
+        "correct": "Correct! Divide first: −4 + 7 = 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-104",
+      "sourceRow": 105,
+      "question": "Evaluate 18 − [6 × (−2)].",
+      "options": [
+        "-6",
+        "30",
+        "6",
+        "-30"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 30. The product is −12, so 18 − (−12) = 30.",
+        "correct": "Correct! The product is −12, so 18 − (−12) = 30."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-105",
+      "sourceRow": 106,
+      "question": "Evaluate (−2) × [3 + (−7)].",
+      "options": [
+        "-8",
+        "8",
+        "20",
+        "-20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. The bracket is −4; (−2) × (−4) = 8.",
+        "correct": "Correct! The bracket is −4; (−2) × (−4) = 8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-106",
+      "sourceRow": 107,
+      "question": "If a = −4 and b = 3, find a² + b.",
+      "options": [
+        "19",
+        "25",
+        "-13",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 19. a² = 16, and 16 + 3 = 19.",
+        "correct": "Correct! a² = 16, and 16 + 3 = 19."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-107",
+      "sourceRow": 108,
+      "question": "If p = −5, find 2p − 3.",
+      "options": [
+        "-7",
+        "7",
+        "-13",
+        "13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -13. 2(−5) − 3 = −13.",
+        "correct": "Correct! 2(−5) − 3 = −13."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-108",
+      "sourceRow": 109,
+      "question": "Evaluate −20 ÷ 5 × (−2).",
+      "options": [
+        "-2",
+        "-8",
+        "2",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. Work left to right: −4 × −2 = 8.",
+        "correct": "Correct! Work left to right: −4 × −2 = 8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-109",
+      "sourceRow": 110,
+      "question": "Evaluate 5 − [−3 + 2 × (−4)].",
+      "options": [
+        "10",
+        "0",
+        "16",
+        "-6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 16. 2 × −4 = −8; −3 − 8 = −11; 5 − (−11) = 16.",
+        "correct": "Correct! 2 × −4 = −8; −3 − 8 = −11; 5 − (−11) = 16."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-110",
+      "sourceRow": 111,
+      "question": "Evaluate [−12 + 4] ÷ 2.",
+      "options": [
+        "4",
+        "-4",
+        "8",
+        "-8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -4. The bracket is −8, and −8 ÷ 2 = −4.",
+        "correct": "Correct! The bracket is −8, and −8 ÷ 2 = −4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-111",
+      "sourceRow": 112,
+      "question": "A bank balance is −₹250. A deposit of ₹400 is made. Find the new balance.",
+      "options": [
+        "−₹650",
+        "−₹150",
+        "₹650",
+        "₹150"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is ₹150. −250 + 400 = 150.",
+        "correct": "Correct! −250 + 400 = 150."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-112",
+      "sourceRow": 113,
+      "question": "A submarine is at −125 m, descends 35 m, then rises 50 m. Final position?",
+      "options": [
+        "−210 m",
+        "−160 m",
+        "−60 m",
+        "−110 m"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −110 m. −125 − 35 + 50 = −110 m.",
+        "correct": "Correct! −125 − 35 + 50 = −110 m."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-113",
+      "sourceRow": 114,
+      "question": "Temperature changes from 6°C to −4°C. What is the change?",
+      "options": [
+        "A decrease of 10°C",
+        "A decrease of 2°C",
+        "An increase of 10°C",
+        "An increase of 2°C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is A decrease of 10°C. −4 − 6 = −10°C, a decrease of 10°C.",
+        "correct": "Correct! −4 − 6 = −10°C, a decrease of 10°C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-114",
+      "sourceRow": 115,
+      "question": "A team loses 8 points in each of 3 rounds. Total score change?",
+      "options": [
+        "−24 points",
+        "−11 points",
+        "−5 points",
+        "24 points"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −24 points. 3 × (−8) = −24 points.",
+        "correct": "Correct! 3 × (−8) = −24 points."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-115",
+      "sourceRow": 116,
+      "question": "A lift starts at floor −2, rises 9 floors, then descends 4. Final floor?",
+      "options": [
+        "Floor −15",
+        "Floor 7",
+        "Floor −3",
+        "Floor 3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Floor 3. −2 + 9 − 4 = 3.",
+        "correct": "Correct! −2 + 9 − 4 = 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-116",
+      "sourceRow": 117,
+      "question": "Three consecutive integers sum to −6. What is the middle integer?",
+      "options": [
+        "2",
+        "-3",
+        "0",
+        "-2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -2. The integers are −3, −2 and −1.",
+        "correct": "Correct! The integers are −3, −2 and −1."
+      },
+      "difficulty": "Difficult",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-117",
+      "sourceRow": 118,
+      "question": "A player scores +12, −7, +5 and −9. Final score change?",
+      "options": [
+        "33",
+        "-1",
+        "-9",
+        "1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 1. 12 − 7 + 5 − 9 = 1.",
+        "correct": "Correct! 12 − 7 + 5 − 9 = 1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-118",
+      "sourceRow": 119,
+      "question": "Which situation is represented by −15?",
+      "options": [
+        "A profit of ₹15",
+        "A rise of 15 m",
+        "A debt of ₹15",
+        "A deposit of ₹15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is A debt of ₹15. A debt is negative relative to a zero balance.",
+        "correct": "Correct! A debt is negative relative to a zero balance."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-119",
+      "sourceRow": 120,
+      "question": "A number multiplied by −6 gives 42. Find the number.",
+      "options": [
+        "-8",
+        "7",
+        "8",
+        "-7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -7. 42 ÷ (−6) = −7.",
+        "correct": "Correct! 42 ÷ (−6) = −7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-120",
+      "sourceRow": 121,
+      "question": "If the product of two integers is negative, what must be true?",
+      "options": [
+        "Both factors are zero.",
+        "Both factors are negative.",
+        "The factors have opposite signs.",
+        "Both factors are positive."
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is The factors have opposite signs.. A negative product requires one positive and one negative factor.",
+        "correct": "Correct! A negative product requires one positive and one negative factor."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-121",
+      "sourceRow": 122,
+      "question": "Which integer added to −18 gives the greatest negative integer?",
+      "options": [
+        "-17",
+        "17",
+        "-1",
+        "18"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 17. −18 + 17 = −1, the greatest negative integer.",
+        "correct": "Correct! −18 + 17 = −1, the greatest negative integer."
+      },
+      "difficulty": "Difficult",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-122",
+      "sourceRow": 123,
+      "question": "At 6 a.m. temperature is −5°C; it rises 13°C then falls 9°C. Evening temperature?",
+      "options": [
+        "−1°C",
+        "1°C",
+        "17°C",
+        "−27°C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −1°C. −5 + 13 − 9 = −1°C.",
+        "correct": "Correct! −5 + 13 − 9 = −1°C."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-123",
+      "sourceRow": 124,
+      "question": "If a and b are negative integers, which is always true?",
+      "options": [
+        "a + b is negative",
+        "a × b is negative",
+        "a − b is negative",
+        "a ÷ b is negative"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is a + b is negative. The sum of two negative integers is negative.",
+        "correct": "Correct! The sum of two negative integers is negative."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-124",
+      "sourceRow": 125,
+      "question": "Which pair is 6 units away from −2 on the number line?",
+      "options": [
+        "−6 and 6",
+        "−8 and 4",
+        "−8 and −4",
+        "−4 and 8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −8 and 4. −2 − 6 = −8 and −2 + 6 = 4.",
+        "correct": "Correct! −2 − 6 = −8 and −2 + 6 = 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Order of operations and integer reasoning"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-125",
+      "sourceRow": 126,
+      "question": "A shop's net change is −₹40, +₹65 and −₹30. Total change?",
+      "options": [
+        "₹5",
+        "₹135",
+        "−₹5",
+        "−₹135"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is −₹5. −40 + 65 − 30 = −5.",
+        "correct": "Correct! −40 + 65 − 30 = −5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Integers in real-life situations"
+      ],
+      "resource": "Original question; aligned to middle-school integer concepts",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME validation required before production use.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-126",
+      "sourceRow": 127,
+      "question": "Evaluate (12) + (-27).",
+      "options": [
+        "39",
+        "-12",
+        "-15",
+        "-19"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -15. Add the signed integers: 12 + (-27) = -15.",
+        "correct": "Correct! Add the signed integers: 12 + (-27) = -15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-127",
+      "sourceRow": 128,
+      "question": "Evaluate (19) + (23).",
+      "options": [
+        "38",
+        "45",
+        "-4",
+        "42"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 42. Add the signed integers: 19 + (23) = 42.",
+        "correct": "Correct! Add the signed integers: 19 + (23) = 42."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-128",
+      "sourceRow": 129,
+      "question": "Evaluate (3) + (-9).",
+      "options": [
+        "12",
+        "-6",
+        "-10",
+        "-3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -6. Add the signed integers: 3 + (-9) = -6.",
+        "correct": "Correct! Add the signed integers: 3 + (-9) = -6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-129",
+      "sourceRow": 130,
+      "question": "Evaluate (-26) + (5).",
+      "options": [
+        "-31",
+        "-25",
+        "-21",
+        "-18"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -21. Add the signed integers: -26 + (5) = -21.",
+        "correct": "Correct! Add the signed integers: -26 + (5) = -21."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-130",
+      "sourceRow": 131,
+      "question": "Evaluate (14) + (-9).",
+      "options": [
+        "23",
+        "5",
+        "8",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5. Add the signed integers: 14 + (-9) = 5.",
+        "correct": "Correct! Add the signed integers: 14 + (-9) = 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-131",
+      "sourceRow": 132,
+      "question": "Evaluate (26) + (-12).",
+      "options": [
+        "14",
+        "38",
+        "17",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14. Add the signed integers: 26 + (-12) = 14.",
+        "correct": "Correct! Add the signed integers: 26 + (-12) = 14."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-132",
+      "sourceRow": 133,
+      "question": "Evaluate (27) + (9).",
+      "options": [
+        "18",
+        "36",
+        "32",
+        "39"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 36. Add the signed integers: 27 + (9) = 36.",
+        "correct": "Correct! Add the signed integers: 27 + (9) = 36."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-133",
+      "sourceRow": 134,
+      "question": "Evaluate (-26) + (6).",
+      "options": [
+        "-17",
+        "-20",
+        "-32",
+        "-24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -20. Add the signed integers: -26 + (6) = -20.",
+        "correct": "Correct! Add the signed integers: -26 + (6) = -20."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-134",
+      "sourceRow": 135,
+      "question": "Evaluate (-9) + (-13).",
+      "options": [
+        "-26",
+        "-19",
+        "4",
+        "-22"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -22. Add the signed integers: -9 + (-13) = -22.",
+        "correct": "Correct! Add the signed integers: -9 + (-13) = -22."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-135",
+      "sourceRow": 136,
+      "question": "Evaluate (14) + (-18).",
+      "options": [
+        "-1",
+        "-4",
+        "-8",
+        "32"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -4. Add the signed integers: 14 + (-18) = -4.",
+        "correct": "Correct! Add the signed integers: 14 + (-18) = -4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-136",
+      "sourceRow": 137,
+      "question": "Evaluate (2) × (7).",
+      "options": [
+        "14",
+        "17",
+        "6",
+        "-14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14. Apply the sign rule: 2 × (7) = 14.",
+        "correct": "Correct! Apply the sign rule: 2 × (7) = 14."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-137",
+      "sourceRow": 138,
+      "question": "Evaluate (5) × (9).",
+      "options": [
+        "45",
+        "51",
+        "35",
+        "-45"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 45. Apply the sign rule: 5 × (9) = 45.",
+        "correct": "Correct! Apply the sign rule: 5 × (9) = 45."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-138",
+      "sourceRow": 139,
+      "question": "Evaluate (-11) × (5).",
+      "options": [
+        "-55",
+        "-43",
+        "-61",
+        "55"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -55. Apply the sign rule: -11 × (5) = -55.",
+        "correct": "Correct! Apply the sign rule: -11 × (5) = -55."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-139",
+      "sourceRow": 140,
+      "question": "Evaluate (7) × (6).",
+      "options": [
+        "35",
+        "-42",
+        "50",
+        "42"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 42. Apply the sign rule: 7 × (6) = 42.",
+        "correct": "Correct! Apply the sign rule: 7 × (6) = 42."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-140",
+      "sourceRow": 141,
+      "question": "Evaluate (12) × (7).",
+      "options": [
+        "84",
+        "97",
+        "76",
+        "-84"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 84. Apply the sign rule: 12 × (7) = 84.",
+        "correct": "Correct! Apply the sign rule: 12 × (7) = 84."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-141",
+      "sourceRow": 142,
+      "question": "Evaluate (1) × (6).",
+      "options": [
+        "8",
+        "-6",
+        "-1",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6. Apply the sign rule: 1 × (6) = 6.",
+        "correct": "Correct! Apply the sign rule: 1 × (6) = 6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-142",
+      "sourceRow": 143,
+      "question": "Evaluate (-3) × (0).",
+      "options": [
+        "Choice 1",
+        "-1",
+        "4",
+        "0"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Apply the sign rule: -3 × (0) = 0.",
+        "correct": "Correct! Apply the sign rule: -3 × (0) = 0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-143",
+      "sourceRow": 144,
+      "question": "Evaluate (-6) × (-8).",
+      "options": [
+        "55",
+        "48",
+        "-48",
+        "39"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 48. Apply the sign rule: -6 × (-8) = 48.",
+        "correct": "Correct! Apply the sign rule: -6 × (-8) = 48."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-144",
+      "sourceRow": 145,
+      "question": "Evaluate (5) × (-2).",
+      "options": [
+        "-4",
+        "10",
+        "-13",
+        "-10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -10. Apply the sign rule: 5 × (-2) = -10.",
+        "correct": "Correct! Apply the sign rule: 5 × (-2) = -10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-145",
+      "sourceRow": 146,
+      "question": "Evaluate (0) ÷ (9).",
+      "options": [
+        "Choice 1",
+        "2",
+        "0",
+        "-2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0. Since 0 × (9) = 0, the quotient is 0.",
+        "correct": "Correct! Since 0 × (9) = 0, the quotient is 0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-146",
+      "sourceRow": 147,
+      "question": "Evaluate (-48) ÷ (8).",
+      "options": [
+        "-4",
+        "6",
+        "-6",
+        "-8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -6. Since -6 × (8) = -48, the quotient is -6.",
+        "correct": "Correct! Since -6 × (8) = -48, the quotient is -6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-147",
+      "sourceRow": 148,
+      "question": "Evaluate (66) ÷ (-6).",
+      "options": [
+        "-13",
+        "11",
+        "-9",
+        "-11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is -11. Since -11 × (-6) = 66, the quotient is -11.",
+        "correct": "Correct! Since -11 × (-6) = 66, the quotient is -11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-integers-148",
+      "sourceRow": 149,
+      "question": "Evaluate (49) ÷ (7).",
+      "options": [
+        "9",
+        "7",
+        "-7",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7. Since 7 × (7) = 49, the quotient is 7.",
+        "correct": "Correct! Since 7 × (7) = 49, the quotient is 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of integers"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    }
+  ]
+}

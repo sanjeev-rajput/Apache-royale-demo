@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:03.712Z",
+  "classification": {
+    "class": "Class 10",
+    "subject": "Mathematics",
+    "topic": "Statistics"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 10/Mathematics/Statistics/Statistics.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-10-mathematics-statistics-1",
+      "sourceRow": 2,
+      "question": "The mean of 2, 4, 6 and 8 is:",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mean=(2+4+6+8)/4=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-2",
+      "sourceRow": 3,
+      "question": "Choose the correct result for this mathematical prompt: The mean of 2, 4, 6 and 8 is:",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mean=(2+4+6+8)/4=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-3",
+      "sourceRow": 4,
+      "question": "Solve the following and select the correct answer: The mean of 2, 4, 6 and 8 is:",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mean=(2+4+6+8)/4=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-4",
+      "sourceRow": 5,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The mean of 2, 4, 6 and 8 is:",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mean=(2+4+6+8)/4=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-5",
+      "sourceRow": 6,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The mean of 2, 4, 6 and 8 is:",
+      "options": [
+        "5",
+        "7",
+        "4",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mean=(2+4+6+8)/4=5."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-6",
+      "sourceRow": 7,
+      "question": "Select the correct mathematical conclusion: The mean of 2, 4, 6 and 8 is:",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mean=(2+4+6+8)/4=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-7",
+      "sourceRow": 8,
+      "question": "The median of 3, 5, 7, 9, 11 is:",
+      "options": [
+        "9",
+        "11",
+        "7",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The middle value in the ordered data is 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-8",
+      "sourceRow": 9,
+      "question": "Choose the correct result for this mathematical prompt: The median of 3, 5, 7, 9, 11 is:",
+      "options": [
+        "7",
+        "11",
+        "5",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The middle value in the ordered data is 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-9",
+      "sourceRow": 10,
+      "question": "Solve the following and select the correct answer: The median of 3, 5, 7, 9, 11 is:",
+      "options": [
+        "5",
+        "11",
+        "9",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The middle value in the ordered data is 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-10",
+      "sourceRow": 11,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The median of 3, 5, 7, 9, 11 is:",
+      "options": [
+        "11",
+        "7",
+        "5",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The middle value in the ordered data is 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-11",
+      "sourceRow": 12,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The median of 3, 5, 7, 9, 11 is:",
+      "options": [
+        "11",
+        "7",
+        "5",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The middle value in the ordered data is 7."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-12",
+      "sourceRow": 13,
+      "question": "Select the correct mathematical conclusion: The median of 3, 5, 7, 9, 11 is:",
+      "options": [
+        "9",
+        "5",
+        "7",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The middle value in the ordered data is 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-13",
+      "sourceRow": 14,
+      "question": "The mode is the observation that:",
+      "options": [
+        "Is always the largest",
+        "Occurs most frequently",
+        "Equals the range",
+        "Is always the middle value"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-14",
+      "sourceRow": 15,
+      "question": "Choose the correct result for this mathematical prompt: The mode is the observation that:",
+      "options": [
+        "Is always the largest",
+        "Is always the middle value",
+        "Equals the range",
+        "Occurs most frequently"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-15",
+      "sourceRow": 16,
+      "question": "Solve the following and select the correct answer: The mode is the observation that:",
+      "options": [
+        "Is always the middle value",
+        "Is always the largest",
+        "Equals the range",
+        "Occurs most frequently"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mode is the value with the highest frequency."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-16",
+      "sourceRow": 17,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The mode is the observation that:",
+      "options": [
+        "Equals the range",
+        "Is always the middle value",
+        "Occurs most frequently",
+        "Is always the largest"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mode is the value with the highest frequency."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-17",
+      "sourceRow": 18,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The mode is the observation that:",
+      "options": [
+        "Is always the middle value",
+        "Is always the largest",
+        "Equals the range",
+        "Occurs most frequently"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mode is the value with the highest frequency."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-18",
+      "sourceRow": 19,
+      "question": "Select the correct mathematical conclusion: The mode is the observation that:",
+      "options": [
+        "Equals the range",
+        "Occurs most frequently",
+        "Is always the largest",
+        "Is always the middle value"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Mode is the value with the highest frequency."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-19",
+      "sourceRow": 20,
+      "question": "The class mark of interval 10–20 is:",
+      "options": [
+        "15",
+        "10",
+        "20",
+        "30"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Class mark=(10+20)/2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Class mark"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-20",
+      "sourceRow": 21,
+      "question": "Choose the correct result for this mathematical prompt: The class mark of interval 10–20 is:",
+      "options": [
+        "10",
+        "30",
+        "20",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Class mark=(10+20)/2=15."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Class mark"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-21",
+      "sourceRow": 22,
+      "question": "Solve the following and select the correct answer: The class mark of interval 10–20 is:",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Class mark=(10+20)/2=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Class mark"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-22",
+      "sourceRow": 23,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The class mark of interval 10–20 is:",
+      "options": [
+        "15",
+        "30",
+        "20",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Class mark=(10+20)/2=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Class mark"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-23",
+      "sourceRow": 24,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The class mark of interval 10–20 is:",
+      "options": [
+        "10",
+        "30",
+        "20",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Class mark=(10+20)/2=15."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Class mark"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-24",
+      "sourceRow": 25,
+      "question": "Select the correct mathematical conclusion: The class mark of interval 10–20 is:",
+      "options": [
+        "10",
+        "20",
+        "15",
+        "30"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Class mark=(10+20)/2=15."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Class mark"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-25",
+      "sourceRow": 26,
+      "question": "The range of 4, 9, 12, 15 is:",
+      "options": [
+        "12",
+        "11",
+        "15",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Range=maximum−minimum=15−4=11."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-26",
+      "sourceRow": 27,
+      "question": "Choose the correct result for this mathematical prompt: The range of 4, 9, 12, 15 is:",
+      "options": [
+        "12",
+        "11",
+        "9",
+        "15"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Range=maximum−minimum=15−4=11."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-27",
+      "sourceRow": 28,
+      "question": "Solve the following and select the correct answer: The range of 4, 9, 12, 15 is:",
+      "options": [
+        "12",
+        "11",
+        "15",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Range=maximum−minimum=15−4=11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-28",
+      "sourceRow": 29,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The range of 4, 9, 12, 15 is:",
+      "options": [
+        "9",
+        "15",
+        "11",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Range=maximum−minimum=15−4=11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-29",
+      "sourceRow": 30,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The range of 4, 9, 12, 15 is:",
+      "options": [
+        "11",
+        "12",
+        "15",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Range=maximum−minimum=15−4=11."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-30",
+      "sourceRow": 31,
+      "question": "Select the correct mathematical conclusion: The range of 4, 9, 12, 15 is:",
+      "options": [
+        "11",
+        "15",
+        "9",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Range=maximum−minimum=15−4=11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-31",
+      "sourceRow": 32,
+      "question": "For grouped data, the mean can be calculated using:",
+      "options": [
+        "Σxᵢ/Σfᵢ",
+        "Σfᵢxᵢ/Σfᵢ",
+        "Σfᵢxᵢ×Σfᵢ",
+        "Σfᵢ/Σxᵢ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The grouped mean is the sum of frequency × class mark divided by total frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Grouped mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-32",
+      "sourceRow": 33,
+      "question": "Choose the correct result for this mathematical prompt: For grouped data, the mean can be calculated using:",
+      "options": [
+        "Σxᵢ/Σfᵢ",
+        "Σfᵢxᵢ/Σfᵢ",
+        "Σfᵢxᵢ×Σfᵢ",
+        "Σfᵢ/Σxᵢ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The grouped mean is the sum of frequency × class mark divided by total frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Grouped mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-33",
+      "sourceRow": 34,
+      "question": "Solve the following and select the correct answer: For grouped data, the mean can be calculated using:",
+      "options": [
+        "Σfᵢ/Σxᵢ",
+        "Σfᵢxᵢ×Σfᵢ",
+        "Σxᵢ/Σfᵢ",
+        "Σfᵢxᵢ/Σfᵢ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The grouped mean is the sum of frequency × class mark divided by total frequency."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Grouped mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-34",
+      "sourceRow": 35,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? For grouped data, the mean can be calculated using:",
+      "options": [
+        "Σfᵢ/Σxᵢ",
+        "Σfᵢxᵢ/Σfᵢ",
+        "Σfᵢxᵢ×Σfᵢ",
+        "Σxᵢ/Σfᵢ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The grouped mean is the sum of frequency × class mark divided by total frequency."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Grouped mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-35",
+      "sourceRow": 36,
+      "question": "A learner is checking this result. Which answer is mathematically valid? For grouped data, the mean can be calculated using:",
+      "options": [
+        "Σfᵢ/Σxᵢ",
+        "Σxᵢ/Σfᵢ",
+        "Σfᵢxᵢ×Σfᵢ",
+        "Σfᵢxᵢ/Σfᵢ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The grouped mean is the sum of frequency × class mark divided by total frequency."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Grouped mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-36",
+      "sourceRow": 37,
+      "question": "Select the correct mathematical conclusion: For grouped data, the mean can be calculated using:",
+      "options": [
+        "Σfᵢxᵢ/Σfᵢ",
+        "Σfᵢ/Σxᵢ",
+        "Σxᵢ/Σfᵢ",
+        "Σfᵢxᵢ×Σfᵢ"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The grouped mean is the sum of frequency × class mark divided by total frequency."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Grouped mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-37",
+      "sourceRow": 38,
+      "question": "The median class is the class whose cumulative frequency first exceeds:",
+      "options": [
+        "N²",
+        "N/2",
+        "N",
+        "2N"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median class contains the N/2th observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median class"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-38",
+      "sourceRow": 39,
+      "question": "Choose the correct result for this mathematical prompt: The median class is the class whose cumulative frequency first exceeds:",
+      "options": [
+        "N²",
+        "2N",
+        "N/2",
+        "N"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median class contains the N/2th observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median class"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-39",
+      "sourceRow": 40,
+      "question": "Solve the following and select the correct answer: The median class is the class whose cumulative frequency first exceeds:",
+      "options": [
+        "N/2",
+        "N²",
+        "2N",
+        "N"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median class contains the N/2th observation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median class"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-40",
+      "sourceRow": 41,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The median class is the class whose cumulative frequency first exceeds:",
+      "options": [
+        "2N",
+        "N²",
+        "N/2",
+        "N"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median class contains the N/2th observation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median class"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-41",
+      "sourceRow": 42,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The median class is the class whose cumulative frequency first exceeds:",
+      "options": [
+        "2N",
+        "N",
+        "N/2",
+        "N²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median class contains the N/2th observation."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median class"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-42",
+      "sourceRow": 43,
+      "question": "Select the correct mathematical conclusion: The median class is the class whose cumulative frequency first exceeds:",
+      "options": [
+        "N",
+        "N²",
+        "2N",
+        "N/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median class contains the N/2th observation."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median class"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-43",
+      "sourceRow": 44,
+      "question": "If every observation in a data set increases by 3, the mean:",
+      "options": [
+        "Doubles",
+        "Increases by 3",
+        "Remains unchanged",
+        "Decreases by 3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Adding a constant to every observation adds the same constant to the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Effect on mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-44",
+      "sourceRow": 45,
+      "question": "Choose the correct result for this mathematical prompt: If every observation in a data set increases by 3, the mean:",
+      "options": [
+        "Doubles",
+        "Decreases by 3",
+        "Remains unchanged",
+        "Increases by 3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Adding a constant to every observation adds the same constant to the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Effect on mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-45",
+      "sourceRow": 46,
+      "question": "Solve the following and select the correct answer: If every observation in a data set increases by 3, the mean:",
+      "options": [
+        "Increases by 3",
+        "Decreases by 3",
+        "Remains unchanged",
+        "Doubles"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Adding a constant to every observation adds the same constant to the mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Effect on mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-46",
+      "sourceRow": 47,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If every observation in a data set increases by 3, the mean:",
+      "options": [
+        "Doubles",
+        "Remains unchanged",
+        "Increases by 3",
+        "Decreases by 3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Adding a constant to every observation adds the same constant to the mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Effect on mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-47",
+      "sourceRow": 48,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If every observation in a data set increases by 3, the mean:",
+      "options": [
+        "Increases by 3",
+        "Doubles",
+        "Remains unchanged",
+        "Decreases by 3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Adding a constant to every observation adds the same constant to the mean."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Effect on mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-48",
+      "sourceRow": 49,
+      "question": "Select the correct mathematical conclusion: If every observation in a data set increases by 3, the mean:",
+      "options": [
+        "Decreases by 3",
+        "Remains unchanged",
+        "Increases by 3",
+        "Doubles"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Adding a constant to every observation adds the same constant to the mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Effect on mean"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-49",
+      "sourceRow": 50,
+      "question": "Which measure is least affected by extreme values?",
+      "options": [
+        "Mean",
+        "Maximum",
+        "Range",
+        "Median"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median depends on position and is less sensitive to outliers than the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-50",
+      "sourceRow": 51,
+      "question": "Choose the correct result for this mathematical prompt: Which measure is least affected by extreme values?",
+      "options": [
+        "Mean",
+        "Median",
+        "Range",
+        "Maximum"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median depends on position and is less sensitive to outliers than the mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-51",
+      "sourceRow": 52,
+      "question": "Solve the following and select the correct answer: Which measure is least affected by extreme values?",
+      "options": [
+        "Median",
+        "Maximum",
+        "Range",
+        "Mean"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median depends on position and is less sensitive to outliers than the mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-52",
+      "sourceRow": 53,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? Which measure is least affected by extreme values?",
+      "options": [
+        "Median",
+        "Mean",
+        "Maximum",
+        "Range"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median depends on position and is less sensitive to outliers than the mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-53",
+      "sourceRow": 54,
+      "question": "A learner is checking this result. Which answer is mathematically valid? Which measure is least affected by extreme values?",
+      "options": [
+        "Maximum",
+        "Range",
+        "Mean",
+        "Median"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median depends on position and is less sensitive to outliers than the mean."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-54",
+      "sourceRow": 55,
+      "question": "Select the correct mathematical conclusion: Which measure is least affected by extreme values?",
+      "options": [
+        "Range",
+        "Mean",
+        "Maximum",
+        "Median"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The median depends on position and is less sensitive to outliers than the mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-55",
+      "sourceRow": 56,
+      "question": "The empirical relation among mean, median and mode is:",
+      "options": [
+        "Mode=3Median−2Mean",
+        "Median=3Mode−Mean",
+        "Mean=Mode+Median",
+        "Mode=2Mean−3Median"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For a moderately skewed distribution, Mode≈3 Median−2 Mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Empirical relation"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-56",
+      "sourceRow": 57,
+      "question": "Choose the correct result for this mathematical prompt: The empirical relation among mean, median and mode is:",
+      "options": [
+        "Mean=Mode+Median",
+        "Mode=2Mean−3Median",
+        "Median=3Mode−Mean",
+        "Mode=3Median−2Mean"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For a moderately skewed distribution, Mode≈3 Median−2 Mean."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Empirical relation"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-57",
+      "sourceRow": 58,
+      "question": "Solve the following and select the correct answer: The empirical relation among mean, median and mode is:",
+      "options": [
+        "Mode=3Median−2Mean",
+        "Mode=2Mean−3Median",
+        "Mean=Mode+Median",
+        "Median=3Mode−Mean"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For a moderately skewed distribution, Mode≈3 Median−2 Mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Empirical relation"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-58",
+      "sourceRow": 59,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The empirical relation among mean, median and mode is:",
+      "options": [
+        "Median=3Mode−Mean",
+        "Mode=2Mean−3Median",
+        "Mean=Mode+Median",
+        "Mode=3Median−2Mean"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For a moderately skewed distribution, Mode≈3 Median−2 Mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Empirical relation"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-59",
+      "sourceRow": 60,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The empirical relation among mean, median and mode is:",
+      "options": [
+        "Mode=3Median−2Mean",
+        "Mode=2Mean−3Median",
+        "Mean=Mode+Median",
+        "Median=3Mode−Mean"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For a moderately skewed distribution, Mode≈3 Median−2 Mean."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Empirical relation"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-statistics-60",
+      "sourceRow": 61,
+      "question": "Select the correct mathematical conclusion: The empirical relation among mean, median and mode is:",
+      "options": [
+        "Mode=3Median−2Mean",
+        "Mode=2Mean−3Median",
+        "Median=3Mode−Mean",
+        "Mean=Mode+Median"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For a moderately skewed distribution, Mode≈3 Median−2 Mean."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Empirical relation"
+      ],
+      "resource": "Class 10 Mathematics – Statistics",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    }
+  ]
+}

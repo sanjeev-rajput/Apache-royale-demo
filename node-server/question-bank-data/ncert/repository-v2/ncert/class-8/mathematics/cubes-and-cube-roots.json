@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.496Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Cubes and Cube Roots"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Cubes and Cube Roots/Cubes and Cube Roots.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-1",
+      "sourceRow": 2,
+      "question": "What is 5³?",
+      "options": [
+        "25",
+        "75",
+        "100",
+        "125"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Multiply 5 by itself three times.",
+        "correct": "5 × 5 × 5 = 125."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-2",
+      "sourceRow": 3,
+      "question": "What is ∛216?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the number whose cube is 216.",
+        "correct": "6³ = 216."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-3",
+      "sourceRow": 4,
+      "question": "Which number is a perfect cube?",
+      "options": [
+        "144",
+        "196",
+        "216",
+        "250"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check whether the number is the cube of an integer.",
+        "correct": "216 = 6³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Recognising perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-4",
+      "sourceRow": 5,
+      "question": "What is the cube of -4?",
+      "options": [
+        "-64",
+        "-16",
+        "16",
+        "64"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "An odd power preserves the negative sign.",
+        "correct": "(-4)³ = -64."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-5",
+      "sourceRow": 6,
+      "question": "What is ∛0.008?",
+      "options": [
+        "0.02",
+        "0.2",
+        "2",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the cube of 0.2.",
+        "correct": "0.2³ = 0.008."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots of decimals"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-6",
+      "sourceRow": 7,
+      "question": "What is the smallest number by which 108 must be multiplied to make a perfect cube?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "In prime factorisation, each exponent must be a multiple of three.",
+        "correct": "108 = 2² × 3³; multiplying by 2 gives 2³ × 3³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-7",
+      "sourceRow": 8,
+      "question": "The volume of a cube is 343 cm³. What is its edge length?",
+      "options": [
+        "6 cm",
+        "7 cm",
+        "8 cm",
+        "9 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The edge is the cube root of the volume.",
+        "correct": "∛343 = 7 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots in geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-8",
+      "sourceRow": 9,
+      "question": "Which expression equals 12³?",
+      "options": [
+        "12 × 3",
+        "12 × 12",
+        "12 × 12 × 12",
+        "3 × 3 × 3 × 12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A cube means multiplying the base by itself three times.",
+        "correct": "12³ = 12 × 12 × 12."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Meaning of cubing"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-9",
+      "sourceRow": 10,
+      "question": "What is ∛(-729)?",
+      "options": [
+        "-9",
+        "-3",
+        "3",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The cube root of a negative number is negative.",
+        "correct": "(-9)³ = -729."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-10",
+      "sourceRow": 11,
+      "question": "A cube's edge is doubled. Its volume becomes how many times the original?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Volume scales with the cube of the linear scale factor.",
+        "correct": "2³ = 8 times."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling cube volume"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-11",
+      "sourceRow": 12,
+      "question": "Find 3³.",
+      "options": [
+        "8",
+        "9",
+        "64",
+        "27"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-12",
+      "sourceRow": 13,
+      "question": "Find 4³.",
+      "options": [
+        "27",
+        "64",
+        "16",
+        "125"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-13",
+      "sourceRow": 14,
+      "question": "Find 5³.",
+      "options": [
+        "25",
+        "216",
+        "64",
+        "125"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-14",
+      "sourceRow": 15,
+      "question": "Find 6³.",
+      "options": [
+        "36",
+        "343",
+        "216",
+        "125"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-15",
+      "sourceRow": 16,
+      "question": "Find 7³.",
+      "options": [
+        "49",
+        "512",
+        "216",
+        "343"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-16",
+      "sourceRow": 17,
+      "question": "Find 8³.",
+      "options": [
+        "729",
+        "512",
+        "343",
+        "64"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-17",
+      "sourceRow": 18,
+      "question": "Find 9³.",
+      "options": [
+        "81",
+        "1000",
+        "729",
+        "512"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-18",
+      "sourceRow": 19,
+      "question": "Find 10³.",
+      "options": [
+        "100",
+        "729",
+        "1331",
+        "1000"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-19",
+      "sourceRow": 20,
+      "question": "Find 11³.",
+      "options": [
+        "1331",
+        "1000",
+        "121",
+        "1728"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-20",
+      "sourceRow": 21,
+      "question": "Find 12³.",
+      "options": [
+        "1331",
+        "144",
+        "2197",
+        "1728"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-21",
+      "sourceRow": 22,
+      "question": "Find 13³.",
+      "options": [
+        "2744",
+        "2197",
+        "169",
+        "1728"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the integer by itself three times."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-22",
+      "sourceRow": 23,
+      "question": "Find ∛64.",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-23",
+      "sourceRow": 24,
+      "question": "Find ∛125.",
+      "options": [
+        "25",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-24",
+      "sourceRow": 25,
+      "question": "Find ∛216.",
+      "options": [
+        "36",
+        "6",
+        "5",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-25",
+      "sourceRow": 26,
+      "question": "Find ∛343.",
+      "options": [
+        "8",
+        "6",
+        "49",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-26",
+      "sourceRow": 27,
+      "question": "Find ∛512.",
+      "options": [
+        "7",
+        "64",
+        "9",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-27",
+      "sourceRow": 28,
+      "question": "Find ∛729.",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "81"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-28",
+      "sourceRow": 29,
+      "question": "Find ∛1000.",
+      "options": [
+        "10",
+        "100",
+        "9",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-29",
+      "sourceRow": 30,
+      "question": "Find ∛1331.",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "121"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-30",
+      "sourceRow": 31,
+      "question": "Find ∛1728.",
+      "options": [
+        "144",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-31",
+      "sourceRow": 32,
+      "question": "Find ∛2197.",
+      "options": [
+        "169",
+        "12",
+        "14",
+        "13"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-32",
+      "sourceRow": 33,
+      "question": "Find ∛2744.",
+      "options": [
+        "15",
+        "14",
+        "196",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The cube root is the number whose cube equals the given value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cube roots"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-33",
+      "sourceRow": 34,
+      "question": "Find the cube of -2.",
+      "options": [
+        "8",
+        "-4",
+        "-8",
+        "-7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-34",
+      "sourceRow": 35,
+      "question": "Find the cube of -3.",
+      "options": [
+        "-27",
+        "-9",
+        "27",
+        "-26"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-35",
+      "sourceRow": 36,
+      "question": "Find the cube of -4.",
+      "options": [
+        "-64",
+        "-16",
+        "-63",
+        "64"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-36",
+      "sourceRow": 37,
+      "question": "Find the cube of -5.",
+      "options": [
+        "-25",
+        "-124",
+        "125",
+        "-125"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-37",
+      "sourceRow": 38,
+      "question": "Find the cube of -6.",
+      "options": [
+        "-215",
+        "216",
+        "-216",
+        "-36"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-38",
+      "sourceRow": 39,
+      "question": "Find the cube of -7.",
+      "options": [
+        "-343",
+        "343",
+        "-342",
+        "-49"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-39",
+      "sourceRow": 40,
+      "question": "Find the cube of -8.",
+      "options": [
+        "512",
+        "-512",
+        "-64",
+        "-511"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-40",
+      "sourceRow": 41,
+      "question": "Find the cube of -9.",
+      "options": [
+        "-728",
+        "-81",
+        "729",
+        "-729"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-41",
+      "sourceRow": 42,
+      "question": "Find the cube of -10.",
+      "options": [
+        "-1000",
+        "-100",
+        "1000",
+        "-999"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-42",
+      "sourceRow": 43,
+      "question": "Find the cube of -11.",
+      "options": [
+        "1331",
+        "-121",
+        "-1331",
+        "-1330"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-43",
+      "sourceRow": 44,
+      "question": "Find the cube of -12.",
+      "options": [
+        "-1728",
+        "-1727",
+        "1728",
+        "-144"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "An odd power of a negative integer is negative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Cubes of negative integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-44",
+      "sourceRow": 45,
+      "question": "What is the volume of a cube with edge 3 cm?",
+      "options": [
+        "9 cm³",
+        "54 cm³",
+        "None of these",
+        "27 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-45",
+      "sourceRow": 46,
+      "question": "What is the volume of a cube with edge 4 cm?",
+      "options": [
+        "64 cm³",
+        "96 cm³",
+        "16 cm³",
+        "12 cm³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-46",
+      "sourceRow": 47,
+      "question": "What is the volume of a cube with edge 5 cm?",
+      "options": [
+        "150 cm³",
+        "125 cm³",
+        "15 cm³",
+        "25 cm³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-47",
+      "sourceRow": 48,
+      "question": "What is the volume of a cube with edge 6 cm?",
+      "options": [
+        "18 cm³",
+        "36 cm³",
+        "216 cm³",
+        "None of these"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-48",
+      "sourceRow": 49,
+      "question": "What is the volume of a cube with edge 7 cm?",
+      "options": [
+        "49 cm³",
+        "343 cm³",
+        "21 cm³",
+        "294 cm³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-49",
+      "sourceRow": 50,
+      "question": "What is the volume of a cube with edge 8 cm?",
+      "options": [
+        "64 cm³",
+        "384 cm³",
+        "24 cm³",
+        "512 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-50",
+      "sourceRow": 51,
+      "question": "What is the volume of a cube with edge 9 cm?",
+      "options": [
+        "81 cm³",
+        "486 cm³",
+        "27 cm³",
+        "729 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-51",
+      "sourceRow": 52,
+      "question": "What is the volume of a cube with edge 10 cm?",
+      "options": [
+        "30 cm³",
+        "600 cm³",
+        "1000 cm³",
+        "100 cm³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-52",
+      "sourceRow": 53,
+      "question": "What is the volume of a cube with edge 11 cm?",
+      "options": [
+        "121 cm³",
+        "33 cm³",
+        "1331 cm³",
+        "726 cm³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-53",
+      "sourceRow": 54,
+      "question": "What is the volume of a cube with edge 12 cm?",
+      "options": [
+        "864 cm³",
+        "144 cm³",
+        "36 cm³",
+        "1728 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-54",
+      "sourceRow": 55,
+      "question": "What is the volume of a cube with edge 13 cm?",
+      "options": [
+        "39 cm³",
+        "169 cm³",
+        "1014 cm³",
+        "2197 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = edge³."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of a cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-55",
+      "sourceRow": 56,
+      "question": "What is the least positive integer by which 128 must be multiplied to make a perfect cube?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-56",
+      "sourceRow": 57,
+      "question": "What is the least positive integer by which 375 must be multiplied to make a perfect cube?",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-57",
+      "sourceRow": 58,
+      "question": "What is the least positive integer by which 1080 must be multiplied to make a perfect cube?",
+      "options": [
+        "5",
+        "1",
+        "25",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-58",
+      "sourceRow": 59,
+      "question": "What is the least positive integer by which 2401 must be multiplied to make a perfect cube?",
+      "options": [
+        "1",
+        "8",
+        "7",
+        "49"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-59",
+      "sourceRow": 60,
+      "question": "What is the least positive integer by which 5632 must be multiplied to make a perfect cube?",
+      "options": [
+        "11",
+        "1",
+        "121",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-60",
+      "sourceRow": 61,
+      "question": "What is the least positive integer by which 1458 must be multiplied to make a perfect cube?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-61",
+      "sourceRow": 62,
+      "question": "What is the least positive integer by which 3000 must be multiplied to make a perfect cube?",
+      "options": [
+        "1",
+        "9",
+        "4",
+        "3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-62",
+      "sourceRow": 63,
+      "question": "What is the least positive integer by which 6655 must be multiplied to make a perfect cube?",
+      "options": [
+        "25",
+        "5",
+        "1",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-63",
+      "sourceRow": 64,
+      "question": "What is the least positive integer by which 12096 must be multiplied to make a perfect cube?",
+      "options": [
+        "49",
+        "1",
+        "8",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-64",
+      "sourceRow": 65,
+      "question": "What is the least positive integer by which 24167 must be multiplied to make a perfect cube?",
+      "options": [
+        "11",
+        "12",
+        "121",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-cubes-and-cube-roots-65",
+      "sourceRow": 66,
+      "question": "What is the least positive integer by which 5488 must be multiplied to make a perfect cube?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Every prime exponent must become a multiple of three."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Making perfect cubes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

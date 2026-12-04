@@ -1,0 +1,2618 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.596Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Science",
+    "topic": "Heat"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Science/Heat/Heat.xlsx",
+    "sheet": "Heat"
+  },
+  "questionType": "MCQ",
+  "questionCount": 100,
+  "questions": [
+    {
+      "id": "ncert-class-7-science-heat-1",
+      "sourceRow": 2,
+      "question": "Which instrument is used to measure temperature?",
+      "options": [
+        "Thermometer",
+        "Ammeter",
+        "Speedometer",
+        "Barometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-2",
+      "sourceRow": 3,
+      "question": "What is the normal temperature of a healthy human body in Celsius, approximately?",
+      "options": [
+        "47°C",
+        "37°C",
+        "27°C",
+        "100°C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-3",
+      "sourceRow": 4,
+      "question": "Heat flows naturally from which object to which?",
+      "options": [
+        "Colder to hotter",
+        "Smaller to larger",
+        "Heavier to lighter",
+        "Hotter to colder"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-4",
+      "sourceRow": 5,
+      "question": "Which material is a good conductor of heat?",
+      "options": [
+        "Wood",
+        "Rubber",
+        "Plastic",
+        "Copper"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-5",
+      "sourceRow": 6,
+      "question": "Which material is commonly used as a thermal insulator?",
+      "options": [
+        "Iron",
+        "Copper",
+        "Aluminium",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-6",
+      "sourceRow": 7,
+      "question": "Which thermometer is designed to measure human body temperature?",
+      "options": [
+        "Rain gauge",
+        "Laboratory thermometer",
+        "Clinical thermometer",
+        "Barometer"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-7",
+      "sourceRow": 8,
+      "question": "Which mode of heat transfer occurs mainly in liquids and gases?",
+      "options": [
+        "Reflection",
+        "Refraction",
+        "Conduction only",
+        "Convection"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-8",
+      "sourceRow": 9,
+      "question": "Which mode of heat transfer can occur through a vacuum?",
+      "options": [
+        "Convection",
+        "Conduction",
+        "Evaporation",
+        "Radiation"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-9",
+      "sourceRow": 10,
+      "question": "Why are cooking pan handles often made of wood or plastic?",
+      "options": [
+        "They produce heat",
+        "They melt at low temperature",
+        "They are poor conductors of heat",
+        "They are magnetic"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-10",
+      "sourceRow": 11,
+      "question": "Which surface absorbs more heat radiation?",
+      "options": [
+        "Polished silver surface",
+        "Transparent glass",
+        "Shiny white surface",
+        "Dull black surface"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-11",
+      "sourceRow": 12,
+      "question": "During a field visit, which statement about temperature is correct? (case 1)",
+      "options": [
+        "Thermometer",
+        "Ammeter",
+        "Speedometer",
+        "Barometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-12",
+      "sourceRow": 13,
+      "question": "A student is asked to identify the correct fact about temperature. Which option should the student choose? (case 2)",
+      "options": [
+        "27°C",
+        "37°C",
+        "100°C",
+        "47°C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-13",
+      "sourceRow": 14,
+      "question": "Which option gives the correct scientific explanation related to this observation: heat flows naturally from which object to which? (case 3)",
+      "options": [
+        "Heavier to lighter",
+        "Smaller to larger",
+        "Hotter to colder",
+        "Colder to hotter"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-14",
+      "sourceRow": 15,
+      "question": "In a science laboratory, which statement about conductors is correct? (case 4)",
+      "options": [
+        "Rubber",
+        "Wood",
+        "Copper",
+        "Plastic"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-15",
+      "sourceRow": 16,
+      "question": "A student is asked to identify the correct fact about insulators. Which option should the student choose? (case 5)",
+      "options": [
+        "Copper",
+        "Iron",
+        "Aluminium",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-16",
+      "sourceRow": 17,
+      "question": "Which option gives the correct scientific explanation related to this observation: which thermometer is designed to measure human body temperature? (case 6)",
+      "options": [
+        "Laboratory thermometer",
+        "Barometer",
+        "Clinical thermometer",
+        "Rain gauge"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-17",
+      "sourceRow": 18,
+      "question": "While observing a household example, which statement about convection is correct? (case 7)",
+      "options": [
+        "Reflection",
+        "Convection",
+        "Conduction only",
+        "Refraction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-18",
+      "sourceRow": 19,
+      "question": "A student is asked to identify the correct fact about radiation. Which option should the student choose? (case 8)",
+      "options": [
+        "Convection",
+        "Conduction",
+        "Evaporation",
+        "Radiation"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-19",
+      "sourceRow": 20,
+      "question": "Which option gives the correct scientific explanation related to this observation: why are cooking pan handles often made of wood or plastic? (case 9)",
+      "options": [
+        "They are magnetic",
+        "They produce heat",
+        "They melt at low temperature",
+        "They are poor conductors of heat"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-20",
+      "sourceRow": 21,
+      "question": "In a school garden, which statement about radiation is correct? (case 10)",
+      "options": [
+        "Polished silver surface",
+        "Dull black surface",
+        "Shiny white surface",
+        "Transparent glass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-21",
+      "sourceRow": 22,
+      "question": "A student is asked to identify the correct fact about temperature. Which option should the student choose? (case 11)",
+      "options": [
+        "Thermometer",
+        "Speedometer",
+        "Ammeter",
+        "Barometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-22",
+      "sourceRow": 23,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the normal temperature of a healthy human body in Celsius, approximately? (case 12)",
+      "options": [
+        "100°C",
+        "47°C",
+        "27°C",
+        "37°C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-23",
+      "sourceRow": 24,
+      "question": "During a classroom activity, which statement about heat transfer is correct? (case 13)",
+      "options": [
+        "Heavier to lighter",
+        "Hotter to colder",
+        "Colder to hotter",
+        "Smaller to larger"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-24",
+      "sourceRow": 25,
+      "question": "A student is asked to identify the correct fact about conductors. Which option should the student choose? (case 14)",
+      "options": [
+        "Wood",
+        "Copper",
+        "Rubber",
+        "Plastic"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-25",
+      "sourceRow": 26,
+      "question": "Which option gives the correct scientific explanation related to this observation: which material is commonly used as a thermal insulator? (case 15)",
+      "options": [
+        "Aluminium",
+        "Copper",
+        "Iron",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-26",
+      "sourceRow": 27,
+      "question": "While interpreting an everyday observation, which statement about thermometers is correct? (case 16)",
+      "options": [
+        "Laboratory thermometer",
+        "Clinical thermometer",
+        "Rain gauge",
+        "Barometer"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-27",
+      "sourceRow": 28,
+      "question": "A student is asked to identify the correct fact about convection. Which option should the student choose? (case 17)",
+      "options": [
+        "Reflection",
+        "Convection",
+        "Refraction",
+        "Conduction only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-28",
+      "sourceRow": 29,
+      "question": "Which option gives the correct scientific explanation related to this observation: which mode of heat transfer can occur through a vacuum? (case 18)",
+      "options": [
+        "Radiation",
+        "Conduction",
+        "Convection",
+        "Evaporation"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-29",
+      "sourceRow": 30,
+      "question": "During a nature walk, which statement about insulators is correct? (case 19)",
+      "options": [
+        "They produce heat",
+        "They are poor conductors of heat",
+        "They are magnetic",
+        "They melt at low temperature"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-30",
+      "sourceRow": 31,
+      "question": "A student is asked to identify the correct fact about radiation. Which option should the student choose? (case 20)",
+      "options": [
+        "Shiny white surface",
+        "Transparent glass",
+        "Dull black surface",
+        "Polished silver surface"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-31",
+      "sourceRow": 32,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument is used to measure temperature? (case 21)",
+      "options": [
+        "Thermometer",
+        "Speedometer",
+        "Ammeter",
+        "Barometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-32",
+      "sourceRow": 33,
+      "question": "In a textbook exercise, which statement about temperature is correct? (case 22)",
+      "options": [
+        "27°C",
+        "47°C",
+        "100°C",
+        "37°C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-33",
+      "sourceRow": 34,
+      "question": "A student is asked to identify the correct fact about heat transfer. Which option should the student choose? (case 23)",
+      "options": [
+        "Hotter to colder",
+        "Smaller to larger",
+        "Colder to hotter",
+        "Heavier to lighter"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-34",
+      "sourceRow": 35,
+      "question": "Which option gives the correct scientific explanation related to this observation: which material is a good conductor of heat? (case 24)",
+      "options": [
+        "Rubber",
+        "Copper",
+        "Plastic",
+        "Wood"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-35",
+      "sourceRow": 36,
+      "question": "When explaining the concept to a classmate, which statement about insulators is correct? (case 25)",
+      "options": [
+        "Aluminium",
+        "Iron",
+        "Copper",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-36",
+      "sourceRow": 37,
+      "question": "A student is asked to identify the correct fact about thermometers. Which option should the student choose? (case 26)",
+      "options": [
+        "Barometer",
+        "Laboratory thermometer",
+        "Rain gauge",
+        "Clinical thermometer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-37",
+      "sourceRow": 38,
+      "question": "Which option gives the correct scientific explanation related to this observation: which mode of heat transfer occurs mainly in liquids and gases? (case 27)",
+      "options": [
+        "Reflection",
+        "Refraction",
+        "Conduction only",
+        "Convection"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-38",
+      "sourceRow": 39,
+      "question": "While preparing a science project, which statement about radiation is correct? (case 28)",
+      "options": [
+        "Conduction",
+        "Radiation",
+        "Evaporation",
+        "Convection"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-39",
+      "sourceRow": 40,
+      "question": "A student is asked to identify the correct fact about insulators. Which option should the student choose? (case 29)",
+      "options": [
+        "They are magnetic",
+        "They produce heat",
+        "They melt at low temperature",
+        "They are poor conductors of heat"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-40",
+      "sourceRow": 41,
+      "question": "Which option gives the correct scientific explanation related to this observation: which surface absorbs more heat radiation? (case 30)",
+      "options": [
+        "Dull black surface",
+        "Shiny white surface",
+        "Polished silver surface",
+        "Transparent glass"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-41",
+      "sourceRow": 42,
+      "question": "During a field visit, which statement about temperature is correct? (case 31)",
+      "options": [
+        "Speedometer",
+        "Thermometer",
+        "Barometer",
+        "Ammeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-42",
+      "sourceRow": 43,
+      "question": "A student is asked to identify the correct fact about temperature. Which option should the student choose? (case 32)",
+      "options": [
+        "27°C",
+        "37°C",
+        "100°C",
+        "47°C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-43",
+      "sourceRow": 44,
+      "question": "Which option gives the correct scientific explanation related to this observation: heat flows naturally from which object to which? (case 33)",
+      "options": [
+        "Colder to hotter",
+        "Smaller to larger",
+        "Hotter to colder",
+        "Heavier to lighter"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-44",
+      "sourceRow": 45,
+      "question": "In a science laboratory, which statement about conductors is correct? (case 34)",
+      "options": [
+        "Rubber",
+        "Plastic",
+        "Wood",
+        "Copper"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-45",
+      "sourceRow": 46,
+      "question": "A student is asked to identify the correct fact about insulators. Which option should the student choose? (case 35)",
+      "options": [
+        "Copper",
+        "Aluminium",
+        "Iron",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-46",
+      "sourceRow": 47,
+      "question": "Which option gives the correct scientific explanation related to this observation: which thermometer is designed to measure human body temperature? (case 36)",
+      "options": [
+        "Barometer",
+        "Laboratory thermometer",
+        "Clinical thermometer",
+        "Rain gauge"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-47",
+      "sourceRow": 48,
+      "question": "While observing a household example, which statement about convection is correct? (case 37)",
+      "options": [
+        "Reflection",
+        "Conduction only",
+        "Refraction",
+        "Convection"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-48",
+      "sourceRow": 49,
+      "question": "A student is asked to identify the correct fact about radiation. Which option should the student choose? (case 38)",
+      "options": [
+        "Radiation",
+        "Convection",
+        "Evaporation",
+        "Conduction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-49",
+      "sourceRow": 50,
+      "question": "Which option gives the correct scientific explanation related to this observation: why are cooking pan handles often made of wood or plastic? (case 39)",
+      "options": [
+        "They are magnetic",
+        "They are poor conductors of heat",
+        "They produce heat",
+        "They melt at low temperature"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-50",
+      "sourceRow": 51,
+      "question": "In a school garden, which statement about radiation is correct? (case 40)",
+      "options": [
+        "Dull black surface",
+        "Transparent glass",
+        "Shiny white surface",
+        "Polished silver surface"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-51",
+      "sourceRow": 52,
+      "question": "A student is asked to identify the correct fact about temperature. Which option should the student choose? (case 41)",
+      "options": [
+        "Barometer",
+        "Thermometer",
+        "Speedometer",
+        "Ammeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-52",
+      "sourceRow": 53,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the normal temperature of a healthy human body in Celsius, approximately? (case 42)",
+      "options": [
+        "100°C",
+        "47°C",
+        "27°C",
+        "37°C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-53",
+      "sourceRow": 54,
+      "question": "During a classroom activity, which statement about heat transfer is correct? (case 43)",
+      "options": [
+        "Hotter to colder",
+        "Heavier to lighter",
+        "Colder to hotter",
+        "Smaller to larger"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-54",
+      "sourceRow": 55,
+      "question": "A student is asked to identify the correct fact about conductors. Which option should the student choose? (case 44)",
+      "options": [
+        "Rubber",
+        "Wood",
+        "Plastic",
+        "Copper"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-55",
+      "sourceRow": 56,
+      "question": "Which option gives the correct scientific explanation related to this observation: which material is commonly used as a thermal insulator? (case 45)",
+      "options": [
+        "Copper",
+        "Aluminium",
+        "Iron",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-56",
+      "sourceRow": 57,
+      "question": "While interpreting an everyday observation, which statement about thermometers is correct? (case 46)",
+      "options": [
+        "Rain gauge",
+        "Laboratory thermometer",
+        "Clinical thermometer",
+        "Barometer"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-57",
+      "sourceRow": 58,
+      "question": "A student is asked to identify the correct fact about convection. Which option should the student choose? (case 47)",
+      "options": [
+        "Refraction",
+        "Convection",
+        "Reflection",
+        "Conduction only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-58",
+      "sourceRow": 59,
+      "question": "Which option gives the correct scientific explanation related to this observation: which mode of heat transfer can occur through a vacuum? (case 48)",
+      "options": [
+        "Evaporation",
+        "Conduction",
+        "Convection",
+        "Radiation"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-59",
+      "sourceRow": 60,
+      "question": "During a nature walk, which statement about insulators is correct? (case 49)",
+      "options": [
+        "They produce heat",
+        "They are magnetic",
+        "They melt at low temperature",
+        "They are poor conductors of heat"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-60",
+      "sourceRow": 61,
+      "question": "A student is asked to identify the correct fact about radiation. Which option should the student choose? (case 50)",
+      "options": [
+        "Transparent glass",
+        "Polished silver surface",
+        "Shiny white surface",
+        "Dull black surface"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-61",
+      "sourceRow": 62,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument is used to measure temperature? (case 51)",
+      "options": [
+        "Ammeter",
+        "Barometer",
+        "Thermometer",
+        "Speedometer"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-62",
+      "sourceRow": 63,
+      "question": "In a textbook exercise, which statement about temperature is correct? (case 52)",
+      "options": [
+        "27°C",
+        "37°C",
+        "100°C",
+        "47°C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-63",
+      "sourceRow": 64,
+      "question": "A student is asked to identify the correct fact about heat transfer. Which option should the student choose? (case 53)",
+      "options": [
+        "Colder to hotter",
+        "Smaller to larger",
+        "Hotter to colder",
+        "Heavier to lighter"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-64",
+      "sourceRow": 65,
+      "question": "Which option gives the correct scientific explanation related to this observation: which material is a good conductor of heat? (case 54)",
+      "options": [
+        "Plastic",
+        "Copper",
+        "Wood",
+        "Rubber"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-65",
+      "sourceRow": 66,
+      "question": "When explaining the concept to a classmate, which statement about insulators is correct? (case 55)",
+      "options": [
+        "Aluminium",
+        "Copper",
+        "Wool",
+        "Iron"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-66",
+      "sourceRow": 67,
+      "question": "A student is asked to identify the correct fact about thermometers. Which option should the student choose? (case 56)",
+      "options": [
+        "Laboratory thermometer",
+        "Barometer",
+        "Clinical thermometer",
+        "Rain gauge"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-67",
+      "sourceRow": 68,
+      "question": "Which option gives the correct scientific explanation related to this observation: which mode of heat transfer occurs mainly in liquids and gases? (case 57)",
+      "options": [
+        "Convection",
+        "Reflection",
+        "Refraction",
+        "Conduction only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-68",
+      "sourceRow": 69,
+      "question": "While preparing a science project, which statement about radiation is correct? (case 58)",
+      "options": [
+        "Convection",
+        "Conduction",
+        "Radiation",
+        "Evaporation"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-69",
+      "sourceRow": 70,
+      "question": "A student is asked to identify the correct fact about insulators. Which option should the student choose? (case 59)",
+      "options": [
+        "They are poor conductors of heat",
+        "They melt at low temperature",
+        "They produce heat",
+        "They are magnetic"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-70",
+      "sourceRow": 71,
+      "question": "Which option gives the correct scientific explanation related to this observation: which surface absorbs more heat radiation? (case 60)",
+      "options": [
+        "Shiny white surface",
+        "Dull black surface",
+        "Transparent glass",
+        "Polished silver surface"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-71",
+      "sourceRow": 72,
+      "question": "During a field visit, which statement about temperature is correct? (case 61)",
+      "options": [
+        "Thermometer",
+        "Barometer",
+        "Speedometer",
+        "Ammeter"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-72",
+      "sourceRow": 73,
+      "question": "A student is asked to identify the correct fact about temperature. Which option should the student choose? (case 62)",
+      "options": [
+        "47°C",
+        "100°C",
+        "27°C",
+        "37°C"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-73",
+      "sourceRow": 74,
+      "question": "Which option gives the correct scientific explanation related to this observation: heat flows naturally from which object to which? (case 63)",
+      "options": [
+        "Heavier to lighter",
+        "Smaller to larger",
+        "Hotter to colder",
+        "Colder to hotter"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-74",
+      "sourceRow": 75,
+      "question": "In a science laboratory, which statement about conductors is correct? (case 64)",
+      "options": [
+        "Plastic",
+        "Copper",
+        "Rubber",
+        "Wood"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-75",
+      "sourceRow": 76,
+      "question": "A student is asked to identify the correct fact about insulators. Which option should the student choose? (case 65)",
+      "options": [
+        "Wool",
+        "Copper",
+        "Aluminium",
+        "Iron"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-76",
+      "sourceRow": 77,
+      "question": "Which option gives the correct scientific explanation related to this observation: which thermometer is designed to measure human body temperature? (case 66)",
+      "options": [
+        "Rain gauge",
+        "Clinical thermometer",
+        "Laboratory thermometer",
+        "Barometer"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-77",
+      "sourceRow": 78,
+      "question": "While observing a household example, which statement about convection is correct? (case 67)",
+      "options": [
+        "Reflection",
+        "Conduction only",
+        "Convection",
+        "Refraction"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-78",
+      "sourceRow": 79,
+      "question": "A student is asked to identify the correct fact about radiation. Which option should the student choose? (case 68)",
+      "options": [
+        "Conduction",
+        "Evaporation",
+        "Radiation",
+        "Convection"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-79",
+      "sourceRow": 80,
+      "question": "Which option gives the correct scientific explanation related to this observation: why are cooking pan handles often made of wood or plastic? (case 69)",
+      "options": [
+        "They produce heat",
+        "They are poor conductors of heat",
+        "They melt at low temperature",
+        "They are magnetic"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-80",
+      "sourceRow": 81,
+      "question": "In a school garden, which statement about radiation is correct? (case 70)",
+      "options": [
+        "Polished silver surface",
+        "Transparent glass",
+        "Dull black surface",
+        "Shiny white surface"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-81",
+      "sourceRow": 82,
+      "question": "A student is asked to identify the correct fact about temperature. Which option should the student choose? (case 71)",
+      "options": [
+        "Speedometer",
+        "Barometer",
+        "Ammeter",
+        "Thermometer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-82",
+      "sourceRow": 83,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the normal temperature of a healthy human body in Celsius, approximately? (case 72)",
+      "options": [
+        "37°C",
+        "100°C",
+        "27°C",
+        "47°C"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-83",
+      "sourceRow": 84,
+      "question": "During a classroom activity, which statement about heat transfer is correct? (case 73)",
+      "options": [
+        "Hotter to colder",
+        "Colder to hotter",
+        "Smaller to larger",
+        "Heavier to lighter"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-84",
+      "sourceRow": 85,
+      "question": "A student is asked to identify the correct fact about conductors. Which option should the student choose? (case 74)",
+      "options": [
+        "Plastic",
+        "Wood",
+        "Copper",
+        "Rubber"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-85",
+      "sourceRow": 86,
+      "question": "Which option gives the correct scientific explanation related to this observation: which material is commonly used as a thermal insulator? (case 75)",
+      "options": [
+        "Copper",
+        "Iron",
+        "Aluminium",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-86",
+      "sourceRow": 87,
+      "question": "While interpreting an everyday observation, which statement about thermometers is correct? (case 76)",
+      "options": [
+        "Barometer",
+        "Clinical thermometer",
+        "Laboratory thermometer",
+        "Rain gauge"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-87",
+      "sourceRow": 88,
+      "question": "A student is asked to identify the correct fact about convection. Which option should the student choose? (case 77)",
+      "options": [
+        "Convection",
+        "Refraction",
+        "Reflection",
+        "Conduction only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-88",
+      "sourceRow": 89,
+      "question": "Which option gives the correct scientific explanation related to this observation: which mode of heat transfer can occur through a vacuum? (case 78)",
+      "options": [
+        "Evaporation",
+        "Conduction",
+        "Radiation",
+        "Convection"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-89",
+      "sourceRow": 90,
+      "question": "During a nature walk, which statement about insulators is correct? (case 79)",
+      "options": [
+        "They melt at low temperature",
+        "They are poor conductors of heat",
+        "They produce heat",
+        "They are magnetic"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-90",
+      "sourceRow": 91,
+      "question": "A student is asked to identify the correct fact about radiation. Which option should the student choose? (case 80)",
+      "options": [
+        "Shiny white surface",
+        "Dull black surface",
+        "Transparent glass",
+        "Polished silver surface"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-91",
+      "sourceRow": 92,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument is used to measure temperature? (case 81)",
+      "options": [
+        "Thermometer",
+        "Speedometer",
+        "Ammeter",
+        "Barometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-92",
+      "sourceRow": 93,
+      "question": "In a textbook exercise, which statement about temperature is correct? (case 82)",
+      "options": [
+        "47°C",
+        "37°C",
+        "27°C",
+        "100°C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 37°C is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "temperature"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-93",
+      "sourceRow": 94,
+      "question": "A student is asked to identify the correct fact about heat transfer. Which option should the student choose? (case 83)",
+      "options": [
+        "Colder to hotter",
+        "Hotter to colder",
+        "Heavier to lighter",
+        "Smaller to larger"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Hotter to colder is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "heat transfer"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-94",
+      "sourceRow": 95,
+      "question": "Which option gives the correct scientific explanation related to this observation: which material is a good conductor of heat? (case 84)",
+      "options": [
+        "Copper",
+        "Rubber",
+        "Wood",
+        "Plastic"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Copper is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "conductors"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-95",
+      "sourceRow": 96,
+      "question": "When explaining the concept to a classmate, which statement about insulators is correct? (case 85)",
+      "options": [
+        "Aluminium",
+        "Copper",
+        "Iron",
+        "Wool"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Wool is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-96",
+      "sourceRow": 97,
+      "question": "A student is asked to identify the correct fact about thermometers. Which option should the student choose? (case 86)",
+      "options": [
+        "Rain gauge",
+        "Clinical thermometer",
+        "Barometer",
+        "Laboratory thermometer"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Clinical thermometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "thermometers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-97",
+      "sourceRow": 98,
+      "question": "Which option gives the correct scientific explanation related to this observation: which mode of heat transfer occurs mainly in liquids and gases? (case 87)",
+      "options": [
+        "Conduction only",
+        "Reflection",
+        "Refraction",
+        "Convection"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Convection is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "convection"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-98",
+      "sourceRow": 99,
+      "question": "While preparing a science project, which statement about radiation is correct? (case 88)",
+      "options": [
+        "Radiation",
+        "Convection",
+        "Conduction",
+        "Evaporation"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Radiation is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-99",
+      "sourceRow": 100,
+      "question": "A student is asked to identify the correct fact about insulators. Which option should the student choose? (case 89)",
+      "options": [
+        "They produce heat",
+        "They melt at low temperature",
+        "They are poor conductors of heat",
+        "They are magnetic"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. They are poor conductors of heat is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "insulators"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-heat-100",
+      "sourceRow": 101,
+      "question": "Which option gives the correct scientific explanation related to this observation: which surface absorbs more heat radiation? (case 90)",
+      "options": [
+        "Transparent glass",
+        "Dull black surface",
+        "Polished silver surface",
+        "Shiny white surface"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Dull black surface is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "radiation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

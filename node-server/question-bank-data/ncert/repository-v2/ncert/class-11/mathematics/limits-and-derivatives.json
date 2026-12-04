@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.559Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Limits and Derivatives"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Limits and Derivatives/Limits and Derivatives.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-1",
+      "sourceRow": 2,
+      "question": "Evaluate lim x→2 (x+3).",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A polynomial is continuous, so substitute x=2.",
+        "correct": "A polynomial is continuous, so substitute x=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. Evaluate lim x→2 (x+3).",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A polynomial is continuous, so substitute x=2.",
+        "correct": "A polynomial is continuous, so substitute x=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? Evaluate lim x→2 (x+3).",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A polynomial is continuous, so substitute x=2.",
+        "correct": "A polynomial is continuous, so substitute x=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. Evaluate lim x→2 (x+3).",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A polynomial is continuous, so substitute x=2.",
+        "correct": "A polynomial is continuous, so substitute x=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. Evaluate lim x→2 (x+3).",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A polynomial is continuous, so substitute x=2.",
+        "correct": "A polynomial is continuous, so substitute x=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? Evaluate lim x→2 (x+3).",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A polynomial is continuous, so substitute x=2.",
+        "correct": "A polynomial is continuous, so substitute x=2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-7",
+      "sourceRow": 8,
+      "question": "Evaluate lim x→1 (x²−1)/(x−1).",
+      "options": [
+        "Undefined",
+        "2",
+        "0",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1.",
+        "correct": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. Evaluate lim x→1 (x²−1)/(x−1).",
+      "options": [
+        "0",
+        "2",
+        "Undefined",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1.",
+        "correct": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? Evaluate lim x→1 (x²−1)/(x−1).",
+      "options": [
+        "1",
+        "2",
+        "Undefined",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1.",
+        "correct": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. Evaluate lim x→1 (x²−1)/(x−1).",
+      "options": [
+        "2",
+        "1",
+        "Undefined",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1.",
+        "correct": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. Evaluate lim x→1 (x²−1)/(x−1).",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "Undefined"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1.",
+        "correct": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? Evaluate lim x→1 (x²−1)/(x−1).",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "Undefined"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1.",
+        "correct": "Factor x²−1=(x−1)(x+1), then evaluate x+1 at 1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-13",
+      "sourceRow": 14,
+      "question": "What is the derivative of x² with respect to x?",
+      "options": [
+        "x",
+        "2x",
+        "2",
+        "x³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "By the power rule, d(x²)/dx=2x.",
+        "correct": "By the power rule, d(x²)/dx=2x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. What is the derivative of x² with respect to x?",
+      "options": [
+        "x",
+        "2",
+        "x³",
+        "2x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "By the power rule, d(x²)/dx=2x.",
+        "correct": "By the power rule, d(x²)/dx=2x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? What is the derivative of x² with respect to x?",
+      "options": [
+        "2",
+        "x³",
+        "x",
+        "2x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "By the power rule, d(x²)/dx=2x.",
+        "correct": "By the power rule, d(x²)/dx=2x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. What is the derivative of x² with respect to x?",
+      "options": [
+        "2x",
+        "2",
+        "x",
+        "x³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "By the power rule, d(x²)/dx=2x.",
+        "correct": "By the power rule, d(x²)/dx=2x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. What is the derivative of x² with respect to x?",
+      "options": [
+        "x³",
+        "x",
+        "2x",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "By the power rule, d(x²)/dx=2x.",
+        "correct": "By the power rule, d(x²)/dx=2x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? What is the derivative of x² with respect to x?",
+      "options": [
+        "2",
+        "2x",
+        "x³",
+        "x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "By the power rule, d(x²)/dx=2x.",
+        "correct": "By the power rule, d(x²)/dx=2x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-19",
+      "sourceRow": 20,
+      "question": "What is the derivative of a constant?",
+      "options": [
+        "Undefined",
+        "0",
+        "The constant itself",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A constant function has zero rate of change.",
+        "correct": "A constant function has zero rate of change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. What is the derivative of a constant?",
+      "options": [
+        "0",
+        "1",
+        "The constant itself",
+        "Undefined"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A constant function has zero rate of change.",
+        "correct": "A constant function has zero rate of change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? What is the derivative of a constant?",
+      "options": [
+        "1",
+        "The constant itself",
+        "0",
+        "Undefined"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A constant function has zero rate of change.",
+        "correct": "A constant function has zero rate of change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. What is the derivative of a constant?",
+      "options": [
+        "The constant itself",
+        "0",
+        "Undefined",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A constant function has zero rate of change.",
+        "correct": "A constant function has zero rate of change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. What is the derivative of a constant?",
+      "options": [
+        "1",
+        "0",
+        "The constant itself",
+        "Undefined"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A constant function has zero rate of change.",
+        "correct": "A constant function has zero rate of change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? What is the derivative of a constant?",
+      "options": [
+        "0",
+        "The constant itself",
+        "Undefined",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A constant function has zero rate of change.",
+        "correct": "A constant function has zero rate of change."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-25",
+      "sourceRow": 26,
+      "question": "Find d(3x³)/dx.",
+      "options": [
+        "3x²",
+        "9x²",
+        "9x³",
+        "x²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Using the power rule, 3×3x²=9x².",
+        "correct": "Using the power rule, 3×3x²=9x²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. Find d(3x³)/dx.",
+      "options": [
+        "3x²",
+        "x²",
+        "9x²",
+        "9x³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Using the power rule, 3×3x²=9x².",
+        "correct": "Using the power rule, 3×3x²=9x²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? Find d(3x³)/dx.",
+      "options": [
+        "x²",
+        "9x²",
+        "3x²",
+        "9x³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Using the power rule, 3×3x²=9x².",
+        "correct": "Using the power rule, 3×3x²=9x²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. Find d(3x³)/dx.",
+      "options": [
+        "9x²",
+        "9x³",
+        "3x²",
+        "x²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Using the power rule, 3×3x²=9x².",
+        "correct": "Using the power rule, 3×3x²=9x²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. Find d(3x³)/dx.",
+      "options": [
+        "9x²",
+        "x²",
+        "3x²",
+        "9x³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Using the power rule, 3×3x²=9x².",
+        "correct": "Using the power rule, 3×3x²=9x²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? Find d(3x³)/dx.",
+      "options": [
+        "3x²",
+        "9x³",
+        "9x²",
+        "x²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Using the power rule, 3×3x²=9x².",
+        "correct": "Using the power rule, 3×3x²=9x²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-31",
+      "sourceRow": 32,
+      "question": "What is the derivative of sin x?",
+      "options": [
+        "cos x",
+        "−sin x",
+        "−cos x",
+        "sin x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of sin x is cos x.",
+        "correct": "The derivative of sin x is cos x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. What is the derivative of sin x?",
+      "options": [
+        "−sin x",
+        "−cos x",
+        "cos x",
+        "sin x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of sin x is cos x.",
+        "correct": "The derivative of sin x is cos x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? What is the derivative of sin x?",
+      "options": [
+        "−cos x",
+        "sin x",
+        "cos x",
+        "−sin x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of sin x is cos x.",
+        "correct": "The derivative of sin x is cos x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. What is the derivative of sin x?",
+      "options": [
+        "−sin x",
+        "cos x",
+        "−cos x",
+        "sin x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The derivative of sin x is cos x.",
+        "correct": "The derivative of sin x is cos x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. What is the derivative of sin x?",
+      "options": [
+        "−sin x",
+        "−cos x",
+        "cos x",
+        "sin x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of sin x is cos x.",
+        "correct": "The derivative of sin x is cos x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? What is the derivative of sin x?",
+      "options": [
+        "−cos x",
+        "cos x",
+        "−sin x",
+        "sin x"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The derivative of sin x is cos x.",
+        "correct": "The derivative of sin x is cos x."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-37",
+      "sourceRow": 38,
+      "question": "What is the derivative of cos x?",
+      "options": [
+        "−sin x",
+        "sin x",
+        "−cos x",
+        "cos x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of cos x is −sin x.",
+        "correct": "The derivative of cos x is −sin x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. What is the derivative of cos x?",
+      "options": [
+        "−sin x",
+        "cos x",
+        "−cos x",
+        "sin x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of cos x is −sin x.",
+        "correct": "The derivative of cos x is −sin x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? What is the derivative of cos x?",
+      "options": [
+        "cos x",
+        "−cos x",
+        "sin x",
+        "−sin x"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The derivative of cos x is −sin x.",
+        "correct": "The derivative of cos x is −sin x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. What is the derivative of cos x?",
+      "options": [
+        "cos x",
+        "sin x",
+        "−sin x",
+        "−cos x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of cos x is −sin x.",
+        "correct": "The derivative of cos x is −sin x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. What is the derivative of cos x?",
+      "options": [
+        "sin x",
+        "cos x",
+        "−sin x",
+        "−cos x"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative of cos x is −sin x.",
+        "correct": "The derivative of cos x is −sin x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? What is the derivative of cos x?",
+      "options": [
+        "−sin x",
+        "cos x",
+        "−cos x",
+        "sin x"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative of cos x is −sin x.",
+        "correct": "The derivative of cos x is −sin x."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-43",
+      "sourceRow": 44,
+      "question": "If y=x²+1, what is dy/dx at x=3?",
+      "options": [
+        "7",
+        "3",
+        "6",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "dy/dx=2x, and at x=3 the value is 6.",
+        "correct": "dy/dx=2x, and at x=3 the value is 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. If y=x²+1, what is dy/dx at x=3?",
+      "options": [
+        "7",
+        "6",
+        "9",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "dy/dx=2x, and at x=3 the value is 6.",
+        "correct": "dy/dx=2x, and at x=3 the value is 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? If y=x²+1, what is dy/dx at x=3?",
+      "options": [
+        "7",
+        "9",
+        "3",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "dy/dx=2x, and at x=3 the value is 6.",
+        "correct": "dy/dx=2x, and at x=3 the value is 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. If y=x²+1, what is dy/dx at x=3?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "dy/dx=2x, and at x=3 the value is 6.",
+        "correct": "dy/dx=2x, and at x=3 the value is 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. If y=x²+1, what is dy/dx at x=3?",
+      "options": [
+        "3",
+        "7",
+        "9",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "dy/dx=2x, and at x=3 the value is 6.",
+        "correct": "dy/dx=2x, and at x=3 the value is 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? If y=x²+1, what is dy/dx at x=3?",
+      "options": [
+        "6",
+        "9",
+        "7",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "dy/dx=2x, and at x=3 the value is 6.",
+        "correct": "dy/dx=2x, and at x=3 the value is 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-49",
+      "sourceRow": 50,
+      "question": "What does a derivative represent geometrically at a point on a curve?",
+      "options": [
+        "The slope of the tangent",
+        "The area under the curve always",
+        "The y-intercept",
+        "The length of the curve"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative gives the instantaneous slope.",
+        "correct": "The derivative gives the instantaneous slope."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. What does a derivative represent geometrically at a point on a curve?",
+      "options": [
+        "The y-intercept",
+        "The area under the curve always",
+        "The length of the curve",
+        "The slope of the tangent"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The derivative gives the instantaneous slope.",
+        "correct": "The derivative gives the instantaneous slope."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? What does a derivative represent geometrically at a point on a curve?",
+      "options": [
+        "The y-intercept",
+        "The area under the curve always",
+        "The slope of the tangent",
+        "The length of the curve"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative gives the instantaneous slope.",
+        "correct": "The derivative gives the instantaneous slope."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. What does a derivative represent geometrically at a point on a curve?",
+      "options": [
+        "The slope of the tangent",
+        "The y-intercept",
+        "The length of the curve",
+        "The area under the curve always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The derivative gives the instantaneous slope.",
+        "correct": "The derivative gives the instantaneous slope."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. What does a derivative represent geometrically at a point on a curve?",
+      "options": [
+        "The y-intercept",
+        "The length of the curve",
+        "The area under the curve always",
+        "The slope of the tangent"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The derivative gives the instantaneous slope.",
+        "correct": "The derivative gives the instantaneous slope."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? What does a derivative represent geometrically at a point on a curve?",
+      "options": [
+        "The y-intercept",
+        "The length of the curve",
+        "The slope of the tangent",
+        "The area under the curve always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The derivative gives the instantaneous slope.",
+        "correct": "The derivative gives the instantaneous slope."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-55",
+      "sourceRow": 56,
+      "question": "If f(x)=x² and g(x)=3x+1, what is the derivative of f(g(x))?",
+      "options": [
+        "6x+1",
+        "3(3x+1)²",
+        "6(3x+1)",
+        "2(3x+1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "By the chain rule, 2(3x+1)×3 = 6(3x+1).",
+        "correct": "By the chain rule, 2(3x+1)×3 = 6(3x+1)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. If f(x)=x² and g(x)=3x+1, what is the derivative of f(g(x))?",
+      "options": [
+        "6(3x+1)",
+        "3(3x+1)²",
+        "2(3x+1)",
+        "6x+1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "By the chain rule, 2(3x+1)×3 = 6(3x+1).",
+        "correct": "By the chain rule, 2(3x+1)×3 = 6(3x+1)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? If f(x)=x² and g(x)=3x+1, what is the derivative of f(g(x))?",
+      "options": [
+        "2(3x+1)",
+        "6x+1",
+        "6(3x+1)",
+        "3(3x+1)²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "By the chain rule, 2(3x+1)×3 = 6(3x+1).",
+        "correct": "By the chain rule, 2(3x+1)×3 = 6(3x+1)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. If f(x)=x² and g(x)=3x+1, what is the derivative of f(g(x))?",
+      "options": [
+        "3(3x+1)²",
+        "6(3x+1)",
+        "2(3x+1)",
+        "6x+1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "By the chain rule, 2(3x+1)×3 = 6(3x+1).",
+        "correct": "By the chain rule, 2(3x+1)×3 = 6(3x+1)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. If f(x)=x² and g(x)=3x+1, what is the derivative of f(g(x))?",
+      "options": [
+        "6(3x+1)",
+        "3(3x+1)²",
+        "2(3x+1)",
+        "6x+1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "By the chain rule, 2(3x+1)×3 = 6(3x+1).",
+        "correct": "By the chain rule, 2(3x+1)×3 = 6(3x+1)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-limits-and-derivatives-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? If f(x)=x² and g(x)=3x+1, what is the derivative of f(g(x))?",
+      "options": [
+        "2(3x+1)",
+        "6(3x+1)",
+        "3(3x+1)²",
+        "6x+1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "By the chain rule, 2(3x+1)×3 = 6(3x+1).",
+        "correct": "By the chain rule, 2(3x+1)×3 = 6(3x+1)."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Limits and Derivatives"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

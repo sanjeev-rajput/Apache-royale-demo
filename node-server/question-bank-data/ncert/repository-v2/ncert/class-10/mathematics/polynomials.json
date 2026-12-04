@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:03.654Z",
+  "classification": {
+    "class": "Class 10",
+    "subject": "Mathematics",
+    "topic": "Polynomials"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 10/Mathematics/Polynomials/Polynomials.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-10-mathematics-polynomials-1",
+      "sourceRow": 2,
+      "question": "The zero of p(x)=x−7 is:",
+      "options": [
+        "−7",
+        "7",
+        "1",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Setting x−7=0 gives x=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-2",
+      "sourceRow": 3,
+      "question": "Choose the correct result for this mathematical prompt: The zero of p(x)=x−7 is:",
+      "options": [
+        "0",
+        "−7",
+        "7",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Setting x−7=0 gives x=7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-3",
+      "sourceRow": 4,
+      "question": "Solve the following and select the correct answer: The zero of p(x)=x−7 is:",
+      "options": [
+        "−7",
+        "7",
+        "0",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Setting x−7=0 gives x=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-4",
+      "sourceRow": 5,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The zero of p(x)=x−7 is:",
+      "options": [
+        "1",
+        "−7",
+        "7",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Setting x−7=0 gives x=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-5",
+      "sourceRow": 6,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The zero of p(x)=x−7 is:",
+      "options": [
+        "−7",
+        "0",
+        "1",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Setting x−7=0 gives x=7."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-6",
+      "sourceRow": 7,
+      "question": "Select the correct mathematical conclusion: The zero of p(x)=x−7 is:",
+      "options": [
+        "7",
+        "1",
+        "−7",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Setting x−7=0 gives x=7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-7",
+      "sourceRow": 8,
+      "question": "The sum of zeros of x²−5x+6 is:",
+      "options": [
+        "−5",
+        "5",
+        "−6",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For ax²+bx+c, the sum of zeros is −b/a; here it is 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-8",
+      "sourceRow": 9,
+      "question": "Choose the correct result for this mathematical prompt: The sum of zeros of x²−5x+6 is:",
+      "options": [
+        "6",
+        "−5",
+        "5",
+        "−6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For ax²+bx+c, the sum of zeros is −b/a; here it is 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-9",
+      "sourceRow": 10,
+      "question": "Solve the following and select the correct answer: The sum of zeros of x²−5x+6 is:",
+      "options": [
+        "−5",
+        "5",
+        "6",
+        "−6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For ax²+bx+c, the sum of zeros is −b/a; here it is 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-10",
+      "sourceRow": 11,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The sum of zeros of x²−5x+6 is:",
+      "options": [
+        "−6",
+        "6",
+        "−5",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For ax²+bx+c, the sum of zeros is −b/a; here it is 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-11",
+      "sourceRow": 12,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The sum of zeros of x²−5x+6 is:",
+      "options": [
+        "−5",
+        "−6",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For ax²+bx+c, the sum of zeros is −b/a; here it is 5."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-12",
+      "sourceRow": 13,
+      "question": "Select the correct mathematical conclusion: The sum of zeros of x²−5x+6 is:",
+      "options": [
+        "6",
+        "5",
+        "−5",
+        "−6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "For ax²+bx+c, the sum of zeros is −b/a; here it is 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-13",
+      "sourceRow": 14,
+      "question": "The product of zeros of 2x²−7x+3 is:",
+      "options": [
+        "7/2",
+        "−7/2",
+        "3/2",
+        "−3/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The product is c/a=3/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-14",
+      "sourceRow": 15,
+      "question": "Choose the correct result for this mathematical prompt: The product of zeros of 2x²−7x+3 is:",
+      "options": [
+        "−7/2",
+        "3/2",
+        "7/2",
+        "−3/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The product is c/a=3/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-15",
+      "sourceRow": 16,
+      "question": "Solve the following and select the correct answer: The product of zeros of 2x²−7x+3 is:",
+      "options": [
+        "−3/2",
+        "7/2",
+        "3/2",
+        "−7/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The product is c/a=3/2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-16",
+      "sourceRow": 17,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The product of zeros of 2x²−7x+3 is:",
+      "options": [
+        "−7/2",
+        "7/2",
+        "−3/2",
+        "3/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The product is c/a=3/2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-17",
+      "sourceRow": 18,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The product of zeros of 2x²−7x+3 is:",
+      "options": [
+        "−3/2",
+        "7/2",
+        "3/2",
+        "−7/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The product is c/a=3/2."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-18",
+      "sourceRow": 19,
+      "question": "Select the correct mathematical conclusion: The product of zeros of 2x²−7x+3 is:",
+      "options": [
+        "3/2",
+        "−3/2",
+        "−7/2",
+        "7/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The product is c/a=3/2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Relationship between zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-19",
+      "sourceRow": 20,
+      "question": "A quadratic polynomial with zeros 2 and −3 is:",
+      "options": [
+        "x²+5x+6",
+        "x²−x−6",
+        "x²+x−6",
+        "x²−5x+6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "(x−2)(x+3)=x²+x−6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming polynomials"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-20",
+      "sourceRow": 21,
+      "question": "Choose the correct result for this mathematical prompt: A quadratic polynomial with zeros 2 and −3 is:",
+      "options": [
+        "x²−x−6",
+        "x²+x−6",
+        "x²−5x+6",
+        "x²+5x+6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "(x−2)(x+3)=x²+x−6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming polynomials"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-21",
+      "sourceRow": 22,
+      "question": "Solve the following and select the correct answer: A quadratic polynomial with zeros 2 and −3 is:",
+      "options": [
+        "x²−5x+6",
+        "x²−x−6",
+        "x²+x−6",
+        "x²+5x+6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "(x−2)(x+3)=x²+x−6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming polynomials"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-22",
+      "sourceRow": 23,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? A quadratic polynomial with zeros 2 and −3 is:",
+      "options": [
+        "x²+5x+6",
+        "x²−x−6",
+        "x²−5x+6",
+        "x²+x−6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "(x−2)(x+3)=x²+x−6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming polynomials"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-23",
+      "sourceRow": 24,
+      "question": "A learner is checking this result. Which answer is mathematically valid? A quadratic polynomial with zeros 2 and −3 is:",
+      "options": [
+        "x²−5x+6",
+        "x²−x−6",
+        "x²+x−6",
+        "x²+5x+6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "(x−2)(x+3)=x²+x−6."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming polynomials"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-24",
+      "sourceRow": 25,
+      "question": "Select the correct mathematical conclusion: A quadratic polynomial with zeros 2 and −3 is:",
+      "options": [
+        "x²+x−6",
+        "x²−5x+6",
+        "x²−x−6",
+        "x²+5x+6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "(x−2)(x+3)=x²+x−6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming polynomials"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-25",
+      "sourceRow": 26,
+      "question": "If α and β are zeros of x²+4x+1, then α+β equals:",
+      "options": [
+        "4",
+        "−1",
+        "1",
+        "−4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The sum of zeros is −b/a=−4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-26",
+      "sourceRow": 27,
+      "question": "Choose the correct result for this mathematical prompt: If α and β are zeros of x²+4x+1, then α+β equals:",
+      "options": [
+        "−1",
+        "1",
+        "−4",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The sum of zeros is −b/a=−4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-27",
+      "sourceRow": 28,
+      "question": "Solve the following and select the correct answer: If α and β are zeros of x²+4x+1, then α+β equals:",
+      "options": [
+        "1",
+        "4",
+        "−1",
+        "−4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The sum of zeros is −b/a=−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-28",
+      "sourceRow": 29,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If α and β are zeros of x²+4x+1, then α+β equals:",
+      "options": [
+        "−4",
+        "−1",
+        "1",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The sum of zeros is −b/a=−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-29",
+      "sourceRow": 30,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If α and β are zeros of x²+4x+1, then α+β equals:",
+      "options": [
+        "−4",
+        "1",
+        "4",
+        "−1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The sum of zeros is −b/a=−4."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-30",
+      "sourceRow": 31,
+      "question": "Select the correct mathematical conclusion: If α and β are zeros of x²+4x+1, then α+β equals:",
+      "options": [
+        "4",
+        "−4",
+        "−1",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "The sum of zeros is −b/a=−4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Zeros and coefficients"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-31",
+      "sourceRow": 32,
+      "question": "The number of zeros of a non-zero linear polynomial is:",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A non-constant linear polynomial has exactly one zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Number of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-32",
+      "sourceRow": 33,
+      "question": "Choose the correct result for this mathematical prompt: The number of zeros of a non-zero linear polynomial is:",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A non-constant linear polynomial has exactly one zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Number of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-33",
+      "sourceRow": 34,
+      "question": "Solve the following and select the correct answer: The number of zeros of a non-zero linear polynomial is:",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A non-constant linear polynomial has exactly one zero."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Number of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-34",
+      "sourceRow": 35,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The number of zeros of a non-zero linear polynomial is:",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A non-constant linear polynomial has exactly one zero."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Number of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-35",
+      "sourceRow": 36,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The number of zeros of a non-zero linear polynomial is:",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A non-constant linear polynomial has exactly one zero."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Number of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-36",
+      "sourceRow": 37,
+      "question": "Select the correct mathematical conclusion: The number of zeros of a non-zero linear polynomial is:",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A non-constant linear polynomial has exactly one zero."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Number of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-37",
+      "sourceRow": 38,
+      "question": "If one zero of x²−9 is 3, the other zero is:",
+      "options": [
+        "0",
+        "3",
+        "−3",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "x²−9=(x−3)(x+3), so the other zero is −3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-38",
+      "sourceRow": 39,
+      "question": "Choose the correct result for this mathematical prompt: If one zero of x²−9 is 3, the other zero is:",
+      "options": [
+        "−3",
+        "9",
+        "3",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "x²−9=(x−3)(x+3), so the other zero is −3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-39",
+      "sourceRow": 40,
+      "question": "Solve the following and select the correct answer: If one zero of x²−9 is 3, the other zero is:",
+      "options": [
+        "9",
+        "0",
+        "−3",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "x²−9=(x−3)(x+3), so the other zero is −3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-40",
+      "sourceRow": 41,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If one zero of x²−9 is 3, the other zero is:",
+      "options": [
+        "0",
+        "9",
+        "−3",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "x²−9=(x−3)(x+3), so the other zero is −3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-41",
+      "sourceRow": 42,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If one zero of x²−9 is 3, the other zero is:",
+      "options": [
+        "0",
+        "−3",
+        "9",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "x²−9=(x−3)(x+3), so the other zero is −3."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-42",
+      "sourceRow": 43,
+      "question": "Select the correct mathematical conclusion: If one zero of x²−9 is 3, the other zero is:",
+      "options": [
+        "3",
+        "0",
+        "−3",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "x²−9=(x−3)(x+3), so the other zero is −3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Factorisation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-43",
+      "sourceRow": 44,
+      "question": "The graph of a quadratic polynomial can intersect the x-axis at:",
+      "options": [
+        "No more than four points",
+        "At most two points",
+        "At least three points",
+        "Exactly one point only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A quadratic polynomial has at most two real zeros."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Geometrical meaning of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-44",
+      "sourceRow": 45,
+      "question": "Choose the correct result for this mathematical prompt: The graph of a quadratic polynomial can intersect the x-axis at:",
+      "options": [
+        "No more than four points",
+        "At most two points",
+        "At least three points",
+        "Exactly one point only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A quadratic polynomial has at most two real zeros."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Geometrical meaning of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-45",
+      "sourceRow": 46,
+      "question": "Solve the following and select the correct answer: The graph of a quadratic polynomial can intersect the x-axis at:",
+      "options": [
+        "At least three points",
+        "No more than four points",
+        "Exactly one point only",
+        "At most two points"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A quadratic polynomial has at most two real zeros."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Geometrical meaning of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-46",
+      "sourceRow": 47,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? The graph of a quadratic polynomial can intersect the x-axis at:",
+      "options": [
+        "Exactly one point only",
+        "At least three points",
+        "At most two points",
+        "No more than four points"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A quadratic polynomial has at most two real zeros."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Geometrical meaning of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-47",
+      "sourceRow": 48,
+      "question": "A learner is checking this result. Which answer is mathematically valid? The graph of a quadratic polynomial can intersect the x-axis at:",
+      "options": [
+        "No more than four points",
+        "Exactly one point only",
+        "At least three points",
+        "At most two points"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A quadratic polynomial has at most two real zeros."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Geometrical meaning of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-48",
+      "sourceRow": 49,
+      "question": "Select the correct mathematical conclusion: The graph of a quadratic polynomial can intersect the x-axis at:",
+      "options": [
+        "No more than four points",
+        "At least three points",
+        "At most two points",
+        "Exactly one point only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "A quadratic polynomial has at most two real zeros."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Geometrical meaning of zeros"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-49",
+      "sourceRow": 50,
+      "question": "For p(x)=x²−2x−3, p(0) is:",
+      "options": [
+        "0",
+        "−2",
+        "−3",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Substituting x=0 gives −3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Polynomial evaluation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-50",
+      "sourceRow": 51,
+      "question": "Choose the correct result for this mathematical prompt: For p(x)=x²−2x−3, p(0) is:",
+      "options": [
+        "−3",
+        "−2",
+        "3",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Substituting x=0 gives −3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Polynomial evaluation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-51",
+      "sourceRow": 52,
+      "question": "Solve the following and select the correct answer: For p(x)=x²−2x−3, p(0) is:",
+      "options": [
+        "−3",
+        "3",
+        "0",
+        "−2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Substituting x=0 gives −3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Polynomial evaluation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-52",
+      "sourceRow": 53,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? For p(x)=x²−2x−3, p(0) is:",
+      "options": [
+        "3",
+        "−2",
+        "−3",
+        "0"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Substituting x=0 gives −3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Polynomial evaluation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-53",
+      "sourceRow": 54,
+      "question": "A learner is checking this result. Which answer is mathematically valid? For p(x)=x²−2x−3, p(0) is:",
+      "options": [
+        "−3",
+        "−2",
+        "3",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Substituting x=0 gives −3."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Polynomial evaluation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-54",
+      "sourceRow": 55,
+      "question": "Select the correct mathematical conclusion: For p(x)=x²−2x−3, p(0) is:",
+      "options": [
+        "0",
+        "−2",
+        "3",
+        "−3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Substituting x=0 gives −3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Polynomial evaluation"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-55",
+      "sourceRow": 56,
+      "question": "If the zeros of ax²+bx+c are equal, its discriminant is:",
+      "options": [
+        "Positive",
+        "Always one",
+        "Zero",
+        "Negative"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Equal real roots occur when b²−4ac=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discriminant"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-56",
+      "sourceRow": 57,
+      "question": "Choose the correct result for this mathematical prompt: If the zeros of ax²+bx+c are equal, its discriminant is:",
+      "options": [
+        "Positive",
+        "Zero",
+        "Always one",
+        "Negative"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Equal real roots occur when b²−4ac=0."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discriminant"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-57",
+      "sourceRow": 58,
+      "question": "Solve the following and select the correct answer: If the zeros of ax²+bx+c are equal, its discriminant is:",
+      "options": [
+        "Always one",
+        "Positive",
+        "Zero",
+        "Negative"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Equal real roots occur when b²−4ac=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discriminant"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-58",
+      "sourceRow": 59,
+      "question": "Which option correctly interprets the mathematical relationship in this prompt? If the zeros of ax²+bx+c are equal, its discriminant is:",
+      "options": [
+        "Positive",
+        "Zero",
+        "Negative",
+        "Always one"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Equal real roots occur when b²−4ac=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discriminant"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Analysing",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-59",
+      "sourceRow": 60,
+      "question": "A learner is checking this result. Which answer is mathematically valid? If the zeros of ax²+bx+c are equal, its discriminant is:",
+      "options": [
+        "Zero",
+        "Positive",
+        "Negative",
+        "Always one"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Equal real roots occur when b²−4ac=0."
+      },
+      "difficulty": "Hard",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discriminant"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Evaluating",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    },
+    {
+      "id": "ncert-class-10-mathematics-polynomials-60",
+      "sourceRow": 61,
+      "question": "Select the correct mathematical conclusion: If the zeros of ax²+bx+c are equal, its discriminant is:",
+      "options": [
+        "Always one",
+        "Negative",
+        "Positive",
+        "Zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant formula, theorem or calculation and substitute the values carefully.",
+        "correct": "Equal real roots occur when b²−4ac=0."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Discriminant"
+      ],
+      "resource": "Class 10 Mathematics – Polynomials",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Pending Mathematics SME review",
+      "specialCategory": "Original NCERT-aligned practice question"
+    }
+  ]
+}

@@ -1,0 +1,2618 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.633Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Science",
+    "topic": "Motion and Time"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Science/Motion and Time/Motion and Time.xlsx",
+    "sheet": "Motion and Time"
+  },
+  "questionType": "MCQ",
+  "questionCount": 100,
+  "questions": [
+    {
+      "id": "ncert-class-7-science-motion-and-time-1",
+      "sourceRow": 2,
+      "question": "What is the SI unit of time?",
+      "options": [
+        "Minute",
+        "Hour",
+        "Day",
+        "Second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-2",
+      "sourceRow": 3,
+      "question": "What is the SI unit of speed?",
+      "options": [
+        "Second",
+        "Metre",
+        "Kilometre",
+        "Metre per second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-3",
+      "sourceRow": 4,
+      "question": "Speed is calculated by dividing distance by what?",
+      "options": [
+        "Area",
+        "Temperature",
+        "Mass",
+        "Time taken"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-4",
+      "sourceRow": 5,
+      "question": "Which instrument records the distance travelled by a vehicle?",
+      "options": [
+        "Thermometer",
+        "Odometer",
+        "Speedometer",
+        "Ammeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-5",
+      "sourceRow": 6,
+      "question": "Which instrument shows the speed of a vehicle?",
+      "options": [
+        "Speedometer",
+        "Barometer",
+        "Stopwatch",
+        "Odometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-6",
+      "sourceRow": 7,
+      "question": "What type of motion does a swinging pendulum show?",
+      "options": [
+        "No motion",
+        "Random motion",
+        "Periodic motion",
+        "Rectilinear motion only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-7",
+      "sourceRow": 8,
+      "question": "A car travels 120 km in 3 hours. What is its average speed?",
+      "options": [
+        "30 km/h",
+        "40 km/h",
+        "60 km/h",
+        "360 km/h"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-8",
+      "sourceRow": 9,
+      "question": "What is the time taken for one complete oscillation called?",
+      "options": [
+        "Frequency only",
+        "Time period",
+        "Distance",
+        "Amplitude"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-9",
+      "sourceRow": 10,
+      "question": "Which graph can show how distance changes with time?",
+      "options": [
+        "Barometer scale",
+        "Pie chart only",
+        "Food web",
+        "Distance-time graph"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-10",
+      "sourceRow": 11,
+      "question": "An object covering equal distances in equal time intervals is in what kind of motion?",
+      "options": [
+        "Non-uniform motion",
+        "Circular motion only",
+        "Random motion",
+        "Uniform motion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-11",
+      "sourceRow": 12,
+      "question": "While preparing a science project, which statement about time is correct? (case 1)",
+      "options": [
+        "Second",
+        "Minute",
+        "Hour",
+        "Day"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-12",
+      "sourceRow": 13,
+      "question": "A student is asked to identify the correct fact about speed. Which option should the student choose? (case 2)",
+      "options": [
+        "Kilometre",
+        "Metre per second",
+        "Second",
+        "Metre"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-13",
+      "sourceRow": 14,
+      "question": "Which option gives the correct scientific explanation related to this observation: speed is calculated by dividing distance by what? (case 3)",
+      "options": [
+        "Time taken",
+        "Area",
+        "Mass",
+        "Temperature"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-14",
+      "sourceRow": 15,
+      "question": "During a field visit, which statement about measuring motion is correct? (case 4)",
+      "options": [
+        "Thermometer",
+        "Odometer",
+        "Speedometer",
+        "Ammeter"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-15",
+      "sourceRow": 16,
+      "question": "A student is asked to identify the correct fact about measuring motion. Which option should the student choose? (case 5)",
+      "options": [
+        "Barometer",
+        "Speedometer",
+        "Stopwatch",
+        "Odometer"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-16",
+      "sourceRow": 17,
+      "question": "Which option gives the correct scientific explanation related to this observation: what type of motion does a swinging pendulum show? (case 6)",
+      "options": [
+        "No motion",
+        "Random motion",
+        "Rectilinear motion only",
+        "Periodic motion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-17",
+      "sourceRow": 18,
+      "question": "In a science laboratory, which statement about speed calculation is correct? (case 7)",
+      "options": [
+        "60 km/h",
+        "360 km/h",
+        "40 km/h",
+        "30 km/h"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-18",
+      "sourceRow": 19,
+      "question": "A student is asked to identify the correct fact about oscillation. Which option should the student choose? (case 8)",
+      "options": [
+        "Amplitude",
+        "Time period",
+        "Frequency only",
+        "Distance"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-19",
+      "sourceRow": 20,
+      "question": "Which option gives the correct scientific explanation related to this observation: which graph can show how distance changes with time? (case 9)",
+      "options": [
+        "Barometer scale",
+        "Food web",
+        "Pie chart only",
+        "Distance-time graph"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-20",
+      "sourceRow": 21,
+      "question": "While observing a household example, which statement about uniform motion is correct? (case 10)",
+      "options": [
+        "Circular motion only",
+        "Random motion",
+        "Uniform motion",
+        "Non-uniform motion"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-21",
+      "sourceRow": 22,
+      "question": "A student is asked to identify the correct fact about time. Which option should the student choose? (case 11)",
+      "options": [
+        "Day",
+        "Minute",
+        "Hour",
+        "Second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-22",
+      "sourceRow": 23,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the SI unit of speed? (case 12)",
+      "options": [
+        "Metre per second",
+        "Kilometre",
+        "Second",
+        "Metre"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-23",
+      "sourceRow": 24,
+      "question": "In a school garden, which statement about speed is correct? (case 13)",
+      "options": [
+        "Time taken",
+        "Temperature",
+        "Mass",
+        "Area"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-24",
+      "sourceRow": 25,
+      "question": "A student is asked to identify the correct fact about measuring motion. Which option should the student choose? (case 14)",
+      "options": [
+        "Ammeter",
+        "Speedometer",
+        "Odometer",
+        "Thermometer"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-25",
+      "sourceRow": 26,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument shows the speed of a vehicle? (case 15)",
+      "options": [
+        "Barometer",
+        "Odometer",
+        "Stopwatch",
+        "Speedometer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-26",
+      "sourceRow": 27,
+      "question": "During a classroom activity, which statement about periodic motion is correct? (case 16)",
+      "options": [
+        "Periodic motion",
+        "Random motion",
+        "No motion",
+        "Rectilinear motion only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-27",
+      "sourceRow": 28,
+      "question": "A student is asked to identify the correct fact about speed calculation. Which option should the student choose? (case 17)",
+      "options": [
+        "60 km/h",
+        "30 km/h",
+        "360 km/h",
+        "40 km/h"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-28",
+      "sourceRow": 29,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the time taken for one complete oscillation called? (case 18)",
+      "options": [
+        "Time period",
+        "Distance",
+        "Frequency only",
+        "Amplitude"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-29",
+      "sourceRow": 30,
+      "question": "While interpreting an everyday observation, which statement about distance-time graph is correct? (case 19)",
+      "options": [
+        "Food web",
+        "Distance-time graph",
+        "Pie chart only",
+        "Barometer scale"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-30",
+      "sourceRow": 31,
+      "question": "A student is asked to identify the correct fact about uniform motion. Which option should the student choose? (case 20)",
+      "options": [
+        "Circular motion only",
+        "Random motion",
+        "Non-uniform motion",
+        "Uniform motion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-31",
+      "sourceRow": 32,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the SI unit of time? (case 21)",
+      "options": [
+        "Minute",
+        "Hour",
+        "Second",
+        "Day"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-32",
+      "sourceRow": 33,
+      "question": "During a nature walk, which statement about speed is correct? (case 22)",
+      "options": [
+        "Second",
+        "Kilometre",
+        "Metre",
+        "Metre per second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-33",
+      "sourceRow": 34,
+      "question": "A student is asked to identify the correct fact about speed. Which option should the student choose? (case 23)",
+      "options": [
+        "Mass",
+        "Temperature",
+        "Time taken",
+        "Area"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-34",
+      "sourceRow": 35,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument records the distance travelled by a vehicle? (case 24)",
+      "options": [
+        "Odometer",
+        "Ammeter",
+        "Speedometer",
+        "Thermometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-35",
+      "sourceRow": 36,
+      "question": "In a textbook exercise, which statement about measuring motion is correct? (case 25)",
+      "options": [
+        "Speedometer",
+        "Barometer",
+        "Odometer",
+        "Stopwatch"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-36",
+      "sourceRow": 37,
+      "question": "A student is asked to identify the correct fact about periodic motion. Which option should the student choose? (case 26)",
+      "options": [
+        "Rectilinear motion only",
+        "Periodic motion",
+        "No motion",
+        "Random motion"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-37",
+      "sourceRow": 38,
+      "question": "Which option gives the correct scientific explanation related to this observation: a car travels 120 km in 3 hours. What is its average speed? (case 27)",
+      "options": [
+        "40 km/h",
+        "60 km/h",
+        "30 km/h",
+        "360 km/h"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-38",
+      "sourceRow": 39,
+      "question": "When explaining the concept to a classmate, which statement about oscillation is correct? (case 28)",
+      "options": [
+        "Time period",
+        "Distance",
+        "Amplitude",
+        "Frequency only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-39",
+      "sourceRow": 40,
+      "question": "A student is asked to identify the correct fact about distance-time graph. Which option should the student choose? (case 29)",
+      "options": [
+        "Food web",
+        "Barometer scale",
+        "Pie chart only",
+        "Distance-time graph"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-40",
+      "sourceRow": 41,
+      "question": "Which option gives the correct scientific explanation related to this observation: an object covering equal distances in equal time intervals is in what kind of motion? (case 30)",
+      "options": [
+        "Non-uniform motion",
+        "Uniform motion",
+        "Random motion",
+        "Circular motion only"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-41",
+      "sourceRow": 42,
+      "question": "While preparing a science project, which statement about time is correct? (case 31)",
+      "options": [
+        "Second",
+        "Minute",
+        "Day",
+        "Hour"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-42",
+      "sourceRow": 43,
+      "question": "A student is asked to identify the correct fact about speed. Which option should the student choose? (case 32)",
+      "options": [
+        "Second",
+        "Metre per second",
+        "Kilometre",
+        "Metre"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-43",
+      "sourceRow": 44,
+      "question": "Which option gives the correct scientific explanation related to this observation: speed is calculated by dividing distance by what? (case 33)",
+      "options": [
+        "Mass",
+        "Time taken",
+        "Temperature",
+        "Area"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-44",
+      "sourceRow": 45,
+      "question": "During a field visit, which statement about measuring motion is correct? (case 34)",
+      "options": [
+        "Thermometer",
+        "Ammeter",
+        "Speedometer",
+        "Odometer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-45",
+      "sourceRow": 46,
+      "question": "A student is asked to identify the correct fact about measuring motion. Which option should the student choose? (case 35)",
+      "options": [
+        "Speedometer",
+        "Stopwatch",
+        "Barometer",
+        "Odometer"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-46",
+      "sourceRow": 47,
+      "question": "Which option gives the correct scientific explanation related to this observation: what type of motion does a swinging pendulum show? (case 36)",
+      "options": [
+        "Rectilinear motion only",
+        "Random motion",
+        "Periodic motion",
+        "No motion"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-47",
+      "sourceRow": 48,
+      "question": "In a science laboratory, which statement about speed calculation is correct? (case 37)",
+      "options": [
+        "360 km/h",
+        "60 km/h",
+        "40 km/h",
+        "30 km/h"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-48",
+      "sourceRow": 49,
+      "question": "A student is asked to identify the correct fact about oscillation. Which option should the student choose? (case 38)",
+      "options": [
+        "Time period",
+        "Distance",
+        "Amplitude",
+        "Frequency only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-49",
+      "sourceRow": 50,
+      "question": "Which option gives the correct scientific explanation related to this observation: which graph can show how distance changes with time? (case 39)",
+      "options": [
+        "Food web",
+        "Distance-time graph",
+        "Pie chart only",
+        "Barometer scale"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-50",
+      "sourceRow": 51,
+      "question": "While observing a household example, which statement about uniform motion is correct? (case 40)",
+      "options": [
+        "Non-uniform motion",
+        "Uniform motion",
+        "Circular motion only",
+        "Random motion"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-51",
+      "sourceRow": 52,
+      "question": "A student is asked to identify the correct fact about time. Which option should the student choose? (case 41)",
+      "options": [
+        "Day",
+        "Minute",
+        "Hour",
+        "Second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-52",
+      "sourceRow": 53,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the SI unit of speed? (case 42)",
+      "options": [
+        "Second",
+        "Metre",
+        "Metre per second",
+        "Kilometre"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-53",
+      "sourceRow": 54,
+      "question": "In a school garden, which statement about speed is correct? (case 43)",
+      "options": [
+        "Area",
+        "Time taken",
+        "Temperature",
+        "Mass"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-54",
+      "sourceRow": 55,
+      "question": "A student is asked to identify the correct fact about measuring motion. Which option should the student choose? (case 44)",
+      "options": [
+        "Ammeter",
+        "Odometer",
+        "Thermometer",
+        "Speedometer"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-55",
+      "sourceRow": 56,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument shows the speed of a vehicle? (case 45)",
+      "options": [
+        "Barometer",
+        "Stopwatch",
+        "Speedometer",
+        "Odometer"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-56",
+      "sourceRow": 57,
+      "question": "During a classroom activity, which statement about periodic motion is correct? (case 46)",
+      "options": [
+        "Random motion",
+        "Rectilinear motion only",
+        "No motion",
+        "Periodic motion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-57",
+      "sourceRow": 58,
+      "question": "A student is asked to identify the correct fact about speed calculation. Which option should the student choose? (case 47)",
+      "options": [
+        "60 km/h",
+        "360 km/h",
+        "30 km/h",
+        "40 km/h"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-58",
+      "sourceRow": 59,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the time taken for one complete oscillation called? (case 48)",
+      "options": [
+        "Frequency only",
+        "Distance",
+        "Amplitude",
+        "Time period"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-59",
+      "sourceRow": 60,
+      "question": "While interpreting an everyday observation, which statement about distance-time graph is correct? (case 49)",
+      "options": [
+        "Distance-time graph",
+        "Pie chart only",
+        "Food web",
+        "Barometer scale"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-60",
+      "sourceRow": 61,
+      "question": "A student is asked to identify the correct fact about uniform motion. Which option should the student choose? (case 50)",
+      "options": [
+        "Circular motion only",
+        "Non-uniform motion",
+        "Uniform motion",
+        "Random motion"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-61",
+      "sourceRow": 62,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the SI unit of time? (case 51)",
+      "options": [
+        "Day",
+        "Second",
+        "Hour",
+        "Minute"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-62",
+      "sourceRow": 63,
+      "question": "During a nature walk, which statement about speed is correct? (case 52)",
+      "options": [
+        "Kilometre",
+        "Metre per second",
+        "Second",
+        "Metre"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-63",
+      "sourceRow": 64,
+      "question": "A student is asked to identify the correct fact about speed. Which option should the student choose? (case 53)",
+      "options": [
+        "Time taken",
+        "Temperature",
+        "Mass",
+        "Area"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-64",
+      "sourceRow": 65,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument records the distance travelled by a vehicle? (case 54)",
+      "options": [
+        "Odometer",
+        "Speedometer",
+        "Thermometer",
+        "Ammeter"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-65",
+      "sourceRow": 66,
+      "question": "In a textbook exercise, which statement about measuring motion is correct? (case 55)",
+      "options": [
+        "Barometer",
+        "Stopwatch",
+        "Odometer",
+        "Speedometer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-66",
+      "sourceRow": 67,
+      "question": "A student is asked to identify the correct fact about periodic motion. Which option should the student choose? (case 56)",
+      "options": [
+        "Rectilinear motion only",
+        "Periodic motion",
+        "Random motion",
+        "No motion"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-67",
+      "sourceRow": 68,
+      "question": "Which option gives the correct scientific explanation related to this observation: a car travels 120 km in 3 hours. What is its average speed? (case 57)",
+      "options": [
+        "60 km/h",
+        "30 km/h",
+        "360 km/h",
+        "40 km/h"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-68",
+      "sourceRow": 69,
+      "question": "When explaining the concept to a classmate, which statement about oscillation is correct? (case 58)",
+      "options": [
+        "Distance",
+        "Time period",
+        "Frequency only",
+        "Amplitude"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-69",
+      "sourceRow": 70,
+      "question": "A student is asked to identify the correct fact about distance-time graph. Which option should the student choose? (case 59)",
+      "options": [
+        "Barometer scale",
+        "Food web",
+        "Pie chart only",
+        "Distance-time graph"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-70",
+      "sourceRow": 71,
+      "question": "Which option gives the correct scientific explanation related to this observation: an object covering equal distances in equal time intervals is in what kind of motion? (case 60)",
+      "options": [
+        "Uniform motion",
+        "Non-uniform motion",
+        "Circular motion only",
+        "Random motion"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-71",
+      "sourceRow": 72,
+      "question": "While preparing a science project, which statement about time is correct? (case 61)",
+      "options": [
+        "Hour",
+        "Second",
+        "Minute",
+        "Day"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-72",
+      "sourceRow": 73,
+      "question": "A student is asked to identify the correct fact about speed. Which option should the student choose? (case 62)",
+      "options": [
+        "Second",
+        "Metre",
+        "Kilometre",
+        "Metre per second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-73",
+      "sourceRow": 74,
+      "question": "Which option gives the correct scientific explanation related to this observation: speed is calculated by dividing distance by what? (case 63)",
+      "options": [
+        "Temperature",
+        "Mass",
+        "Area",
+        "Time taken"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-74",
+      "sourceRow": 75,
+      "question": "During a field visit, which statement about measuring motion is correct? (case 64)",
+      "options": [
+        "Thermometer",
+        "Ammeter",
+        "Speedometer",
+        "Odometer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-75",
+      "sourceRow": 76,
+      "question": "A student is asked to identify the correct fact about measuring motion. Which option should the student choose? (case 65)",
+      "options": [
+        "Stopwatch",
+        "Speedometer",
+        "Odometer",
+        "Barometer"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-76",
+      "sourceRow": 77,
+      "question": "Which option gives the correct scientific explanation related to this observation: what type of motion does a swinging pendulum show? (case 66)",
+      "options": [
+        "Periodic motion",
+        "No motion",
+        "Random motion",
+        "Rectilinear motion only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-77",
+      "sourceRow": 78,
+      "question": "In a science laboratory, which statement about speed calculation is correct? (case 67)",
+      "options": [
+        "40 km/h",
+        "60 km/h",
+        "30 km/h",
+        "360 km/h"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-78",
+      "sourceRow": 79,
+      "question": "A student is asked to identify the correct fact about oscillation. Which option should the student choose? (case 68)",
+      "options": [
+        "Time period",
+        "Distance",
+        "Frequency only",
+        "Amplitude"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-79",
+      "sourceRow": 80,
+      "question": "Which option gives the correct scientific explanation related to this observation: which graph can show how distance changes with time? (case 69)",
+      "options": [
+        "Pie chart only",
+        "Barometer scale",
+        "Food web",
+        "Distance-time graph"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-80",
+      "sourceRow": 81,
+      "question": "While observing a household example, which statement about uniform motion is correct? (case 70)",
+      "options": [
+        "Circular motion only",
+        "Random motion",
+        "Non-uniform motion",
+        "Uniform motion"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-81",
+      "sourceRow": 82,
+      "question": "A student is asked to identify the correct fact about time. Which option should the student choose? (case 71)",
+      "options": [
+        "Day",
+        "Second",
+        "Minute",
+        "Hour"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-82",
+      "sourceRow": 83,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the SI unit of speed? (case 72)",
+      "options": [
+        "Kilometre",
+        "Second",
+        "Metre",
+        "Metre per second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-83",
+      "sourceRow": 84,
+      "question": "In a school garden, which statement about speed is correct? (case 73)",
+      "options": [
+        "Mass",
+        "Area",
+        "Temperature",
+        "Time taken"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-84",
+      "sourceRow": 85,
+      "question": "A student is asked to identify the correct fact about measuring motion. Which option should the student choose? (case 74)",
+      "options": [
+        "Ammeter",
+        "Thermometer",
+        "Odometer",
+        "Speedometer"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-85",
+      "sourceRow": 86,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument shows the speed of a vehicle? (case 75)",
+      "options": [
+        "Speedometer",
+        "Barometer",
+        "Odometer",
+        "Stopwatch"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-86",
+      "sourceRow": 87,
+      "question": "During a classroom activity, which statement about periodic motion is correct? (case 76)",
+      "options": [
+        "Periodic motion",
+        "Rectilinear motion only",
+        "Random motion",
+        "No motion"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-87",
+      "sourceRow": 88,
+      "question": "A student is asked to identify the correct fact about speed calculation. Which option should the student choose? (case 77)",
+      "options": [
+        "60 km/h",
+        "360 km/h",
+        "40 km/h",
+        "30 km/h"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-88",
+      "sourceRow": 89,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the time taken for one complete oscillation called? (case 78)",
+      "options": [
+        "Time period",
+        "Amplitude",
+        "Distance",
+        "Frequency only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-89",
+      "sourceRow": 90,
+      "question": "While interpreting an everyday observation, which statement about distance-time graph is correct? (case 79)",
+      "options": [
+        "Barometer scale",
+        "Distance-time graph",
+        "Pie chart only",
+        "Food web"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-90",
+      "sourceRow": 91,
+      "question": "A student is asked to identify the correct fact about uniform motion. Which option should the student choose? (case 80)",
+      "options": [
+        "Circular motion only",
+        "Uniform motion",
+        "Random motion",
+        "Non-uniform motion"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-91",
+      "sourceRow": 92,
+      "question": "Which option gives the correct scientific explanation related to this observation: what is the SI unit of time? (case 81)",
+      "options": [
+        "Second",
+        "Day",
+        "Minute",
+        "Hour"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "time"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-92",
+      "sourceRow": 93,
+      "question": "During a nature walk, which statement about speed is correct? (case 82)",
+      "options": [
+        "Second",
+        "Kilometre",
+        "Metre",
+        "Metre per second"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Metre per second is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-93",
+      "sourceRow": 94,
+      "question": "A student is asked to identify the correct fact about speed. Which option should the student choose? (case 83)",
+      "options": [
+        "Area",
+        "Temperature",
+        "Mass",
+        "Time taken"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time taken is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-94",
+      "sourceRow": 95,
+      "question": "Which option gives the correct scientific explanation related to this observation: which instrument records the distance travelled by a vehicle? (case 84)",
+      "options": [
+        "Speedometer",
+        "Odometer",
+        "Ammeter",
+        "Thermometer"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Odometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-95",
+      "sourceRow": 96,
+      "question": "In a textbook exercise, which statement about measuring motion is correct? (case 85)",
+      "options": [
+        "Stopwatch",
+        "Barometer",
+        "Odometer",
+        "Speedometer"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Speedometer is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "measuring motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-96",
+      "sourceRow": 97,
+      "question": "A student is asked to identify the correct fact about periodic motion. Which option should the student choose? (case 86)",
+      "options": [
+        "Periodic motion",
+        "Random motion",
+        "Rectilinear motion only",
+        "No motion"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Periodic motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "periodic motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-97",
+      "sourceRow": 98,
+      "question": "Which option gives the correct scientific explanation related to this observation: a car travels 120 km in 3 hours. What is its average speed? (case 87)",
+      "options": [
+        "40 km/h",
+        "30 km/h",
+        "60 km/h",
+        "360 km/h"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. 40 km/h is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "speed calculation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-98",
+      "sourceRow": 99,
+      "question": "When explaining the concept to a classmate, which statement about oscillation is correct? (case 88)",
+      "options": [
+        "Frequency only",
+        "Time period",
+        "Amplitude",
+        "Distance"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Time period is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "oscillation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-99",
+      "sourceRow": 100,
+      "question": "A student is asked to identify the correct fact about distance-time graph. Which option should the student choose? (case 89)",
+      "options": [
+        "Pie chart only",
+        "Food web",
+        "Distance-time graph",
+        "Barometer scale"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Distance-time graph is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "distance-time graph"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-science-motion-and-time-100",
+      "sourceRow": 101,
+      "question": "Which option gives the correct scientific explanation related to this observation: an object covering equal distances in equal time intervals is in what kind of motion? (case 90)",
+      "options": [
+        "Random motion",
+        "Uniform motion",
+        "Circular motion only",
+        "Non-uniform motion"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the related concept and compare each option with the scientific evidence.",
+        "correct": "Correct. Uniform motion is the scientifically appropriate answer for this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "uniform motion"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

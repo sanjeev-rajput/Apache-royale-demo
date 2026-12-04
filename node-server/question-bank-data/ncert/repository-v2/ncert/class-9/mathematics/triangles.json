@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.672Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Mathematics",
+    "topic": "Triangles"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Mathematics/Triangles/Triangles.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-mathematics-triangles-1",
+      "sourceRow": 2,
+      "question": "Two angles of a triangle are 53° and 74°. Find the third angle.",
+      "options": [
+        "127",
+        "106",
+        "53",
+        "56"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-2",
+      "sourceRow": 3,
+      "question": "An isosceles triangle has two equal sides of 9 cm each and a third side of 12 cm. What is its perimeter?",
+      "options": [
+        "21",
+        "30",
+        "24",
+        "27"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-3",
+      "sourceRow": 4,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SSS",
+        "RHS",
+        "SAS",
+        "ASA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-4",
+      "sourceRow": 5,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SSS",
+        "ASA",
+        "AAA",
+        "SAS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-5",
+      "sourceRow": 6,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Base angle",
+        "Median",
+        "Altitude",
+        "Hypotenuse"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-6",
+      "sourceRow": 7,
+      "question": "Two angles of a triangle are 57° and 48°. Find the third angle.",
+      "options": [
+        "75",
+        "105",
+        "123",
+        "132"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-7",
+      "sourceRow": 8,
+      "question": "An isosceles triangle has two equal sides of 12 cm each and a third side of 15 cm. What is its perimeter?",
+      "options": [
+        "39",
+        "36",
+        "30",
+        "27"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-8",
+      "sourceRow": 9,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SSS",
+        "RHS",
+        "SAS",
+        "ASA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-9",
+      "sourceRow": 10,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "SSS",
+        "AAA",
+        "ASA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-10",
+      "sourceRow": 11,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Altitude",
+        "Hypotenuse",
+        "Base angle",
+        "Median"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-11",
+      "sourceRow": 12,
+      "question": "Two angles of a triangle are 59° and 54°. Find the third angle.",
+      "options": [
+        "126",
+        "121",
+        "67",
+        "113"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-12",
+      "sourceRow": 13,
+      "question": "An isosceles triangle has two equal sides of 5 cm each and a third side of 8 cm. What is its perimeter?",
+      "options": [
+        "16",
+        "18",
+        "15",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-13",
+      "sourceRow": 14,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "RHS",
+        "SSS",
+        "ASA",
+        "SAS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-14",
+      "sourceRow": 15,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "ASA",
+        "AAA",
+        "SAS",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-15",
+      "sourceRow": 16,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Hypotenuse",
+        "Median",
+        "Altitude",
+        "Base angle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-16",
+      "sourceRow": 17,
+      "question": "Two angles of a triangle are 60° and 51°. Find the third angle.",
+      "options": [
+        "129",
+        "69",
+        "120",
+        "111"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-17",
+      "sourceRow": 18,
+      "question": "An isosceles triangle has two equal sides of 10 cm each and a third side of 13 cm. What is its perimeter?",
+      "options": [
+        "26",
+        "30",
+        "33",
+        "23"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-18",
+      "sourceRow": 19,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SAS",
+        "RHS",
+        "ASA",
+        "SSS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-19",
+      "sourceRow": 20,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "AAA",
+        "SSS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-20",
+      "sourceRow": 21,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Base angle",
+        "Median",
+        "Altitude",
+        "Hypotenuse"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-21",
+      "sourceRow": 22,
+      "question": "Two angles of a triangle are 41° and 59°. Find the third angle.",
+      "options": [
+        "139",
+        "100",
+        "80",
+        "121"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-22",
+      "sourceRow": 23,
+      "question": "An isosceles triangle has two equal sides of 14 cm each and a third side of 17 cm. What is its perimeter?",
+      "options": [
+        "42",
+        "31",
+        "34",
+        "45"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-23",
+      "sourceRow": 24,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SAS",
+        "RHS",
+        "SSS",
+        "ASA"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-24",
+      "sourceRow": 25,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "ASA",
+        "SSS",
+        "SAS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-25",
+      "sourceRow": 26,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Hypotenuse",
+        "Altitude",
+        "Median",
+        "Base angle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-26",
+      "sourceRow": 27,
+      "question": "Two angles of a triangle are 64° and 36°. Find the third angle.",
+      "options": [
+        "80",
+        "100",
+        "116",
+        "144"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-27",
+      "sourceRow": 28,
+      "question": "An isosceles triangle has two equal sides of 4 cm each and a third side of 7 cm. What is its perimeter?",
+      "options": [
+        "15",
+        "11",
+        "14",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-28",
+      "sourceRow": 29,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SAS",
+        "ASA",
+        "SSS",
+        "RHS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-29",
+      "sourceRow": 30,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "ASA",
+        "SSS",
+        "AAA",
+        "SAS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-30",
+      "sourceRow": 31,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Hypotenuse",
+        "Base angle",
+        "Altitude",
+        "Median"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-31",
+      "sourceRow": 32,
+      "question": "Two angles of a triangle are 65° and 74°. Find the third angle.",
+      "options": [
+        "106",
+        "139",
+        "115",
+        "41"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-32",
+      "sourceRow": 33,
+      "question": "An isosceles triangle has two equal sides of 7 cm each and a third side of 10 cm. What is its perimeter?",
+      "options": [
+        "24",
+        "17",
+        "21",
+        "20"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-33",
+      "sourceRow": 34,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "ASA",
+        "RHS",
+        "SAS",
+        "SSS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-34",
+      "sourceRow": 35,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SSS",
+        "AAA",
+        "SAS",
+        "ASA"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-35",
+      "sourceRow": 36,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Base angle",
+        "Hypotenuse",
+        "Median",
+        "Altitude"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-36",
+      "sourceRow": 37,
+      "question": "Two angles of a triangle are 46° and 49°. Find the third angle.",
+      "options": [
+        "95",
+        "134",
+        "85",
+        "131"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-37",
+      "sourceRow": 38,
+      "question": "An isosceles triangle has two equal sides of 12 cm each and a third side of 15 cm. What is its perimeter?",
+      "options": [
+        "39",
+        "27",
+        "30",
+        "36"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-38",
+      "sourceRow": 39,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SAS",
+        "SSS",
+        "ASA",
+        "RHS"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-39",
+      "sourceRow": 40,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "ASA",
+        "SSS",
+        "SAS",
+        "AAA"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-40",
+      "sourceRow": 41,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Base angle",
+        "Hypotenuse",
+        "Altitude",
+        "Median"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-41",
+      "sourceRow": 42,
+      "question": "Two angles of a triangle are 63° and 35°. Find the third angle.",
+      "options": [
+        "145",
+        "117",
+        "82",
+        "98"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-42",
+      "sourceRow": 43,
+      "question": "An isosceles triangle has two equal sides of 12 cm each and a third side of 15 cm. What is its perimeter?",
+      "options": [
+        "36",
+        "39",
+        "27",
+        "30"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-43",
+      "sourceRow": 44,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SSS",
+        "ASA",
+        "SAS",
+        "RHS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-44",
+      "sourceRow": 45,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SSS",
+        "ASA",
+        "SAS",
+        "AAA"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-45",
+      "sourceRow": 46,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Hypotenuse",
+        "Base angle",
+        "Median",
+        "Altitude"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-46",
+      "sourceRow": 47,
+      "question": "Two angles of a triangle are 66° and 53°. Find the third angle.",
+      "options": [
+        "61",
+        "114",
+        "127",
+        "119"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-47",
+      "sourceRow": 48,
+      "question": "An isosceles triangle has two equal sides of 14 cm each and a third side of 17 cm. What is its perimeter?",
+      "options": [
+        "45",
+        "42",
+        "34",
+        "31"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-48",
+      "sourceRow": 49,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "ASA",
+        "SAS",
+        "RHS",
+        "SSS"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-49",
+      "sourceRow": 50,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SSS",
+        "ASA",
+        "SAS",
+        "AAA"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-50",
+      "sourceRow": 51,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Base angle",
+        "Altitude",
+        "Median",
+        "Hypotenuse"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-51",
+      "sourceRow": 52,
+      "question": "Two angles of a triangle are 46° and 63°. Find the third angle.",
+      "options": [
+        "117",
+        "71",
+        "109",
+        "134"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-52",
+      "sourceRow": 53,
+      "question": "An isosceles triangle has two equal sides of 11 cm each and a third side of 14 cm. What is its perimeter?",
+      "options": [
+        "25",
+        "36",
+        "33",
+        "28"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-53",
+      "sourceRow": 54,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "ASA",
+        "SSS",
+        "RHS",
+        "SAS"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-54",
+      "sourceRow": 55,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SSS",
+        "SAS",
+        "AAA",
+        "ASA"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-55",
+      "sourceRow": 56,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Hypotenuse",
+        "Base angle",
+        "Altitude",
+        "Median"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-56",
+      "sourceRow": 57,
+      "question": "Two angles of a triangle are 57° and 61°. Find the third angle.",
+      "options": [
+        "62",
+        "119",
+        "118",
+        "123"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "angle sum property"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-57",
+      "sourceRow": 58,
+      "question": "An isosceles triangle has two equal sides of 4 cm each and a third side of 7 cm. What is its perimeter?",
+      "options": [
+        "12",
+        "15",
+        "14",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "perimeter of triangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-58",
+      "sourceRow": 59,
+      "question": "Which congruence criterion uses two sides and the included angle?",
+      "options": [
+        "SSS",
+        "ASA",
+        "SAS",
+        "RHS"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-59",
+      "sourceRow": 60,
+      "question": "If three corresponding sides of two triangles are equal, which congruence criterion applies?",
+      "options": [
+        "SAS",
+        "ASA",
+        "SSS",
+        "AAA"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "triangle congruence"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-triangles-60",
+      "sourceRow": 61,
+      "question": "In a right-angled triangle, what is the side opposite the right angle called?",
+      "options": [
+        "Base angle",
+        "Altitude",
+        "Median",
+        "Hypotenuse"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Apply the triangle angle-sum property, perimeter definition or congruence criterion."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "right triangles"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

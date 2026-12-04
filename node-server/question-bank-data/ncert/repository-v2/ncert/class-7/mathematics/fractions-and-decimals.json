@@ -1,0 +1,4204 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.279Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Fractions and Decimals"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Fractions and Decimals/Fractions and Decimals.xlsx",
+    "sheet": "Fractions and Decimals"
+  },
+  "questionType": "MCQ",
+  "questionCount": 161,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-1",
+      "sourceRow": 2,
+      "question": "What is the simplest form of 18/24?",
+      "options": [
+        "2/3",
+        "3/4",
+        "6/8",
+        "4/5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3/4. Divide numerator and denominator by 6.",
+        "correct": "Correct! Divide numerator and denominator by 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Simplifying fractions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-2",
+      "sourceRow": 3,
+      "question": "What is 2/3 + 1/6?",
+      "options": [
+        "5/6",
+        "4/6",
+        "3/9",
+        "1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5/6. Use denominator 6: 4/6 + 1/6 = 5/6.",
+        "correct": "Correct! Use denominator 6: 4/6 + 1/6 = 5/6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of fractions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-3",
+      "sourceRow": 4,
+      "question": "What is 5/8 − 1/4?",
+      "options": [
+        "4/4",
+        "1/8",
+        "3/8",
+        "3/4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3/8. Convert 1/4 to 2/8; 5/8 − 2/8 = 3/8.",
+        "correct": "Correct! Convert 1/4 to 2/8; 5/8 − 2/8 = 3/8."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of fractions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-4",
+      "sourceRow": 5,
+      "question": "What is 3/5 × 10/9?",
+      "options": [
+        "2/3",
+        "5/6",
+        "3/2",
+        "1/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2/3. Multiply and simplify: 30/45 = 2/3.",
+        "correct": "Correct! Multiply and simplify: 30/45 = 2/3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of fractions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-5",
+      "sourceRow": 6,
+      "question": "What is 4/7 ÷ 2/3?",
+      "options": [
+        "8/21",
+        "3/14",
+        "6/7",
+        "7/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6/7. Multiply by the reciprocal: 4/7 × 3/2 = 6/7.",
+        "correct": "Correct! Multiply by the reciprocal: 4/7 × 3/2 = 6/7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of fractions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-6",
+      "sourceRow": 7,
+      "question": "Which is greater: 0.7 or 0.65?",
+      "options": [
+        "They are equal",
+        "0.65",
+        "Cannot be compared",
+        "0.7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0.7. 0.70 is greater than 0.65.",
+        "correct": "Correct! 0.70 is greater than 0.65."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Comparing decimals"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-7",
+      "sourceRow": 8,
+      "question": "What is 3.45 + 2.8?",
+      "options": [
+        "5.25",
+        "6.35",
+        "6.15",
+        "6.25"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6.25. Align decimal places: 3.45 + 2.80 = 6.25.",
+        "correct": "Correct! Align decimal places: 3.45 + 2.80 = 6.25."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Addition of decimals"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-8",
+      "sourceRow": 9,
+      "question": "What is 8.2 − 3.75?",
+      "options": [
+        "4.55",
+        "4.45",
+        "5.55",
+        "5.45"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4.45. 8.20 − 3.75 = 4.45.",
+        "correct": "Correct! 8.20 − 3.75 = 4.45."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Subtraction of decimals"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-9",
+      "sourceRow": 10,
+      "question": "What is 1.2 × 0.5?",
+      "options": [
+        "0.6",
+        "6",
+        "0.06",
+        "1.7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 0.6. 12 × 5 = 60; place two decimal places to get 0.60.",
+        "correct": "Correct! 12 × 5 = 60; place two decimal places to get 0.60."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Multiplication of decimals"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-10",
+      "sourceRow": 11,
+      "question": "What is 4.8 ÷ 0.6?",
+      "options": [
+        "8",
+        "2.88",
+        "0.8",
+        "80"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. Multiply both numbers by 10: 48 ÷ 6 = 8.",
+        "correct": "Correct! Multiply both numbers by 10: 48 ÷ 6 = 8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Division of decimals"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-11",
+      "sourceRow": 12,
+      "question": "A ribbon is 2.5 m long. How much ribbon is needed for 4 such pieces?",
+      "options": [
+        "10 m",
+        "6.5 m",
+        "12.5 m",
+        "8 m"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 10 m. 2.5 × 4 = 10 m.",
+        "correct": "Correct! 2.5 × 4 = 10 m."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Decimals in daily life"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-12",
+      "sourceRow": 13,
+      "question": "A tank is 3/4 full. If its capacity is 40 L, how much water is in it?",
+      "options": [
+        "35 L",
+        "30 L",
+        "20 L",
+        "10 L"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 30 L. 3/4 × 40 = 30 L.",
+        "correct": "Correct! 3/4 × 40 = 30 L."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fractions in daily life"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-13",
+      "sourceRow": 14,
+      "question": "Write 8 + 3/5 as a decimal.",
+      "options": [
+        "8.5",
+        "8.6",
+        "8.8",
+        "9.6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8.6. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-14",
+      "sourceRow": 15,
+      "question": "Write 4 + 1/5 as a decimal.",
+      "options": [
+        "4.1",
+        "4.4",
+        "4.2",
+        "5.2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4.2. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-15",
+      "sourceRow": 16,
+      "question": "Write 3 + 3/10 as a decimal.",
+      "options": [
+        "4.3",
+        "3.2",
+        "3.5",
+        "3.3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3.3. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-16",
+      "sourceRow": 17,
+      "question": "Write 14 + 7/10 as a decimal.",
+      "options": [
+        "14.9",
+        "14.6",
+        "15.7",
+        "14.7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14.7. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-17",
+      "sourceRow": 18,
+      "question": "Write 13 + 1/2 as a decimal.",
+      "options": [
+        "13.7",
+        "13.4",
+        "13.5",
+        "14.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 13.5. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-18",
+      "sourceRow": 19,
+      "question": "Write 4 + 1/10 as a decimal.",
+      "options": [
+        "4.3",
+        "4.1",
+        "4.0",
+        "5.1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4.1. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-19",
+      "sourceRow": 20,
+      "question": "Write 13 + 1/5 as a decimal.",
+      "options": [
+        "14.2",
+        "13.2",
+        "13.4",
+        "13.1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 13.2. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-20",
+      "sourceRow": 21,
+      "question": "Write 14 + 1/10 as a decimal.",
+      "options": [
+        "14.3",
+        "14.1",
+        "14.0",
+        "15.1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14.1. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-21",
+      "sourceRow": 22,
+      "question": "Write 2 + 9/10 as a decimal.",
+      "options": [
+        "3.1",
+        "2.9",
+        "3.9",
+        "2.8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2.9. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-22",
+      "sourceRow": 23,
+      "question": "Write 12 + 9/10 as a decimal.",
+      "options": [
+        "12.8",
+        "13.9",
+        "12.9",
+        "13.1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 12.9. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-23",
+      "sourceRow": 24,
+      "question": "Write 6 + 3/5 as a decimal.",
+      "options": [
+        "6.8",
+        "6.5",
+        "6.6",
+        "7.6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6.6. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-24",
+      "sourceRow": 25,
+      "question": "Write 8 + 1/10 as a decimal.",
+      "options": [
+        "8.0",
+        "9.1",
+        "8.1",
+        "8.3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8.1. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-25",
+      "sourceRow": 26,
+      "question": "Write 5 + 9/10 as a decimal.",
+      "options": [
+        "6.9",
+        "6.1",
+        "5.8",
+        "5.9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5.9. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-26",
+      "sourceRow": 27,
+      "question": "Write 11 + 9/10 as a decimal.",
+      "options": [
+        "11.9",
+        "12.9",
+        "11.8",
+        "12.1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 11.9. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-27",
+      "sourceRow": 28,
+      "question": "Write 7 + 2/5 as a decimal.",
+      "options": [
+        "7.4",
+        "7.6",
+        "8.4",
+        "7.3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7.4. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-28",
+      "sourceRow": 29,
+      "question": "Write 10 + 1/2 as a decimal.",
+      "options": [
+        "10.5",
+        "10.4",
+        "10.7",
+        "11.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 10.5. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-29",
+      "sourceRow": 30,
+      "question": "Write 11 + 1/5 as a decimal.",
+      "options": [
+        "11.1",
+        "12.2",
+        "11.4",
+        "11.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 11.2. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-30",
+      "sourceRow": 31,
+      "question": "Write 14 + 3/5 as a decimal.",
+      "options": [
+        "15.6",
+        "14.6",
+        "14.5",
+        "14.8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 14.6. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-31",
+      "sourceRow": 32,
+      "question": "Write 15 + 7/10 as a decimal.",
+      "options": [
+        "15.6",
+        "16.7",
+        "15.9",
+        "15.7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 15.7. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-32",
+      "sourceRow": 33,
+      "question": "Write 7 + 1/2 as a decimal.",
+      "options": [
+        "7.5",
+        "7.7",
+        "7.4",
+        "8.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7.5. Convert the fraction to a decimal and add it to the whole number.",
+        "correct": "Correct! Convert the fraction to a decimal and add it to the whole number."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Fraction and decimal conversion"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-33",
+      "sourceRow": 34,
+      "question": "Write 2/10 in decimal form.",
+      "options": [
+        "0.3",
+        "0.2",
+        "0.02",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-34",
+      "sourceRow": 35,
+      "question": "Calculate 3/5 + 4/6.",
+      "options": [
+        "23/30",
+        "19/15",
+        "38/15",
+        "34/15"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-35",
+      "sourceRow": 36,
+      "question": "Calculate 4.3 × 5.",
+      "options": [
+        "20.5",
+        "22.5",
+        "215",
+        "21.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-36",
+      "sourceRow": 37,
+      "question": "Express 14/2 as a decimal.",
+      "options": [
+        "7",
+        "6.9",
+        "16",
+        "7.1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-37",
+      "sourceRow": 38,
+      "question": "Write 6/10 in decimal form.",
+      "options": [
+        "0.06",
+        "6",
+        "0.7",
+        "0.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-38",
+      "sourceRow": 39,
+      "question": "Calculate 3/4 + 2/6.",
+      "options": [
+        "7/12",
+        "13/6",
+        "25/12",
+        "13/12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-39",
+      "sourceRow": 40,
+      "question": "Calculate 8.7 × 3.",
+      "options": [
+        "27.1",
+        "261",
+        "25.1",
+        "26.1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-40",
+      "sourceRow": 41,
+      "question": "Express 18/2 as a decimal.",
+      "options": [
+        "9",
+        "9.1",
+        "8.9",
+        "20"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-41",
+      "sourceRow": 42,
+      "question": "Write 3/10 in decimal form.",
+      "options": [
+        "0.3",
+        "3",
+        "0.03",
+        "0.4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-42",
+      "sourceRow": 43,
+      "question": "Calculate 3/3 + 6/6.",
+      "options": [
+        "3/2",
+        "2/1",
+        "4/1",
+        "3/1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-43",
+      "sourceRow": 44,
+      "question": "Calculate 4.1 × 7.",
+      "options": [
+        "27.7",
+        "29.7",
+        "287",
+        "28.7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-44",
+      "sourceRow": 45,
+      "question": "Express 13/2 as a decimal.",
+      "options": [
+        "6.6",
+        "6.5",
+        "6.4",
+        "15"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-45",
+      "sourceRow": 46,
+      "question": "Write 7/10 in decimal form.",
+      "options": [
+        "7",
+        "0.07",
+        "0.8",
+        "0.7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-46",
+      "sourceRow": 47,
+      "question": "Calculate 3/7 + 4/6.",
+      "options": [
+        "44/21",
+        "25/42",
+        "23/21",
+        "46/21"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-47",
+      "sourceRow": 48,
+      "question": "Calculate 8.5 × 5.",
+      "options": [
+        "43.5",
+        "425",
+        "41.5",
+        "42.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-48",
+      "sourceRow": 49,
+      "question": "Express 17/2 as a decimal.",
+      "options": [
+        "8.4",
+        "19",
+        "8.6",
+        "8.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-49",
+      "sourceRow": 50,
+      "question": "Write 4/10 in decimal form.",
+      "options": [
+        "0.04",
+        "4",
+        "0.5",
+        "0.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-50",
+      "sourceRow": 51,
+      "question": "Calculate 3/6 + 2/6.",
+      "options": [
+        "5/6",
+        "5/3",
+        "11/6",
+        "1/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-51",
+      "sourceRow": 52,
+      "question": "Calculate 4.9 × 3.",
+      "options": [
+        "15.7",
+        "147",
+        "13.7",
+        "14.7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-52",
+      "sourceRow": 53,
+      "question": "Express 12/2 as a decimal.",
+      "options": [
+        "5.9",
+        "6",
+        "6.1",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-53",
+      "sourceRow": 54,
+      "question": "Write 1/10 in decimal form.",
+      "options": [
+        "0.2",
+        "0.1",
+        "0.01",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-54",
+      "sourceRow": 55,
+      "question": "Calculate 3/5 + 6/6.",
+      "options": [
+        "13/5",
+        "11/10",
+        "8/5",
+        "16/5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-55",
+      "sourceRow": 56,
+      "question": "Calculate 8.3 × 7.",
+      "options": [
+        "59.1",
+        "581",
+        "57.1",
+        "58.1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-56",
+      "sourceRow": 57,
+      "question": "Express 16/2 as a decimal.",
+      "options": [
+        "8.1",
+        "8",
+        "7.9",
+        "18"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-57",
+      "sourceRow": 58,
+      "question": "Write 5/10 in decimal form.",
+      "options": [
+        "0.6",
+        "0.05",
+        "5",
+        "0.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-58",
+      "sourceRow": 59,
+      "question": "Calculate 3/4 + 4/6.",
+      "options": [
+        "17/12",
+        "17/6",
+        "29/12",
+        "11/12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-59",
+      "sourceRow": 60,
+      "question": "Calculate 4.7 × 5.",
+      "options": [
+        "24.5",
+        "235",
+        "22.5",
+        "23.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-60",
+      "sourceRow": 61,
+      "question": "Express 11/2 as a decimal.",
+      "options": [
+        "5.4",
+        "13",
+        "5.5",
+        "5.6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-61",
+      "sourceRow": 62,
+      "question": "Write 2/10 in decimal form.",
+      "options": [
+        "0.3",
+        "0.2",
+        "0.02",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-62",
+      "sourceRow": 63,
+      "question": "Calculate 3/3 + 2/6.",
+      "options": [
+        "5/6",
+        "8/3",
+        "7/3",
+        "4/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-63",
+      "sourceRow": 64,
+      "question": "Calculate 8.1 × 3.",
+      "options": [
+        "23.3",
+        "25.3",
+        "243",
+        "24.3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-64",
+      "sourceRow": 65,
+      "question": "Express 15/2 as a decimal.",
+      "options": [
+        "7.5",
+        "7.4",
+        "17",
+        "7.6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-65",
+      "sourceRow": 66,
+      "question": "Write 6/10 in decimal form.",
+      "options": [
+        "0.06",
+        "6",
+        "0.7",
+        "0.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-66",
+      "sourceRow": 67,
+      "question": "Calculate 3/7 + 6/6.",
+      "options": [
+        "20/7",
+        "10/7",
+        "17/7",
+        "13/14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-67",
+      "sourceRow": 68,
+      "question": "Calculate 4.5 × 7.",
+      "options": [
+        "32.5",
+        "315",
+        "30.5",
+        "31.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-68",
+      "sourceRow": 69,
+      "question": "Express 10/2 as a decimal.",
+      "options": [
+        "12",
+        "4.9",
+        "5",
+        "5.1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-69",
+      "sourceRow": 70,
+      "question": "Write 3/10 in decimal form.",
+      "options": [
+        "0.3",
+        "3",
+        "0.03",
+        "0.4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-70",
+      "sourceRow": 71,
+      "question": "Calculate 3/6 + 4/6.",
+      "options": [
+        "7/6",
+        "7/3",
+        "2/3",
+        "13/6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-71",
+      "sourceRow": 72,
+      "question": "Calculate 8.9 × 5.",
+      "options": [
+        "445",
+        "43.5",
+        "45.5",
+        "44.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-72",
+      "sourceRow": 73,
+      "question": "Express 14/2 as a decimal.",
+      "options": [
+        "7",
+        "6.9",
+        "16",
+        "7.1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-73",
+      "sourceRow": 74,
+      "question": "Multiply 2/3 by 4/5.",
+      "options": [
+        "8/15",
+        "8/3",
+        "23/15",
+        "2/15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-74",
+      "sourceRow": 75,
+      "question": "Multiply 3.2 by 2.",
+      "options": [
+        "6.4",
+        "5.4",
+        "64",
+        "7.4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-75",
+      "sourceRow": 76,
+      "question": "Add 4/5 and 4/9.",
+      "options": [
+        "56/45",
+        "112/45",
+        "67/90",
+        "101/45"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-76",
+      "sourceRow": 77,
+      "question": "Multiply 5/6 by 1/4.",
+      "options": [
+        "5/24",
+        "29/24",
+        "5/6",
+        "5/24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-77",
+      "sourceRow": 78,
+      "question": "Multiply 6.5 by 5.",
+      "options": [
+        "32.5",
+        "31.5",
+        "325",
+        "33.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-78",
+      "sourceRow": 79,
+      "question": "Add 7/8 and 1/8.",
+      "options": [
+        "1/2",
+        "2/1",
+        "2/1",
+        "1/1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-79",
+      "sourceRow": 80,
+      "question": "Multiply 1/9 by 4/3.",
+      "options": [
+        "31/27",
+        "4/27",
+        "4/9",
+        "1/27"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-80",
+      "sourceRow": 81,
+      "question": "Multiply 2.8 by 2.",
+      "options": [
+        "4.6",
+        "6.6",
+        "56",
+        "5.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-81",
+      "sourceRow": 82,
+      "question": "Add 3/3 and 4/7.",
+      "options": [
+        "11/7",
+        "18/7",
+        "22/7",
+        "15/14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-82",
+      "sourceRow": 83,
+      "question": "Multiply 4/4 by 1/9.",
+      "options": [
+        "4/4",
+        "10/9",
+        "1/9",
+        "4/36"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-83",
+      "sourceRow": 84,
+      "question": "Multiply 5.1 by 5.",
+      "options": [
+        "26.5",
+        "255",
+        "24.5",
+        "25.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-84",
+      "sourceRow": 85,
+      "question": "Add 6/6 and 1/6.",
+      "options": [
+        "7/3",
+        "2/3",
+        "13/6",
+        "7/6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-85",
+      "sourceRow": 86,
+      "question": "Multiply 7/7 by 4/8.",
+      "options": [
+        "1/2",
+        "28/7",
+        "3/2",
+        "7/56"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-86",
+      "sourceRow": 87,
+      "question": "Multiply 1.4 by 2.",
+      "options": [
+        "2.8",
+        "1.8",
+        "28",
+        "3.8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-87",
+      "sourceRow": 88,
+      "question": "Add 2/9 and 4/5.",
+      "options": [
+        "92/45",
+        "91/45",
+        "47/90",
+        "46/45"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-88",
+      "sourceRow": 89,
+      "question": "Multiply 3/2 by 1/7.",
+      "options": [
+        "3/14",
+        "17/14",
+        "3/2",
+        "3/14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-89",
+      "sourceRow": 90,
+      "question": "Multiply 4.7 by 5.",
+      "options": [
+        "23.5",
+        "22.5",
+        "235",
+        "24.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-90",
+      "sourceRow": 91,
+      "question": "Add 5/4 and 1/4.",
+      "options": [
+        "3/1",
+        "5/2",
+        "1/1",
+        "3/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-91",
+      "sourceRow": 92,
+      "question": "Multiply 6/5 by 4/6.",
+      "options": [
+        "4/5",
+        "6/30",
+        "9/5",
+        "24/5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-92",
+      "sourceRow": 93,
+      "question": "Multiply 7 by 2.",
+      "options": [
+        "15",
+        "140",
+        "14",
+        "13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-93",
+      "sourceRow": 94,
+      "question": "Add 1/7 and 4/3.",
+      "options": [
+        "41/42",
+        "62/21",
+        "52/21",
+        "31/21"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-94",
+      "sourceRow": 95,
+      "question": "Multiply 2/8 by 1/5.",
+      "options": [
+        "1/20",
+        "21/20",
+        "2/8",
+        "2/40"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-95",
+      "sourceRow": 96,
+      "question": "Multiply 3.3 by 5.",
+      "options": [
+        "17.5",
+        "165",
+        "15.5",
+        "16.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-96",
+      "sourceRow": 97,
+      "question": "Add 4/2 and 1/9.",
+      "options": [
+        "19/9",
+        "28/9",
+        "29/18",
+        "38/9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-97",
+      "sourceRow": 98,
+      "question": "Multiply 5/3 by 4/4.",
+      "options": [
+        "5/3",
+        "8/3",
+        "20/3",
+        "5/12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-98",
+      "sourceRow": 99,
+      "question": "Multiply 6.6 by 2.",
+      "options": [
+        "14.2",
+        "132",
+        "12.2",
+        "13.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-99",
+      "sourceRow": 100,
+      "question": "Add 7/5 and 4/8.",
+      "options": [
+        "7/5",
+        "19/5",
+        "29/10",
+        "19/10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-100",
+      "sourceRow": 101,
+      "question": "Multiply 1/6 by 1/3.",
+      "options": [
+        "19/18",
+        "1/18",
+        "1/18",
+        "1/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-101",
+      "sourceRow": 102,
+      "question": "Multiply 2.9 by 5.",
+      "options": [
+        "14.5",
+        "13.5",
+        "145",
+        "15.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-102",
+      "sourceRow": 103,
+      "question": "Add 3/8 and 1/7.",
+      "options": [
+        "29/28",
+        "1/56",
+        "85/56",
+        "29/56"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-103",
+      "sourceRow": 104,
+      "question": "Multiply 4/9 by 4/9.",
+      "options": [
+        "16/81",
+        "16/9",
+        "97/81",
+        "4/81"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-104",
+      "sourceRow": 105,
+      "question": "Multiply 5.2 by 2.",
+      "options": [
+        "104",
+        "9.4",
+        "11.4",
+        "10.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-105",
+      "sourceRow": 106,
+      "question": "Add 6/3 and 4/6.",
+      "options": [
+        "16/3",
+        "13/6",
+        "11/3",
+        "8/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-106",
+      "sourceRow": 107,
+      "question": "Multiply 7/4 by 1/8.",
+      "options": [
+        "7/32",
+        "7/4",
+        "39/32",
+        "7/32"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-107",
+      "sourceRow": 108,
+      "question": "Multiply 1.5 by 5.",
+      "options": [
+        "8.5",
+        "75",
+        "6.5",
+        "7.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-108",
+      "sourceRow": 109,
+      "question": "Add 2/6 and 1/5.",
+      "options": [
+        "16/15",
+        "23/15",
+        "1/30",
+        "8/15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-109",
+      "sourceRow": 110,
+      "question": "Multiply 3/7 by 4/7.",
+      "options": [
+        "12/49",
+        "3/49",
+        "61/49",
+        "12/7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-110",
+      "sourceRow": 111,
+      "question": "Multiply 4.8 by 2.",
+      "options": [
+        "10.6",
+        "96",
+        "8.6",
+        "9.6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-111",
+      "sourceRow": 112,
+      "question": "Add 5/9 and 4/4.",
+      "options": [
+        "14/9",
+        "28/9",
+        "19/18",
+        "23/9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-112",
+      "sourceRow": 113,
+      "question": "Multiply 6/2 by 1/6.",
+      "options": [
+        "3/2",
+        "1/2",
+        "6/12",
+        "6/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-113",
+      "sourceRow": 114,
+      "question": "Multiply 7.1 by 5.",
+      "options": [
+        "34.5",
+        "355",
+        "35.5",
+        "36.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-114",
+      "sourceRow": 115,
+      "question": "Add 1/4 and 1/3.",
+      "options": [
+        "7/6",
+        "1/12",
+        "7/12",
+        "19/12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-115",
+      "sourceRow": 116,
+      "question": "Multiply 2/5 by 4/5.",
+      "options": [
+        "8/25",
+        "33/25",
+        "8/5",
+        "2/25"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-116",
+      "sourceRow": 117,
+      "question": "Multiply 3.4 by 2.",
+      "options": [
+        "68",
+        "5.8",
+        "7.8",
+        "6.8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-117",
+      "sourceRow": 118,
+      "question": "Add 4/7 and 4/9.",
+      "options": [
+        "65/126",
+        "128/63",
+        "127/63",
+        "64/63"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-118",
+      "sourceRow": 119,
+      "question": "Multiply 5/8 by 1/4.",
+      "options": [
+        "5/8",
+        "37/32",
+        "5/32",
+        "5/32"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-119",
+      "sourceRow": 120,
+      "question": "Multiply 6.7 by 5.",
+      "options": [
+        "32.5",
+        "335",
+        "34.5",
+        "33.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-120",
+      "sourceRow": 121,
+      "question": "Add 7/2 and 1/8.",
+      "options": [
+        "29/8",
+        "37/8",
+        "29/4",
+        "25/8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-121",
+      "sourceRow": 122,
+      "question": "Multiply 1/3 by 4/3.",
+      "options": [
+        "13/9",
+        "4/9",
+        "1/9",
+        "4/3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-122",
+      "sourceRow": 123,
+      "question": "Multiply 2 by 2.",
+      "options": [
+        "3",
+        "4",
+        "40",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-123",
+      "sourceRow": 124,
+      "question": "Add 3/5 and 4/7.",
+      "options": [
+        "82/35",
+        "47/70",
+        "76/35",
+        "41/35"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-124",
+      "sourceRow": 125,
+      "question": "Multiply 4/6 by 1/9.",
+      "options": [
+        "4/54",
+        "4/6",
+        "29/27",
+        "2/27"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-125",
+      "sourceRow": 126,
+      "question": "Multiply 5.3 by 5.",
+      "options": [
+        "25.5",
+        "265",
+        "26.5",
+        "27.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-126",
+      "sourceRow": 127,
+      "question": "Add 6/8 and 1/6.",
+      "options": [
+        "5/12",
+        "11/12",
+        "11/6",
+        "23/12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-127",
+      "sourceRow": 128,
+      "question": "Multiply 7/9 by 4/8.",
+      "options": [
+        "25/18",
+        "7/72",
+        "28/9",
+        "7/18"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-128",
+      "sourceRow": 129,
+      "question": "Multiply 1.6 by 2.",
+      "options": [
+        "32",
+        "2.2",
+        "4.2",
+        "3.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-129",
+      "sourceRow": 130,
+      "question": "Add 2/3 and 4/5.",
+      "options": [
+        "44/15",
+        "37/15",
+        "29/30",
+        "22/15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-130",
+      "sourceRow": 131,
+      "question": "Multiply 3/4 by 1/7.",
+      "options": [
+        "31/28",
+        "3/28",
+        "3/28",
+        "3/4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-131",
+      "sourceRow": 132,
+      "question": "Multiply 4.9 by 5.",
+      "options": [
+        "23.5",
+        "245",
+        "25.5",
+        "24.5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-132",
+      "sourceRow": 133,
+      "question": "Add 5/6 and 1/4.",
+      "options": [
+        "13/12",
+        "25/12",
+        "7/12",
+        "13/6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-133",
+      "sourceRow": 134,
+      "question": "Multiply 6/7 by 4/6.",
+      "options": [
+        "24/7",
+        "4/7",
+        "11/7",
+        "6/42"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-134",
+      "sourceRow": 135,
+      "question": "Multiply 7.2 by 2.",
+      "options": [
+        "15.4",
+        "144",
+        "13.4",
+        "14.4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-135",
+      "sourceRow": 136,
+      "question": "Add 1/9 and 4/3.",
+      "options": [
+        "13/9",
+        "22/9",
+        "26/9",
+        "17/18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-136",
+      "sourceRow": 137,
+      "question": "Multiply 2/2 by 1/5.",
+      "options": [
+        "6/5",
+        "2/10",
+        "2/2",
+        "1/5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-137",
+      "sourceRow": 138,
+      "question": "Multiply 3.5 by 5.",
+      "options": [
+        "16.5",
+        "175",
+        "17.5",
+        "18.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-138",
+      "sourceRow": 139,
+      "question": "Add 4/4 and 1/9.",
+      "options": [
+        "10/9",
+        "19/9",
+        "20/9",
+        "11/18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-139",
+      "sourceRow": 140,
+      "question": "Multiply 5/5 by 4/4.",
+      "options": [
+        "20/5",
+        "2/1",
+        "1/1",
+        "5/20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-140",
+      "sourceRow": 141,
+      "question": "Multiply 6.8 by 2.",
+      "options": [
+        "13.6",
+        "12.6",
+        "136",
+        "14.6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-141",
+      "sourceRow": 142,
+      "question": "Add 7/7 and 4/8.",
+      "options": [
+        "1/1",
+        "3/1",
+        "5/2",
+        "3/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-142",
+      "sourceRow": 143,
+      "question": "Multiply 1/8 by 1/3.",
+      "options": [
+        "1/24",
+        "25/24",
+        "1/8",
+        "1/24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-143",
+      "sourceRow": 144,
+      "question": "Multiply 2.1 by 5.",
+      "options": [
+        "9.5",
+        "10.5",
+        "11.5",
+        "105"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-144",
+      "sourceRow": 145,
+      "question": "Add 3/2 and 1/7.",
+      "options": [
+        "23/7",
+        "23/14",
+        "37/14",
+        "8/7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-145",
+      "sourceRow": 146,
+      "question": "Multiply 4/3 by 4/9.",
+      "options": [
+        "4/27",
+        "16/3",
+        "43/27",
+        "16/27"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-146",
+      "sourceRow": 147,
+      "question": "Multiply 5.4 by 2.",
+      "options": [
+        "11.8",
+        "108",
+        "9.8",
+        "10.8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-147",
+      "sourceRow": 148,
+      "question": "Add 6/5 and 4/6.",
+      "options": [
+        "41/30",
+        "28/15",
+        "56/15",
+        "43/15"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-148",
+      "sourceRow": 149,
+      "question": "Multiply 7/6 by 1/8.",
+      "options": [
+        "55/48",
+        "7/48",
+        "7/48",
+        "7/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-149",
+      "sourceRow": 150,
+      "question": "Multiply 1.7 by 5.",
+      "options": [
+        "7.5",
+        "85",
+        "8.5",
+        "9.5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-150",
+      "sourceRow": 151,
+      "question": "Add 2/8 and 1/5.",
+      "options": [
+        "9/20",
+        "29/20",
+        "-1/20",
+        "9/10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-151",
+      "sourceRow": 152,
+      "question": "Multiply 3/9 by 4/7.",
+      "options": [
+        "12/9",
+        "4/21",
+        "25/21",
+        "3/63"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-152",
+      "sourceRow": 153,
+      "question": "Multiply 4 by 2.",
+      "options": [
+        "8",
+        "80",
+        "7",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-153",
+      "sourceRow": 154,
+      "question": "Add 5/3 and 4/4.",
+      "options": [
+        "8/3",
+        "11/3",
+        "13/6",
+        "16/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-154",
+      "sourceRow": 155,
+      "question": "Multiply 6/4 by 1/6.",
+      "options": [
+        "5/4",
+        "1/4",
+        "6/4",
+        "6/24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-155",
+      "sourceRow": 156,
+      "question": "Multiply 7.3 by 5.",
+      "options": [
+        "36.5",
+        "37.5",
+        "365",
+        "35.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-156",
+      "sourceRow": 157,
+      "question": "Add 1/6 and 1/3.",
+      "options": [
+        "0/1",
+        "1/2",
+        "3/2",
+        "1/1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-157",
+      "sourceRow": 158,
+      "question": "Multiply 2/7 by 4/5.",
+      "options": [
+        "8/7",
+        "43/35",
+        "8/35",
+        "2/35"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-158",
+      "sourceRow": 159,
+      "question": "Multiply 3.6 by 2.",
+      "options": [
+        "8.2",
+        "72",
+        "6.2",
+        "7.2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-159",
+      "sourceRow": 160,
+      "question": "Add 4/9 and 4/9.",
+      "options": [
+        "7/18",
+        "16/9",
+        "17/9",
+        "8/9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-160",
+      "sourceRow": 161,
+      "question": "Multiply 5/2 by 1/4.",
+      "options": [
+        "5/8",
+        "5/8",
+        "13/8",
+        "5/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-fractions-and-decimals-161",
+      "sourceRow": 162,
+      "question": "Multiply 6.9 by 5.",
+      "options": [
+        "34.5",
+        "35.5",
+        "345",
+        "33.5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "fraction and decimal operations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

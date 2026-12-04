@@ -1,4 +1,8 @@
-import { questionBankRepository } from './questionBankRepository.js';
+import {
+  questionBankRepository,
+  ncertQuestionBankRepository,
+  isNcertQuestionBankEnabled
+} from './questionBankRepository.js';
 import { questionBankAttemptManager } from './questionBankAttemptManager.js';
 
 function badRequest(message, code = 'INVALID_QUESTION_BANK_REQUEST') {
@@ -39,16 +43,36 @@ export async function listQuestionBankTopics() {
   return { classes: await questionBankRepository.listTopics() };
 }
 
-export async function startQuestionBankAssessment(input) {
+function ensureNcertEnabled() {
+  if (!isNcertQuestionBankEnabled()) {
+    const error = new Error('NCERT Question Practice is currently unavailable.');
+    error.statusCode = 503;
+    error.code = 'NCERT_QUESTION_BANK_DISABLED';
+    throw error;
+  }
+  if (ncertQuestionBankRepository.dataDir === questionBankRepository.dataDir) {
+    const error = new Error('NCERT and publisher Question Bank repositories must use separate data directories.');
+    error.statusCode = 500;
+    error.code = 'QUESTION_BANK_REPOSITORIES_NOT_SEPARATE';
+    throw error;
+  }
+}
+
+export async function listNcertQuestionBankTopics() {
+  ensureNcertEnabled();
+  return { classes: await ncertQuestionBankRepository.listTopics() };
+}
+
+async function startAssessmentWithRepository(input, repository, provider, practiceTitle) {
   const selection = normalizeSelection(input);
-  const topic = await questionBankRepository.getTopicQuestions(selection);
+  const topic = await repository.getTopicQuestions(selection);
   if (selection.questionCount > topic.questions.length) {
     throw badRequest(`Only ${topic.questions.length} scored questions are available for this topic.`, 'QUESTION_COUNT_EXCEEDS_AVAILABLE');
   }
 
   const selected = shuffle(topic.questions).slice(0, selection.questionCount);
   const assessment = {
-    title: `${topic.classification?.topic || selection.topicId} — Question Bank Practice`,
+    title: `${[topic.classification?.category, topic.classification?.topic || selection.topicId].filter(Boolean).join(' — ')} — ${practiceTitle}`,
     instructions: 'Choose one answer for each question, then submit your answers.',
     questions: selected.map((sourceQuestion, index) => {
       const options = sourceQuestion.options.map((text, optionIndex) => ({
@@ -68,7 +92,7 @@ export async function startQuestionBankAssessment(input) {
 
   const attempt = questionBankAttemptManager.create({
     assessment,
-    context: { ...selection, publisher: topic.publisher || null }
+    context: { ...selection, publisher: topic.publisher || null, provider }
   });
 
   return {
@@ -82,6 +106,19 @@ export async function startQuestionBankAssessment(input) {
       questions: assessment.questions.map(({ id, prompt, options }) => ({ id, prompt, options }))
     }
   };
+}
+
+export async function startQuestionBankAssessment(input) {
+  return startAssessmentWithRepository(
+    input, questionBankRepository, 'publisher', 'Question Bank Practice'
+  );
+}
+
+export async function startNcertQuestionBankAssessment(input) {
+  ensureNcertEnabled();
+  return startAssessmentWithRepository(
+    input, ncertQuestionBankRepository, 'ncert', 'NCERT Question Practice'
+  );
 }
 
 function evaluateQuestionBankAnswers(assessment, submittedAnswers) {
@@ -135,12 +172,19 @@ function evaluateQuestionBankAnswers(assessment, submittedAnswers) {
   };
 }
 
-export function submitQuestionBankAssessment({ attemptId, answers }) {
+function submitAssessmentForProvider({ attemptId, answers }, expectedProvider) {
   const id = String(attemptId || '').trim();
   if (!id || id.length > 80) throw badRequest('A valid attemptId is required.');
   const attempt = questionBankAttemptManager.get(id);
   if (!attempt) {
     const error = new Error('This question-bank assessment attempt was not found or has expired. Please start a new assessment.');
+    error.statusCode = 404;
+    error.code = 'ASSESSMENT_ATTEMPT_NOT_FOUND';
+    throw error;
+  }
+  const actualProvider = attempt.context?.provider || 'publisher';
+  if (actualProvider !== expectedProvider) {
+    const error = new Error('This assessment attempt does not belong to the selected question-bank provider.');
     error.statusCode = 404;
     error.code = 'ASSESSMENT_ATTEMPT_NOT_FOUND';
     throw error;
@@ -154,4 +198,13 @@ export function submitQuestionBankAssessment({ attemptId, answers }) {
   const result = evaluateQuestionBankAnswers(attempt.assessment, answers);
   questionBankAttemptManager.markSubmitted(id, result);
   return { attemptId: id, ...result };
+}
+
+export function submitQuestionBankAssessment(input) {
+  return submitAssessmentForProvider(input, 'publisher');
+}
+
+export function submitNcertQuestionBankAssessment(input) {
+  // Existing attempts remain submittable even if the feature switch is changed mid-session.
+  return submitAssessmentForProvider(input, 'ncert');
 }

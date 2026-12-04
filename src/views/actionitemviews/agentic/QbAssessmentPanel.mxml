@@ -20,6 +20,8 @@
             import com.model.ServiceLoader;
             import com.util.StringUtil;
 
+            public var provider:String = "publisher";
+
             private var requestLoader:ServiceLoader;
             private var requestInProgress:Boolean = false;
             private var classes:Array = [];
@@ -35,6 +37,7 @@
 
             private function initializePanel():void
             {
+                panelHeading.text = provider == "ncert" ? "NCERT Question Practice" : "Question Bank Practice";
                 loadTopics();
             }
 
@@ -59,11 +62,11 @@
             {
                 if (requestInProgress) return;
                 requestInProgress = true;
-                addStatus("Loading publisher question banks...");
+                addStatus(provider == "ncert" ? "Loading NCERT question banks..." : "Loading publisher question banks...");
                 requestLoader = new ServiceLoader();
                 requestLoader.reqMethod = "GET";
                 requestLoader.loadJData(
-                    Config.apiBaseUrl + "learning/question-bank/topics",
+                    Config.apiBaseUrl + "learning/question-bank/" + (provider == "ncert" ? "ncert/" : "") + "topics",
                     handleTopicsLoaded,
                     ServiceLoader.DATA_TYPE_JSON,
                     handleRequestError,
@@ -88,7 +91,7 @@
                     addStatus("No scored MCQ question banks are currently available.");
                     return;
                 }
-                addStatus("Choose a class to begin Question Bank Practice.");
+                addStatus(provider == "ncert" ? "Choose a class to begin NCERT Question Practice." : "Choose a class to begin Question Bank Practice.");
                 addChoiceLabels(classes, "className", selectClass);
             }
 
@@ -246,7 +249,7 @@
                 assessmentContent.visible = true;
                 submitButton.visible = false;
                 clearGroup(assessmentContent);
-                addStatus("Preparing your publisher question-bank assessment...");
+                addStatus(provider == "ncert" ? "Preparing your NCERT question practice..." : "Preparing your publisher question-bank assessment...");
 
                 requestLoader = new ServiceLoader();
                 requestLoader.reqMethod = "POST";
@@ -258,7 +261,7 @@
                     questionCount: selectedQuestionCount
                 });
                 requestLoader.loadJData(
-                    Config.apiBaseUrl + "learning/question-bank/assessment/start",
+                    Config.apiBaseUrl + "learning/question-bank/" + (provider == "ncert" ? "ncert/" : "") + "assessment/start",
                     handleAssessmentStarted,
                     ServiceLoader.DATA_TYPE_JSON,
                     handleRequestError,
@@ -268,10 +271,6 @@
 
             private function handleAssessmentStarted(response:Object):void
             {
-                var debugLabel:HTMLText = new HTMLText();
-debugLabel.percentWidth = 100;
-debugLabel.html = "<b>DEBUG: NEW QbAssessmentPanel IS RUNNING</b>";
-assessmentContent.addElement(debugLabel);
                 requestInProgress = false;
                 if (response == null || response.success != true || response.assessment == null || response.attemptId == null)
                 {
@@ -475,7 +474,7 @@ assessmentContent.addElement(debugLabel);
                 requestLoader.contentType = "application/json";
                 requestLoader.reqData = JSON.stringify({ attemptId: attemptId, answers: answers });
                 requestLoader.loadJData(
-                    Config.apiBaseUrl + "learning/question-bank/assessment/submit",
+                    Config.apiBaseUrl + "learning/question-bank/" + (provider == "ncert" ? "ncert/" : "") + "assessment/submit",
                     handleAssessmentResult,
                     ServiceLoader.DATA_TYPE_JSON,
                     handleRequestError,
@@ -624,7 +623,7 @@ assessmentContent.addElement(debugLabel);
     </fx:Script>
 
     <j:VGroup width="100%" gap="2" className="assessment-shell">
-        <html:Text text="Question Bank Practice" className="assessment-heading"/>
+        <html:Text id="panelHeading" text="Question Bank Practice" className="assessment-heading"/>
         <html:Text id="statusLabel" text="Loading question banks..."/>
         <html:Div id="selectionContent" className="qb-selection-content"/>
         <j:VGroup id="assessmentContent" width="100%" gap="2" visible="false" className="assessment-content"/>

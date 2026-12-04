@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:09.560Z",
+  "classification": {
+    "class": "Class 9",
+    "subject": "Mathematics",
+    "topic": "Linear Equations in Two Variables"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 9/Mathematics/Linear Equations in Two Variables/Linear Equations in Two Variables.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-1",
+      "sourceRow": 2,
+      "question": "Which ordered pair satisfies 7x + 7y = -21?",
+      "options": [
+        "(1, 2)",
+        "(0, -2)",
+        "(-1, -1)",
+        "(-1, -2)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-2",
+      "sourceRow": 3,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Infinitely many",
+        "No solution",
+        "Exactly two",
+        "Exactly one"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-3",
+      "sourceRow": 4,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A straight line",
+        "A circle",
+        "A parabola",
+        "A pair of curves"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-4",
+      "sourceRow": 5,
+      "question": "Does the point (0, 1) lie on the y-axis?",
+      "options": [
+        "Only if y is positive",
+        "Yes",
+        "Only if y is zero",
+        "No"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-5",
+      "sourceRow": 6,
+      "question": "Find the x-intercept of 5x + 2y = 25.",
+      "options": [
+        "5",
+        "25",
+        "4",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-6",
+      "sourceRow": 7,
+      "question": "Which ordered pair satisfies 6x + 1y = -27?",
+      "options": [
+        "(-3, -3)",
+        "(-4, -3)",
+        "(4, 3)",
+        "(-4, -2)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-7",
+      "sourceRow": 8,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "No solution",
+        "Infinitely many",
+        "Exactly one",
+        "Exactly two"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-8",
+      "sourceRow": 9,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A straight line",
+        "A circle",
+        "A parabola",
+        "A pair of curves"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-9",
+      "sourceRow": 10,
+      "question": "Does the point (0, -3) lie on the y-axis?",
+      "options": [
+        "No",
+        "Only if y is positive",
+        "Only if y is zero",
+        "Yes"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-10",
+      "sourceRow": 11,
+      "question": "Find the x-intercept of 2x + 5y = 10.",
+      "options": [
+        "10",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-11",
+      "sourceRow": 12,
+      "question": "Which ordered pair satisfies 4x + 7y = -2?",
+      "options": [
+        "(3, -2)",
+        "(3, -1)",
+        "(-3, 2)",
+        "(4, -2)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-12",
+      "sourceRow": 13,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Infinitely many",
+        "No solution",
+        "Exactly one",
+        "Exactly two"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-13",
+      "sourceRow": 14,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A circle",
+        "A pair of curves",
+        "A straight line",
+        "A parabola"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-14",
+      "sourceRow": 15,
+      "question": "Does the point (0, -3) lie on the y-axis?",
+      "options": [
+        "Yes",
+        "Only if y is zero",
+        "No",
+        "Only if y is positive"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-15",
+      "sourceRow": 16,
+      "question": "Find the x-intercept of 1x + 4y = 5.",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "20"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-16",
+      "sourceRow": 17,
+      "question": "Which ordered pair satisfies 5x + 3y = -2?",
+      "options": [
+        "(-2, 4)",
+        "(2, -3)",
+        "(2, -4)",
+        "(3, -4)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-17",
+      "sourceRow": 18,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Exactly one",
+        "No solution",
+        "Exactly two",
+        "Infinitely many"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-18",
+      "sourceRow": 19,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A pair of curves",
+        "A straight line",
+        "A circle",
+        "A parabola"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-19",
+      "sourceRow": 20,
+      "question": "Does the point (0, 2) lie on the y-axis?",
+      "options": [
+        "Only if y is zero",
+        "Yes",
+        "No",
+        "Only if y is positive"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-20",
+      "sourceRow": 21,
+      "question": "Find the x-intercept of 7x + 7y = 14.",
+      "options": [
+        "14",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-21",
+      "sourceRow": 22,
+      "question": "Which ordered pair satisfies 2x + 8y = 56?",
+      "options": [
+        "(4, 6)",
+        "(5, 6)",
+        "(-4, -6)",
+        "(4, 7)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-22",
+      "sourceRow": 23,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Exactly one",
+        "Infinitely many",
+        "Exactly two",
+        "No solution"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-23",
+      "sourceRow": 24,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A straight line",
+        "A parabola",
+        "A pair of curves",
+        "A circle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-24",
+      "sourceRow": 25,
+      "question": "Does the point (0, 4) lie on the y-axis?",
+      "options": [
+        "Only if y is zero",
+        "Yes",
+        "No",
+        "Only if y is positive"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-25",
+      "sourceRow": 26,
+      "question": "Find the x-intercept of 8x + 4y = 8.",
+      "options": [
+        "2",
+        "1",
+        "8",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-26",
+      "sourceRow": 27,
+      "question": "Which ordered pair satisfies 3x + 7y = 54?",
+      "options": [
+        "(4, 6)",
+        "(4, 7)",
+        "(5, 6)",
+        "(-4, -6)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-27",
+      "sourceRow": 28,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Exactly one",
+        "Exactly two",
+        "Infinitely many",
+        "No solution"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-28",
+      "sourceRow": 29,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A circle",
+        "A straight line",
+        "A pair of curves",
+        "A parabola"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-29",
+      "sourceRow": 30,
+      "question": "Does the point (0, 4) lie on the y-axis?",
+      "options": [
+        "Yes",
+        "No",
+        "Only if y is positive",
+        "Only if y is zero"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-30",
+      "sourceRow": 31,
+      "question": "Find the x-intercept of 1x + 1y = 2.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-31",
+      "sourceRow": 32,
+      "question": "Which ordered pair satisfies 7x + 5y = 18?",
+      "options": [
+        "(-4, 2)",
+        "(5, -2)",
+        "(4, -2)",
+        "(4, -1)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-32",
+      "sourceRow": 33,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Infinitely many",
+        "Exactly one",
+        "Exactly two",
+        "No solution"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-33",
+      "sourceRow": 34,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A straight line",
+        "A circle",
+        "A pair of curves",
+        "A parabola"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-34",
+      "sourceRow": 35,
+      "question": "Does the point (0, -2) lie on the y-axis?",
+      "options": [
+        "Only if y is positive",
+        "Yes",
+        "No",
+        "Only if y is zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-35",
+      "sourceRow": 36,
+      "question": "Find the x-intercept of 2x + 4y = 0.",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "-1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-36",
+      "sourceRow": 37,
+      "question": "Which ordered pair satisfies 7x + 8y = -36?",
+      "options": [
+        "(-4, 0)",
+        "(-3, -1)",
+        "(4, 1)",
+        "(-4, -1)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-37",
+      "sourceRow": 38,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "No solution",
+        "Exactly one",
+        "Infinitely many",
+        "Exactly two"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-38",
+      "sourceRow": 39,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A circle",
+        "A straight line",
+        "A pair of curves",
+        "A parabola"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-39",
+      "sourceRow": 40,
+      "question": "Does the point (0, -1) lie on the y-axis?",
+      "options": [
+        "Only if y is positive",
+        "Only if y is zero",
+        "Yes",
+        "No"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-40",
+      "sourceRow": 41,
+      "question": "Find the x-intercept of 4x + 7y = -16.",
+      "options": [
+        "-16",
+        "-4",
+        "-5",
+        "-3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-41",
+      "sourceRow": 42,
+      "question": "Which ordered pair satisfies 6x + 1y = 11?",
+      "options": [
+        "(1, 5)",
+        "(1, 6)",
+        "(-1, -5)",
+        "(2, 5)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-42",
+      "sourceRow": 43,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "No solution",
+        "Exactly two",
+        "Exactly one",
+        "Infinitely many"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-43",
+      "sourceRow": 44,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A circle",
+        "A parabola",
+        "A pair of curves",
+        "A straight line"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-44",
+      "sourceRow": 45,
+      "question": "Does the point (0, -1) lie on the y-axis?",
+      "options": [
+        "No",
+        "Only if y is zero",
+        "Yes",
+        "Only if y is positive"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-45",
+      "sourceRow": 46,
+      "question": "Find the x-intercept of 5x + 8y = 30.",
+      "options": [
+        "5",
+        "30",
+        "7",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-46",
+      "sourceRow": 47,
+      "question": "Which ordered pair satisfies 8x + 7y = 40?",
+      "options": [
+        "(6, 0)",
+        "(-5, 0)",
+        "(5, 1)",
+        "(5, 0)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-47",
+      "sourceRow": 48,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Exactly one",
+        "Exactly two",
+        "Infinitely many",
+        "No solution"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-48",
+      "sourceRow": 49,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A straight line",
+        "A circle",
+        "A pair of curves",
+        "A parabola"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-49",
+      "sourceRow": 50,
+      "question": "Does the point (0, -3) lie on the y-axis?",
+      "options": [
+        "Only if y is positive",
+        "Yes",
+        "Only if y is zero",
+        "No"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-50",
+      "sourceRow": 51,
+      "question": "Find the x-intercept of 3x + 7y = 0.",
+      "options": [
+        "0",
+        "3",
+        "-1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-51",
+      "sourceRow": 52,
+      "question": "Which ordered pair satisfies 4x + 2y = -2?",
+      "options": [
+        "(-2, 3)",
+        "(2, -3)",
+        "(-1, 3)",
+        "(-2, 4)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-52",
+      "sourceRow": 53,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Infinitely many",
+        "No solution",
+        "Exactly one",
+        "Exactly two"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-53",
+      "sourceRow": 54,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A pair of curves",
+        "A parabola",
+        "A circle",
+        "A straight line"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-54",
+      "sourceRow": 55,
+      "question": "Does the point (0, 2) lie on the y-axis?",
+      "options": [
+        "No",
+        "Only if y is zero",
+        "Only if y is positive",
+        "Yes"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-55",
+      "sourceRow": 56,
+      "question": "Find the x-intercept of 3x + 7y = 12.",
+      "options": [
+        "5",
+        "12",
+        "3",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-56",
+      "sourceRow": 57,
+      "question": "Which ordered pair satisfies 4x + 2y = 28?",
+      "options": [
+        "(4, 6)",
+        "(4, 7)",
+        "(5, 6)",
+        "(-4, -6)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions of linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-57",
+      "sourceRow": 58,
+      "question": "How many solutions does a linear equation in two variables have, when considered over the real numbers?",
+      "options": [
+        "Infinitely many",
+        "No solution",
+        "Exactly two",
+        "Exactly one"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "solutions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-58",
+      "sourceRow": 59,
+      "question": "What is the graph of a linear equation in two variables?",
+      "options": [
+        "A circle",
+        "A pair of curves",
+        "A parabola",
+        "A straight line"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "graph of a linear equation"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-59",
+      "sourceRow": 60,
+      "question": "Does the point (0, 2) lie on the y-axis?",
+      "options": [
+        "Only if y is zero",
+        "Yes",
+        "Only if y is positive",
+        "No"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "coordinate axes"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-9-mathematics-linear-equations-in-two-variables-60",
+      "sourceRow": 61,
+      "question": "Find the x-intercept of 8x + 4y = 32.",
+      "options": [
+        "32",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Rework the calculation or recall the defining property, then compare it with each option.",
+        "correct": "Substitute the coordinates into the equation or use the defining graph property."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Application",
+      "concepts": [
+        "intercepts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending SME review",
+      "specialCategory": null
+    }
+  ]
+}

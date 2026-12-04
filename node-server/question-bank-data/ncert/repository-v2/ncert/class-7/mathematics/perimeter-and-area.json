@@ -1,0 +1,2670 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.354Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Perimeter and Area"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Perimeter and Area/Perimeter and Area.xlsx",
+    "sheet": "Perimeter and Area"
+  },
+  "questionType": "MCQ",
+  "questionCount": 102,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-1",
+      "sourceRow": 2,
+      "question": "Find the perimeter of a rectangle of length 8 cm and breadth 5 cm.",
+      "options": [
+        "40 cm",
+        "80 cm",
+        "13 cm",
+        "26 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 26 cm. Perimeter = 2(l + b) = 2(8 + 5) = 26 cm.",
+        "correct": "Correct! Perimeter = 2(l + b) = 2(8 + 5) = 26 cm."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-2",
+      "sourceRow": 3,
+      "question": "Find the area of a rectangle 9 cm long and 4 cm wide.",
+      "options": [
+        "13 cm²",
+        "26 cm²",
+        "72 cm²",
+        "36 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 36 cm². Area = length × breadth = 9 × 4 = 36 cm².",
+        "correct": "Correct! Area = length × breadth = 9 × 4 = 36 cm²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-3",
+      "sourceRow": 4,
+      "question": "Find the perimeter of a square of side 7 cm.",
+      "options": [
+        "14 cm",
+        "21 cm",
+        "49 cm",
+        "28 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 28 cm. Perimeter = 4 × 7 = 28 cm.",
+        "correct": "Correct! Perimeter = 4 × 7 = 28 cm."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of square"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-4",
+      "sourceRow": 5,
+      "question": "Find the area of a square of side 6 cm.",
+      "options": [
+        "12 cm²",
+        "18 cm²",
+        "36 cm²",
+        "24 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 36 cm². Area = side × side = 36 cm².",
+        "correct": "Correct! Area = side × side = 36 cm²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of square"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-5",
+      "sourceRow": 6,
+      "question": "Find the area of a triangle with base 10 cm and height 6 cm.",
+      "options": [
+        "60 cm²",
+        "40 cm²",
+        "16 cm²",
+        "30 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 30 cm². Area = 1/2 × base × height = 30 cm².",
+        "correct": "Correct! Area = 1/2 × base × height = 30 cm²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-6",
+      "sourceRow": 7,
+      "question": "Find the circumference of a circle of radius 7 cm using π = 22/7.",
+      "options": [
+        "14 cm",
+        "44 cm",
+        "154 cm",
+        "22 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 44 cm. 2πr = 2 × 22/7 × 7 = 44 cm.",
+        "correct": "Correct! 2πr = 2 × 22/7 × 7 = 44 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Circumference of circle"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-7",
+      "sourceRow": 8,
+      "question": "Find the area of a circle of radius 7 cm using π = 22/7.",
+      "options": [
+        "44 cm²",
+        "308 cm²",
+        "154 cm²",
+        "49 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 154 cm². πr² = 22/7 × 49 = 154 cm².",
+        "correct": "Correct! πr² = 22/7 × 49 = 154 cm²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of circle"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-8",
+      "sourceRow": 9,
+      "question": "A rectangle has perimeter 30 cm and length 9 cm. Find its breadth.",
+      "options": [
+        "3 cm",
+        "12 cm",
+        "9 cm",
+        "6 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6 cm. 2(9 + b) = 30, so b = 6 cm.",
+        "correct": "Correct! 2(9 + b) = 30, so b = 6 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Finding dimensions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-9",
+      "sourceRow": 10,
+      "question": "A square has area 81 cm². Find its side.",
+      "options": [
+        "8 cm",
+        "9 cm",
+        "18 cm",
+        "27 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9 cm. The side is √81 = 9 cm.",
+        "correct": "Correct! The side is √81 = 9 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Finding dimensions"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-10",
+      "sourceRow": 11,
+      "question": "How many 1 cm² tiles are needed to cover a floor of area 24 cm²?",
+      "options": [
+        "12",
+        "48",
+        "24",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 24. Each tile covers 1 cm², so 24 tiles are needed.",
+        "correct": "Correct! Each tile covers 1 cm², so 24 tiles are needed."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area as covering"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-11",
+      "sourceRow": 12,
+      "question": "Find the area of a parallelogram with base 12 cm and height 5 cm.",
+      "options": [
+        "120 cm²",
+        "60 cm²",
+        "30 cm²",
+        "34 cm²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 60 cm². Area = base × height = 12 × 5.",
+        "correct": "Correct! Area = base × height = 12 × 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of parallelogram"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-12",
+      "sourceRow": 13,
+      "question": "A path is 2 m wide and 10 m long. What is its area?",
+      "options": [
+        "40 m²",
+        "24 m²",
+        "20 m²",
+        "12 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 20 m². Area = 2 × 10 = 20 m².",
+        "correct": "Correct! Area = 2 × 10 = 20 m²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area in daily life"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-13",
+      "sourceRow": 14,
+      "question": "Find the perimeter of a rectangle with length 8 cm and breadth 10 cm.",
+      "options": [
+        "18 cm",
+        "72 cm",
+        "36 cm",
+        "80 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 36 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-14",
+      "sourceRow": 15,
+      "question": "Find the perimeter of a rectangle with length 5 cm and breadth 12 cm.",
+      "options": [
+        "17 cm",
+        "60 cm",
+        "68 cm",
+        "34 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 34 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-15",
+      "sourceRow": 16,
+      "question": "Find the perimeter of a rectangle with length 10 cm and breadth 9 cm.",
+      "options": [
+        "38 cm",
+        "90 cm",
+        "76 cm",
+        "19 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 38 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-16",
+      "sourceRow": 17,
+      "question": "Find the perimeter of a rectangle with length 19 cm and breadth 7 cm.",
+      "options": [
+        "26 cm",
+        "52 cm",
+        "104 cm",
+        "133 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 52 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-17",
+      "sourceRow": 18,
+      "question": "Find the perimeter of a rectangle with length 10 cm and breadth 6 cm.",
+      "options": [
+        "32 cm",
+        "60 cm",
+        "16 cm",
+        "64 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 32 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-18",
+      "sourceRow": 19,
+      "question": "Find the perimeter of a rectangle with length 13 cm and breadth 10 cm.",
+      "options": [
+        "130 cm",
+        "23 cm",
+        "46 cm",
+        "92 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 46 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-19",
+      "sourceRow": 20,
+      "question": "Find the perimeter of a rectangle with length 7 cm and breadth 3 cm.",
+      "options": [
+        "10 cm",
+        "21 cm",
+        "20 cm",
+        "40 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 20 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-20",
+      "sourceRow": 21,
+      "question": "Find the perimeter of a rectangle with length 13 cm and breadth 11 cm.",
+      "options": [
+        "48 cm",
+        "143 cm",
+        "24 cm",
+        "96 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 48 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-21",
+      "sourceRow": 22,
+      "question": "Find the perimeter of a rectangle with length 6 cm and breadth 9 cm.",
+      "options": [
+        "15 cm",
+        "30 cm",
+        "60 cm",
+        "54 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 30 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-22",
+      "sourceRow": 23,
+      "question": "Find the perimeter of a rectangle with length 19 cm and breadth 6 cm.",
+      "options": [
+        "50 cm",
+        "114 cm",
+        "25 cm",
+        "100 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 50 cm. Perimeter = 2 × (length + breadth).",
+        "correct": "Correct! Perimeter = 2 × (length + breadth)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Perimeter of rectangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-23",
+      "sourceRow": 24,
+      "question": "Find the area of a triangle with base 12 cm and height 3 cm.",
+      "options": [
+        "23 cm²",
+        "36 cm²",
+        "15 cm²",
+        "18 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 18 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-24",
+      "sourceRow": 25,
+      "question": "Find the area of a triangle with base 11 cm and height 8 cm.",
+      "options": [
+        "19 cm²",
+        "44 cm²",
+        "88 cm²",
+        "49 cm²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 44 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-25",
+      "sourceRow": 26,
+      "question": "Find the area of a triangle with base 16 cm and height 10 cm.",
+      "options": [
+        "26 cm²",
+        "160 cm²",
+        "80 cm²",
+        "85 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 80 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-26",
+      "sourceRow": 27,
+      "question": "Find the area of a triangle with base 15 cm and height 12 cm.",
+      "options": [
+        "180 cm²",
+        "95 cm²",
+        "90 cm²",
+        "27 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 90 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-27",
+      "sourceRow": 28,
+      "question": "Find the area of a triangle with base 17 cm and height 11 cm.",
+      "options": [
+        "187 cm²",
+        "98.5 cm²",
+        "93.5 cm²",
+        "28 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 93.5 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-28",
+      "sourceRow": 29,
+      "question": "Find the area of a triangle with base 9 cm and height 4 cm.",
+      "options": [
+        "36 cm²",
+        "23 cm²",
+        "13 cm²",
+        "18 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 18 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-29",
+      "sourceRow": 30,
+      "question": "Find the area of a triangle with base 12 cm and height 12 cm.",
+      "options": [
+        "77 cm²",
+        "144 cm²",
+        "24 cm²",
+        "72 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 72 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-30",
+      "sourceRow": 31,
+      "question": "Find the area of a triangle with base 8 cm and height 10 cm.",
+      "options": [
+        "80 cm²",
+        "45 cm²",
+        "40 cm²",
+        "18 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 40 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-31",
+      "sourceRow": 32,
+      "question": "Find the area of a triangle with base 4 cm and height 10 cm.",
+      "options": [
+        "40 cm²",
+        "14 cm²",
+        "25 cm²",
+        "20 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 20 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-32",
+      "sourceRow": 33,
+      "question": "Find the area of a triangle with base 6 cm and height 10 cm.",
+      "options": [
+        "35 cm²",
+        "60 cm²",
+        "16 cm²",
+        "30 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 30 cm². Area = 1/2 × base × perpendicular height.",
+        "correct": "Correct! Area = 1/2 × base × perpendicular height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Area of triangle"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-33",
+      "sourceRow": 34,
+      "question": "A rectangular garden is 6 m long and 5 m wide. What is its area?",
+      "options": [
+        "60 m²",
+        "22 m²",
+        "30 m²",
+        "11 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-34",
+      "sourceRow": 35,
+      "question": "A rectangular board is 7 cm long and 7 cm wide. Find its perimeter.",
+      "options": [
+        "49 cm",
+        "28 cm",
+        "14 cm",
+        "196 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-35",
+      "sourceRow": 36,
+      "question": "A rectangular garden is 8 m long and 9 m wide. What is its area?",
+      "options": [
+        "17 m²",
+        "144 m²",
+        "34 m²",
+        "72 m²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-36",
+      "sourceRow": 37,
+      "question": "A rectangular board is 9 cm long and 11 cm wide. Find its perimeter.",
+      "options": [
+        "396 cm",
+        "20 cm",
+        "40 cm",
+        "99 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-37",
+      "sourceRow": 38,
+      "question": "A rectangular garden is 10 m long and 4 m wide. What is its area?",
+      "options": [
+        "80 m²",
+        "14 m²",
+        "40 m²",
+        "28 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-38",
+      "sourceRow": 39,
+      "question": "A rectangular board is 11 cm long and 6 cm wide. Find its perimeter.",
+      "options": [
+        "264 cm",
+        "34 cm",
+        "66 cm",
+        "17 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-39",
+      "sourceRow": 40,
+      "question": "A rectangular garden is 12 m long and 8 m wide. What is its area?",
+      "options": [
+        "20 m²",
+        "40 m²",
+        "96 m²",
+        "192 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-40",
+      "sourceRow": 41,
+      "question": "A rectangular board is 13 cm long and 10 cm wide. Find its perimeter.",
+      "options": [
+        "520 cm",
+        "130 cm",
+        "23 cm",
+        "46 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-41",
+      "sourceRow": 42,
+      "question": "A rectangular garden is 14 m long and 3 m wide. What is its area?",
+      "options": [
+        "34 m²",
+        "42 m²",
+        "17 m²",
+        "84 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-42",
+      "sourceRow": 43,
+      "question": "A rectangular board is 15 cm long and 5 cm wide. Find its perimeter.",
+      "options": [
+        "300 cm",
+        "20 cm",
+        "40 cm",
+        "75 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-43",
+      "sourceRow": 44,
+      "question": "A rectangular garden is 16 m long and 7 m wide. What is its area?",
+      "options": [
+        "224 m²",
+        "112 m²",
+        "46 m²",
+        "23 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-44",
+      "sourceRow": 45,
+      "question": "A rectangular board is 17 cm long and 9 cm wide. Find its perimeter.",
+      "options": [
+        "26 cm",
+        "612 cm",
+        "52 cm",
+        "153 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-45",
+      "sourceRow": 46,
+      "question": "A rectangular garden is 5 m long and 11 m wide. What is its area?",
+      "options": [
+        "110 m²",
+        "55 m²",
+        "32 m²",
+        "16 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-46",
+      "sourceRow": 47,
+      "question": "A rectangular board is 6 cm long and 4 cm wide. Find its perimeter.",
+      "options": [
+        "10 cm",
+        "20 cm",
+        "96 cm",
+        "24 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-47",
+      "sourceRow": 48,
+      "question": "A rectangular garden is 7 m long and 6 m wide. What is its area?",
+      "options": [
+        "84 m²",
+        "13 m²",
+        "42 m²",
+        "26 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-48",
+      "sourceRow": 49,
+      "question": "A rectangular board is 8 cm long and 8 cm wide. Find its perimeter.",
+      "options": [
+        "32 cm",
+        "16 cm",
+        "256 cm",
+        "64 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-49",
+      "sourceRow": 50,
+      "question": "A rectangular garden is 9 m long and 10 m wide. What is its area?",
+      "options": [
+        "19 m²",
+        "90 m²",
+        "38 m²",
+        "180 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-50",
+      "sourceRow": 51,
+      "question": "A rectangular board is 10 cm long and 3 cm wide. Find its perimeter.",
+      "options": [
+        "120 cm",
+        "30 cm",
+        "13 cm",
+        "26 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-51",
+      "sourceRow": 52,
+      "question": "A rectangular garden is 11 m long and 5 m wide. What is its area?",
+      "options": [
+        "110 m²",
+        "55 m²",
+        "32 m²",
+        "16 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-52",
+      "sourceRow": 53,
+      "question": "A rectangular board is 12 cm long and 7 cm wide. Find its perimeter.",
+      "options": [
+        "38 cm",
+        "19 cm",
+        "84 cm",
+        "336 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-53",
+      "sourceRow": 54,
+      "question": "A rectangular garden is 13 m long and 9 m wide. What is its area?",
+      "options": [
+        "234 m²",
+        "44 m²",
+        "117 m²",
+        "22 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-54",
+      "sourceRow": 55,
+      "question": "A rectangular board is 14 cm long and 11 cm wide. Find its perimeter.",
+      "options": [
+        "25 cm",
+        "154 cm",
+        "616 cm",
+        "50 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-55",
+      "sourceRow": 56,
+      "question": "A rectangular garden is 15 m long and 4 m wide. What is its area?",
+      "options": [
+        "19 m²",
+        "60 m²",
+        "38 m²",
+        "120 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-56",
+      "sourceRow": 57,
+      "question": "A rectangular board is 16 cm long and 6 cm wide. Find its perimeter.",
+      "options": [
+        "44 cm",
+        "384 cm",
+        "22 cm",
+        "96 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-57",
+      "sourceRow": 58,
+      "question": "A rectangular garden is 17 m long and 8 m wide. What is its area?",
+      "options": [
+        "272 m²",
+        "136 m²",
+        "25 m²",
+        "50 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-58",
+      "sourceRow": 59,
+      "question": "A rectangular board is 5 cm long and 10 cm wide. Find its perimeter.",
+      "options": [
+        "30 cm",
+        "15 cm",
+        "50 cm",
+        "200 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-59",
+      "sourceRow": 60,
+      "question": "A rectangular garden is 6 m long and 3 m wide. What is its area?",
+      "options": [
+        "18 m²",
+        "36 m²",
+        "9 m²",
+        "18 m²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-60",
+      "sourceRow": 61,
+      "question": "A rectangular board is 7 cm long and 5 cm wide. Find its perimeter.",
+      "options": [
+        "12 cm",
+        "140 cm",
+        "35 cm",
+        "24 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-61",
+      "sourceRow": 62,
+      "question": "A rectangular garden is 8 m long and 7 m wide. What is its area?",
+      "options": [
+        "15 m²",
+        "56 m²",
+        "30 m²",
+        "112 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-62",
+      "sourceRow": 63,
+      "question": "A rectangular board is 9 cm long and 9 cm wide. Find its perimeter.",
+      "options": [
+        "18 cm",
+        "324 cm",
+        "36 cm",
+        "81 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-63",
+      "sourceRow": 64,
+      "question": "A rectangular garden is 10 m long and 11 m wide. What is its area?",
+      "options": [
+        "220 m²",
+        "110 m²",
+        "21 m²",
+        "42 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-64",
+      "sourceRow": 65,
+      "question": "A rectangular board is 11 cm long and 4 cm wide. Find its perimeter.",
+      "options": [
+        "30 cm",
+        "15 cm",
+        "44 cm",
+        "176 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-65",
+      "sourceRow": 66,
+      "question": "A rectangular garden is 12 m long and 6 m wide. What is its area?",
+      "options": [
+        "72 m²",
+        "18 m²",
+        "36 m²",
+        "144 m²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-66",
+      "sourceRow": 67,
+      "question": "A rectangular board is 13 cm long and 8 cm wide. Find its perimeter.",
+      "options": [
+        "104 cm",
+        "416 cm",
+        "42 cm",
+        "21 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-67",
+      "sourceRow": 68,
+      "question": "A rectangular garden is 14 m long and 10 m wide. What is its area?",
+      "options": [
+        "280 m²",
+        "48 m²",
+        "140 m²",
+        "24 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-68",
+      "sourceRow": 69,
+      "question": "A rectangular board is 15 cm long and 3 cm wide. Find its perimeter.",
+      "options": [
+        "180 cm",
+        "45 cm",
+        "18 cm",
+        "36 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-69",
+      "sourceRow": 70,
+      "question": "A rectangular garden is 16 m long and 5 m wide. What is its area?",
+      "options": [
+        "160 m²",
+        "80 m²",
+        "21 m²",
+        "42 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-70",
+      "sourceRow": 71,
+      "question": "A rectangular board is 17 cm long and 7 cm wide. Find its perimeter.",
+      "options": [
+        "476 cm",
+        "119 cm",
+        "24 cm",
+        "48 cm"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-71",
+      "sourceRow": 72,
+      "question": "A rectangular garden is 5 m long and 9 m wide. What is its area?",
+      "options": [
+        "28 m²",
+        "14 m²",
+        "90 m²",
+        "45 m²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-72",
+      "sourceRow": 73,
+      "question": "A rectangular board is 6 cm long and 11 cm wide. Find its perimeter.",
+      "options": [
+        "264 cm",
+        "34 cm",
+        "66 cm",
+        "17 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-73",
+      "sourceRow": 74,
+      "question": "A rectangular floor is 8 m long and 6 m wide. Find its area.",
+      "options": [
+        "14 m²",
+        "28 m²",
+        "48 m²",
+        "96 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-74",
+      "sourceRow": 75,
+      "question": "A rectangular photo frame is 9 cm long and 9 cm wide. Find its perimeter.",
+      "options": [
+        "324 cm",
+        "36 cm",
+        "18 cm",
+        "81 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-75",
+      "sourceRow": 76,
+      "question": "A rectangular floor is 10 m long and 12 m wide. Find its area.",
+      "options": [
+        "240 m²",
+        "22 m²",
+        "120 m²",
+        "44 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-76",
+      "sourceRow": 77,
+      "question": "A rectangular photo frame is 11 cm long and 5 cm wide. Find its perimeter.",
+      "options": [
+        "220 cm",
+        "55 cm",
+        "32 cm",
+        "16 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-77",
+      "sourceRow": 78,
+      "question": "A rectangular floor is 12 m long and 8 m wide. Find its area.",
+      "options": [
+        "192 m²",
+        "20 m²",
+        "40 m²",
+        "96 m²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-78",
+      "sourceRow": 79,
+      "question": "A rectangular photo frame is 13 cm long and 11 cm wide. Find its perimeter.",
+      "options": [
+        "48 cm",
+        "24 cm",
+        "143 cm",
+        "572 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-79",
+      "sourceRow": 80,
+      "question": "A rectangular floor is 14 m long and 4 m wide. Find its area.",
+      "options": [
+        "18 m²",
+        "112 m²",
+        "36 m²",
+        "56 m²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-80",
+      "sourceRow": 81,
+      "question": "A rectangular photo frame is 15 cm long and 7 cm wide. Find its perimeter.",
+      "options": [
+        "44 cm",
+        "22 cm",
+        "420 cm",
+        "105 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-81",
+      "sourceRow": 82,
+      "question": "A rectangular floor is 16 m long and 10 m wide. Find its area.",
+      "options": [
+        "26 m²",
+        "52 m²",
+        "160 m²",
+        "320 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-82",
+      "sourceRow": 83,
+      "question": "A rectangular photo frame is 17 cm long and 3 cm wide. Find its perimeter.",
+      "options": [
+        "20 cm",
+        "51 cm",
+        "40 cm",
+        "204 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-83",
+      "sourceRow": 84,
+      "question": "A rectangular floor is 18 m long and 6 m wide. Find its area.",
+      "options": [
+        "24 m²",
+        "108 m²",
+        "216 m²",
+        "48 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-84",
+      "sourceRow": 85,
+      "question": "A rectangular photo frame is 19 cm long and 9 cm wide. Find its perimeter.",
+      "options": [
+        "56 cm",
+        "28 cm",
+        "684 cm",
+        "171 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-85",
+      "sourceRow": 86,
+      "question": "A rectangular floor is 20 m long and 12 m wide. Find its area.",
+      "options": [
+        "240 m²",
+        "64 m²",
+        "32 m²",
+        "480 m²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-86",
+      "sourceRow": 87,
+      "question": "A rectangular photo frame is 21 cm long and 5 cm wide. Find its perimeter.",
+      "options": [
+        "26 cm",
+        "52 cm",
+        "420 cm",
+        "105 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-87",
+      "sourceRow": 88,
+      "question": "A rectangular floor is 7 m long and 8 m wide. Find its area.",
+      "options": [
+        "112 m²",
+        "15 m²",
+        "30 m²",
+        "56 m²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-88",
+      "sourceRow": 89,
+      "question": "A rectangular photo frame is 8 cm long and 11 cm wide. Find its perimeter.",
+      "options": [
+        "88 cm",
+        "19 cm",
+        "38 cm",
+        "352 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-89",
+      "sourceRow": 90,
+      "question": "A rectangular floor is 9 m long and 4 m wide. Find its area.",
+      "options": [
+        "36 m²",
+        "72 m²",
+        "26 m²",
+        "13 m²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-90",
+      "sourceRow": 91,
+      "question": "A rectangular photo frame is 10 cm long and 7 cm wide. Find its perimeter.",
+      "options": [
+        "17 cm",
+        "34 cm",
+        "280 cm",
+        "70 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-91",
+      "sourceRow": 92,
+      "question": "A rectangular floor is 11 m long and 10 m wide. Find its area.",
+      "options": [
+        "21 m²",
+        "110 m²",
+        "42 m²",
+        "220 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-92",
+      "sourceRow": 93,
+      "question": "A rectangular photo frame is 12 cm long and 3 cm wide. Find its perimeter.",
+      "options": [
+        "15 cm",
+        "144 cm",
+        "30 cm",
+        "36 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-93",
+      "sourceRow": 94,
+      "question": "A rectangular floor is 13 m long and 6 m wide. Find its area.",
+      "options": [
+        "19 m²",
+        "156 m²",
+        "78 m²",
+        "38 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-94",
+      "sourceRow": 95,
+      "question": "A rectangular photo frame is 14 cm long and 9 cm wide. Find its perimeter.",
+      "options": [
+        "23 cm",
+        "126 cm",
+        "46 cm",
+        "504 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-95",
+      "sourceRow": 96,
+      "question": "A rectangular floor is 15 m long and 12 m wide. Find its area.",
+      "options": [
+        "27 m²",
+        "180 m²",
+        "54 m²",
+        "360 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-96",
+      "sourceRow": 97,
+      "question": "A rectangular photo frame is 16 cm long and 5 cm wide. Find its perimeter.",
+      "options": [
+        "42 cm",
+        "21 cm",
+        "320 cm",
+        "80 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-97",
+      "sourceRow": 98,
+      "question": "A rectangular floor is 17 m long and 8 m wide. Find its area.",
+      "options": [
+        "25 m²",
+        "50 m²",
+        "272 m²",
+        "136 m²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-98",
+      "sourceRow": 99,
+      "question": "A rectangular photo frame is 18 cm long and 11 cm wide. Find its perimeter.",
+      "options": [
+        "58 cm",
+        "29 cm",
+        "198 cm",
+        "792 cm"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-99",
+      "sourceRow": 100,
+      "question": "A rectangular floor is 19 m long and 4 m wide. Find its area.",
+      "options": [
+        "46 m²",
+        "76 m²",
+        "152 m²",
+        "23 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-100",
+      "sourceRow": 101,
+      "question": "A rectangular photo frame is 20 cm long and 7 cm wide. Find its perimeter.",
+      "options": [
+        "27 cm",
+        "54 cm",
+        "560 cm",
+        "140 cm"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-101",
+      "sourceRow": 102,
+      "question": "A rectangular floor is 21 m long and 10 m wide. Find its area.",
+      "options": [
+        "420 m²",
+        "31 m²",
+        "210 m²",
+        "62 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-perimeter-and-area-102",
+      "sourceRow": 103,
+      "question": "A rectangular photo frame is 7 cm long and 3 cm wide. Find its perimeter.",
+      "options": [
+        "21 cm",
+        "10 cm",
+        "20 cm",
+        "84 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "perimeter and area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

@@ -1,0 +1,3320 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:07.445Z",
+  "classification": {
+    "class": "Class 7",
+    "subject": "Mathematics",
+    "topic": "Symmetry"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 7/Mathematics/Symmetry/Symmetry.xlsx",
+    "sheet": "Symmetry"
+  },
+  "questionType": "MCQ",
+  "questionCount": 127,
+  "questions": [
+    {
+      "id": "ncert-class-7-mathematics-symmetry-1",
+      "sourceRow": 2,
+      "question": "A square has how many lines of symmetry?",
+      "options": [
+        "8",
+        "4",
+        "2",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4. A square has two diagonals and two lines through opposite side midpoints.",
+        "correct": "Correct! A square has two diagonals and two lines through opposite side midpoints."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-2",
+      "sourceRow": 3,
+      "question": "A rectangle that is not a square has how many lines of symmetry?",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 2. Its horizontal and vertical midlines are lines of symmetry.",
+        "correct": "Correct! Its horizontal and vertical midlines are lines of symmetry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-3",
+      "sourceRow": 4,
+      "question": "How many lines of symmetry does an equilateral triangle have?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3. Each vertex-to-opposite-side midpoint line is a symmetry axis.",
+        "correct": "Correct! Each vertex-to-opposite-side midpoint line is a symmetry axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-4",
+      "sourceRow": 5,
+      "question": "A circle has how many lines of symmetry?",
+      "options": [
+        "1",
+        "2",
+        "Infinitely many",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Infinitely many. Every diameter is a line of symmetry.",
+        "correct": "Correct! Every diameter is a line of symmetry."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-5",
+      "sourceRow": 6,
+      "question": "Which capital letter has vertical line symmetry in standard block lettering?",
+      "options": [
+        "R",
+        "G",
+        "F",
+        "A"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is A. The standard block letter A is symmetric about a vertical axis.",
+        "correct": "Correct! The standard block letter A is symmetric about a vertical axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Symmetry in letters"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-6",
+      "sourceRow": 7,
+      "question": "Which shape has rotational symmetry of order 4?",
+      "options": [
+        "Square",
+        "Equilateral triangle",
+        "Isosceles triangle",
+        "Non-square rectangle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Square. A square matches itself four times in a full 360° turn.",
+        "correct": "Correct! A square matches itself four times in a full 360° turn."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-7",
+      "sourceRow": 8,
+      "question": "What is the order of rotational symmetry of an equilateral triangle?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3. It matches itself every 120°.",
+        "correct": "Correct! It matches itself every 120°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-8",
+      "sourceRow": 9,
+      "question": "What is the smallest angle of rotation that maps a square onto itself?",
+      "options": [
+        "45°",
+        "360°",
+        "90°",
+        "180°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 90°. A square maps onto itself after a quarter-turn.",
+        "correct": "Correct! A square maps onto itself after a quarter-turn."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-9",
+      "sourceRow": 10,
+      "question": "Which quadrilateral generally has exactly one line of symmetry?",
+      "options": [
+        "Parallelogram",
+        "General trapezium",
+        "Kite",
+        "Non-square rectangle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Kite. A typical kite has one symmetry axis through its unequal vertices.",
+        "correct": "Correct! A typical kite has one symmetry axis through its unequal vertices."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-10",
+      "sourceRow": 11,
+      "question": "A regular hexagon has how many lines of symmetry?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6. A regular hexagon has six symmetry axes.",
+        "correct": "Correct! A regular hexagon has six symmetry axes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Remembering",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-11",
+      "sourceRow": 12,
+      "question": "A figure has rotational symmetry of order 2. What is its smallest angle of rotation?",
+      "options": [
+        "180°",
+        "360°",
+        "120°",
+        "90°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 180°. 360° ÷ 2 = 180°.",
+        "correct": "Correct! 360° ÷ 2 = 180°."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-12",
+      "sourceRow": 13,
+      "question": "Which shape has no line of symmetry in its general form?",
+      "options": [
+        "Scalene triangle",
+        "Square",
+        "Equilateral triangle",
+        "Circle"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is Scalene triangle. A scalene triangle has no equal sides or matching reflection axis.",
+        "correct": "Correct! A scalene triangle has no equal sides or matching reflection axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question; developed for this project using standard Class 7 mathematics concepts.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Original draft item; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-13",
+      "sourceRow": 14,
+      "question": "How many lines of symmetry does a regular 3-sided polygon have?",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 3. A regular 3-sided polygon has 3 lines of symmetry.",
+        "correct": "Correct! A regular 3-sided polygon has 3 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-14",
+      "sourceRow": 15,
+      "question": "How many lines of symmetry does a regular 4-sided polygon have?",
+      "options": [
+        "3",
+        "8",
+        "4",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 4. A regular 4-sided polygon has 4 lines of symmetry.",
+        "correct": "Correct! A regular 4-sided polygon has 4 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-15",
+      "sourceRow": 16,
+      "question": "How many lines of symmetry does a regular 5-sided polygon have?",
+      "options": [
+        "10",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 5. A regular 5-sided polygon has 5 lines of symmetry.",
+        "correct": "Correct! A regular 5-sided polygon has 5 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-16",
+      "sourceRow": 17,
+      "question": "How many lines of symmetry does a regular 6-sided polygon have?",
+      "options": [
+        "7",
+        "12",
+        "6",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 6. A regular 6-sided polygon has 6 lines of symmetry.",
+        "correct": "Correct! A regular 6-sided polygon has 6 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-17",
+      "sourceRow": 18,
+      "question": "How many lines of symmetry does a regular 7-sided polygon have?",
+      "options": [
+        "8",
+        "14",
+        "6",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 7. A regular 7-sided polygon has 7 lines of symmetry.",
+        "correct": "Correct! A regular 7-sided polygon has 7 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-18",
+      "sourceRow": 19,
+      "question": "How many lines of symmetry does a regular 8-sided polygon have?",
+      "options": [
+        "7",
+        "16",
+        "8",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 8. A regular 8-sided polygon has 8 lines of symmetry.",
+        "correct": "Correct! A regular 8-sided polygon has 8 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-19",
+      "sourceRow": 20,
+      "question": "How many lines of symmetry does a regular 9-sided polygon have?",
+      "options": [
+        "9",
+        "10",
+        "18",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 9. A regular 9-sided polygon has 9 lines of symmetry.",
+        "correct": "Correct! A regular 9-sided polygon has 9 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-20",
+      "sourceRow": 21,
+      "question": "How many lines of symmetry does a regular 10-sided polygon have?",
+      "options": [
+        "10",
+        "20",
+        "11",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 10. A regular 10-sided polygon has 10 lines of symmetry.",
+        "correct": "Correct! A regular 10-sided polygon has 10 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-21",
+      "sourceRow": 22,
+      "question": "How many lines of symmetry does a regular 11-sided polygon have?",
+      "options": [
+        "12",
+        "22",
+        "11",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 11. A regular 11-sided polygon has 11 lines of symmetry.",
+        "correct": "Correct! A regular 11-sided polygon has 11 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-22",
+      "sourceRow": 23,
+      "question": "How many lines of symmetry does a regular 12-sided polygon have?",
+      "options": [
+        "24",
+        "13",
+        "11",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 12. A regular 12-sided polygon has 12 lines of symmetry.",
+        "correct": "Correct! A regular 12-sided polygon has 12 lines of symmetry."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Lines of symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Understanding",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-23",
+      "sourceRow": 24,
+      "question": "What is the smallest angle of rotation for a regular 3-sided polygon?",
+      "options": [
+        "240°",
+        "120°",
+        "180°",
+        "60°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 120°. The smallest rotation is 360° divided by 3.",
+        "correct": "Correct! The smallest rotation is 360° divided by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-24",
+      "sourceRow": 25,
+      "question": "What is the smallest angle of rotation for a regular 4-sided polygon?",
+      "options": [
+        "45°",
+        "180°",
+        "Choice 1",
+        "90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 90°. The smallest rotation is 360° divided by 4.",
+        "correct": "Correct! The smallest rotation is 360° divided by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-25",
+      "sourceRow": 26,
+      "question": "What is the smallest angle of rotation for a regular 5-sided polygon?",
+      "options": [
+        "72°",
+        "180°",
+        "144°",
+        "36°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 72°. The smallest rotation is 360° divided by 5.",
+        "correct": "Correct! The smallest rotation is 360° divided by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-26",
+      "sourceRow": 27,
+      "question": "What is the smallest angle of rotation for a regular 6-sided polygon?",
+      "options": [
+        "60°",
+        "180°",
+        "120°",
+        "30°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 60°. The smallest rotation is 360° divided by 6.",
+        "correct": "Correct! The smallest rotation is 360° divided by 6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-27",
+      "sourceRow": 28,
+      "question": "What is the smallest angle of rotation for a regular 7-sided polygon?",
+      "options": [
+        "25.7143°",
+        "102.857°",
+        "180°",
+        "51.4286°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 51.4286°. The smallest rotation is 360° divided by 7.",
+        "correct": "Correct! The smallest rotation is 360° divided by 7."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-28",
+      "sourceRow": 29,
+      "question": "What is the smallest angle of rotation for a regular 8-sided polygon?",
+      "options": [
+        "45°",
+        "90°",
+        "22.5°",
+        "180°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 45°. The smallest rotation is 360° divided by 8.",
+        "correct": "Correct! The smallest rotation is 360° divided by 8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-29",
+      "sourceRow": 30,
+      "question": "What is the smallest angle of rotation for a regular 9-sided polygon?",
+      "options": [
+        "80°",
+        "40°",
+        "20°",
+        "180°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 40°. The smallest rotation is 360° divided by 9.",
+        "correct": "Correct! The smallest rotation is 360° divided by 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-30",
+      "sourceRow": 31,
+      "question": "What is the smallest angle of rotation for a regular 10-sided polygon?",
+      "options": [
+        "72°",
+        "36°",
+        "18°",
+        "180°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 36°. The smallest rotation is 360° divided by 10.",
+        "correct": "Correct! The smallest rotation is 360° divided by 10."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-31",
+      "sourceRow": 32,
+      "question": "What is the smallest angle of rotation for a regular 11-sided polygon?",
+      "options": [
+        "180°",
+        "65.4545°",
+        "32.7273°",
+        "16.3636°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 32.7273°. The smallest rotation is 360° divided by 11.",
+        "correct": "Correct! The smallest rotation is 360° divided by 11."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-32",
+      "sourceRow": 33,
+      "question": "What is the smallest angle of rotation for a regular 12-sided polygon?",
+      "options": [
+        "60°",
+        "30°",
+        "180°",
+        "15°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Not quite. The correct answer is 30°. The smallest rotation is 360° divided by 12.",
+        "correct": "Correct! The smallest rotation is 360° divided by 12."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Rotational symmetry"
+      ],
+      "resource": "Original question developed for this project; not copied from a textbook.",
+      "bloomsTaxonomy": "Applying",
+      "smeComments": "Generated draft; SME review required.",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-33",
+      "sourceRow": 34,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-34",
+      "sourceRow": 35,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-35",
+      "sourceRow": 36,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-36",
+      "sourceRow": 37,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-37",
+      "sourceRow": 38,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-38",
+      "sourceRow": 39,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-39",
+      "sourceRow": 40,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-40",
+      "sourceRow": 41,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-41",
+      "sourceRow": 42,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-42",
+      "sourceRow": 43,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-43",
+      "sourceRow": 44,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-44",
+      "sourceRow": 45,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-45",
+      "sourceRow": 46,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-46",
+      "sourceRow": 47,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-47",
+      "sourceRow": 48,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-48",
+      "sourceRow": 49,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-49",
+      "sourceRow": 50,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-50",
+      "sourceRow": 51,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-51",
+      "sourceRow": 52,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-52",
+      "sourceRow": 53,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-53",
+      "sourceRow": 54,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-54",
+      "sourceRow": 55,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-55",
+      "sourceRow": 56,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-56",
+      "sourceRow": 57,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-57",
+      "sourceRow": 58,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-58",
+      "sourceRow": 59,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-59",
+      "sourceRow": 60,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-60",
+      "sourceRow": 61,
+      "question": "How many lines of symmetry does a square have?",
+      "options": [
+        "4",
+        "1",
+        "5",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-61",
+      "sourceRow": 62,
+      "question": "How many lines of symmetry does a non-square rectangle have?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-62",
+      "sourceRow": 63,
+      "question": "How many lines of symmetry does a regular pentagon have?",
+      "options": [
+        "6",
+        "4",
+        "1",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant mathematical rule and recalculate carefully.",
+        "correct": "Correct. The answer follows from the mathematical rule used in this question."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-63",
+      "sourceRow": 64,
+      "question": "How many lines of symmetry does a regular hexagon have?",
+      "options": [
+        "8",
+        "4",
+        "3",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-64",
+      "sourceRow": 65,
+      "question": "How many lines of symmetry does a circle have?",
+      "options": [
+        "4",
+        "2",
+        "Infinitely many",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-65",
+      "sourceRow": 66,
+      "question": "How many lines of symmetry does an isosceles triangle (not equilateral) have?",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-66",
+      "sourceRow": 67,
+      "question": "How many lines of symmetry does a regular octagon have?",
+      "options": [
+        "8",
+        "4",
+        "10",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the operation and the relevant mathematical property.",
+        "correct": "Correct. Apply the stated mathematical property to obtain the answer."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-67",
+      "sourceRow": 68,
+      "question": "A regular polygon has 6 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-68",
+      "sourceRow": 69,
+      "question": "A shape is a regular 8-gon. How many reflection axes does it have?",
+      "options": [
+        "8",
+        "1",
+        "9",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-69",
+      "sourceRow": 70,
+      "question": "A regular 6-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "7",
+        "6",
+        "5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-70",
+      "sourceRow": 71,
+      "question": "A regular polygon has 9 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "2",
+        "9",
+        "8",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-71",
+      "sourceRow": 72,
+      "question": "A shape is a regular 11-gon. How many reflection axes does it have?",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-72",
+      "sourceRow": 73,
+      "question": "A regular 9-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "10",
+        "9",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-73",
+      "sourceRow": 74,
+      "question": "A regular polygon has 12 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-74",
+      "sourceRow": 75,
+      "question": "A shape is a regular 14-gon. How many reflection axes does it have?",
+      "options": [
+        "1",
+        "14",
+        "15",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-75",
+      "sourceRow": 76,
+      "question": "A regular 12-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "11",
+        "13",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-76",
+      "sourceRow": 77,
+      "question": "A regular polygon has 5 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-77",
+      "sourceRow": 78,
+      "question": "A shape is a regular 7-gon. How many reflection axes does it have?",
+      "options": [
+        "6",
+        "1",
+        "7",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-78",
+      "sourceRow": 79,
+      "question": "A regular 5-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "5",
+        "4",
+        "6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-79",
+      "sourceRow": 80,
+      "question": "A regular polygon has 8 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "6",
+        "8",
+        "2",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-80",
+      "sourceRow": 81,
+      "question": "A shape is a regular 10-gon. How many reflection axes does it have?",
+      "options": [
+        "1",
+        "11",
+        "10",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-81",
+      "sourceRow": 82,
+      "question": "A regular 8-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "9",
+        "8",
+        "7"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-82",
+      "sourceRow": 83,
+      "question": "A regular polygon has 11 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-83",
+      "sourceRow": 84,
+      "question": "A shape is a regular 13-gon. How many reflection axes does it have?",
+      "options": [
+        "13",
+        "1",
+        "14",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-84",
+      "sourceRow": 85,
+      "question": "A regular 11-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "11",
+        "2",
+        "10",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-85",
+      "sourceRow": 86,
+      "question": "A regular polygon has 14 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "14",
+        "2",
+        "13",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-86",
+      "sourceRow": 87,
+      "question": "A shape is a regular 6-gon. How many reflection axes does it have?",
+      "options": [
+        "5",
+        "7",
+        "1",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-87",
+      "sourceRow": 88,
+      "question": "A regular 4-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-88",
+      "sourceRow": 89,
+      "question": "A regular polygon has 7 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-89",
+      "sourceRow": 90,
+      "question": "A shape is a regular 9-gon. How many reflection axes does it have?",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-90",
+      "sourceRow": 91,
+      "question": "A regular 7-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-91",
+      "sourceRow": 92,
+      "question": "A regular polygon has 10 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "8",
+        "9",
+        "2",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-92",
+      "sourceRow": 93,
+      "question": "A shape is a regular 12-gon. How many reflection axes does it have?",
+      "options": [
+        "13",
+        "12",
+        "11",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-93",
+      "sourceRow": 94,
+      "question": "A regular 10-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "10",
+        "9",
+        "2",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-94",
+      "sourceRow": 95,
+      "question": "A regular polygon has 13 sides. How many lines of symmetry pass through its centre?",
+      "options": [
+        "11",
+        "2",
+        "13",
+        "12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-95",
+      "sourceRow": 96,
+      "question": "A shape is a regular 15-gon. How many reflection axes does it have?",
+      "options": [
+        "14",
+        "16",
+        "1",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-96",
+      "sourceRow": 97,
+      "question": "A regular 3-sided polygon is drawn. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the relevant definition or construction property and check each step.",
+        "correct": "Correct. The answer follows from the stated geometric or mathematical property."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-97",
+      "sourceRow": 98,
+      "question": "A regular 4-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-98",
+      "sourceRow": 99,
+      "question": "A regular polygon has 5 sides. How many lines of symmetry does it have?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-99",
+      "sourceRow": 100,
+      "question": "A regular 6-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "5",
+        "7",
+        "1",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-100",
+      "sourceRow": 101,
+      "question": "A regular polygon has 7 sides. How many lines of symmetry does it have?",
+      "options": [
+        "6",
+        "8",
+        "2",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-101",
+      "sourceRow": 102,
+      "question": "A regular 8-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "1",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-102",
+      "sourceRow": 103,
+      "question": "A regular polygon has 9 sides. How many lines of symmetry does it have?",
+      "options": [
+        "9",
+        "2",
+        "10",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-103",
+      "sourceRow": 104,
+      "question": "A regular 10-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-104",
+      "sourceRow": 105,
+      "question": "A regular polygon has 11 sides. How many lines of symmetry does it have?",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-105",
+      "sourceRow": 106,
+      "question": "A regular 12-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "11",
+        "12",
+        "1",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-106",
+      "sourceRow": 107,
+      "question": "A regular polygon has 13 sides. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "13",
+        "12",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-107",
+      "sourceRow": 108,
+      "question": "A regular 14-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-108",
+      "sourceRow": 109,
+      "question": "A regular polygon has 15 sides. How many lines of symmetry does it have?",
+      "options": [
+        "14",
+        "16",
+        "15",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-109",
+      "sourceRow": 110,
+      "question": "A regular 16-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "17",
+        "16",
+        "15",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-110",
+      "sourceRow": 111,
+      "question": "A regular polygon has 17 sides. How many lines of symmetry does it have?",
+      "options": [
+        "17",
+        "16",
+        "18",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-111",
+      "sourceRow": 112,
+      "question": "A regular 18-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "18",
+        "19",
+        "17",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-112",
+      "sourceRow": 113,
+      "question": "A regular polygon has 19 sides. How many lines of symmetry does it have?",
+      "options": [
+        "18",
+        "19",
+        "2",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-113",
+      "sourceRow": 114,
+      "question": "A regular 20-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "20",
+        "21",
+        "1",
+        "19"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-114",
+      "sourceRow": 115,
+      "question": "A regular polygon has 21 sides. How many lines of symmetry does it have?",
+      "options": [
+        "22",
+        "21",
+        "2",
+        "20"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-115",
+      "sourceRow": 116,
+      "question": "A regular 22-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "21",
+        "22",
+        "1",
+        "23"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-116",
+      "sourceRow": 117,
+      "question": "A regular polygon has 23 sides. How many lines of symmetry does it have?",
+      "options": [
+        "23",
+        "2",
+        "22",
+        "24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-117",
+      "sourceRow": 118,
+      "question": "A regular 24-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "23",
+        "25",
+        "1",
+        "24"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-118",
+      "sourceRow": 119,
+      "question": "A regular polygon has 25 sides. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "25",
+        "24",
+        "26"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-119",
+      "sourceRow": 120,
+      "question": "A regular 26-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "1",
+        "26",
+        "27",
+        "25"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-120",
+      "sourceRow": 121,
+      "question": "A regular polygon has 27 sides. How many lines of symmetry does it have?",
+      "options": [
+        "27",
+        "28",
+        "2",
+        "26"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-121",
+      "sourceRow": 122,
+      "question": "A regular 28-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "1",
+        "27",
+        "28",
+        "29"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-122",
+      "sourceRow": 123,
+      "question": "A regular polygon has 29 sides. How many lines of symmetry does it have?",
+      "options": [
+        "29",
+        "2",
+        "30",
+        "28"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-123",
+      "sourceRow": 124,
+      "question": "A regular 30-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "29",
+        "30",
+        "1",
+        "31"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-124",
+      "sourceRow": 125,
+      "question": "A regular polygon has 31 sides. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "31",
+        "30",
+        "32"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-125",
+      "sourceRow": 126,
+      "question": "A regular 32-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "31",
+        "32",
+        "33",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-126",
+      "sourceRow": 127,
+      "question": "A regular polygon has 33 sides. How many lines of symmetry does it have?",
+      "options": [
+        "32",
+        "34",
+        "33",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-7-mathematics-symmetry-127",
+      "sourceRow": 128,
+      "question": "A regular 34-gon is folded along each of its symmetry axes. How many distinct axes are possible?",
+      "options": [
+        "35",
+        "34",
+        "33",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Review the construction or geometric property and verify each step.",
+        "correct": "Correct. The stated property gives this result."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "lines of symmetry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

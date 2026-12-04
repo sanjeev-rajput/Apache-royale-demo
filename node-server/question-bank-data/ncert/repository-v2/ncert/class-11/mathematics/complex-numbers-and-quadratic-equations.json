@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.517Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Mathematics",
+    "topic": "Complex Numbers and Quadratic Equations"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Mathematics/Complex Numbers and Quadratic Equations/Complex Numbers and Quadratic Equations.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-1",
+      "sourceRow": 2,
+      "question": "What is i²?",
+      "options": [
+        "−1",
+        "0",
+        "1",
+        "i"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The imaginary unit i is defined by i²=−1.",
+        "correct": "The imaginary unit i is defined by i²=−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. What is i²?",
+      "options": [
+        "1",
+        "0",
+        "−1",
+        "i"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The imaginary unit i is defined by i²=−1.",
+        "correct": "The imaginary unit i is defined by i²=−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-3",
+      "sourceRow": 4,
+      "question": "Which statement is mathematically correct? What is i²?",
+      "options": [
+        "−1",
+        "i",
+        "1",
+        "0"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The imaginary unit i is defined by i²=−1.",
+        "correct": "The imaginary unit i is defined by i²=−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. What is i²?",
+      "options": [
+        "1",
+        "0",
+        "i",
+        "−1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The imaginary unit i is defined by i²=−1.",
+        "correct": "The imaginary unit i is defined by i²=−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. What is i²?",
+      "options": [
+        "−1",
+        "i",
+        "0",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The imaginary unit i is defined by i²=−1.",
+        "correct": "The imaginary unit i is defined by i²=−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? What is i²?",
+      "options": [
+        "0",
+        "−1",
+        "i",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The imaginary unit i is defined by i²=−1.",
+        "correct": "The imaginary unit i is defined by i²=−1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-7",
+      "sourceRow": 8,
+      "question": "Simplify (3+2i)+(1−5i).",
+      "options": [
+        "2−3i",
+        "4+7i",
+        "3−5i",
+        "4−3i"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Add real and imaginary parts separately.",
+        "correct": "Add real and imaginary parts separately."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. Simplify (3+2i)+(1−5i).",
+      "options": [
+        "2−3i",
+        "4+7i",
+        "3−5i",
+        "4−3i"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Add real and imaginary parts separately.",
+        "correct": "Add real and imaginary parts separately."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-9",
+      "sourceRow": 10,
+      "question": "Which statement is mathematically correct? Simplify (3+2i)+(1−5i).",
+      "options": [
+        "2−3i",
+        "4−3i",
+        "4+7i",
+        "3−5i"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Add real and imaginary parts separately.",
+        "correct": "Add real and imaginary parts separately."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. Simplify (3+2i)+(1−5i).",
+      "options": [
+        "3−5i",
+        "4+7i",
+        "2−3i",
+        "4−3i"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Add real and imaginary parts separately.",
+        "correct": "Add real and imaginary parts separately."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. Simplify (3+2i)+(1−5i).",
+      "options": [
+        "4−3i",
+        "2−3i",
+        "3−5i",
+        "4+7i"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Add real and imaginary parts separately.",
+        "correct": "Add real and imaginary parts separately."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? Simplify (3+2i)+(1−5i).",
+      "options": [
+        "4+7i",
+        "2−3i",
+        "4−3i",
+        "3−5i"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Add real and imaginary parts separately.",
+        "correct": "Add real and imaginary parts separately."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-13",
+      "sourceRow": 14,
+      "question": "What is the conjugate of 4−7i?",
+      "options": [
+        "−4−7i",
+        "4+7i",
+        "7+4i",
+        "−4+7i"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The conjugate changes the sign of the imaginary part.",
+        "correct": "The conjugate changes the sign of the imaginary part."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. What is the conjugate of 4−7i?",
+      "options": [
+        "−4+7i",
+        "4+7i",
+        "7+4i",
+        "−4−7i"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The conjugate changes the sign of the imaginary part.",
+        "correct": "The conjugate changes the sign of the imaginary part."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-15",
+      "sourceRow": 16,
+      "question": "Which statement is mathematically correct? What is the conjugate of 4−7i?",
+      "options": [
+        "7+4i",
+        "−4+7i",
+        "−4−7i",
+        "4+7i"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The conjugate changes the sign of the imaginary part.",
+        "correct": "The conjugate changes the sign of the imaginary part."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. What is the conjugate of 4−7i?",
+      "options": [
+        "4+7i",
+        "−4+7i",
+        "7+4i",
+        "−4−7i"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The conjugate changes the sign of the imaginary part.",
+        "correct": "The conjugate changes the sign of the imaginary part."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. What is the conjugate of 4−7i?",
+      "options": [
+        "−4+7i",
+        "4+7i",
+        "7+4i",
+        "−4−7i"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The conjugate changes the sign of the imaginary part.",
+        "correct": "The conjugate changes the sign of the imaginary part."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? What is the conjugate of 4−7i?",
+      "options": [
+        "4+7i",
+        "−4+7i",
+        "−4−7i",
+        "7+4i"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The conjugate changes the sign of the imaginary part.",
+        "correct": "The conjugate changes the sign of the imaginary part."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-19",
+      "sourceRow": 20,
+      "question": "Find the modulus of 3+4i.",
+      "options": [
+        "25",
+        "1",
+        "7",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "|3+4i|=√(3²+4²)=5.",
+        "correct": "|3+4i|=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. Find the modulus of 3+4i.",
+      "options": [
+        "5",
+        "25",
+        "1",
+        "7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "|3+4i|=√(3²+4²)=5.",
+        "correct": "|3+4i|=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-21",
+      "sourceRow": 22,
+      "question": "Which statement is mathematically correct? Find the modulus of 3+4i.",
+      "options": [
+        "1",
+        "7",
+        "5",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "|3+4i|=√(3²+4²)=5.",
+        "correct": "|3+4i|=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. Find the modulus of 3+4i.",
+      "options": [
+        "5",
+        "1",
+        "7",
+        "25"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "|3+4i|=√(3²+4²)=5.",
+        "correct": "|3+4i|=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. Find the modulus of 3+4i.",
+      "options": [
+        "7",
+        "1",
+        "25",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "|3+4i|=√(3²+4²)=5.",
+        "correct": "|3+4i|=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? Find the modulus of 3+4i.",
+      "options": [
+        "25",
+        "7",
+        "5",
+        "1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "|3+4i|=√(3²+4²)=5.",
+        "correct": "|3+4i|=√(3²+4²)=5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-25",
+      "sourceRow": 26,
+      "question": "What are the roots of x²+1=0?",
+      "options": [
+        "2i and −2i",
+        "i and −i",
+        "0 and 1",
+        "1 and −1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "x²=−1 gives x=±i.",
+        "correct": "x²=−1 gives x=±i."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. What are the roots of x²+1=0?",
+      "options": [
+        "2i and −2i",
+        "i and −i",
+        "1 and −1",
+        "0 and 1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "x²=−1 gives x=±i.",
+        "correct": "x²=−1 gives x=±i."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-27",
+      "sourceRow": 28,
+      "question": "Which statement is mathematically correct? What are the roots of x²+1=0?",
+      "options": [
+        "1 and −1",
+        "0 and 1",
+        "2i and −2i",
+        "i and −i"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "x²=−1 gives x=±i.",
+        "correct": "x²=−1 gives x=±i."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. What are the roots of x²+1=0?",
+      "options": [
+        "i and −i",
+        "0 and 1",
+        "2i and −2i",
+        "1 and −1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "x²=−1 gives x=±i.",
+        "correct": "x²=−1 gives x=±i."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. What are the roots of x²+1=0?",
+      "options": [
+        "1 and −1",
+        "i and −i",
+        "2i and −2i",
+        "0 and 1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "x²=−1 gives x=±i.",
+        "correct": "x²=−1 gives x=±i."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? What are the roots of x²+1=0?",
+      "options": [
+        "0 and 1",
+        "i and −i",
+        "1 and −1",
+        "2i and −2i"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "x²=−1 gives x=±i.",
+        "correct": "x²=−1 gives x=±i."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-31",
+      "sourceRow": 32,
+      "question": "For ax²+bx+c=0, the discriminant is…",
+      "options": [
+        "2a−b",
+        "b²−4ac",
+        "a²−4bc",
+        "b²+4ac"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The discriminant determines the nature of roots.",
+        "correct": "The discriminant determines the nature of roots."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. For ax²+bx+c=0, the discriminant is…",
+      "options": [
+        "2a−b",
+        "b²−4ac",
+        "a²−4bc",
+        "b²+4ac"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The discriminant determines the nature of roots.",
+        "correct": "The discriminant determines the nature of roots."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-33",
+      "sourceRow": 34,
+      "question": "Which statement is mathematically correct? For ax²+bx+c=0, the discriminant is…",
+      "options": [
+        "2a−b",
+        "b²+4ac",
+        "a²−4bc",
+        "b²−4ac"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The discriminant determines the nature of roots.",
+        "correct": "The discriminant determines the nature of roots."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. For ax²+bx+c=0, the discriminant is…",
+      "options": [
+        "2a−b",
+        "b²+4ac",
+        "b²−4ac",
+        "a²−4bc"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The discriminant determines the nature of roots.",
+        "correct": "The discriminant determines the nature of roots."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. For ax²+bx+c=0, the discriminant is…",
+      "options": [
+        "2a−b",
+        "b²+4ac",
+        "b²−4ac",
+        "a²−4bc"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The discriminant determines the nature of roots.",
+        "correct": "The discriminant determines the nature of roots."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? For ax²+bx+c=0, the discriminant is…",
+      "options": [
+        "2a−b",
+        "a²−4bc",
+        "b²−4ac",
+        "b²+4ac"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The discriminant determines the nature of roots.",
+        "correct": "The discriminant determines the nature of roots."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-37",
+      "sourceRow": 38,
+      "question": "If the discriminant is negative and coefficients are real, the roots are…",
+      "options": [
+        "both zero",
+        "two distinct real roots",
+        "equal real roots",
+        "non-real complex conjugates"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A negative discriminant gives a conjugate pair of non-real roots.",
+        "correct": "A negative discriminant gives a conjugate pair of non-real roots."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. If the discriminant is negative and coefficients are real, the roots are…",
+      "options": [
+        "two distinct real roots",
+        "equal real roots",
+        "non-real complex conjugates",
+        "both zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A negative discriminant gives a conjugate pair of non-real roots.",
+        "correct": "A negative discriminant gives a conjugate pair of non-real roots."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-39",
+      "sourceRow": 40,
+      "question": "Which statement is mathematically correct? If the discriminant is negative and coefficients are real, the roots are…",
+      "options": [
+        "equal real roots",
+        "two distinct real roots",
+        "both zero",
+        "non-real complex conjugates"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A negative discriminant gives a conjugate pair of non-real roots.",
+        "correct": "A negative discriminant gives a conjugate pair of non-real roots."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. If the discriminant is negative and coefficients are real, the roots are…",
+      "options": [
+        "two distinct real roots",
+        "non-real complex conjugates",
+        "equal real roots",
+        "both zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A negative discriminant gives a conjugate pair of non-real roots.",
+        "correct": "A negative discriminant gives a conjugate pair of non-real roots."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. If the discriminant is negative and coefficients are real, the roots are…",
+      "options": [
+        "equal real roots",
+        "non-real complex conjugates",
+        "two distinct real roots",
+        "both zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A negative discriminant gives a conjugate pair of non-real roots.",
+        "correct": "A negative discriminant gives a conjugate pair of non-real roots."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? If the discriminant is negative and coefficients are real, the roots are…",
+      "options": [
+        "non-real complex conjugates",
+        "both zero",
+        "two distinct real roots",
+        "equal real roots"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A negative discriminant gives a conjugate pair of non-real roots.",
+        "correct": "A negative discriminant gives a conjugate pair of non-real roots."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-43",
+      "sourceRow": 44,
+      "question": "What is (2+i)(2−i)?",
+      "options": [
+        "5",
+        "4+4i",
+        "5i",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The product of conjugates is 2²−i²=4−(−1)=5.",
+        "correct": "The product of conjugates is 2²−i²=4−(−1)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. What is (2+i)(2−i)?",
+      "options": [
+        "5",
+        "5i",
+        "4+4i",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The product of conjugates is 2²−i²=4−(−1)=5.",
+        "correct": "The product of conjugates is 2²−i²=4−(−1)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-45",
+      "sourceRow": 46,
+      "question": "Which statement is mathematically correct? What is (2+i)(2−i)?",
+      "options": [
+        "5",
+        "5i",
+        "3",
+        "4+4i"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The product of conjugates is 2²−i²=4−(−1)=5.",
+        "correct": "The product of conjugates is 2²−i²=4−(−1)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. What is (2+i)(2−i)?",
+      "options": [
+        "4+4i",
+        "3",
+        "5",
+        "5i"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The product of conjugates is 2²−i²=4−(−1)=5.",
+        "correct": "The product of conjugates is 2²−i²=4−(−1)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. What is (2+i)(2−i)?",
+      "options": [
+        "5",
+        "5i",
+        "3",
+        "4+4i"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The product of conjugates is 2²−i²=4−(−1)=5.",
+        "correct": "The product of conjugates is 2²−i²=4−(−1)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? What is (2+i)(2−i)?",
+      "options": [
+        "5",
+        "5i",
+        "3",
+        "4+4i"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The product of conjugates is 2²−i²=4−(−1)=5.",
+        "correct": "The product of conjugates is 2²−i²=4−(−1)=5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-49",
+      "sourceRow": 50,
+      "question": "If the roots of x²−5x+6=0 are α and β, what is α+β?",
+      "options": [
+        "−5",
+        "−6",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The sum of roots is −b/a = 5.",
+        "correct": "The sum of roots is −b/a = 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. If the roots of x²−5x+6=0 are α and β, what is α+β?",
+      "options": [
+        "5",
+        "−6",
+        "−5",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The sum of roots is −b/a = 5.",
+        "correct": "The sum of roots is −b/a = 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-51",
+      "sourceRow": 52,
+      "question": "Which statement is mathematically correct? If the roots of x²−5x+6=0 are α and β, what is α+β?",
+      "options": [
+        "6",
+        "−6",
+        "5",
+        "−5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The sum of roots is −b/a = 5.",
+        "correct": "The sum of roots is −b/a = 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. If the roots of x²−5x+6=0 are α and β, what is α+β?",
+      "options": [
+        "5",
+        "−5",
+        "6",
+        "−6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The sum of roots is −b/a = 5.",
+        "correct": "The sum of roots is −b/a = 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. If the roots of x²−5x+6=0 are α and β, what is α+β?",
+      "options": [
+        "−6",
+        "5",
+        "6",
+        "−5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum of roots is −b/a = 5.",
+        "correct": "The sum of roots is −b/a = 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? If the roots of x²−5x+6=0 are α and β, what is α+β?",
+      "options": [
+        "6",
+        "5",
+        "−5",
+        "−6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The sum of roots is −b/a = 5.",
+        "correct": "The sum of roots is −b/a = 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-55",
+      "sourceRow": 56,
+      "question": "What is the polar modulus of −1+i?",
+      "options": [
+        "√2",
+        "−√2",
+        "2",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The modulus is √((-1)²+1²)=√2.",
+        "correct": "The modulus is √((-1)²+1²)=√2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. What is the polar modulus of −1+i?",
+      "options": [
+        "√2",
+        "2",
+        "−√2",
+        "1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The modulus is √((-1)²+1²)=√2.",
+        "correct": "The modulus is √((-1)²+1²)=√2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-57",
+      "sourceRow": 58,
+      "question": "Which statement is mathematically correct? What is the polar modulus of −1+i?",
+      "options": [
+        "−√2",
+        "1",
+        "√2",
+        "2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The modulus is √((-1)²+1²)=√2.",
+        "correct": "The modulus is √((-1)²+1²)=√2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. What is the polar modulus of −1+i?",
+      "options": [
+        "√2",
+        "1",
+        "−√2",
+        "2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The modulus is √((-1)²+1²)=√2.",
+        "correct": "The modulus is √((-1)²+1²)=√2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. What is the polar modulus of −1+i?",
+      "options": [
+        "1",
+        "√2",
+        "2",
+        "−√2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The modulus is √((-1)²+1²)=√2.",
+        "correct": "The modulus is √((-1)²+1²)=√2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-mathematics-complex-numbers-and-quadratic-equations-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? What is the polar modulus of −1+i?",
+      "options": [
+        "−√2",
+        "2",
+        "1",
+        "√2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The modulus is √((-1)²+1²)=√2.",
+        "correct": "The modulus is √((-1)²+1²)=√2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Complex Numbers and Quadratic Equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

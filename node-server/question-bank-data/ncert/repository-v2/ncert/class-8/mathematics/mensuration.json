@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.601Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Mensuration"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Mensuration/Mensuration.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-mensuration-1",
+      "sourceRow": 2,
+      "question": "Find the area of a rectangle of length 12 cm and breadth 7 cm.",
+      "options": [
+        "19 cm²",
+        "38 cm²",
+        "84 cm²",
+        "96 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Area equals length multiplied by breadth.",
+        "correct": "12 × 7 = 84 cm²."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-2",
+      "sourceRow": 3,
+      "question": "Find the area of a trapezium with parallel sides 8 cm and 14 cm and height 5 cm.",
+      "options": [
+        "45 cm²",
+        "50 cm²",
+        "55 cm²",
+        "70 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Use half the sum of parallel sides multiplied by height.",
+        "correct": "(1/2)(8+14)×5 = 55 cm²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-3",
+      "sourceRow": 4,
+      "question": "A cube has edge 4 cm. What is its total surface area?",
+      "options": [
+        "16 cm²",
+        "64 cm²",
+        "96 cm²",
+        "128 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Total surface area is 6a².",
+        "correct": "6 × 4² = 96 cm²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-4",
+      "sourceRow": 5,
+      "question": "Find the volume of a cuboid measuring 5 cm × 4 cm × 3 cm.",
+      "options": [
+        "12 cm³",
+        "20 cm³",
+        "60 cm³",
+        "120 cm³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Multiply length, breadth and height.",
+        "correct": "5 × 4 × 3 = 60 cm³."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-5",
+      "sourceRow": 6,
+      "question": "The area of a square is 121 cm². Find its perimeter.",
+      "options": [
+        "22 cm",
+        "33 cm",
+        "44 cm",
+        "55 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the side by taking the square root of the area.",
+        "correct": "Side = 11 cm; perimeter = 44 cm."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area and perimeter"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-6",
+      "sourceRow": 7,
+      "question": "A cylindrical container is not required here; which unit is appropriate for the volume of a water tank?",
+      "options": [
+        "cm",
+        "cm²",
+        "cm³",
+        "cm/s"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Volume measures three-dimensional space.",
+        "correct": "A cubic unit such as cm³ is appropriate."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Units in mensuration"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-7",
+      "sourceRow": 8,
+      "question": "Find the area of a rhombus whose diagonals are 10 cm and 16 cm.",
+      "options": [
+        "60 cm²",
+        "70 cm²",
+        "80 cm²",
+        "160 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Area equals half the product of the diagonals.",
+        "correct": "(1/2) × 10 × 16 = 80 cm²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-8",
+      "sourceRow": 9,
+      "question": "A floor is 8 m long and 6 m wide. How many 1 m² tiles are needed to cover it?",
+      "options": [
+        "14",
+        "28",
+        "48",
+        "56"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Find the floor area in square metres.",
+        "correct": "8 × 6 = 48 tiles."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area in practical contexts"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-9",
+      "sourceRow": 10,
+      "question": "The side of a cube is tripled. By what factor does its total surface area increase?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "27"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Surface area depends on the square of the side length.",
+        "correct": "3² = 9 times."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Scaling surface area"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-10",
+      "sourceRow": 11,
+      "question": "A cuboid has volume 240 cm³, length 10 cm and breadth 6 cm. Find its height.",
+      "options": [
+        "2 cm",
+        "3 cm",
+        "4 cm",
+        "5 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Height = volume divided by length × breadth.",
+        "correct": "240/(10×6) = 4 cm."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Finding a dimension from volume"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-11",
+      "sourceRow": 12,
+      "question": "A rectangular garden is 14 m long and 4 m wide. Find its area.",
+      "options": [
+        "60 m²",
+        "36 m²",
+        "56 m²",
+        "18 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-12",
+      "sourceRow": 13,
+      "question": "A rectangular garden is 15 m long and 5 m wide. Find its area.",
+      "options": [
+        "75 m²",
+        "20 m²",
+        "80 m²",
+        "40 m²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-13",
+      "sourceRow": 14,
+      "question": "A rectangular garden is 16 m long and 6 m wide. Find its area.",
+      "options": [
+        "102 m²",
+        "96 m²",
+        "44 m²",
+        "22 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-14",
+      "sourceRow": 15,
+      "question": "A rectangular garden is 17 m long and 7 m wide. Find its area.",
+      "options": [
+        "119 m²",
+        "24 m²",
+        "48 m²",
+        "126 m²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-15",
+      "sourceRow": 16,
+      "question": "A rectangular garden is 18 m long and 8 m wide. Find its area.",
+      "options": [
+        "52 m²",
+        "26 m²",
+        "144 m²",
+        "152 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-16",
+      "sourceRow": 17,
+      "question": "A rectangular garden is 19 m long and 9 m wide. Find its area.",
+      "options": [
+        "180 m²",
+        "56 m²",
+        "171 m²",
+        "28 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-17",
+      "sourceRow": 18,
+      "question": "A rectangular garden is 20 m long and 4 m wide. Find its area.",
+      "options": [
+        "24 m²",
+        "84 m²",
+        "80 m²",
+        "48 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-18",
+      "sourceRow": 19,
+      "question": "A rectangular garden is 21 m long and 5 m wide. Find its area.",
+      "options": [
+        "26 m²",
+        "105 m²",
+        "110 m²",
+        "52 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-19",
+      "sourceRow": 20,
+      "question": "A rectangular garden is 22 m long and 6 m wide. Find its area.",
+      "options": [
+        "132 m²",
+        "56 m²",
+        "138 m²",
+        "28 m²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-20",
+      "sourceRow": 21,
+      "question": "A rectangular garden is 23 m long and 7 m wide. Find its area.",
+      "options": [
+        "30 m²",
+        "60 m²",
+        "161 m²",
+        "168 m²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-21",
+      "sourceRow": 22,
+      "question": "A rectangular garden is 24 m long and 8 m wide. Find its area.",
+      "options": [
+        "32 m²",
+        "192 m²",
+        "64 m²",
+        "200 m²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = length × breadth."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rectangle"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-22",
+      "sourceRow": 23,
+      "question": "Find the total surface area of a cube of edge 5 cm.",
+      "options": [
+        "155 cm²",
+        "125 cm²",
+        "150 cm²",
+        "100 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-23",
+      "sourceRow": 24,
+      "question": "Find the total surface area of a cube of edge 6 cm.",
+      "options": [
+        "144 cm²",
+        "216 cm²",
+        "222 cm²",
+        "None of these"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-24",
+      "sourceRow": 25,
+      "question": "Find the total surface area of a cube of edge 7 cm.",
+      "options": [
+        "301 cm²",
+        "196 cm²",
+        "343 cm²",
+        "294 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-25",
+      "sourceRow": 26,
+      "question": "Find the total surface area of a cube of edge 8 cm.",
+      "options": [
+        "256 cm²",
+        "392 cm²",
+        "384 cm²",
+        "512 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-26",
+      "sourceRow": 27,
+      "question": "Find the total surface area of a cube of edge 9 cm.",
+      "options": [
+        "729 cm²",
+        "324 cm²",
+        "486 cm²",
+        "495 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-27",
+      "sourceRow": 28,
+      "question": "Find the total surface area of a cube of edge 10 cm.",
+      "options": [
+        "400 cm²",
+        "1000 cm²",
+        "600 cm²",
+        "610 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-28",
+      "sourceRow": 29,
+      "question": "Find the total surface area of a cube of edge 11 cm.",
+      "options": [
+        "1331 cm²",
+        "726 cm²",
+        "484 cm²",
+        "737 cm²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-29",
+      "sourceRow": 30,
+      "question": "Find the total surface area of a cube of edge 12 cm.",
+      "options": [
+        "576 cm²",
+        "876 cm²",
+        "864 cm²",
+        "1728 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-30",
+      "sourceRow": 31,
+      "question": "Find the total surface area of a cube of edge 13 cm.",
+      "options": [
+        "2197 cm²",
+        "1027 cm²",
+        "1014 cm²",
+        "676 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-31",
+      "sourceRow": 32,
+      "question": "Find the total surface area of a cube of edge 14 cm.",
+      "options": [
+        "1190 cm²",
+        "2744 cm²",
+        "1176 cm²",
+        "784 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-32",
+      "sourceRow": 33,
+      "question": "Find the total surface area of a cube of edge 15 cm.",
+      "options": [
+        "1365 cm²",
+        "900 cm²",
+        "3375 cm²",
+        "1350 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Total surface area = 6a²."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Surface area of cube"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-33",
+      "sourceRow": 34,
+      "question": "A storage box measures 14 cm by 3 cm by 2 cm. Find its volume.",
+      "options": [
+        "19 cm³",
+        "84 cm³",
+        "98 cm³",
+        "152 cm³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-34",
+      "sourceRow": 35,
+      "question": "A storage box measures 15 cm by 4 cm by 3 cm. Find its volume.",
+      "options": [
+        "195 cm³",
+        "22 cm³",
+        "234 cm³",
+        "180 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-35",
+      "sourceRow": 36,
+      "question": "A storage box measures 16 cm by 5 cm by 4 cm. Find its volume.",
+      "options": [
+        "320 cm³",
+        "328 cm³",
+        "336 cm³",
+        "25 cm³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-36",
+      "sourceRow": 37,
+      "question": "A storage box measures 17 cm by 6 cm by 5 cm. Find its volume.",
+      "options": [
+        "28 cm³",
+        "434 cm³",
+        "510 cm³",
+        "527 cm³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-37",
+      "sourceRow": 38,
+      "question": "A storage box measures 18 cm by 7 cm by 2 cm. Find its volume.",
+      "options": [
+        "352 cm³",
+        "270 cm³",
+        "27 cm³",
+        "252 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-38",
+      "sourceRow": 39,
+      "question": "A storage box measures 19 cm by 3 cm by 3 cm. Find its volume.",
+      "options": [
+        "171 cm³",
+        "25 cm³",
+        "190 cm³",
+        "246 cm³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-39",
+      "sourceRow": 40,
+      "question": "A storage box measures 20 cm by 4 cm by 4 cm. Find its volume.",
+      "options": [
+        "352 cm³",
+        "28 cm³",
+        "340 cm³",
+        "320 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-40",
+      "sourceRow": 41,
+      "question": "A storage box measures 21 cm by 5 cm by 5 cm. Find its volume.",
+      "options": [
+        "470 cm³",
+        "525 cm³",
+        "31 cm³",
+        "546 cm³"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-41",
+      "sourceRow": 42,
+      "question": "A storage box measures 22 cm by 6 cm by 2 cm. Find its volume.",
+      "options": [
+        "286 cm³",
+        "30 cm³",
+        "264 cm³",
+        "376 cm³"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-42",
+      "sourceRow": 43,
+      "question": "A storage box measures 23 cm by 7 cm by 3 cm. Find its volume.",
+      "options": [
+        "483 cm³",
+        "33 cm³",
+        "502 cm³",
+        "506 cm³"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-43",
+      "sourceRow": 44,
+      "question": "A storage box measures 24 cm by 3 cm by 4 cm. Find its volume.",
+      "options": [
+        "360 cm³",
+        "31 cm³",
+        "312 cm³",
+        "288 cm³"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Volume = length × breadth × height."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Volume of cuboid"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-44",
+      "sourceRow": 45,
+      "question": "Find the area of a trapezium with parallel sides 6 cm and 8 cm and height 3 cm.",
+      "options": [
+        "42 cm²",
+        "21.0 cm²",
+        "24.0 cm²",
+        "None of these"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-45",
+      "sourceRow": 46,
+      "question": "Find the area of a trapezium with parallel sides 7 cm and 9 cm and height 4 cm.",
+      "options": [
+        "64 cm²",
+        "36.0 cm²",
+        "32.0 cm²",
+        "31.5 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-46",
+      "sourceRow": 47,
+      "question": "Find the area of a trapezium with parallel sides 8 cm and 10 cm and height 5 cm.",
+      "options": [
+        "45.0 cm²",
+        "40.0 cm²",
+        "50.0 cm²",
+        "90 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-47",
+      "sourceRow": 48,
+      "question": "Find the area of a trapezium with parallel sides 9 cm and 11 cm and height 6 cm.",
+      "options": [
+        "60.0 cm²",
+        "66.0 cm²",
+        "120 cm²",
+        "49.5 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-48",
+      "sourceRow": 49,
+      "question": "Find the area of a trapezium with parallel sides 10 cm and 12 cm and height 7 cm.",
+      "options": [
+        "77.0 cm²",
+        "60.0 cm²",
+        "84.0 cm²",
+        "154 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-49",
+      "sourceRow": 50,
+      "question": "Find the area of a trapezium with parallel sides 11 cm and 13 cm and height 3 cm.",
+      "options": [
+        "72 cm²",
+        "39.0 cm²",
+        "71.5 cm²",
+        "36.0 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-50",
+      "sourceRow": 51,
+      "question": "Find the area of a trapezium with parallel sides 12 cm and 14 cm and height 4 cm.",
+      "options": [
+        "52.0 cm²",
+        "56.0 cm²",
+        "104 cm²",
+        "84.0 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-51",
+      "sourceRow": 52,
+      "question": "Find the area of a trapezium with parallel sides 13 cm and 15 cm and height 5 cm.",
+      "options": [
+        "97.5 cm²",
+        "70.0 cm²",
+        "75.0 cm²",
+        "140 cm²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-52",
+      "sourceRow": 53,
+      "question": "Find the area of a trapezium with parallel sides 14 cm and 16 cm and height 6 cm.",
+      "options": [
+        "96.0 cm²",
+        "112.0 cm²",
+        "90.0 cm²",
+        "180 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-53",
+      "sourceRow": 54,
+      "question": "Find the area of a trapezium with parallel sides 15 cm and 17 cm and height 7 cm.",
+      "options": [
+        "224 cm²",
+        "127.5 cm²",
+        "119.0 cm²",
+        "112.0 cm²"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-54",
+      "sourceRow": 55,
+      "question": "Find the area of a trapezium with parallel sides 16 cm and 18 cm and height 3 cm.",
+      "options": [
+        "102 cm²",
+        "144.0 cm²",
+        "51.0 cm²",
+        "54.0 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the sum of parallel sides multiplied by height."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of trapezium"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-55",
+      "sourceRow": 56,
+      "question": "A rhombus has diagonals 6 cm and 8 cm. Find its area.",
+      "options": [
+        "14 cm²",
+        "48 cm²",
+        "24.0 cm²",
+        "34.0 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-56",
+      "sourceRow": 57,
+      "question": "A rhombus has diagonals 8 cm and 10 cm. Find its area.",
+      "options": [
+        "40.0 cm²",
+        "80 cm²",
+        "50.0 cm²",
+        "18 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-57",
+      "sourceRow": 58,
+      "question": "A rhombus has diagonals 10 cm and 12 cm. Find its area.",
+      "options": [
+        "60.0 cm²",
+        "70.0 cm²",
+        "22 cm²",
+        "120 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-58",
+      "sourceRow": 59,
+      "question": "A rhombus has diagonals 12 cm and 14 cm. Find its area.",
+      "options": [
+        "94.0 cm²",
+        "168 cm²",
+        "84.0 cm²",
+        "26 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-59",
+      "sourceRow": 60,
+      "question": "A rhombus has diagonals 14 cm and 16 cm. Find its area.",
+      "options": [
+        "122.0 cm²",
+        "30 cm²",
+        "112.0 cm²",
+        "224 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-60",
+      "sourceRow": 61,
+      "question": "A rhombus has diagonals 16 cm and 8 cm. Find its area.",
+      "options": [
+        "24 cm²",
+        "64.0 cm²",
+        "74.0 cm²",
+        "128 cm²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-61",
+      "sourceRow": 62,
+      "question": "A rhombus has diagonals 18 cm and 10 cm. Find its area.",
+      "options": [
+        "28 cm²",
+        "180 cm²",
+        "90.0 cm²",
+        "100.0 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-62",
+      "sourceRow": 63,
+      "question": "A rhombus has diagonals 20 cm and 12 cm. Find its area.",
+      "options": [
+        "240 cm²",
+        "130.0 cm²",
+        "120.0 cm²",
+        "32 cm²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-63",
+      "sourceRow": 64,
+      "question": "A rhombus has diagonals 22 cm and 14 cm. Find its area.",
+      "options": [
+        "308 cm²",
+        "154.0 cm²",
+        "36 cm²",
+        "164.0 cm²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-64",
+      "sourceRow": 65,
+      "question": "A rhombus has diagonals 24 cm and 16 cm. Find its area.",
+      "options": [
+        "192.0 cm²",
+        "384 cm²",
+        "40 cm²",
+        "202.0 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-mensuration-65",
+      "sourceRow": 66,
+      "question": "A rhombus has diagonals 26 cm and 8 cm. Find its area.",
+      "options": [
+        "104.0 cm²",
+        "208 cm²",
+        "114.0 cm²",
+        "34 cm²"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Area = half the product of the diagonals."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Area of rhombus"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

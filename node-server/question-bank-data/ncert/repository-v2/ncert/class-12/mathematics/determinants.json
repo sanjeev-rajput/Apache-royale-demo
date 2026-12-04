@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.360Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Mathematics",
+    "topic": "Determinants"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Mathematics/Determinants/Determinants.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-mathematics-determinants-1",
+      "sourceRow": 2,
+      "question": "The determinant of a 2×2 matrix [[a,b],[c,d]] is…",
+      "options": [
+        "ad−bc",
+        "ac−bd",
+        "ab−cd",
+        "a+b+c+d"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The determinant is ad−bc.",
+        "correct": "The determinant is ad−bc."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-2",
+      "sourceRow": 3,
+      "question": "Select the mathematically correct statement. The determinant of a 2×2 matrix [[a,b],[c,d]] is…",
+      "options": [
+        "a+b+c+d",
+        "ac−bd",
+        "ad−bc",
+        "ab−cd"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The determinant is ad−bc.",
+        "correct": "The determinant is ad−bc."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? The determinant of a 2×2 matrix [[a,b],[c,d]] is…",
+      "options": [
+        "a+b+c+d",
+        "ad−bc",
+        "ab−cd",
+        "ac−bd"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The determinant is ad−bc.",
+        "correct": "The determinant is ad−bc."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-4",
+      "sourceRow": 5,
+      "question": "Identify the valid mathematical conclusion. The determinant of a 2×2 matrix [[a,b],[c,d]] is…",
+      "options": [
+        "ad−bc",
+        "a+b+c+d",
+        "ac−bd",
+        "ab−cd"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The determinant is ad−bc.",
+        "correct": "The determinant is ad−bc."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-5",
+      "sourceRow": 6,
+      "question": "Choose the correct interpretation. The determinant of a 2×2 matrix [[a,b],[c,d]] is…",
+      "options": [
+        "ac−bd",
+        "a+b+c+d",
+        "ad−bc",
+        "ab−cd"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The determinant is ad−bc.",
+        "correct": "The determinant is ad−bc."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? The determinant of a 2×2 matrix [[a,b],[c,d]] is…",
+      "options": [
+        "ab−cd",
+        "ad−bc",
+        "ac−bd",
+        "a+b+c+d"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The determinant is ad−bc.",
+        "correct": "The determinant is ad−bc."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-7",
+      "sourceRow": 8,
+      "question": "A square matrix is singular if its determinant is…",
+      "options": [
+        "equal to its trace",
+        "positive",
+        "zero",
+        "one"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A zero determinant means the matrix is not invertible.",
+        "correct": "A zero determinant means the matrix is not invertible."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-8",
+      "sourceRow": 9,
+      "question": "Select the mathematically correct statement. A square matrix is singular if its determinant is…",
+      "options": [
+        "positive",
+        "zero",
+        "equal to its trace",
+        "one"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A zero determinant means the matrix is not invertible.",
+        "correct": "A zero determinant means the matrix is not invertible."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? A square matrix is singular if its determinant is…",
+      "options": [
+        "one",
+        "zero",
+        "positive",
+        "equal to its trace"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A zero determinant means the matrix is not invertible.",
+        "correct": "A zero determinant means the matrix is not invertible."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-10",
+      "sourceRow": 11,
+      "question": "Identify the valid mathematical conclusion. A square matrix is singular if its determinant is…",
+      "options": [
+        "one",
+        "zero",
+        "positive",
+        "equal to its trace"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A zero determinant means the matrix is not invertible.",
+        "correct": "A zero determinant means the matrix is not invertible."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-11",
+      "sourceRow": 12,
+      "question": "Choose the correct interpretation. A square matrix is singular if its determinant is…",
+      "options": [
+        "positive",
+        "zero",
+        "equal to its trace",
+        "one"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A zero determinant means the matrix is not invertible.",
+        "correct": "A zero determinant means the matrix is not invertible."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? A square matrix is singular if its determinant is…",
+      "options": [
+        "positive",
+        "equal to its trace",
+        "zero",
+        "one"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A zero determinant means the matrix is not invertible.",
+        "correct": "A zero determinant means the matrix is not invertible."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-13",
+      "sourceRow": 14,
+      "question": "Interchanging two rows of a determinant…",
+      "options": [
+        "makes it zero always",
+        "squares its value",
+        "leaves it unchanged",
+        "changes its sign"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A row interchange reverses determinant sign.",
+        "correct": "A row interchange reverses determinant sign."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-14",
+      "sourceRow": 15,
+      "question": "Select the mathematically correct statement. Interchanging two rows of a determinant…",
+      "options": [
+        "changes its sign",
+        "squares its value",
+        "leaves it unchanged",
+        "makes it zero always"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A row interchange reverses determinant sign.",
+        "correct": "A row interchange reverses determinant sign."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? Interchanging two rows of a determinant…",
+      "options": [
+        "leaves it unchanged",
+        "makes it zero always",
+        "changes its sign",
+        "squares its value"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A row interchange reverses determinant sign.",
+        "correct": "A row interchange reverses determinant sign."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-16",
+      "sourceRow": 17,
+      "question": "Identify the valid mathematical conclusion. Interchanging two rows of a determinant…",
+      "options": [
+        "makes it zero always",
+        "leaves it unchanged",
+        "changes its sign",
+        "squares its value"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A row interchange reverses determinant sign.",
+        "correct": "A row interchange reverses determinant sign."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-17",
+      "sourceRow": 18,
+      "question": "Choose the correct interpretation. Interchanging two rows of a determinant…",
+      "options": [
+        "leaves it unchanged",
+        "changes its sign",
+        "makes it zero always",
+        "squares its value"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A row interchange reverses determinant sign.",
+        "correct": "A row interchange reverses determinant sign."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? Interchanging two rows of a determinant…",
+      "options": [
+        "makes it zero always",
+        "changes its sign",
+        "squares its value",
+        "leaves it unchanged"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A row interchange reverses determinant sign.",
+        "correct": "A row interchange reverses determinant sign."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-19",
+      "sourceRow": 20,
+      "question": "If two rows of a determinant are identical, its value is…",
+      "options": [
+        "zero",
+        "two",
+        "one",
+        "the common row sum"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A determinant with equal rows vanishes.",
+        "correct": "A determinant with equal rows vanishes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-20",
+      "sourceRow": 21,
+      "question": "Select the mathematically correct statement. If two rows of a determinant are identical, its value is…",
+      "options": [
+        "one",
+        "two",
+        "zero",
+        "the common row sum"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A determinant with equal rows vanishes.",
+        "correct": "A determinant with equal rows vanishes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? If two rows of a determinant are identical, its value is…",
+      "options": [
+        "one",
+        "the common row sum",
+        "zero",
+        "two"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A determinant with equal rows vanishes.",
+        "correct": "A determinant with equal rows vanishes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-22",
+      "sourceRow": 23,
+      "question": "Identify the valid mathematical conclusion. If two rows of a determinant are identical, its value is…",
+      "options": [
+        "the common row sum",
+        "two",
+        "zero",
+        "one"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A determinant with equal rows vanishes.",
+        "correct": "A determinant with equal rows vanishes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-23",
+      "sourceRow": 24,
+      "question": "Choose the correct interpretation. If two rows of a determinant are identical, its value is…",
+      "options": [
+        "zero",
+        "one",
+        "two",
+        "the common row sum"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A determinant with equal rows vanishes.",
+        "correct": "A determinant with equal rows vanishes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? If two rows of a determinant are identical, its value is…",
+      "options": [
+        "the common row sum",
+        "one",
+        "two",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A determinant with equal rows vanishes.",
+        "correct": "A determinant with equal rows vanishes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-25",
+      "sourceRow": 26,
+      "question": "The determinant of an identity matrix is…",
+      "options": [
+        "its order",
+        "0",
+        "−1",
+        "1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The identity matrix has determinant one.",
+        "correct": "The identity matrix has determinant one."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-26",
+      "sourceRow": 27,
+      "question": "Select the mathematically correct statement. The determinant of an identity matrix is…",
+      "options": [
+        "0",
+        "−1",
+        "1",
+        "its order"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The identity matrix has determinant one.",
+        "correct": "The identity matrix has determinant one."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? The determinant of an identity matrix is…",
+      "options": [
+        "−1",
+        "its order",
+        "0",
+        "1"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The identity matrix has determinant one.",
+        "correct": "The identity matrix has determinant one."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-28",
+      "sourceRow": 29,
+      "question": "Identify the valid mathematical conclusion. The determinant of an identity matrix is…",
+      "options": [
+        "its order",
+        "1",
+        "−1",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The identity matrix has determinant one.",
+        "correct": "The identity matrix has determinant one."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-29",
+      "sourceRow": 30,
+      "question": "Choose the correct interpretation. The determinant of an identity matrix is…",
+      "options": [
+        "its order",
+        "1",
+        "−1",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The identity matrix has determinant one.",
+        "correct": "The identity matrix has determinant one."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? The determinant of an identity matrix is…",
+      "options": [
+        "−1",
+        "1",
+        "its order",
+        "0"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The identity matrix has determinant one.",
+        "correct": "The identity matrix has determinant one."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-31",
+      "sourceRow": 32,
+      "question": "For a triangular matrix, determinant equals…",
+      "options": [
+        "zero always",
+        "product of off-diagonal entries",
+        "sum of all entries",
+        "product of diagonal entries"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The determinant of a triangular matrix is the diagonal product.",
+        "correct": "The determinant of a triangular matrix is the diagonal product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-32",
+      "sourceRow": 33,
+      "question": "Select the mathematically correct statement. For a triangular matrix, determinant equals…",
+      "options": [
+        "zero always",
+        "sum of all entries",
+        "product of diagonal entries",
+        "product of off-diagonal entries"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The determinant of a triangular matrix is the diagonal product.",
+        "correct": "The determinant of a triangular matrix is the diagonal product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? For a triangular matrix, determinant equals…",
+      "options": [
+        "product of diagonal entries",
+        "product of off-diagonal entries",
+        "zero always",
+        "sum of all entries"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The determinant of a triangular matrix is the diagonal product.",
+        "correct": "The determinant of a triangular matrix is the diagonal product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-34",
+      "sourceRow": 35,
+      "question": "Identify the valid mathematical conclusion. For a triangular matrix, determinant equals…",
+      "options": [
+        "product of diagonal entries",
+        "zero always",
+        "product of off-diagonal entries",
+        "sum of all entries"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The determinant of a triangular matrix is the diagonal product.",
+        "correct": "The determinant of a triangular matrix is the diagonal product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-35",
+      "sourceRow": 36,
+      "question": "Choose the correct interpretation. For a triangular matrix, determinant equals…",
+      "options": [
+        "zero always",
+        "sum of all entries",
+        "product of off-diagonal entries",
+        "product of diagonal entries"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The determinant of a triangular matrix is the diagonal product.",
+        "correct": "The determinant of a triangular matrix is the diagonal product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? For a triangular matrix, determinant equals…",
+      "options": [
+        "product of diagonal entries",
+        "product of off-diagonal entries",
+        "zero always",
+        "sum of all entries"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The determinant of a triangular matrix is the diagonal product.",
+        "correct": "The determinant of a triangular matrix is the diagonal product."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-37",
+      "sourceRow": 38,
+      "question": "The area of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) is…",
+      "options": [
+        "the determinant without absolute value",
+        "half the absolute value of the coordinate determinant",
+        "the sum of coordinates",
+        "twice the determinant"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The coordinate determinant gives twice the signed area.",
+        "correct": "The coordinate determinant gives twice the signed area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-38",
+      "sourceRow": 39,
+      "question": "Select the mathematically correct statement. The area of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) is…",
+      "options": [
+        "twice the determinant",
+        "half the absolute value of the coordinate determinant",
+        "the determinant without absolute value",
+        "the sum of coordinates"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The coordinate determinant gives twice the signed area.",
+        "correct": "The coordinate determinant gives twice the signed area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? The area of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) is…",
+      "options": [
+        "half the absolute value of the coordinate determinant",
+        "the determinant without absolute value",
+        "twice the determinant",
+        "the sum of coordinates"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coordinate determinant gives twice the signed area.",
+        "correct": "The coordinate determinant gives twice the signed area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-40",
+      "sourceRow": 41,
+      "question": "Identify the valid mathematical conclusion. The area of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) is…",
+      "options": [
+        "the determinant without absolute value",
+        "twice the determinant",
+        "the sum of coordinates",
+        "half the absolute value of the coordinate determinant"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The coordinate determinant gives twice the signed area.",
+        "correct": "The coordinate determinant gives twice the signed area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-41",
+      "sourceRow": 42,
+      "question": "Choose the correct interpretation. The area of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) is…",
+      "options": [
+        "twice the determinant",
+        "half the absolute value of the coordinate determinant",
+        "the sum of coordinates",
+        "the determinant without absolute value"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The coordinate determinant gives twice the signed area.",
+        "correct": "The coordinate determinant gives twice the signed area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? The area of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) is…",
+      "options": [
+        "half the absolute value of the coordinate determinant",
+        "twice the determinant",
+        "the sum of coordinates",
+        "the determinant without absolute value"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The coordinate determinant gives twice the signed area.",
+        "correct": "The coordinate determinant gives twice the signed area."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-43",
+      "sourceRow": 44,
+      "question": "If A is invertible, then det(A⁻¹) equals…",
+      "options": [
+        "det(A)",
+        "−det(A)",
+        "1/det(A)",
+        "det(A)²"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Determinants are multiplicative and det(I)=1.",
+        "correct": "Determinants are multiplicative and det(I)=1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-44",
+      "sourceRow": 45,
+      "question": "Select the mathematically correct statement. If A is invertible, then det(A⁻¹) equals…",
+      "options": [
+        "det(A)",
+        "det(A)²",
+        "1/det(A)",
+        "−det(A)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Determinants are multiplicative and det(I)=1.",
+        "correct": "Determinants are multiplicative and det(I)=1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? If A is invertible, then det(A⁻¹) equals…",
+      "options": [
+        "1/det(A)",
+        "det(A)",
+        "det(A)²",
+        "−det(A)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Determinants are multiplicative and det(I)=1.",
+        "correct": "Determinants are multiplicative and det(I)=1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-46",
+      "sourceRow": 47,
+      "question": "Identify the valid mathematical conclusion. If A is invertible, then det(A⁻¹) equals…",
+      "options": [
+        "1/det(A)",
+        "−det(A)",
+        "det(A)²",
+        "det(A)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Determinants are multiplicative and det(I)=1.",
+        "correct": "Determinants are multiplicative and det(I)=1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-47",
+      "sourceRow": 48,
+      "question": "Choose the correct interpretation. If A is invertible, then det(A⁻¹) equals…",
+      "options": [
+        "det(A)²",
+        "1/det(A)",
+        "−det(A)",
+        "det(A)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Determinants are multiplicative and det(I)=1.",
+        "correct": "Determinants are multiplicative and det(I)=1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? If A is invertible, then det(A⁻¹) equals…",
+      "options": [
+        "det(A)²",
+        "det(A)",
+        "−det(A)",
+        "1/det(A)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Determinants are multiplicative and det(I)=1.",
+        "correct": "Determinants are multiplicative and det(I)=1."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-49",
+      "sourceRow": 50,
+      "question": "For square matrices A and B of the same order, det(AB) is…",
+      "options": [
+        "det(A)det(B)",
+        "det(A)/det(B) always",
+        "det(A)+det(B)",
+        "det(A)−det(B)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The determinant is multiplicative.",
+        "correct": "The determinant is multiplicative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-50",
+      "sourceRow": 51,
+      "question": "Select the mathematically correct statement. For square matrices A and B of the same order, det(AB) is…",
+      "options": [
+        "det(A)−det(B)",
+        "det(A)+det(B)",
+        "det(A)det(B)",
+        "det(A)/det(B) always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The determinant is multiplicative.",
+        "correct": "The determinant is multiplicative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? For square matrices A and B of the same order, det(AB) is…",
+      "options": [
+        "det(A)+det(B)",
+        "det(A)/det(B) always",
+        "det(A)−det(B)",
+        "det(A)det(B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The determinant is multiplicative.",
+        "correct": "The determinant is multiplicative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-52",
+      "sourceRow": 53,
+      "question": "Identify the valid mathematical conclusion. For square matrices A and B of the same order, det(AB) is…",
+      "options": [
+        "det(A)+det(B)",
+        "det(A)det(B)",
+        "det(A)−det(B)",
+        "det(A)/det(B) always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The determinant is multiplicative.",
+        "correct": "The determinant is multiplicative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-53",
+      "sourceRow": 54,
+      "question": "Choose the correct interpretation. For square matrices A and B of the same order, det(AB) is…",
+      "options": [
+        "det(A)/det(B) always",
+        "det(A)−det(B)",
+        "det(A)+det(B)",
+        "det(A)det(B)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The determinant is multiplicative.",
+        "correct": "The determinant is multiplicative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? For square matrices A and B of the same order, det(AB) is…",
+      "options": [
+        "det(A)+det(B)",
+        "det(A)det(B)",
+        "det(A)−det(B)",
+        "det(A)/det(B) always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The determinant is multiplicative.",
+        "correct": "The determinant is multiplicative."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-55",
+      "sourceRow": 56,
+      "question": "A system of two linear equations has a unique solution when its coefficient determinant is…",
+      "options": [
+        "negative only",
+        "zero always",
+        "equal to one only",
+        "non-zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A non-zero determinant ensures the coefficient matrix is invertible.",
+        "correct": "A non-zero determinant ensures the coefficient matrix is invertible."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-56",
+      "sourceRow": 57,
+      "question": "Select the mathematically correct statement. A system of two linear equations has a unique solution when its coefficient determinant is…",
+      "options": [
+        "non-zero",
+        "zero always",
+        "equal to one only",
+        "negative only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A non-zero determinant ensures the coefficient matrix is invertible.",
+        "correct": "A non-zero determinant ensures the coefficient matrix is invertible."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? A system of two linear equations has a unique solution when its coefficient determinant is…",
+      "options": [
+        "equal to one only",
+        "zero always",
+        "non-zero",
+        "negative only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A non-zero determinant ensures the coefficient matrix is invertible.",
+        "correct": "A non-zero determinant ensures the coefficient matrix is invertible."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-58",
+      "sourceRow": 59,
+      "question": "Identify the valid mathematical conclusion. A system of two linear equations has a unique solution when its coefficient determinant is…",
+      "options": [
+        "zero always",
+        "equal to one only",
+        "non-zero",
+        "negative only"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A non-zero determinant ensures the coefficient matrix is invertible.",
+        "correct": "A non-zero determinant ensures the coefficient matrix is invertible."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-59",
+      "sourceRow": 60,
+      "question": "Choose the correct interpretation. A system of two linear equations has a unique solution when its coefficient determinant is…",
+      "options": [
+        "non-zero",
+        "zero always",
+        "negative only",
+        "equal to one only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A non-zero determinant ensures the coefficient matrix is invertible.",
+        "correct": "A non-zero determinant ensures the coefficient matrix is invertible."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-mathematics-determinants-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? A system of two linear equations has a unique solution when its coefficient determinant is…",
+      "options": [
+        "non-zero",
+        "zero always",
+        "equal to one only",
+        "negative only"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A non-zero determinant ensures the coefficient matrix is invertible.",
+        "correct": "A non-zero determinant ensures the coefficient matrix is invertible."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Determinants"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Mathematics SME and answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

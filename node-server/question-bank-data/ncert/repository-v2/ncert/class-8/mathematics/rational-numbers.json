@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.618Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Rational Numbers"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Rational Numbers/Rational Numbers.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-1",
+      "sourceRow": 2,
+      "question": "Which number is the additive inverse of -7/9?",
+      "options": [
+        "7/9",
+        "-9/7",
+        "-7/9",
+        "9/7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The additive inverse has the opposite sign.",
+        "correct": "7/9 added to -7/9 equals zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-2",
+      "sourceRow": 3,
+      "question": "What is the reciprocal of -5/8?",
+      "options": [
+        "5/8",
+        "-8/5",
+        "8/5",
+        "-5/8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The reciprocal is found by interchanging numerator and denominator, keeping the sign.",
+        "correct": "The reciprocal of -5/8 is -8/5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplicative inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Remember",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-3",
+      "sourceRow": 4,
+      "question": "Which fraction lies between 1/3 and 1/2?",
+      "options": [
+        "1/4",
+        "2/5",
+        "3/5",
+        "5/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Compare each option with both endpoints.",
+        "correct": "2/5 is greater than 1/3 and less than 1/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Ordering rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-4",
+      "sourceRow": 5,
+      "question": "Evaluate (-3/4) + (5/8).",
+      "options": [
+        "-1/8",
+        "1/8",
+        "-11/8",
+        "11/8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Use a common denominator of 8 and add the numerators.",
+        "correct": "-6/8 + 5/8 = -1/8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-5",
+      "sourceRow": 6,
+      "question": "Evaluate (-7/10) × (5/14).",
+      "options": [
+        "-1/4",
+        "1/4",
+        "-1/2",
+        "1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Multiply numerators and denominators, then simplify.",
+        "correct": "-35/140 simplifies to -1/4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-6",
+      "sourceRow": 7,
+      "question": "Simplify (2/3) ÷ (-4/9).",
+      "options": [
+        "-3/2",
+        "3/2",
+        "-2/3",
+        "2/3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Divide by multiplying by the reciprocal of the divisor.",
+        "correct": "(2/3) × (-9/4) = -3/2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-7",
+      "sourceRow": 8,
+      "question": "Which statement is true for every rational number a?",
+      "options": [
+        "a + 0 = a",
+        "a × 0 = a",
+        "a ÷ 0 = a",
+        "a - a = 1"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Check the identity and zero properties.",
+        "correct": "Zero is the additive identity: a + 0 = a."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Properties of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-8",
+      "sourceRow": 9,
+      "question": "A tank is 3/5 full. If 1/4 of the tank's capacity is used, what fraction remains full?",
+      "options": [
+        "7/20",
+        "1/5",
+        "17/20",
+        "2/5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Subtract the used capacity from the initial amount.",
+        "correct": "3/5 - 1/4 = 12/20 - 5/20 = 7/20."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Rational numbers in context"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-9",
+      "sourceRow": 10,
+      "question": "Arrange -2/3, 1/6, -1/2 in ascending order.",
+      "options": [
+        "-2/3, -1/2, 1/6",
+        "-1/2, -2/3, 1/6",
+        "1/6, -1/2, -2/3",
+        "-2/3, 1/6, -1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Convert to sixths or compare their positions on a number line.",
+        "correct": "-4/6 is less than -3/6, which is less than 1/6."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-10",
+      "sourceRow": 11,
+      "question": "What is the value of (−2/5) + (−3/10) + 1/2?",
+      "options": [
+        "-2/5",
+        "-1/5",
+        "0",
+        "1/5"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Express all terms with denominator 10 before adding.",
+        "correct": "-4/10 - 3/10 + 5/10 = -2/10 = -1/5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Operations with rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-11",
+      "sourceRow": 12,
+      "question": "Evaluate 2/3 + 1/4.",
+      "options": [
+        "5/12",
+        "3/7",
+        "None of these",
+        "11/12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 12, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-12",
+      "sourceRow": 13,
+      "question": "Evaluate 3/4 + 2/5.",
+      "options": [
+        "7/20",
+        "None of these",
+        "5/9",
+        "23/20"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 20, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-13",
+      "sourceRow": 14,
+      "question": "Evaluate 4/5 + 3/6.",
+      "options": [
+        "7/11",
+        "39/30",
+        "3/10",
+        "13/10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 30, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-14",
+      "sourceRow": 15,
+      "question": "Evaluate 5/6 + 1/7.",
+      "options": [
+        "29/42",
+        "None of these",
+        "6/13",
+        "41/42"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 42, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-15",
+      "sourceRow": 16,
+      "question": "Evaluate 6/3 + 2/8.",
+      "options": [
+        "8/11",
+        "54/24",
+        "9/4",
+        "7/4"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 24, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-16",
+      "sourceRow": 17,
+      "question": "Evaluate 7/4 + 3/4.",
+      "options": [
+        "5/2",
+        "1/1",
+        "10/8",
+        "40/16"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 16, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-17",
+      "sourceRow": 18,
+      "question": "Evaluate 8/5 + 1/5.",
+      "options": [
+        "9/5",
+        "9/10",
+        "45/25",
+        "7/5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 25, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-18",
+      "sourceRow": 19,
+      "question": "Evaluate 9/6 + 2/6.",
+      "options": [
+        "11/6",
+        "11/12",
+        "66/36",
+        "7/6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 36, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-19",
+      "sourceRow": 20,
+      "question": "Evaluate 10/3 + 3/7.",
+      "options": [
+        "None of these",
+        "61/21",
+        "79/21",
+        "13/10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 21, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-20",
+      "sourceRow": 21,
+      "question": "Evaluate 11/4 + 1/8.",
+      "options": [
+        "23/8",
+        "21/8",
+        "92/32",
+        "12/12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 32, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-21",
+      "sourceRow": 22,
+      "question": "Evaluate 12/5 + 2/4.",
+      "options": [
+        "58/20",
+        "29/10",
+        "14/9",
+        "19/10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Use denominator 20, add the equivalent numerators, then simplify."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Addition of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-22",
+      "sourceRow": 23,
+      "question": "Find the product of 2/3 and 1/2.",
+      "options": [
+        "3/5",
+        "1/3",
+        "4/3",
+        "2/6"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-23",
+      "sourceRow": 24,
+      "question": "Find the product of 3/4 and 2/3.",
+      "options": [
+        "9/8",
+        "5/7",
+        "1/2",
+        "6/12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-24",
+      "sourceRow": 25,
+      "question": "Find the product of 4/5 and 3/4.",
+      "options": [
+        "3/5",
+        "7/9",
+        "12/20",
+        "16/15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-25",
+      "sourceRow": 26,
+      "question": "Find the product of 5/6 and 4/2.",
+      "options": [
+        "9/8",
+        "10/24",
+        "5/3",
+        "20/12"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-26",
+      "sourceRow": 27,
+      "question": "Find the product of 6/7 and 1/3.",
+      "options": [
+        "2/7",
+        "7/10",
+        "6/21",
+        "18/7"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-27",
+      "sourceRow": 28,
+      "question": "Find the product of 7/3 and 2/4.",
+      "options": [
+        "9/7",
+        "14/12",
+        "7/6",
+        "28/6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-28",
+      "sourceRow": 29,
+      "question": "Find the product of 8/4 and 3/2.",
+      "options": [
+        "3/1",
+        "16/12",
+        "11/6",
+        "24/8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-29",
+      "sourceRow": 30,
+      "question": "Find the product of 9/5 and 4/3.",
+      "options": [
+        "12/5",
+        "36/15",
+        "27/20",
+        "13/8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-30",
+      "sourceRow": 31,
+      "question": "Find the product of 10/6 and 1/4.",
+      "options": [
+        "11/10",
+        "5/12",
+        "40/6",
+        "10/24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-31",
+      "sourceRow": 32,
+      "question": "Find the product of 11/7 and 2/2.",
+      "options": [
+        "None of these",
+        "11/7",
+        "22/14",
+        "13/9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-32",
+      "sourceRow": 33,
+      "question": "Find the product of 12/3 and 3/3.",
+      "options": [
+        "36/9",
+        "15/6",
+        "4/1",
+        "None of these"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply numerators and denominators, then reduce the fraction."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Multiplication of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-33",
+      "sourceRow": 34,
+      "question": "Calculate 2/3 ÷ 1/2.",
+      "options": [
+        "4/3",
+        "2/6",
+        "None of these",
+        "All of these"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-34",
+      "sourceRow": 35,
+      "question": "Calculate 3/4 ÷ 2/3.",
+      "options": [
+        "9/8",
+        "All of these",
+        "None of these",
+        "6/12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-35",
+      "sourceRow": 36,
+      "question": "Calculate 4/5 ÷ 3/4.",
+      "options": [
+        "16/15",
+        "12/20",
+        "All of these",
+        "None of these"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-36",
+      "sourceRow": 37,
+      "question": "Calculate 5/6 ÷ 1/5.",
+      "options": [
+        "5/30",
+        "None of these",
+        "25/6",
+        "All of these"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-37",
+      "sourceRow": 38,
+      "question": "Calculate 6/3 ÷ 2/2.",
+      "options": [
+        "None of these",
+        "2/1",
+        "12/6",
+        "4/18"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-38",
+      "sourceRow": 39,
+      "question": "Calculate 7/4 ÷ 3/3.",
+      "options": [
+        "21/12",
+        "9/28",
+        "7/4",
+        "None of these"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-39",
+      "sourceRow": 40,
+      "question": "Calculate 8/5 ÷ 1/4.",
+      "options": [
+        "32/5",
+        "8/20",
+        "4/40",
+        "None of these"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-40",
+      "sourceRow": 41,
+      "question": "Calculate 9/6 ÷ 2/5.",
+      "options": [
+        "15/4",
+        "18/30",
+        "10/54",
+        "45/12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-41",
+      "sourceRow": 42,
+      "question": "Calculate 10/3 ÷ 3/2.",
+      "options": [
+        "None of these",
+        "30/6",
+        "6/30",
+        "20/9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-42",
+      "sourceRow": 43,
+      "question": "Calculate 11/4 ÷ 1/3.",
+      "options": [
+        "None of these",
+        "11/12",
+        "33/4",
+        "3/44"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-43",
+      "sourceRow": 44,
+      "question": "Calculate 12/5 ÷ 2/4.",
+      "options": [
+        "8/60",
+        "24/20",
+        "24/5",
+        "48/10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Multiply the first fraction by the reciprocal of the second."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Division of rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-44",
+      "sourceRow": 45,
+      "question": "What is the additive inverse of 2/-5?",
+      "options": [
+        "-5/2",
+        "-2/5",
+        "2/5",
+        "5/2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-45",
+      "sourceRow": 46,
+      "question": "What is the additive inverse of 3/-6?",
+      "options": [
+        "-6/3",
+        "6/3",
+        "-3/6",
+        "3/6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-46",
+      "sourceRow": 47,
+      "question": "What is the additive inverse of 4/-7?",
+      "options": [
+        "4/7",
+        "-7/4",
+        "-4/7",
+        "7/4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-47",
+      "sourceRow": 48,
+      "question": "What is the additive inverse of 5/-8?",
+      "options": [
+        "5/8",
+        "8/5",
+        "-5/8",
+        "-8/5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-48",
+      "sourceRow": 49,
+      "question": "What is the additive inverse of 6/-9?",
+      "options": [
+        "-9/6",
+        "9/6",
+        "-6/9",
+        "6/9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-49",
+      "sourceRow": 50,
+      "question": "What is the additive inverse of 7/-10?",
+      "options": [
+        "-7/10",
+        "7/10",
+        "-10/7",
+        "10/7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-50",
+      "sourceRow": 51,
+      "question": "What is the additive inverse of 8/-11?",
+      "options": [
+        "11/8",
+        "-8/11",
+        "8/11",
+        "-11/8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-51",
+      "sourceRow": 52,
+      "question": "What is the additive inverse of 9/-12?",
+      "options": [
+        "-12/9",
+        "9/12",
+        "12/9",
+        "-9/12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-52",
+      "sourceRow": 53,
+      "question": "What is the additive inverse of 10/-13?",
+      "options": [
+        "-13/10",
+        "-10/13",
+        "10/13",
+        "13/10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-53",
+      "sourceRow": 54,
+      "question": "What is the additive inverse of 11/-14?",
+      "options": [
+        "14/11",
+        "-14/11",
+        "-11/14",
+        "11/14"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-54",
+      "sourceRow": 55,
+      "question": "What is the additive inverse of 12/-15?",
+      "options": [
+        "-15/12",
+        "12/15",
+        "15/12",
+        "-12/15"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The additive inverse has the opposite sign and adds to zero."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Additive inverse"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-55",
+      "sourceRow": 56,
+      "question": "Which is greater: 2/5 or 3/7?",
+      "options": [
+        "3/7",
+        "They are equal",
+        "Cannot be compared",
+        "2/5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-56",
+      "sourceRow": 57,
+      "question": "Which is greater: 3/6 or 4/8?",
+      "options": [
+        "4/8",
+        "3/6",
+        "They are equal",
+        "Cannot be compared"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-57",
+      "sourceRow": 58,
+      "question": "Which is greater: 4/7 or 5/9?",
+      "options": [
+        "4/7",
+        "Cannot be compared",
+        "5/9",
+        "They are equal"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-58",
+      "sourceRow": 59,
+      "question": "Which is greater: 5/8 or 6/10?",
+      "options": [
+        "6/10",
+        "They are equal",
+        "5/8",
+        "Cannot be compared"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-59",
+      "sourceRow": 60,
+      "question": "Which is greater: 6/9 or 7/11?",
+      "options": [
+        "7/11",
+        "Cannot be compared",
+        "They are equal",
+        "6/9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-60",
+      "sourceRow": 61,
+      "question": "Which is greater: 7/10 or 8/12?",
+      "options": [
+        "8/12",
+        "They are equal",
+        "Cannot be compared",
+        "7/10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-61",
+      "sourceRow": 62,
+      "question": "Which is greater: 8/11 or 9/13?",
+      "options": [
+        "Cannot be compared",
+        "8/11",
+        "9/13",
+        "They are equal"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-62",
+      "sourceRow": 63,
+      "question": "Which is greater: 9/12 or 10/14?",
+      "options": [
+        "They are equal",
+        "Cannot be compared",
+        "10/14",
+        "9/12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-63",
+      "sourceRow": 64,
+      "question": "Which is greater: 10/13 or 11/15?",
+      "options": [
+        "They are equal",
+        "Cannot be compared",
+        "10/13",
+        "11/15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-64",
+      "sourceRow": 65,
+      "question": "Which is greater: 11/14 or 12/16?",
+      "options": [
+        "They are equal",
+        "11/14",
+        "12/16",
+        "Cannot be compared"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-rational-numbers-65",
+      "sourceRow": 66,
+      "question": "Which is greater: 12/15 or 13/17?",
+      "options": [
+        "12/15",
+        "They are equal",
+        "13/17",
+        "Cannot be compared"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Cross-multiply using positive denominators."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Comparing rational numbers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

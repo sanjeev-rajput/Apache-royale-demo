@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:04.799Z",
+  "classification": {
+    "class": "Class 11",
+    "subject": "Physics",
+    "topic": "Motion in a Straight Line"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 11/Physics/Motion in a Straight Line/Motion in a Straight Line.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-1",
+      "sourceRow": 2,
+      "question": "The slope of a position-time graph gives…",
+      "options": [
+        "speed squared",
+        "velocity",
+        "displacement",
+        "acceleration"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The slope is change in position divided by change in time.",
+        "correct": "The slope is change in position divided by change in time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-2",
+      "sourceRow": 3,
+      "question": "Select the option that gives the correct result. The slope of a position-time graph gives…",
+      "options": [
+        "speed squared",
+        "acceleration",
+        "velocity",
+        "displacement"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The slope is change in position divided by change in time.",
+        "correct": "The slope is change in position divided by change in time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-3",
+      "sourceRow": 4,
+      "question": "Which statement is physically correct? The slope of a position-time graph gives…",
+      "options": [
+        "acceleration",
+        "displacement",
+        "speed squared",
+        "velocity"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "The slope is change in position divided by change in time.",
+        "correct": "The slope is change in position divided by change in time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-4",
+      "sourceRow": 5,
+      "question": "Identify the correct response. The slope of a position-time graph gives…",
+      "options": [
+        "acceleration",
+        "displacement",
+        "velocity",
+        "speed squared"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "The slope is change in position divided by change in time.",
+        "correct": "The slope is change in position divided by change in time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate option. The slope of a position-time graph gives…",
+      "options": [
+        "acceleration",
+        "velocity",
+        "speed squared",
+        "displacement"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The slope is change in position divided by change in time.",
+        "correct": "The slope is change in position divided by change in time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-6",
+      "sourceRow": 7,
+      "question": "Which option correctly applies the concept? The slope of a position-time graph gives…",
+      "options": [
+        "velocity",
+        "acceleration",
+        "displacement",
+        "speed squared"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "The slope is change in position divided by change in time.",
+        "correct": "The slope is change in position divided by change in time."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-7",
+      "sourceRow": 8,
+      "question": "The area under a velocity-time graph gives…",
+      "options": [
+        "displacement",
+        "instantaneous speed",
+        "jerk",
+        "acceleration"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Signed area under the velocity-time graph is displacement.",
+        "correct": "Signed area under the velocity-time graph is displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-8",
+      "sourceRow": 9,
+      "question": "Select the option that gives the correct result. The area under a velocity-time graph gives…",
+      "options": [
+        "instantaneous speed",
+        "jerk",
+        "acceleration",
+        "displacement"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Signed area under the velocity-time graph is displacement.",
+        "correct": "Signed area under the velocity-time graph is displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-9",
+      "sourceRow": 10,
+      "question": "Which statement is physically correct? The area under a velocity-time graph gives…",
+      "options": [
+        "instantaneous speed",
+        "acceleration",
+        "displacement",
+        "jerk"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Signed area under the velocity-time graph is displacement.",
+        "correct": "Signed area under the velocity-time graph is displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-10",
+      "sourceRow": 11,
+      "question": "Identify the correct response. The area under a velocity-time graph gives…",
+      "options": [
+        "instantaneous speed",
+        "jerk",
+        "acceleration",
+        "displacement"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Signed area under the velocity-time graph is displacement.",
+        "correct": "Signed area under the velocity-time graph is displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate option. The area under a velocity-time graph gives…",
+      "options": [
+        "instantaneous speed",
+        "jerk",
+        "displacement",
+        "acceleration"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Signed area under the velocity-time graph is displacement.",
+        "correct": "Signed area under the velocity-time graph is displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-12",
+      "sourceRow": 13,
+      "question": "Which option correctly applies the concept? The area under a velocity-time graph gives…",
+      "options": [
+        "instantaneous speed",
+        "jerk",
+        "acceleration",
+        "displacement"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Signed area under the velocity-time graph is displacement.",
+        "correct": "Signed area under the velocity-time graph is displacement."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-13",
+      "sourceRow": 14,
+      "question": "A body moves 100 m in 20 s at constant speed. Its speed is…",
+      "options": [
+        "2000 m/s",
+        "20 m/s",
+        "2 m/s",
+        "5 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Speed equals distance divided by time: 100/20=5 m/s.",
+        "correct": "Speed equals distance divided by time: 100/20=5 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-14",
+      "sourceRow": 15,
+      "question": "Select the option that gives the correct result. A body moves 100 m in 20 s at constant speed. Its speed is…",
+      "options": [
+        "2 m/s",
+        "2000 m/s",
+        "20 m/s",
+        "5 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Speed equals distance divided by time: 100/20=5 m/s.",
+        "correct": "Speed equals distance divided by time: 100/20=5 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-15",
+      "sourceRow": 16,
+      "question": "Which statement is physically correct? A body moves 100 m in 20 s at constant speed. Its speed is…",
+      "options": [
+        "5 m/s",
+        "2 m/s",
+        "20 m/s",
+        "2000 m/s"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Speed equals distance divided by time: 100/20=5 m/s.",
+        "correct": "Speed equals distance divided by time: 100/20=5 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-16",
+      "sourceRow": 17,
+      "question": "Identify the correct response. A body moves 100 m in 20 s at constant speed. Its speed is…",
+      "options": [
+        "20 m/s",
+        "2 m/s",
+        "2000 m/s",
+        "5 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Speed equals distance divided by time: 100/20=5 m/s.",
+        "correct": "Speed equals distance divided by time: 100/20=5 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate option. A body moves 100 m in 20 s at constant speed. Its speed is…",
+      "options": [
+        "20 m/s",
+        "2000 m/s",
+        "5 m/s",
+        "2 m/s"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Speed equals distance divided by time: 100/20=5 m/s.",
+        "correct": "Speed equals distance divided by time: 100/20=5 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-18",
+      "sourceRow": 19,
+      "question": "Which option correctly applies the concept? A body moves 100 m in 20 s at constant speed. Its speed is…",
+      "options": [
+        "2 m/s",
+        "20 m/s",
+        "5 m/s",
+        "2000 m/s"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Speed equals distance divided by time: 100/20=5 m/s.",
+        "correct": "Speed equals distance divided by time: 100/20=5 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-19",
+      "sourceRow": 20,
+      "question": "For uniform acceleration, the velocity-time graph is…",
+      "options": [
+        "a horizontal curve in every case",
+        "a straight line",
+        "a parabola",
+        "a circle"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Constant acceleration gives a constant slope on the velocity-time graph.",
+        "correct": "Constant acceleration gives a constant slope on the velocity-time graph."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-20",
+      "sourceRow": 21,
+      "question": "Select the option that gives the correct result. For uniform acceleration, the velocity-time graph is…",
+      "options": [
+        "a circle",
+        "a straight line",
+        "a parabola",
+        "a horizontal curve in every case"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Constant acceleration gives a constant slope on the velocity-time graph.",
+        "correct": "Constant acceleration gives a constant slope on the velocity-time graph."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-21",
+      "sourceRow": 22,
+      "question": "Which statement is physically correct? For uniform acceleration, the velocity-time graph is…",
+      "options": [
+        "a parabola",
+        "a horizontal curve in every case",
+        "a circle",
+        "a straight line"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Constant acceleration gives a constant slope on the velocity-time graph.",
+        "correct": "Constant acceleration gives a constant slope on the velocity-time graph."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-22",
+      "sourceRow": 23,
+      "question": "Identify the correct response. For uniform acceleration, the velocity-time graph is…",
+      "options": [
+        "a parabola",
+        "a horizontal curve in every case",
+        "a straight line",
+        "a circle"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Constant acceleration gives a constant slope on the velocity-time graph.",
+        "correct": "Constant acceleration gives a constant slope on the velocity-time graph."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate option. For uniform acceleration, the velocity-time graph is…",
+      "options": [
+        "a parabola",
+        "a circle",
+        "a straight line",
+        "a horizontal curve in every case"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Constant acceleration gives a constant slope on the velocity-time graph.",
+        "correct": "Constant acceleration gives a constant slope on the velocity-time graph."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-24",
+      "sourceRow": 25,
+      "question": "Which option correctly applies the concept? For uniform acceleration, the velocity-time graph is…",
+      "options": [
+        "a circle",
+        "a parabola",
+        "a straight line",
+        "a horizontal curve in every case"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Constant acceleration gives a constant slope on the velocity-time graph.",
+        "correct": "Constant acceleration gives a constant slope on the velocity-time graph."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-25",
+      "sourceRow": 26,
+      "question": "A body starts from rest and accelerates at 2 m/s² for 5 s. Final speed is…",
+      "options": [
+        "10 m/s",
+        "2.5 m/s",
+        "7 m/s",
+        "25 m/s"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "v=u+at=0+2×5=10 m/s.",
+        "correct": "v=u+at=0+2×5=10 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-26",
+      "sourceRow": 27,
+      "question": "Select the option that gives the correct result. A body starts from rest and accelerates at 2 m/s² for 5 s. Final speed is…",
+      "options": [
+        "10 m/s",
+        "2.5 m/s",
+        "25 m/s",
+        "7 m/s"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "v=u+at=0+2×5=10 m/s.",
+        "correct": "v=u+at=0+2×5=10 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-27",
+      "sourceRow": 28,
+      "question": "Which statement is physically correct? A body starts from rest and accelerates at 2 m/s² for 5 s. Final speed is…",
+      "options": [
+        "2.5 m/s",
+        "7 m/s",
+        "25 m/s",
+        "10 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "v=u+at=0+2×5=10 m/s.",
+        "correct": "v=u+at=0+2×5=10 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-28",
+      "sourceRow": 29,
+      "question": "Identify the correct response. A body starts from rest and accelerates at 2 m/s² for 5 s. Final speed is…",
+      "options": [
+        "25 m/s",
+        "7 m/s",
+        "10 m/s",
+        "2.5 m/s"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "v=u+at=0+2×5=10 m/s.",
+        "correct": "v=u+at=0+2×5=10 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate option. A body starts from rest and accelerates at 2 m/s² for 5 s. Final speed is…",
+      "options": [
+        "2.5 m/s",
+        "7 m/s",
+        "10 m/s",
+        "25 m/s"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "v=u+at=0+2×5=10 m/s.",
+        "correct": "v=u+at=0+2×5=10 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-30",
+      "sourceRow": 31,
+      "question": "Which option correctly applies the concept? A body starts from rest and accelerates at 2 m/s² for 5 s. Final speed is…",
+      "options": [
+        "7 m/s",
+        "2.5 m/s",
+        "25 m/s",
+        "10 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "v=u+at=0+2×5=10 m/s.",
+        "correct": "v=u+at=0+2×5=10 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-31",
+      "sourceRow": 32,
+      "question": "Which quantity can be negative in one-dimensional motion?",
+      "options": [
+        "distance travelled",
+        "displacement",
+        "path length",
+        "speed"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Displacement has direction and can be negative relative to the chosen axis.",
+        "correct": "Displacement has direction and can be negative relative to the chosen axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-32",
+      "sourceRow": 33,
+      "question": "Select the option that gives the correct result. Which quantity can be negative in one-dimensional motion?",
+      "options": [
+        "displacement",
+        "path length",
+        "speed",
+        "distance travelled"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Displacement has direction and can be negative relative to the chosen axis.",
+        "correct": "Displacement has direction and can be negative relative to the chosen axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-33",
+      "sourceRow": 34,
+      "question": "Which statement is physically correct? Which quantity can be negative in one-dimensional motion?",
+      "options": [
+        "distance travelled",
+        "path length",
+        "speed",
+        "displacement"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Displacement has direction and can be negative relative to the chosen axis.",
+        "correct": "Displacement has direction and can be negative relative to the chosen axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-34",
+      "sourceRow": 35,
+      "question": "Identify the correct response. Which quantity can be negative in one-dimensional motion?",
+      "options": [
+        "displacement",
+        "path length",
+        "distance travelled",
+        "speed"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Displacement has direction and can be negative relative to the chosen axis.",
+        "correct": "Displacement has direction and can be negative relative to the chosen axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate option. Which quantity can be negative in one-dimensional motion?",
+      "options": [
+        "speed",
+        "path length",
+        "displacement",
+        "distance travelled"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Displacement has direction and can be negative relative to the chosen axis.",
+        "correct": "Displacement has direction and can be negative relative to the chosen axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-36",
+      "sourceRow": 37,
+      "question": "Which option correctly applies the concept? Which quantity can be negative in one-dimensional motion?",
+      "options": [
+        "displacement",
+        "speed",
+        "distance travelled",
+        "path length"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Displacement has direction and can be negative relative to the chosen axis.",
+        "correct": "Displacement has direction and can be negative relative to the chosen axis."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-37",
+      "sourceRow": 38,
+      "question": "Average velocity is defined as…",
+      "options": [
+        "total displacement divided by total time",
+        "final speed minus initial speed",
+        "total distance divided by total time",
+        "acceleration multiplied by time"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Average velocity uses displacement, not total path length.",
+        "correct": "Average velocity uses displacement, not total path length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-38",
+      "sourceRow": 39,
+      "question": "Select the option that gives the correct result. Average velocity is defined as…",
+      "options": [
+        "final speed minus initial speed",
+        "acceleration multiplied by time",
+        "total distance divided by total time",
+        "total displacement divided by total time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Average velocity uses displacement, not total path length.",
+        "correct": "Average velocity uses displacement, not total path length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-39",
+      "sourceRow": 40,
+      "question": "Which statement is physically correct? Average velocity is defined as…",
+      "options": [
+        "acceleration multiplied by time",
+        "total distance divided by total time",
+        "total displacement divided by total time",
+        "final speed minus initial speed"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Average velocity uses displacement, not total path length.",
+        "correct": "Average velocity uses displacement, not total path length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-40",
+      "sourceRow": 41,
+      "question": "Identify the correct response. Average velocity is defined as…",
+      "options": [
+        "total distance divided by total time",
+        "acceleration multiplied by time",
+        "final speed minus initial speed",
+        "total displacement divided by total time"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Average velocity uses displacement, not total path length.",
+        "correct": "Average velocity uses displacement, not total path length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate option. Average velocity is defined as…",
+      "options": [
+        "final speed minus initial speed",
+        "total displacement divided by total time",
+        "acceleration multiplied by time",
+        "total distance divided by total time"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Average velocity uses displacement, not total path length.",
+        "correct": "Average velocity uses displacement, not total path length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-42",
+      "sourceRow": 43,
+      "question": "Which option correctly applies the concept? Average velocity is defined as…",
+      "options": [
+        "final speed minus initial speed",
+        "total distance divided by total time",
+        "total displacement divided by total time",
+        "acceleration multiplied by time"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Average velocity uses displacement, not total path length.",
+        "correct": "Average velocity uses displacement, not total path length."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-43",
+      "sourceRow": 44,
+      "question": "A body moving with constant velocity has acceleration…",
+      "options": [
+        "infinite",
+        "equal to its velocity",
+        "constant non-zero",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Acceleration is the rate of change of velocity.",
+        "correct": "Acceleration is the rate of change of velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-44",
+      "sourceRow": 45,
+      "question": "Select the option that gives the correct result. A body moving with constant velocity has acceleration…",
+      "options": [
+        "infinite",
+        "constant non-zero",
+        "zero",
+        "equal to its velocity"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Acceleration is the rate of change of velocity.",
+        "correct": "Acceleration is the rate of change of velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-45",
+      "sourceRow": 46,
+      "question": "Which statement is physically correct? A body moving with constant velocity has acceleration…",
+      "options": [
+        "equal to its velocity",
+        "infinite",
+        "constant non-zero",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Acceleration is the rate of change of velocity.",
+        "correct": "Acceleration is the rate of change of velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-46",
+      "sourceRow": 47,
+      "question": "Identify the correct response. A body moving with constant velocity has acceleration…",
+      "options": [
+        "equal to its velocity",
+        "constant non-zero",
+        "zero",
+        "infinite"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Acceleration is the rate of change of velocity.",
+        "correct": "Acceleration is the rate of change of velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate option. A body moving with constant velocity has acceleration…",
+      "options": [
+        "infinite",
+        "constant non-zero",
+        "equal to its velocity",
+        "zero"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Acceleration is the rate of change of velocity.",
+        "correct": "Acceleration is the rate of change of velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-48",
+      "sourceRow": 49,
+      "question": "Which option correctly applies the concept? A body moving with constant velocity has acceleration…",
+      "options": [
+        "constant non-zero",
+        "infinite",
+        "zero",
+        "equal to its velocity"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Acceleration is the rate of change of velocity.",
+        "correct": "Acceleration is the rate of change of velocity."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-49",
+      "sourceRow": 50,
+      "question": "The position of a particle is x=4t². Its velocity at t=2 s is…",
+      "options": [
+        "4 m/s",
+        "16 m/s",
+        "8 m/s",
+        "32 m/s"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s.",
+        "correct": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-50",
+      "sourceRow": 51,
+      "question": "Select the option that gives the correct result. The position of a particle is x=4t². Its velocity at t=2 s is…",
+      "options": [
+        "4 m/s",
+        "32 m/s",
+        "8 m/s",
+        "16 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s.",
+        "correct": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-51",
+      "sourceRow": 52,
+      "question": "Which statement is physically correct? The position of a particle is x=4t². Its velocity at t=2 s is…",
+      "options": [
+        "16 m/s",
+        "4 m/s",
+        "32 m/s",
+        "8 m/s"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s.",
+        "correct": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-52",
+      "sourceRow": 53,
+      "question": "Identify the correct response. The position of a particle is x=4t². Its velocity at t=2 s is…",
+      "options": [
+        "32 m/s",
+        "16 m/s",
+        "4 m/s",
+        "8 m/s"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s.",
+        "correct": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate option. The position of a particle is x=4t². Its velocity at t=2 s is…",
+      "options": [
+        "32 m/s",
+        "4 m/s",
+        "16 m/s",
+        "8 m/s"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s.",
+        "correct": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-54",
+      "sourceRow": 55,
+      "question": "Which option correctly applies the concept? The position of a particle is x=4t². Its velocity at t=2 s is…",
+      "options": [
+        "4 m/s",
+        "16 m/s",
+        "32 m/s",
+        "8 m/s"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s.",
+        "correct": "Differentiate x=4t² to get v=8t; at t=2, v=16 m/s."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-55",
+      "sourceRow": 56,
+      "question": "Two cars move in the same direction at 20 m/s and 12 m/s. Their relative speed is…",
+      "options": [
+        "12 m/s",
+        "32 m/s",
+        "20 m/s",
+        "8 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For same-direction motion, relative speed is the difference.",
+        "correct": "For same-direction motion, relative speed is the difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-56",
+      "sourceRow": 57,
+      "question": "Select the option that gives the correct result. Two cars move in the same direction at 20 m/s and 12 m/s. Their relative speed is…",
+      "options": [
+        "8 m/s",
+        "20 m/s",
+        "32 m/s",
+        "12 m/s"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For same-direction motion, relative speed is the difference.",
+        "correct": "For same-direction motion, relative speed is the difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-57",
+      "sourceRow": 58,
+      "question": "Which statement is physically correct? Two cars move in the same direction at 20 m/s and 12 m/s. Their relative speed is…",
+      "options": [
+        "12 m/s",
+        "32 m/s",
+        "8 m/s",
+        "20 m/s"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For same-direction motion, relative speed is the difference.",
+        "correct": "For same-direction motion, relative speed is the difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-58",
+      "sourceRow": 59,
+      "question": "Identify the correct response. Two cars move in the same direction at 20 m/s and 12 m/s. Their relative speed is…",
+      "options": [
+        "12 m/s",
+        "20 m/s",
+        "32 m/s",
+        "8 m/s"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "For same-direction motion, relative speed is the difference.",
+        "correct": "For same-direction motion, relative speed is the difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate option. Two cars move in the same direction at 20 m/s and 12 m/s. Their relative speed is…",
+      "options": [
+        "8 m/s",
+        "20 m/s",
+        "12 m/s",
+        "32 m/s"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "For same-direction motion, relative speed is the difference.",
+        "correct": "For same-direction motion, relative speed is the difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-11-physics-motion-in-a-straight-line-60",
+      "sourceRow": 61,
+      "question": "Which option correctly applies the concept? Two cars move in the same direction at 20 m/s and 12 m/s. Their relative speed is…",
+      "options": [
+        "20 m/s",
+        "8 m/s",
+        "32 m/s",
+        "12 m/s"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For same-direction motion, relative speed is the difference.",
+        "correct": "For same-direction motion, relative speed is the difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Motion in a Straight Line"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME review",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

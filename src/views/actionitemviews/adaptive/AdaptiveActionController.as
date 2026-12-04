@@ -69,6 +69,7 @@ package views.actionitemviews.adaptive
             _owner.addActionButton("Watch More Learning Videos", "show_videos");
             _owner.addActionButton("Test Your Understanding with AI Practice", "start_ai_assessment");
             _owner.addActionButton("Practice with the Question Bank", "choose_question_bank");
+            _owner.addActionButton("NCERT Question Practice", "choose_ncert_question_bank");
             if (_owner.context.assessmentHistory != null && _owner.context.assessmentHistory.length >= 3)
                 _owner.addOutcomeButton();
         }
@@ -177,7 +178,7 @@ package views.actionitemviews.adaptive
                 _owner.renderPractice(response);
             }
             if (response.questionBankTopics != null)
-                _owner.renderQuestionBankSelection(response.questionBankTopics);
+                _owner.renderQuestionBankSelection(response.questionBankTopics, String(response.questionBankProvider || "publisher"));
             if (response.assessmentResult != null)
                 _owner.renderAssessmentFeedback(response);
             if (response.message != null && String(response.message) != "")

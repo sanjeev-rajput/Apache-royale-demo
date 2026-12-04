@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:05.506Z",
+  "classification": {
+    "class": "Class 12",
+    "subject": "Physics",
+    "topic": "Alternating Current"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 12/Physics/Alternating Current/Alternating Current.xlsx",
+    "sheet": "Question Bank"
+  },
+  "questionType": "MCQ",
+  "questionCount": 60,
+  "questions": [
+    {
+      "id": "ncert-class-12-physics-alternating-current-1",
+      "sourceRow": 2,
+      "question": "The rms value of a sinusoidal current with peak I₀ is…",
+      "options": [
+        "√2 I₀",
+        "I₀/√2",
+        "2I₀",
+        "I₀/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For a sine wave, rms current is peak divided by √2.",
+        "correct": "For a sine wave, rms current is peak divided by √2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-2",
+      "sourceRow": 3,
+      "question": "Select the physically correct statement. The rms value of a sinusoidal current with peak I₀ is…",
+      "options": [
+        "I₀/2",
+        "I₀/√2",
+        "2I₀",
+        "√2 I₀"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For a sine wave, rms current is peak divided by √2.",
+        "correct": "For a sine wave, rms current is peak divided by √2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-3",
+      "sourceRow": 4,
+      "question": "Which option gives the correct result? The rms value of a sinusoidal current with peak I₀ is…",
+      "options": [
+        "√2 I₀",
+        "I₀/√2",
+        "2I₀",
+        "I₀/2"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For a sine wave, rms current is peak divided by √2.",
+        "correct": "For a sine wave, rms current is peak divided by √2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-4",
+      "sourceRow": 5,
+      "question": "Identify the correct principle or relationship. The rms value of a sinusoidal current with peak I₀ is…",
+      "options": [
+        "√2 I₀",
+        "I₀/√2",
+        "I₀/2",
+        "2I₀"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "For a sine wave, rms current is peak divided by √2.",
+        "correct": "For a sine wave, rms current is peak divided by √2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-5",
+      "sourceRow": 6,
+      "question": "Choose the most accurate explanation. The rms value of a sinusoidal current with peak I₀ is…",
+      "options": [
+        "I₀/2",
+        "√2 I₀",
+        "I₀/√2",
+        "2I₀"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For a sine wave, rms current is peak divided by √2.",
+        "correct": "For a sine wave, rms current is peak divided by √2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-6",
+      "sourceRow": 7,
+      "question": "Which statement correctly applies the concept? The rms value of a sinusoidal current with peak I₀ is…",
+      "options": [
+        "I₀/2",
+        "√2 I₀",
+        "I₀/√2",
+        "2I₀"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "For a sine wave, rms current is peak divided by √2.",
+        "correct": "For a sine wave, rms current is peak divided by √2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-7",
+      "sourceRow": 8,
+      "question": "The capacitive reactance is…",
+      "options": [
+        "ωC",
+        "ω/C",
+        "1/(ωC)",
+        "C/ω"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Capacitive reactance decreases as frequency increases.",
+        "correct": "Capacitive reactance decreases as frequency increases."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-8",
+      "sourceRow": 9,
+      "question": "Select the physically correct statement. The capacitive reactance is…",
+      "options": [
+        "C/ω",
+        "ωC",
+        "1/(ωC)",
+        "ω/C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Capacitive reactance decreases as frequency increases.",
+        "correct": "Capacitive reactance decreases as frequency increases."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-9",
+      "sourceRow": 10,
+      "question": "Which option gives the correct result? The capacitive reactance is…",
+      "options": [
+        "ω/C",
+        "1/(ωC)",
+        "ωC",
+        "C/ω"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Capacitive reactance decreases as frequency increases.",
+        "correct": "Capacitive reactance decreases as frequency increases."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-10",
+      "sourceRow": 11,
+      "question": "Identify the correct principle or relationship. The capacitive reactance is…",
+      "options": [
+        "ω/C",
+        "ωC",
+        "1/(ωC)",
+        "C/ω"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Capacitive reactance decreases as frequency increases.",
+        "correct": "Capacitive reactance decreases as frequency increases."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-11",
+      "sourceRow": 12,
+      "question": "Choose the most accurate explanation. The capacitive reactance is…",
+      "options": [
+        "ω/C",
+        "ωC",
+        "1/(ωC)",
+        "C/ω"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Capacitive reactance decreases as frequency increases.",
+        "correct": "Capacitive reactance decreases as frequency increases."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-12",
+      "sourceRow": 13,
+      "question": "Which statement correctly applies the concept? The capacitive reactance is…",
+      "options": [
+        "C/ω",
+        "1/(ωC)",
+        "ωC",
+        "ω/C"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Capacitive reactance decreases as frequency increases.",
+        "correct": "Capacitive reactance decreases as frequency increases."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-13",
+      "sourceRow": 14,
+      "question": "The inductive reactance is…",
+      "options": [
+        "1/(ωL)",
+        "ωL",
+        "L/ω²",
+        "ω/L"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Inductive reactance increases with angular frequency.",
+        "correct": "Inductive reactance increases with angular frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-14",
+      "sourceRow": 15,
+      "question": "Select the physically correct statement. The inductive reactance is…",
+      "options": [
+        "ωL",
+        "L/ω²",
+        "1/(ωL)",
+        "ω/L"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Inductive reactance increases with angular frequency.",
+        "correct": "Inductive reactance increases with angular frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-15",
+      "sourceRow": 16,
+      "question": "Which option gives the correct result? The inductive reactance is…",
+      "options": [
+        "ωL",
+        "ω/L",
+        "L/ω²",
+        "1/(ωL)"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Inductive reactance increases with angular frequency.",
+        "correct": "Inductive reactance increases with angular frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-16",
+      "sourceRow": 17,
+      "question": "Identify the correct principle or relationship. The inductive reactance is…",
+      "options": [
+        "L/ω²",
+        "ωL",
+        "ω/L",
+        "1/(ωL)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Inductive reactance increases with angular frequency.",
+        "correct": "Inductive reactance increases with angular frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-17",
+      "sourceRow": 18,
+      "question": "Choose the most accurate explanation. The inductive reactance is…",
+      "options": [
+        "L/ω²",
+        "ωL",
+        "1/(ωL)",
+        "ω/L"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Inductive reactance increases with angular frequency.",
+        "correct": "Inductive reactance increases with angular frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-18",
+      "sourceRow": 19,
+      "question": "Which statement correctly applies the concept? The inductive reactance is…",
+      "options": [
+        "ω/L",
+        "ωL",
+        "1/(ωL)",
+        "L/ω²"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Inductive reactance increases with angular frequency.",
+        "correct": "Inductive reactance increases with angular frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-19",
+      "sourceRow": 20,
+      "question": "In a purely resistive AC circuit, current and voltage are…",
+      "options": [
+        "90° out of phase",
+        "unrelated",
+        "in phase",
+        "180° out of phase"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A resistor has zero phase difference.",
+        "correct": "A resistor has zero phase difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-20",
+      "sourceRow": 21,
+      "question": "Select the physically correct statement. In a purely resistive AC circuit, current and voltage are…",
+      "options": [
+        "180° out of phase",
+        "unrelated",
+        "in phase",
+        "90° out of phase"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "A resistor has zero phase difference.",
+        "correct": "A resistor has zero phase difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-21",
+      "sourceRow": 22,
+      "question": "Which option gives the correct result? In a purely resistive AC circuit, current and voltage are…",
+      "options": [
+        "in phase",
+        "90° out of phase",
+        "unrelated",
+        "180° out of phase"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "A resistor has zero phase difference.",
+        "correct": "A resistor has zero phase difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-22",
+      "sourceRow": 23,
+      "question": "Identify the correct principle or relationship. In a purely resistive AC circuit, current and voltage are…",
+      "options": [
+        "90° out of phase",
+        "in phase",
+        "180° out of phase",
+        "unrelated"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A resistor has zero phase difference.",
+        "correct": "A resistor has zero phase difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-23",
+      "sourceRow": 24,
+      "question": "Choose the most accurate explanation. In a purely resistive AC circuit, current and voltage are…",
+      "options": [
+        "180° out of phase",
+        "unrelated",
+        "90° out of phase",
+        "in phase"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "A resistor has zero phase difference.",
+        "correct": "A resistor has zero phase difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-24",
+      "sourceRow": 25,
+      "question": "Which statement correctly applies the concept? In a purely resistive AC circuit, current and voltage are…",
+      "options": [
+        "90° out of phase",
+        "in phase",
+        "180° out of phase",
+        "unrelated"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "A resistor has zero phase difference.",
+        "correct": "A resistor has zero phase difference."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-25",
+      "sourceRow": 26,
+      "question": "In a purely inductive circuit, current…",
+      "options": [
+        "lags by 180°",
+        "lags voltage by 90°",
+        "is in phase",
+        "leads voltage by 90°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Inductor current lags the voltage by a quarter cycle.",
+        "correct": "Inductor current lags the voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-26",
+      "sourceRow": 27,
+      "question": "Select the physically correct statement. In a purely inductive circuit, current…",
+      "options": [
+        "lags by 180°",
+        "leads voltage by 90°",
+        "lags voltage by 90°",
+        "is in phase"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Inductor current lags the voltage by a quarter cycle.",
+        "correct": "Inductor current lags the voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-27",
+      "sourceRow": 28,
+      "question": "Which option gives the correct result? In a purely inductive circuit, current…",
+      "options": [
+        "leads voltage by 90°",
+        "lags voltage by 90°",
+        "is in phase",
+        "lags by 180°"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Inductor current lags the voltage by a quarter cycle.",
+        "correct": "Inductor current lags the voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-28",
+      "sourceRow": 29,
+      "question": "Identify the correct principle or relationship. In a purely inductive circuit, current…",
+      "options": [
+        "lags voltage by 90°",
+        "leads voltage by 90°",
+        "is in phase",
+        "lags by 180°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Inductor current lags the voltage by a quarter cycle.",
+        "correct": "Inductor current lags the voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-29",
+      "sourceRow": 30,
+      "question": "Choose the most accurate explanation. In a purely inductive circuit, current…",
+      "options": [
+        "lags by 180°",
+        "is in phase",
+        "leads voltage by 90°",
+        "lags voltage by 90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Inductor current lags the voltage by a quarter cycle.",
+        "correct": "Inductor current lags the voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-30",
+      "sourceRow": 31,
+      "question": "Which statement correctly applies the concept? In a purely inductive circuit, current…",
+      "options": [
+        "lags by 180°",
+        "lags voltage by 90°",
+        "leads voltage by 90°",
+        "is in phase"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Inductor current lags the voltage by a quarter cycle.",
+        "correct": "Inductor current lags the voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-31",
+      "sourceRow": 32,
+      "question": "In a purely capacitive circuit, current…",
+      "options": [
+        "leads voltage by 90°",
+        "is in phase",
+        "lags voltage by 90°",
+        "lags by 180°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Capacitor current leads voltage by a quarter cycle.",
+        "correct": "Capacitor current leads voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-32",
+      "sourceRow": 33,
+      "question": "Select the physically correct statement. In a purely capacitive circuit, current…",
+      "options": [
+        "lags voltage by 90°",
+        "is in phase",
+        "leads voltage by 90°",
+        "lags by 180°"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Capacitor current leads voltage by a quarter cycle.",
+        "correct": "Capacitor current leads voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-33",
+      "sourceRow": 34,
+      "question": "Which option gives the correct result? In a purely capacitive circuit, current…",
+      "options": [
+        "is in phase",
+        "lags voltage by 90°",
+        "lags by 180°",
+        "leads voltage by 90°"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Capacitor current leads voltage by a quarter cycle.",
+        "correct": "Capacitor current leads voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-34",
+      "sourceRow": 35,
+      "question": "Identify the correct principle or relationship. In a purely capacitive circuit, current…",
+      "options": [
+        "lags voltage by 90°",
+        "leads voltage by 90°",
+        "lags by 180°",
+        "is in phase"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Capacitor current leads voltage by a quarter cycle.",
+        "correct": "Capacitor current leads voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-35",
+      "sourceRow": 36,
+      "question": "Choose the most accurate explanation. In a purely capacitive circuit, current…",
+      "options": [
+        "leads voltage by 90°",
+        "lags voltage by 90°",
+        "is in phase",
+        "lags by 180°"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Capacitor current leads voltage by a quarter cycle.",
+        "correct": "Capacitor current leads voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-36",
+      "sourceRow": 37,
+      "question": "Which statement correctly applies the concept? In a purely capacitive circuit, current…",
+      "options": [
+        "lags by 180°",
+        "leads voltage by 90°",
+        "lags voltage by 90°",
+        "is in phase"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Capacitor current leads voltage by a quarter cycle.",
+        "correct": "Capacitor current leads voltage by a quarter cycle."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-37",
+      "sourceRow": 38,
+      "question": "At series LCR resonance, the impedance is…",
+      "options": [
+        "infinite",
+        "equal to XL+XC",
+        "zero",
+        "equal to resistance R"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "At resonance, XL=XC and reactive parts cancel.",
+        "correct": "At resonance, XL=XC and reactive parts cancel."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-38",
+      "sourceRow": 39,
+      "question": "Select the physically correct statement. At series LCR resonance, the impedance is…",
+      "options": [
+        "zero",
+        "equal to resistance R",
+        "equal to XL+XC",
+        "infinite"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "At resonance, XL=XC and reactive parts cancel.",
+        "correct": "At resonance, XL=XC and reactive parts cancel."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-39",
+      "sourceRow": 40,
+      "question": "Which option gives the correct result? At series LCR resonance, the impedance is…",
+      "options": [
+        "equal to XL+XC",
+        "infinite",
+        "equal to resistance R",
+        "zero"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "At resonance, XL=XC and reactive parts cancel.",
+        "correct": "At resonance, XL=XC and reactive parts cancel."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-40",
+      "sourceRow": 41,
+      "question": "Identify the correct principle or relationship. At series LCR resonance, the impedance is…",
+      "options": [
+        "infinite",
+        "equal to resistance R",
+        "zero",
+        "equal to XL+XC"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "At resonance, XL=XC and reactive parts cancel.",
+        "correct": "At resonance, XL=XC and reactive parts cancel."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-41",
+      "sourceRow": 42,
+      "question": "Choose the most accurate explanation. At series LCR resonance, the impedance is…",
+      "options": [
+        "infinite",
+        "equal to resistance R",
+        "equal to XL+XC",
+        "zero"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "At resonance, XL=XC and reactive parts cancel.",
+        "correct": "At resonance, XL=XC and reactive parts cancel."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-42",
+      "sourceRow": 43,
+      "question": "Which statement correctly applies the concept? At series LCR resonance, the impedance is…",
+      "options": [
+        "equal to resistance R",
+        "zero",
+        "infinite",
+        "equal to XL+XC"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "At resonance, XL=XC and reactive parts cancel.",
+        "correct": "At resonance, XL=XC and reactive parts cancel."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-43",
+      "sourceRow": 44,
+      "question": "The resonant angular frequency of a series LCR circuit is…",
+      "options": [
+        "C/L",
+        "L/C",
+        "√(LC)",
+        "1/√(LC)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Resonance occurs when ωL=1/(ωC).",
+        "correct": "Resonance occurs when ωL=1/(ωC)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-44",
+      "sourceRow": 45,
+      "question": "Select the physically correct statement. The resonant angular frequency of a series LCR circuit is…",
+      "options": [
+        "√(LC)",
+        "C/L",
+        "1/√(LC)",
+        "L/C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Resonance occurs when ωL=1/(ωC).",
+        "correct": "Resonance occurs when ωL=1/(ωC)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-45",
+      "sourceRow": 46,
+      "question": "Which option gives the correct result? The resonant angular frequency of a series LCR circuit is…",
+      "options": [
+        "√(LC)",
+        "C/L",
+        "L/C",
+        "1/√(LC)"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Resonance occurs when ωL=1/(ωC).",
+        "correct": "Resonance occurs when ωL=1/(ωC)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-46",
+      "sourceRow": 47,
+      "question": "Identify the correct principle or relationship. The resonant angular frequency of a series LCR circuit is…",
+      "options": [
+        "L/C",
+        "1/√(LC)",
+        "C/L",
+        "√(LC)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Resonance occurs when ωL=1/(ωC).",
+        "correct": "Resonance occurs when ωL=1/(ωC)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-47",
+      "sourceRow": 48,
+      "question": "Choose the most accurate explanation. The resonant angular frequency of a series LCR circuit is…",
+      "options": [
+        "C/L",
+        "√(LC)",
+        "1/√(LC)",
+        "L/C"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Resonance occurs when ωL=1/(ωC).",
+        "correct": "Resonance occurs when ωL=1/(ωC)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-48",
+      "sourceRow": 49,
+      "question": "Which statement correctly applies the concept? The resonant angular frequency of a series LCR circuit is…",
+      "options": [
+        "C/L",
+        "1/√(LC)",
+        "L/C",
+        "√(LC)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Resonance occurs when ωL=1/(ωC).",
+        "correct": "Resonance occurs when ωL=1/(ωC)."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-49",
+      "sourceRow": 50,
+      "question": "The average power in an AC circuit is…",
+      "options": [
+        "Vrms Irms cosφ",
+        "V₀I₀ always",
+        "Vrms Irms sinφ",
+        "I²/X"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Power factor cosφ accounts for phase difference.",
+        "correct": "Power factor cosφ accounts for phase difference."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-50",
+      "sourceRow": 51,
+      "question": "Select the physically correct statement. The average power in an AC circuit is…",
+      "options": [
+        "I²/X",
+        "Vrms Irms cosφ",
+        "Vrms Irms sinφ",
+        "V₀I₀ always"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Power factor cosφ accounts for phase difference.",
+        "correct": "Power factor cosφ accounts for phase difference."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-51",
+      "sourceRow": 52,
+      "question": "Which option gives the correct result? The average power in an AC circuit is…",
+      "options": [
+        "I²/X",
+        "V₀I₀ always",
+        "Vrms Irms cosφ",
+        "Vrms Irms sinφ"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Power factor cosφ accounts for phase difference.",
+        "correct": "Power factor cosφ accounts for phase difference."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-52",
+      "sourceRow": 53,
+      "question": "Identify the correct principle or relationship. The average power in an AC circuit is…",
+      "options": [
+        "Vrms Irms sinφ",
+        "I²/X",
+        "Vrms Irms cosφ",
+        "V₀I₀ always"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Power factor cosφ accounts for phase difference.",
+        "correct": "Power factor cosφ accounts for phase difference."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-53",
+      "sourceRow": 54,
+      "question": "Choose the most accurate explanation. The average power in an AC circuit is…",
+      "options": [
+        "I²/X",
+        "Vrms Irms cosφ",
+        "V₀I₀ always",
+        "Vrms Irms sinφ"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Power factor cosφ accounts for phase difference.",
+        "correct": "Power factor cosφ accounts for phase difference."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-54",
+      "sourceRow": 55,
+      "question": "Which statement correctly applies the concept? The average power in an AC circuit is…",
+      "options": [
+        "V₀I₀ always",
+        "I²/X",
+        "Vrms Irms sinφ",
+        "Vrms Irms cosφ"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Power factor cosφ accounts for phase difference.",
+        "correct": "Power factor cosφ accounts for phase difference."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-55",
+      "sourceRow": 56,
+      "question": "A transformer operates on…",
+      "options": [
+        "self-induction only",
+        "mutual induction",
+        "electrostatic induction",
+        "chemical reaction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Alternating flux in the primary induces emf in the secondary.",
+        "correct": "Alternating flux in the primary induces emf in the secondary."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-56",
+      "sourceRow": 57,
+      "question": "Select the physically correct statement. A transformer operates on…",
+      "options": [
+        "mutual induction",
+        "self-induction only",
+        "chemical reaction",
+        "electrostatic induction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Alternating flux in the primary induces emf in the secondary.",
+        "correct": "Alternating flux in the primary induces emf in the secondary."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-57",
+      "sourceRow": 58,
+      "question": "Which option gives the correct result? A transformer operates on…",
+      "options": [
+        "self-induction only",
+        "mutual induction",
+        "chemical reaction",
+        "electrostatic induction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Alternating flux in the primary induces emf in the secondary.",
+        "correct": "Alternating flux in the primary induces emf in the secondary."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-58",
+      "sourceRow": 59,
+      "question": "Identify the correct principle or relationship. A transformer operates on…",
+      "options": [
+        "mutual induction",
+        "electrostatic induction",
+        "self-induction only",
+        "chemical reaction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Alternating flux in the primary induces emf in the secondary.",
+        "correct": "Alternating flux in the primary induces emf in the secondary."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-59",
+      "sourceRow": 60,
+      "question": "Choose the most accurate explanation. A transformer operates on…",
+      "options": [
+        "mutual induction",
+        "electrostatic induction",
+        "self-induction only",
+        "chemical reaction"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Alternating flux in the primary induces emf in the secondary.",
+        "correct": "Alternating flux in the primary induces emf in the secondary."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    },
+    {
+      "id": "ncert-class-12-physics-alternating-current-60",
+      "sourceRow": 61,
+      "question": "Which statement correctly applies the concept? A transformer operates on…",
+      "options": [
+        "electrostatic induction",
+        "self-induction only",
+        "chemical reaction",
+        "mutual induction"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Alternating flux in the primary induces emf in the secondary.",
+        "correct": "Alternating flux in the primary induces emf in the secondary."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Alternating Current"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending independent Physics SME and numerical answer-key verification",
+      "specialCategory": "Assessment framing variant"
+    }
+  ]
+}

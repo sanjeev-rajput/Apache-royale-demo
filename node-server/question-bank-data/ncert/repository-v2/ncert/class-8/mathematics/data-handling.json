@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.513Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Data Handling"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Data Handling/Data Handling.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-data-handling-1",
+      "sourceRow": 2,
+      "question": "Find the mean of 4, 6, 8 and 10.",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Add the values and divide by the number of values.",
+        "correct": "28 ÷ 4 = 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-2",
+      "sourceRow": 3,
+      "question": "Find the median of 3, 9, 5, 7 and 11.",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Arrange the values in order and select the middle value.",
+        "correct": "The ordered list is 3, 5, 7, 9, 11; the median is 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-3",
+      "sourceRow": 4,
+      "question": "What is the mode of 2, 4, 4, 5, 6, 4, 7?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "The mode is the value occurring most often.",
+        "correct": "4 occurs three times, more than any other value."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-4",
+      "sourceRow": 5,
+      "question": "A fair die is rolled. What is the probability of getting an even number?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "There are three even outcomes among six equally likely outcomes.",
+        "correct": "The probability is 3/6 = 1/2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-5",
+      "sourceRow": 6,
+      "question": "A bag contains 3 red, 2 blue and 5 green counters. What is the probability of choosing blue?",
+      "options": [
+        "1/5",
+        "1/4",
+        "1/3",
+        "1/2"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Divide the number of blue counters by the total number of counters.",
+        "correct": "There are 2 blue counters out of 10, so 1/5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability from data"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-6",
+      "sourceRow": 7,
+      "question": "The mean of five numbers is 12. Their total is:",
+      "options": [
+        "17",
+        "50",
+        "60",
+        "72"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Mean equals total divided by count.",
+        "correct": "Total = 12 × 5 = 60."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean and total"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-7",
+      "sourceRow": 8,
+      "question": "Which graph is most suitable for comparing the sales of four shops in one month?",
+      "options": [
+        "Bar graph",
+        "Line graph",
+        "Pie chart only",
+        "Number line"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Think about comparing separate categories.",
+        "correct": "A bar graph makes category comparisons clear."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Choosing data displays"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Analyse",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-8",
+      "sourceRow": 9,
+      "question": "A coin is tossed twice. How many equally likely outcomes are possible?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "List HH, HT, TH and TT.",
+        "correct": "There are four equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Sample space"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Understand",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-9",
+      "sourceRow": 10,
+      "question": "In a class of 40 students, 14 prefer football. What percentage is this?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Calculate 14/40 × 100.",
+        "correct": "14/40 × 100 = 35%."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Interpreting data"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-10",
+      "sourceRow": 11,
+      "question": "The range of 18, 7, 12, 21 and 9 is:",
+      "options": [
+        "12",
+        "14",
+        "15",
+        "28"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Subtract the smallest value from the largest.",
+        "correct": "21 − 7 = 14."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-11",
+      "sourceRow": 12,
+      "question": "Find the mean of 2, 4, 6, 8.",
+      "options": [
+        "7",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-12",
+      "sourceRow": 13,
+      "question": "Find the mean of 3, 5, 7, 9.",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "5"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-13",
+      "sourceRow": 14,
+      "question": "Find the mean of 4, 6, 8, 10.",
+      "options": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-14",
+      "sourceRow": 15,
+      "question": "Find the mean of 5, 7, 9, 11.",
+      "options": [
+        "7",
+        "10",
+        "9",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-15",
+      "sourceRow": 16,
+      "question": "Find the mean of 6, 8, 10, 12.",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-16",
+      "sourceRow": 17,
+      "question": "Find the mean of 7, 9, 11, 13.",
+      "options": [
+        "12",
+        "10",
+        "9",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-17",
+      "sourceRow": 18,
+      "question": "Find the mean of 8, 10, 12, 14.",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "13"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-18",
+      "sourceRow": 19,
+      "question": "Find the mean of 9, 11, 13, 15.",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-19",
+      "sourceRow": 20,
+      "question": "Find the mean of 10, 12, 14, 16.",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "15"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-20",
+      "sourceRow": 21,
+      "question": "Find the mean of 11, 13, 15, 17.",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "13"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-21",
+      "sourceRow": 22,
+      "question": "Find the mean of 12, 14, 16, 18.",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add all observations and divide by their count."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mean"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-22",
+      "sourceRow": 23,
+      "question": "Find the median of 1, 3, 5, 7, 9.",
+      "options": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-23",
+      "sourceRow": 24,
+      "question": "Find the median of 2, 4, 6, 8, 10.",
+      "options": [
+        "8",
+        "7",
+        "5",
+        "6"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-24",
+      "sourceRow": 25,
+      "question": "Find the median of 3, 5, 7, 9, 11.",
+      "options": [
+        "9",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-25",
+      "sourceRow": 26,
+      "question": "Find the median of 4, 6, 8, 10, 12.",
+      "options": [
+        "7",
+        "10",
+        "8",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-26",
+      "sourceRow": 27,
+      "question": "Find the median of 5, 7, 9, 11, 13.",
+      "options": [
+        "10",
+        "11",
+        "8",
+        "9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-27",
+      "sourceRow": 28,
+      "question": "Find the median of 6, 8, 10, 12, 14.",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-28",
+      "sourceRow": 29,
+      "question": "Find the median of 7, 9, 11, 13, 15.",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-29",
+      "sourceRow": 30,
+      "question": "Find the median of 8, 10, 12, 14, 16.",
+      "options": [
+        "11",
+        "12",
+        "14",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-30",
+      "sourceRow": 31,
+      "question": "Find the median of 9, 11, 13, 15, 17.",
+      "options": [
+        "13",
+        "15",
+        "12",
+        "14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-31",
+      "sourceRow": 32,
+      "question": "Find the median of 10, 12, 14, 16, 18.",
+      "options": [
+        "15",
+        "16",
+        "14",
+        "13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-32",
+      "sourceRow": 33,
+      "question": "Find the median of 11, 13, 15, 17, 19.",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Arrange the values and choose the middle observation."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Median"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-33",
+      "sourceRow": 34,
+      "question": "Find the mode of 1, 4, 4, 7, 4, 9.",
+      "options": [
+        "7",
+        "4",
+        "9",
+        "1"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-34",
+      "sourceRow": 35,
+      "question": "Find the mode of 2, 5, 5, 8, 5, 10.",
+      "options": [
+        "8",
+        "2",
+        "10",
+        "5"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-35",
+      "sourceRow": 36,
+      "question": "Find the mode of 3, 6, 6, 9, 6, 11.",
+      "options": [
+        "9",
+        "6",
+        "11",
+        "3"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-36",
+      "sourceRow": 37,
+      "question": "Find the mode of 4, 7, 7, 10, 7, 12.",
+      "options": [
+        "10",
+        "12",
+        "4",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-37",
+      "sourceRow": 38,
+      "question": "Find the mode of 5, 8, 8, 11, 8, 13.",
+      "options": [
+        "13",
+        "5",
+        "11",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-38",
+      "sourceRow": 39,
+      "question": "Find the mode of 6, 9, 9, 12, 9, 14.",
+      "options": [
+        "9",
+        "12",
+        "14",
+        "6"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-39",
+      "sourceRow": 40,
+      "question": "Find the mode of 7, 10, 10, 13, 10, 15.",
+      "options": [
+        "15",
+        "10",
+        "7",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-40",
+      "sourceRow": 41,
+      "question": "Find the mode of 8, 11, 11, 14, 11, 16.",
+      "options": [
+        "8",
+        "14",
+        "11",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-41",
+      "sourceRow": 42,
+      "question": "Find the mode of 9, 12, 12, 15, 12, 17.",
+      "options": [
+        "17",
+        "15",
+        "9",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-42",
+      "sourceRow": 43,
+      "question": "Find the mode of 10, 13, 13, 16, 13, 18.",
+      "options": [
+        "13",
+        "10",
+        "16",
+        "18"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-43",
+      "sourceRow": 44,
+      "question": "Find the mode of 11, 14, 14, 17, 14, 19.",
+      "options": [
+        "17",
+        "19",
+        "14",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "The mode is the value with the highest frequency."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Mode"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-44",
+      "sourceRow": 45,
+      "question": "A bag has 2 red, 3 blue and 4 green counters. What is the probability of choosing blue?",
+      "options": [
+        "3/10",
+        "1/3",
+        "4/9",
+        "2/9"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-45",
+      "sourceRow": 46,
+      "question": "A bag has 3 red, 4 blue and 5 green counters. What is the probability of choosing blue?",
+      "options": [
+        "1/3",
+        "5/12",
+        "3/12",
+        "4/13"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-46",
+      "sourceRow": 47,
+      "question": "A bag has 4 red, 5 blue and 6 green counters. What is the probability of choosing blue?",
+      "options": [
+        "5/16",
+        "6/15",
+        "1/3",
+        "4/15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-47",
+      "sourceRow": 48,
+      "question": "A bag has 5 red, 6 blue and 4 green counters. What is the probability of choosing blue?",
+      "options": [
+        "4/15",
+        "6/16",
+        "2/5",
+        "5/15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-48",
+      "sourceRow": 49,
+      "question": "A bag has 2 red, 7 blue and 5 green counters. What is the probability of choosing blue?",
+      "options": [
+        "1/2",
+        "5/14",
+        "7/15",
+        "2/14"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-49",
+      "sourceRow": 50,
+      "question": "A bag has 3 red, 3 blue and 6 green counters. What is the probability of choosing blue?",
+      "options": [
+        "1/4",
+        "6/12",
+        "3/12",
+        "3/13"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-50",
+      "sourceRow": 51,
+      "question": "A bag has 4 red, 4 blue and 4 green counters. What is the probability of choosing blue?",
+      "options": [
+        "None of these",
+        "4/12",
+        "1/3",
+        "4/13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-51",
+      "sourceRow": 52,
+      "question": "A bag has 5 red, 5 blue and 5 green counters. What is the probability of choosing blue?",
+      "options": [
+        "5/15",
+        "5/16",
+        "None of these",
+        "1/3"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-52",
+      "sourceRow": 53,
+      "question": "A bag has 2 red, 6 blue and 6 green counters. What is the probability of choosing blue?",
+      "options": [
+        "6/15",
+        "3/7",
+        "6/14",
+        "2/14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-53",
+      "sourceRow": 54,
+      "question": "A bag has 3 red, 7 blue and 4 green counters. What is the probability of choosing blue?",
+      "options": [
+        "3/14",
+        "4/14",
+        "7/15",
+        "1/2"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-54",
+      "sourceRow": 55,
+      "question": "A bag has 4 red, 3 blue and 5 green counters. What is the probability of choosing blue?",
+      "options": [
+        "5/12",
+        "4/12",
+        "1/4",
+        "3/13"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Probability = favourable outcomes ÷ total equally likely outcomes."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Probability"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-55",
+      "sourceRow": 56,
+      "question": "Find the range of 3, 5, 8, 10, 14.",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-56",
+      "sourceRow": 57,
+      "question": "Find the range of 4, 6, 9, 11, 15.",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "15"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-57",
+      "sourceRow": 58,
+      "question": "Find the range of 5, 7, 10, 12, 16.",
+      "options": [
+        "11",
+        "12",
+        "16",
+        "10"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-58",
+      "sourceRow": 59,
+      "question": "Find the range of 6, 8, 11, 13, 17.",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "17"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-59",
+      "sourceRow": 60,
+      "question": "Find the range of 7, 9, 12, 14, 18.",
+      "options": [
+        "12",
+        "10",
+        "11",
+        "18"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-60",
+      "sourceRow": 61,
+      "question": "Find the range of 8, 10, 13, 15, 19.",
+      "options": [
+        "10",
+        "19",
+        "12",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-61",
+      "sourceRow": 62,
+      "question": "Find the range of 9, 11, 14, 16, 20.",
+      "options": [
+        "20",
+        "11",
+        "10",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-62",
+      "sourceRow": 63,
+      "question": "Find the range of 10, 12, 15, 17, 21.",
+      "options": [
+        "21",
+        "11",
+        "10",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-63",
+      "sourceRow": 64,
+      "question": "Find the range of 11, 13, 16, 18, 22.",
+      "options": [
+        "11",
+        "10",
+        "22",
+        "12"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-64",
+      "sourceRow": 65,
+      "question": "Find the range of 12, 14, 17, 19, 23.",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "23"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-data-handling-65",
+      "sourceRow": 66,
+      "question": "Find the range of 13, 15, 18, 20, 24.",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract the smallest observation from the largest."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Range"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}

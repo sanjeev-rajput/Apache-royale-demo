@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T04:59:08.586Z",
+  "classification": {
+    "class": "Class 8",
+    "subject": "Mathematics",
+    "topic": "Linear Equations in One Variable"
+  },
+  "publisher": "NCERT",
+  "source": {
+    "file": "ncert-source/Class 8/Mathematics/Linear Equations in One Variable/Linear Equations in One Variable.xlsx",
+    "sheet": "Questions"
+  },
+  "questionType": "MCQ",
+  "questionCount": 65,
+  "questions": [
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-1",
+      "sourceRow": 2,
+      "question": "Solve x + 9 = 23.",
+      "options": [
+        "12",
+        "14",
+        "32",
+        "-14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Subtract 9 from both sides.",
+        "correct": "x = 23 - 9 = 14."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-2",
+      "sourceRow": 3,
+      "question": "Solve 5x = 45.",
+      "options": [
+        "8",
+        "9",
+        "40",
+        "225"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Divide both sides by 5.",
+        "correct": "x = 45/5 = 9."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-3",
+      "sourceRow": 4,
+      "question": "Solve 3x - 7 = 20.",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Add 7, then divide by 3.",
+        "correct": "3x = 27, so x = 9."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-4",
+      "sourceRow": 5,
+      "question": "Solve 4(x - 2) = 24.",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Divide by 4 first, then add 2.",
+        "correct": "x - 2 = 6, hence x = 8."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-5",
+      "sourceRow": 6,
+      "question": "Solve (x/3) + 5 = 11.",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "21"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Subtract 5 and multiply the result by 3.",
+        "correct": "x/3 = 6, so x = 18."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with fractions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-6",
+      "sourceRow": 7,
+      "question": "A number increased by 12 is 31. What is the number?",
+      "options": [
+        "17",
+        "19",
+        "21",
+        "43"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Let the number be x and form x + 12 = 31.",
+        "correct": "The number is 19."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming equations from statements"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Model",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-7",
+      "sourceRow": 8,
+      "question": "The perimeter of a square is 52 cm. What is its side length?",
+      "options": [
+        "11 cm",
+        "12 cm",
+        "13 cm",
+        "14 cm"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Use 4s = 52.",
+        "correct": "The side length is 13 cm."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Linear equations in geometry"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-8",
+      "sourceRow": 9,
+      "question": "Solve 2x + 5 = x + 17.",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "22"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Subtract x and then subtract 5.",
+        "correct": "x = 12."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Variables on both sides"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-9",
+      "sourceRow": 10,
+      "question": "Three consecutive integers have a sum of 72. What is the middle integer?",
+      "options": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Represent them as n−1, n, n+1.",
+        "correct": "Their sum is 3n = 72, so n = 24."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Consecutive integers"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Model",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-10",
+      "sourceRow": 11,
+      "question": "Solve (2x - 3)/5 = 3.",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Multiply by 5, then isolate x.",
+        "correct": "2x - 3 = 15, so x = 9."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets and fractions"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-11",
+      "sourceRow": 12,
+      "question": "Solve x + 3 = 10.",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "13"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 3 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-12",
+      "sourceRow": 13,
+      "question": "Solve x + 4 = 13.",
+      "options": [
+        "10",
+        "8",
+        "17",
+        "9"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 4 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-13",
+      "sourceRow": 14,
+      "question": "Solve x + 5 = 16.",
+      "options": [
+        "12",
+        "21",
+        "11",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 5 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-14",
+      "sourceRow": 15,
+      "question": "Solve x + 6 = 19.",
+      "options": [
+        "12",
+        "25",
+        "13",
+        "14"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 6 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-15",
+      "sourceRow": 16,
+      "question": "Solve x + 7 = 22.",
+      "options": [
+        "16",
+        "29",
+        "14",
+        "15"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 7 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-16",
+      "sourceRow": 17,
+      "question": "Solve x + 3 = 20.",
+      "options": [
+        "18",
+        "17",
+        "23",
+        "16"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 3 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-17",
+      "sourceRow": 18,
+      "question": "Solve x + 4 = 23.",
+      "options": [
+        "19",
+        "18",
+        "20",
+        "27"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 4 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-18",
+      "sourceRow": 19,
+      "question": "Solve x + 5 = 26.",
+      "options": [
+        "20",
+        "31",
+        "21",
+        "22"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 5 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-19",
+      "sourceRow": 20,
+      "question": "Solve x + 6 = 29.",
+      "options": [
+        "22",
+        "23",
+        "24",
+        "35"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 6 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-20",
+      "sourceRow": 21,
+      "question": "Solve x + 7 = 32.",
+      "options": [
+        "26",
+        "25",
+        "39",
+        "24"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 7 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-21",
+      "sourceRow": 22,
+      "question": "Solve x + 3 = 30.",
+      "options": [
+        "26",
+        "27",
+        "33",
+        "28"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 3 from both sides."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-22",
+      "sourceRow": 23,
+      "question": "Solve 2x = 8.",
+      "options": [
+        "6",
+        "2",
+        "10",
+        "4"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-23",
+      "sourceRow": 24,
+      "question": "Solve 3x = 15.",
+      "options": [
+        "5",
+        "18",
+        "7",
+        "3"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-24",
+      "sourceRow": 25,
+      "question": "Solve 4x = 24.",
+      "options": [
+        "6",
+        "8",
+        "28",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-25",
+      "sourceRow": 26,
+      "question": "Solve 5x = 35.",
+      "options": [
+        "9",
+        "7",
+        "5",
+        "40"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-26",
+      "sourceRow": 27,
+      "question": "Solve 6x = 48.",
+      "options": [
+        "10",
+        "6",
+        "54",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-27",
+      "sourceRow": 28,
+      "question": "Solve 7x = 63.",
+      "options": [
+        "70",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 7."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-28",
+      "sourceRow": 29,
+      "question": "Solve 2x = 20.",
+      "options": [
+        "12",
+        "8",
+        "22",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 2."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-29",
+      "sourceRow": 30,
+      "question": "Solve 3x = 33.",
+      "options": [
+        "13",
+        "36",
+        "11",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 3."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-30",
+      "sourceRow": 31,
+      "question": "Solve 4x = 48.",
+      "options": [
+        "52",
+        "10",
+        "14",
+        "12"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 4."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-31",
+      "sourceRow": 32,
+      "question": "Solve 5x = 65.",
+      "options": [
+        "70",
+        "11",
+        "15",
+        "13"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 5."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-32",
+      "sourceRow": 33,
+      "question": "Solve 6x = 84.",
+      "options": [
+        "90",
+        "16",
+        "12",
+        "14"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide both sides by 6."
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "One-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-33",
+      "sourceRow": 34,
+      "question": "Solve 2x - 3 = 7.",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "4"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 3 to both sides and divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-34",
+      "sourceRow": 35,
+      "question": "Solve 3x - 4 = 14.",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 4 to both sides and divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-35",
+      "sourceRow": 36,
+      "question": "Solve 4x - 5 = 23.",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 5 to both sides and divide by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-36",
+      "sourceRow": 37,
+      "question": "Solve 5x - 6 = 34.",
+      "options": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 6 to both sides and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-37",
+      "sourceRow": 38,
+      "question": "Solve 2x - 7 = 11.",
+      "options": [
+        "10",
+        "5",
+        "9",
+        "8"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 7 to both sides and divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-38",
+      "sourceRow": 39,
+      "question": "Solve 3x - 8 = 22.",
+      "options": [
+        "9",
+        "7",
+        "11",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 8 to both sides and divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-39",
+      "sourceRow": 40,
+      "question": "Solve 4x - 9 = 35.",
+      "options": [
+        "8",
+        "11",
+        "12",
+        "10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 9 to both sides and divide by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-40",
+      "sourceRow": 41,
+      "question": "Solve 5x - 3 = 57.",
+      "options": [
+        "13",
+        "12",
+        "14",
+        "11"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 3 to both sides and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-41",
+      "sourceRow": 42,
+      "question": "Solve 2x - 4 = 22.",
+      "options": [
+        "13",
+        "14",
+        "12",
+        "11"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 4 to both sides and divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-42",
+      "sourceRow": 43,
+      "question": "Solve 3x - 5 = 37.",
+      "options": [
+        "15",
+        "14",
+        "13",
+        "12"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 5 to both sides and divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-43",
+      "sourceRow": 44,
+      "question": "Solve 4x - 6 = 54.",
+      "options": [
+        "16",
+        "15",
+        "13",
+        "14"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Add 6 to both sides and divide by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Two-step linear equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-44",
+      "sourceRow": 45,
+      "question": "Solve 2(x + 1) = 14.",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "8"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 2, then subtract 1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-45",
+      "sourceRow": 46,
+      "question": "Solve 3(x + 2) = 27.",
+      "options": [
+        "9",
+        "8",
+        "5",
+        "7"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 3, then subtract 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-46",
+      "sourceRow": 47,
+      "question": "Solve 4(x + 3) = 44.",
+      "options": [
+        "6",
+        "8",
+        "11",
+        "10"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 4, then subtract 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-47",
+      "sourceRow": 48,
+      "question": "Solve 5(x + 4) = 65.",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 5, then subtract 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-48",
+      "sourceRow": 49,
+      "question": "Solve 6(x + 1) = 66.",
+      "options": [
+        "11",
+        "8",
+        "12",
+        "10"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 6, then subtract 1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-49",
+      "sourceRow": 50,
+      "question": "Solve 2(x + 2) = 26.",
+      "options": [
+        "13",
+        "12",
+        "9",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 2, then subtract 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-50",
+      "sourceRow": 51,
+      "question": "Solve 3(x + 3) = 45.",
+      "options": [
+        "14",
+        "15",
+        "12",
+        "10"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 3, then subtract 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-51",
+      "sourceRow": 52,
+      "question": "Solve 4(x + 4) = 68.",
+      "options": [
+        "17",
+        "15",
+        "13",
+        "11"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 4, then subtract 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-52",
+      "sourceRow": 53,
+      "question": "Solve 5(x + 1) = 75.",
+      "options": [
+        "16",
+        "14",
+        "12",
+        "15"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 5, then subtract 1."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-53",
+      "sourceRow": 54,
+      "question": "Solve 6(x + 2) = 102.",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "16"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 6, then subtract 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-54",
+      "sourceRow": 55,
+      "question": "Solve 2(x + 3) = 38.",
+      "options": [
+        "14",
+        "19",
+        "18",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Divide by 2, then subtract 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Equations with brackets"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-55",
+      "sourceRow": 56,
+      "question": "Solve 2x + 3 = 19.",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 3 and divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-56",
+      "sourceRow": 57,
+      "question": "Solve 3x + 4 = 31.",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "27"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 4 and divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-57",
+      "sourceRow": 58,
+      "question": "Solve 4x + 5 = 45.",
+      "options": [
+        "11",
+        "40",
+        "10",
+        "9"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 5 and divide by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-58",
+      "sourceRow": 59,
+      "question": "Solve 5x + 6 = 61.",
+      "options": [
+        "55",
+        "10",
+        "12",
+        "11"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 6 and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-59",
+      "sourceRow": 60,
+      "question": "Solve 2x + 7 = 31.",
+      "options": [
+        "12",
+        "11",
+        "13",
+        "24"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 7 and divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-60",
+      "sourceRow": 61,
+      "question": "Solve 3x + 3 = 42.",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "39"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 3 and divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-61",
+      "sourceRow": 62,
+      "question": "Solve 4x + 4 = 60.",
+      "options": [
+        "15",
+        "14",
+        "13",
+        "56"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 4 and divide by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-62",
+      "sourceRow": 63,
+      "question": "Solve 5x + 5 = 80.",
+      "options": [
+        "75",
+        "15",
+        "14",
+        "16"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 5 and divide by 5."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-63",
+      "sourceRow": 64,
+      "question": "Solve 2x + 6 = 38.",
+      "options": [
+        "17",
+        "15",
+        "32",
+        "16"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 6 and divide by 2."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-64",
+      "sourceRow": 65,
+      "question": "Solve 3x + 7 = 58.",
+      "options": [
+        "18",
+        "51",
+        "17",
+        "16"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 7 and divide by 3."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    },
+    {
+      "id": "ncert-class-8-mathematics-linear-equations-in-one-variable-65",
+      "sourceRow": 66,
+      "question": "Solve 4x + 3 = 75.",
+      "options": [
+        "72",
+        "17",
+        "19",
+        "18"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "Recheck the relevant rule or calculation and compare it with the given choices.",
+        "correct": "Subtract 3 and divide by 4."
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Practice",
+      "concepts": [
+        "Forming and solving equations"
+      ],
+      "resource": null,
+      "bloomsTaxonomy": "Apply",
+      "smeComments": "Pending formal SME review",
+      "specialCategory": null
+    }
+  ]
+}
