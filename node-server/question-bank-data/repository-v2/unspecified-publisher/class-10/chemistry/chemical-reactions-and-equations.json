@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T09:29:33.155Z",
+  "classification": {
+    "class": "10",
+    "subject": "Chemistry",
+    "topic": "Chemical Reactions and Equations"
+  },
+  "publisher": "unspecified-publisher",
+  "source": {
+    "file": "Chemistry/Class10/Final/Chap_01_Chemical_Reactions_and_Equations/Chemistry_Class10_Interactive_QB_01_Chemical_Reactions_and_Equations.xlsx",
+    "sheet": "filename"
+  },
+  "questionType": "MCQ",
+  "questionCount": 28,
+  "questions": [
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-1",
+      "sourceRow": 3,
+      "question": "Chemistry_10_Chemical_Reactions_and_Equations_q1.jpg",
+      "options": [
+        "Chemistry_10_Chemical_Reactions_and_Equations_q1_o1.jpg",
+        "Chemistry_10_Chemical_Reactions_and_Equations_q1_o2.jpg",
+        "Chemistry_10_Chemical_Reactions_and_Equations_q1_o3.jpg",
+        "Chemistry_10_Chemical_Reactions_and_Equations_q1_o4.jpg"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Image",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "CCE Manual Science",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-2",
+      "sourceRow": 4,
+      "question": "Chemistry_10_Chemical_Reactions_and_Equations_q2.jpg",
+      "options": [
+        "neutralisation reaction",
+        "redox reaction",
+        "double displacement reaction",
+        "decomposition reaction"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Image",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "CCE Manual Science",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-3",
+      "sourceRow": 5,
+      "question": "Chemistry_10_Chemical_Reactions_and_Equations_q3.jpg",
+      "options": [
+        "ZnCl2",
+        "BaSO4",
+        "BaCl2",
+        "ZnSO4"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Image",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "CCE Manual Science",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-4",
+      "sourceRow": 6,
+      "question": "The products of a burning candle are",
+      "options": [
+        "ash and water vapour",
+        "CO2 and water vapour",
+        "wax and water vapour",
+        "only melted wax"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "CCE Manual Science",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-27",
+      "sourceRow": 29,
+      "question": "Which set of reactions is an example of chemical change?<br> (i) Melting of wax<br> (ii) Burning of a candle<br> (iii) Melting of ice<br> (iv) Reaction of NaOH and HCl",
+      "options": [
+        "(iv)",
+        "(iii)",
+        "(ii) and (iv)",
+        "(i)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-28",
+      "sourceRow": 30,
+      "question": "Reaction ZnO + C → Zn + CO is the example of",
+      "options": [
+        "oxidation reaction",
+        "reduction reaction",
+        "combination reaction",
+        "double displacement reaction"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-29",
+      "sourceRow": 31,
+      "question": "Which of the following is a decomposition reaction?",
+      "options": [
+        "NH4CNO → H2NCONH2",
+        "2KClO3 → 2KCl+ 3O2",
+        "2H2 + O2 → 2H2O",
+        "H2 + Br2 → 2HBr"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-30",
+      "sourceRow": 32,
+      "question": "Which number sequence is used to balance the following chemical reaction?<br> □ Cu + □ O2 → □ CuO",
+      "options": [
+        "2, 4, 2",
+        "3, 6, 3",
+        "2, 1, 2",
+        "1, 1, 1"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Chemical Equations and their Balancing"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-31",
+      "sourceRow": 33,
+      "question": "Rusting of iron is an example of",
+      "options": [
+        "oxidation reaction",
+        "reduction reaction",
+        "redox reaction",
+        "addition reaction"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-32",
+      "sourceRow": 34,
+      "question": "Which of the following is not an example of thermal decomposition reaction?",
+      "options": [
+        "2NaHCO3 → Na2CO3 + H2O + CO2",
+        "CaCO3 (s) → CaO (s) + CO2(g)",
+        "NH4Cl → NH3 + HCl",
+        "CuSO4.5H2O → CuSO4 + 5H2O"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-33",
+      "sourceRow": 35,
+      "question": "Which set of reaction /reactions will be the examples to differentiate displacement reaction and double displacement reaction?<br> (i) Fe(s) +CuSO4 (aq) → FeSO4 (aq)+ Cu(s)<br> (ii) 2Mg(s) + O2(g) → 2MgO(s)<br> (iii) AgNO3(aq) +NaCl(aq) → AgCl ↓ + NaNO3(aq)<br> (iv) BaCl2(aq) +Na2SO4(aq) → BaSO4(s) + 2NaCl(aq)",
+      "options": [
+        "(i), (iii)",
+        "(i), (iii) and (iv)",
+        "(iii), (iv)",
+        "(i), (ii)"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-34",
+      "sourceRow": 36,
+      "question": "Which set and order of reactions require energy in the form of heat, light and electricity for their conversion into products?<br> (i) CaCO3(s) → CaO (s) +CO2(g)<br> (ii) Na(s) + H2O (l) → NaOH(aq) + H2(g)<br> (iii) 2H2O(l) → 2H2(g) + O2(g)<br> (iv) 2AgCl(s) → 2Ag(s) + Cl2(g)",
+      "options": [
+        "(i), (ii)",
+        "(i), (ii), (iv)",
+        "(i), (iv), (iii)",
+        "(ii), (iv)"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Workbook",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-38",
+      "sourceRow": 40,
+      "question": "Which of the following does not happen during a chemical reaction?",
+      "options": [
+        "Breaking of old chemical bonds and formation of new chemical bonds",
+        "Formation of new substances with entirely different properties",
+        "Atoms of one element change into those of another element to form new products",
+        "A rearrangement of atoms takes place to form new products"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-39",
+      "sourceRow": 41,
+      "question": "Which of the following does not involve a chemical reaction?",
+      "options": [
+        "Digestion of food in our body",
+        "Process of respiration",
+        "Burning of candle wax when heated",
+        "Melting of candle wax on heating"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-40",
+      "sourceRow": 42,
+      "question": "You are given the solution of lead nitrate. In order to obtain a yellow precipitate you should mix it with a solution of",
+      "options": [
+        "potassium chloride",
+        "potassium nitride",
+        "potassium sulphide",
+        "potassium iodide"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-41",
+      "sourceRow": 43,
+      "question": "An acid which can decolourise purple coloured potassium permanganate solution is",
+      "options": [
+        "sulphuric acid",
+        "citric acid",
+        "carbonic acid",
+        "hydrochloric acid"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-42",
+      "sourceRow": 44,
+      "question": "The chemical reaction between two substances is characterised by a change in colour from orange to green. These two substances are most likely to be",
+      "options": [
+        "potassium dichromate solution and sulphur dioxide",
+        "potassium permanganate solution and sulphur dioxide",
+        "potassium permanganate solution and lemon juice",
+        "potassium dichromate solution and carbon dioxide"
+      ],
+      "correctOption": 1,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-43",
+      "sourceRow": 45,
+      "question": "The chemical reaction between quicklime and water is characterised by",
+      "options": [
+        "evolution of hydrogen gas",
+        "formation of slaked lime precipitate",
+        "change in temperature of the mixture",
+        "change in colour of the product"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-44",
+      "sourceRow": 46,
+      "question": "Which of the following is an endothermic reaction?",
+      "options": [
+        "Combination of carbon and oxygen to form carbon dioxide",
+        "Combination of nitrogen and oxygen to form nitrogen monoxide",
+        "Combination of glucose and oxygen to form carbon dioxide and water",
+        "Combination of zinc and hydrochloric acid to form zinc chloride and hydrogen"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-45",
+      "sourceRow": 47,
+      "question": "Which of the following is not an endothermic reaction?",
+      "options": [
+        "CaCO3 → CaO + CO2",
+        "2H2O → 2H2 + O2",
+        "6CO2 + 6H2O → C6H12O6 + 6O2",
+        "C6H12O6 + 6O2 → 6CO2 + 6H2O"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Characteristics of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-46",
+      "sourceRow": 48,
+      "question": "The chemical equations are balanced to satisfy one of the following laws in chemical reactions. This law is known as",
+      "options": [
+        "law of conservation of momentum",
+        "law of conservation of mass",
+        "law of conservation of motion",
+        "law of conservation of magnetism"
+      ],
+      "correctOption": 2,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Chemical Equations and their Balancing"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-47",
+      "sourceRow": 49,
+      "question": "Consider the following equation of the chemical reaction of a metal M <br> 4M + 3O2 → 2M2O3 <br> This equation represents",
+      "options": [
+        "combination reaction as well as reduction reaction",
+        "decomposition reaction as well as oxidation reaction",
+        "oxidation reaction as well as displacement reaction",
+        "combination reaction as well as oxidation reaction"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-48",
+      "sourceRow": 50,
+      "question": "You are given the following chemical equation<br> Mg (s) + CuO (s) → MgO (s) + Cu (s)<br> This equation represents",
+      "options": [
+        "decomposition reaction as well as displacement reaction",
+        "combination reaction as well as double displacement reaction",
+        "redox reaction as well as displacement reaction",
+        "double displacement reaction as well as redox reaction"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-49",
+      "sourceRow": 51,
+      "question": "The term used to indicate the development of unpleasant smell and taste in fat and oil containing foods due to aerial oxidation is",
+      "options": [
+        "acidity",
+        "radioactivity",
+        "rabidity",
+        "rancidity"
+      ],
+      "correctOption": 4,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Corrosion and Rancidity"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-50",
+      "sourceRow": 52,
+      "question": "In order to prevent the spoilage of potato chips, they are packed in plastic bags in an atmosphere of",
+      "options": [
+        "Cl2",
+        "H2",
+        "N2",
+        "O2"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Corrosion and Rancidity"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-51",
+      "sourceRow": 53,
+      "question": "A white precipitate will be formed if we add common salt solution to",
+      "options": [
+        "Ba(NO3)2 solution",
+        "KNO3 solution",
+        "AgNO3 solution",
+        "Mg(NO3)2 solution"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-52",
+      "sourceRow": 54,
+      "question": "Which of the following can be decomposed by the action of light?",
+      "options": [
+        "NaCl",
+        "KCl",
+        "AgCl",
+        "CuCl"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Easy",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    },
+    {
+      "id": "unspecified-publisher-10-chemistry-chemical-reactions-and-equations-53",
+      "sourceRow": 55,
+      "question": "Consider the reaction: <br> KBr (aq) + AgNO3 (aq) → KNO3 (aq) + AgBr (s)<br> This is an example of",
+      "options": [
+        "decomposition reaction",
+        "combination reaction",
+        "double displacement reaction",
+        "displacement reaction"
+      ],
+      "correctOption": 3,
+      "feedback": {
+        "wrong": "That's Incorrect! The correct answer is",
+        "correct": "Good Work. That's Correct!"
+      },
+      "difficulty": "Medium",
+      "score": 1,
+      "contentType": "Text",
+      "concepts": [
+        "Types of Chemical Reactions"
+      ],
+      "resource": "Lakhmir Singh",
+      "bloomsTaxonomy": null,
+      "smeComments": null,
+      "specialCategory": null
+    }
+  ]
+}

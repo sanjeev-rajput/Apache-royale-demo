@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-24T11:45:03.871Z",
+  "generatedAt": "2026-12-05T09:29:59.990Z",
   "classes": {
     "class-6": {
       "name": "Class 6",
@@ -225,6 +225,497 @@
               "processedAt": "2026-11-22T03:27:30.338Z",
               "skippedTypes": {
                 "FIB": 22
+              }
+            }
+          }
+        },
+        "geography": {
+          "name": "Geography",
+          "topics": {
+            "motions-of-the-earth": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class 6_Assess_QB_03_Motions_of_the_Earth/GEO_Class 6_Assess_QB_03_Motions_of_the_Earth.xlsx",
+              "sha256": "a69d8686564c74aa9ffe0921a0315e621213ca091597cf9c4efb6f4e2bbdb553",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/motions-of-the-earth.json",
+              "questionCount": 32,
+              "processedAt": "2026-12-05T09:29:38.332Z",
+              "skippedTypes": {
+                "TOF": 1
+              }
+            },
+            "maps": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class 6_Assess_QB_04_Maps/GEO_Class 6_Assess_QB_04_Maps.xlsx",
+              "sha256": "35a6544a97d2e11a92d4eff7e9f8d8d42fc91ff120cd6efb082081a127f3d41d",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/maps.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:38.442Z"
+            },
+            "the-earth-in-the-solar-system": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class_6_Assess_QB_01_The_Earth_in_the_Solar_System/GEO_Class_6_Assess_QB_01_The_Earth_in_the_Solar_System.xlsx",
+              "sha256": "cb69853f90fdaba54b439910e2e6ceb6aec780cb0cbc350eb240eaa1663a55f2",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/the-earth-in-the-solar-system.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:38.558Z"
+            },
+            "globe-latitudes-and-longitudes": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class_6_Assess_QB_02_Globe_Latitudes_and_Longitudes/GEO_Class_6_Assess_QB_02_Globe_Latitudes_and_Longitudes.xlsx",
+              "sha256": "a3ff4035978b01fc266852efbbb3dc26927ea49016389192b36c40bd010f1d45",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/globe-latitudes-and-longitudes.json",
+              "questionCount": 27,
+              "processedAt": "2026-12-05T09:29:38.622Z"
+            },
+            "major-domains-of-the-earth": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class_6_Assess_QB_05_Major_Domains_of_the_Earth/GEO_Class_6_Assess_QB_05_Major_Domains_of_the_Earth.xlsx",
+              "sha256": "bb3886529c713a9afd58137fd892afcd000710d39501b23333954ab6f5bce826",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/major-domains-of-the-earth.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:38.684Z",
+              "skippedTypes": {
+                "TOF": 1
+              }
+            },
+            "major-landforms-of-the-earth": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class_6_Assess_QB_06_Major_Landforms_of_the_Earth/GEO_Class_6_Assess_QB_06_Major_Landforms_of_the_Earth.xlsx",
+              "sha256": "7e5da593230113c258f785002fa8021a96245c04ead801bb989eef28235afe94",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/major-landforms-of-the-earth.json",
+              "questionCount": 24,
+              "processedAt": "2026-12-05T09:29:38.745Z",
+              "skippedTypes": {
+                "OTHER": 1
+              }
+            },
+            "our-country-india": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class_6_Assess_QB_07_Our_Country - India/GEO_Class_6_Assess_QB_07_Our_Country - India.xlsx",
+              "sha256": "a70cce9cff19813e1b8726bbe919280f8ae7857a58ef7d923525c18502ebc212",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/our-country-india.json",
+              "questionCount": 24,
+              "processedAt": "2026-12-05T09:29:38.848Z"
+            },
+            "india-climate-vegetation-and-wildlife": {
+              "sourcePath": "Geography/Grade6/Final/GEO_Class_6_Assess_QB_08_ India_Climate_Vegetation_and_Wildlife/GEO_Class_6_Assess_QB_08_ India_Climate_Vegetation_and_Wildlife.xlsx",
+              "sha256": "20ff86a10acaa4d018d4550eb5c156c62635958d49d263ac2bac2dda8a725c28",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/geography/india-climate-vegetation-and-wildlife.json",
+              "questionCount": 29,
+              "processedAt": "2026-12-05T09:29:38.950Z"
+            }
+          }
+        },
+        "history": {
+          "name": "History",
+          "topics": {
+            "traders-kings-and-pilgrims": {
+              "sourcePath": "History/Class6/Final/History_Class 6_Assess_10_QB_Traders,_Kings_and_Pilgrims/History_Class 6_Assess_10_QB_Traders,_Kings_and_Pilgrims.xlsx",
+              "sha256": "f5c99f7b4fd448725d6e5c23f489e26fc4dba522153baaefb878cae98c6d3026",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/traders-kings-and-pilgrims.json",
+              "questionCount": 27,
+              "processedAt": "2026-12-05T09:29:47.572Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 16
+              }
+            },
+            "on-the-trail-of-the-earliest-people": {
+              "sourcePath": "History/Class6/Final/History_Class 6_Assess_QB_02_On_The_Trail_of_the_Earliest_People/History_Class 6_Assess_QB_02_On_The_Trail_of_the_Earliest_People.xlsx",
+              "sha256": "f3298d60b163b4c89ca0b4028fd3c84937954b01ab919695a2e8718a8d857525",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/on-the-trail-of-the-earliest-people.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:47.671Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 5
+              }
+            },
+            "new-empires-and-kingdoms": {
+              "sourcePath": "History/Class6/Final/History_Class 6_Assess_QB_11_New_Empires_and_Kingdoms/History_Class 6_Assess_QB_11_New_Empires_and_Kingdoms.xlsx",
+              "sha256": "5a52f9fa2f61d1d14124ad988faf0c3da55933529615bb8bbad0baa4a2a3c040",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/new-empires-and-kingdoms.json",
+              "questionCount": 27,
+              "processedAt": "2026-12-05T09:29:47.740Z",
+              "skippedTypes": {
+                "TOF": 11
+              }
+            },
+            "buildings-paintings-and-books": {
+              "sourcePath": "History/Class6/Final/History_Class 6_Assess_QB_12_Buildings,_Paintings_and_Books/History_Class 6_Assess_QB_12_Buildings,_Paintings_and_Books.xlsx",
+              "sha256": "6ce3fb4ee395cc0f8aa8f97d42a63ba51bd3920357d7a56ce37207a79a6ae206",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/buildings-paintings-and-books.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:47.804Z",
+              "skippedTypes": {
+                "TOF": 12
+              }
+            },
+            "from-gathering-to-growing-food": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_03_QB_From_Gathering_to_Growing_Food/History_Class6_Assess_03_QB_From_Gathering_to_Growing_Food.xlsx",
+              "sha256": "08f168185ad6eb5cedb4a806c3ae9c399757780a59f62c9fee4b14f4117e7867",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/from-gathering-to-growing-food.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:47.871Z",
+              "skippedTypes": {
+                "FIB": 8,
+                "TOF": 5
+              }
+            },
+            "in-the-earliest-cities": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_04_QB_In_the_Earliest_Cities/History_Class6_Assess_04_QB_In_the_Earliest_Cities.xlsx",
+              "sha256": "f359c852656122b9568c684abf642ef397a61e5cfc127cfb061667ae1e4b49e7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/in-the-earliest-cities.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:47.934Z",
+              "skippedTypes": {
+                "FIB": 8,
+                "TOF": 11
+              }
+            },
+            "what-books-and-burials-tell-us": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_05_QB_What_Books_and_Burials_Tell_Us/History_Class6_Assess_05_QB_What_Books_and_Burials_Tell_Us.xlsx",
+              "sha256": "f9c5283a79f490015e59358579813984be8207ff2ab004148810b899da816408",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/what-books-and-burials-tell-us.json",
+              "questionCount": 36,
+              "processedAt": "2026-12-05T09:29:48.036Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 5
+              }
+            },
+            "kingdoms-kings-and-an-early-republic": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_06_QB_Kingdoms_Kings_and_an_Early_Republic/History_Class6_Assess_06_QB_Kingdoms_Kings_and_an_Early_Republic.xlsx",
+              "sha256": "3c28465e19ab722b389115969850374591c8650b8d3961c2ba1732f8fe5aa096",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/kingdoms-kings-and-an-early-republic.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:48.136Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 13
+              }
+            },
+            "new-questions-and-ideas": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_07_QB_New_Questions_and_Ideas/History_Class6_Assess_07_QB_New_Questions_and_Ideas.xlsx",
+              "sha256": "9ab7e4a3afb5252e26a058606c5382f1eb01f9dbb0ad8268b027ad0269b06181",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/new-questions-and-ideas.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:48.231Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 10
+              }
+            },
+            "ashoka-the-emperor-who-gave-up-war": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_08_QB_Ashoka,_The_Emperor_Who_Gave_Up_War/History_Class6_Assess_08_QB_Ashoka,_The_Emperor_Who_Gave_Up_War.xlsx",
+              "sha256": "32e30e3e2154106a859ee8219bad03b68cb0050a9cdc65edabbb3fad1359603f",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/ashoka-the-emperor-who-gave-up-war.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:48.301Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 5
+              }
+            },
+            "vital-villages-thriving-towns": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_09_QB_Vital_Villages_Thriving_Towns/History_Class6_Assess_09_QB_Vital_Villages_Thriving_Towns.xlsx",
+              "sha256": "39a16bfde0227b0d9d3be07ea0ef86beea05afed52b411e8167868cc9bca0c58",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/vital-villages-thriving-towns.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:48.361Z",
+              "skippedTypes": {
+                "FIB": 10,
+                "TOF": 10
+              }
+            },
+            "what-where-how-and-when": {
+              "sourcePath": "History/Class6/Final/History_Class6_Assess_QB_01_What_Where_How_and_When/History_Class6_Assess_QB_01_What_Where_How_and_When.xlsx",
+              "sha256": "213f47c5318dbd8d6112987487e54c1b33acb9b93bc627c035c5f32ac14dd63b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/history/what-where-how-and-when.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:48.430Z",
+              "skippedTypes": {
+                "FIB": 6,
+                "TOF": 4
+              }
+            }
+          }
+        },
+        "science": {
+          "name": "Science",
+          "topics": {
+            "food-where-does-it-come-from": {
+              "sourcePath": "Science/Class6/Final/Science_Class 6_Assess_QB_01_Food_Where_Does_it Come_From/Science_Class 6_Assess_QB_01_Food_Where_Does_it Come_From.xlsx",
+              "sha256": "885963d2a9b3adbb5e31aecd68fc18eb79dfbe31968a6e3aa3af6235d9335f1d",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/food-where-does-it-come-from.json",
+              "questionCount": 29,
+              "processedAt": "2026-12-05T09:29:53.252Z",
+              "skippedTypes": {
+                "TOF": 1
+              }
+            },
+            "components-of-food": {
+              "sourcePath": "Science/Class6/Final/Science_Class 6_Assess_QB_02_Components_of_Food/Science_Class 6_Assess_QB_02_Components_of_Food.xlsx",
+              "sha256": "2d9dae4aa443be273b6886f137322e51639b3bb596e72851302695f5c54ed7e6",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/components-of-food.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:53.314Z"
+            },
+            "fibre-to-fabric": {
+              "sourcePath": "Science/Class6/Final/Science_Class 6_Assess_QB_03_Fibre_to_Fabric/Science_Class 6_Assess_QB_03_Fibre_to_Fabric.xlsx",
+              "sha256": "6c4b892ccb591a281cdabeb4ef44be7aeae335528fdc2d8ffc695e7336e1111b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/fibre-to-fabric.json",
+              "questionCount": 37,
+              "processedAt": "2026-12-05T09:29:53.421Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 5
+              }
+            },
+            "separation-of-substances": {
+              "sourcePath": "Science/Class6/Final/Science_Class 6_Assess_QB_05_Separation_of_Substances/Science_Class 6_Assess_QB_05_Separation_of_Substances.xlsx",
+              "sha256": "accbc5f2afdc71e76946171e986c8c1e4cd340f90eef132e2d1e55158daa0d28",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/separation-of-substances.json",
+              "questionCount": 22,
+              "processedAt": "2026-12-05T09:29:53.526Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 3
+              }
+            },
+            "getting-to-know-plants": {
+              "sourcePath": "Science/Class6/Final/Science_Class 6_Assess_QB_07_Getting_to_Know_Plants/Science_Class 6_Assess_QB_07_Getting_to_Know_Plants.xlsx",
+              "sha256": "f94ecddcaeb2e5bbee861bbc137691c9207b1b58f8392bfd24b7b14768ea523b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/getting-to-know-plants.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:53.645Z",
+              "skippedTypes": {
+                "FIB": 5
+              }
+            },
+            "body-movements": {
+              "sourcePath": "Science/Class6/Final/Science_Class 6_Assess_QB_08_Body_Movements/Science_Class 6_Assess_QB_08_Body_Movements.xlsx",
+              "sha256": "27f7980478770b12fdf51efa590569a431aece604c94da53e26d006b0266a211",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/body-movements.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:53.715Z"
+            },
+            "garbage-in-garbage-out": {
+              "sourcePath": "Science/Class6/Final/Science_Class 6_Assess_QB_16_Garbage_In_Garbage_Out/Science_Class 6_Assess_QB_16_Garbage_In_Garbage_Out.xlsx",
+              "sha256": "fd1da69d2e1e0623f44dcffadaf99513796dd73a16e97ef89ddb722ffb16845c",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/garbage-in-garbage-out.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:53.774Z",
+              "skippedTypes": {
+                "FIB": 7,
+                "TOF": 2
+              }
+            },
+            "sorting-materials-into-groups": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_04_Sorting_Materials_Into_Groups/Science_Class6_Assess_QB_04_Sorting_Materials_Into_Groups.xlsx",
+              "sha256": "67b6cc292194c718513188583a964d941a5b9178421ac043825cfd92f44f7d6f",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/sorting-materials-into-groups.json",
+              "questionCount": 24,
+              "processedAt": "2026-12-05T09:29:53.838Z",
+              "skippedTypes": {
+                "FIB": 7,
+                "TOF": 2
+              }
+            },
+            "changes-around-us": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_06_Changes_Around_Us/Science_Class6_Assess_QB_06_Changes_Around_Us.xlsx",
+              "sha256": "db38f4ee7dda57738ad7c5e97c66a6349296e1a12dfac849aed4ae6d7412b5f0",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/changes-around-us.json",
+              "questionCount": 29,
+              "processedAt": "2026-12-05T09:29:53.944Z",
+              "skippedTypes": {
+                "FIB": 4,
+                "TOF": 5
+              }
+            },
+            "motion-and-measurement-of-distances": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_10_Motion_and_Measurement_of_Distances/Science_Class6_Assess_QB_10_Motion_and_Measurement_of_Distances.xlsx",
+              "sha256": "17cba3ad7cf6dba01e46339cac63281774d7ae9e32aa667ecf261cbad6b937b0",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/motion-and-measurement-of-distances.json",
+              "questionCount": 49,
+              "processedAt": "2026-12-05T09:29:54.045Z",
+              "skippedTypes": {
+                "FIB": 1
+              }
+            },
+            "light-shadows-and-reflections": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_11_Light_Shadows_and_Reflections/Science_Class6_Assess_QB_11_Light_Shadows_and_Reflections.xlsx",
+              "sha256": "f6007531d6027f8aaf539c9a989fff89888823a7e5cdd8afcee4a1846ce4d59e",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/light-shadows-and-reflections.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:54.154Z"
+            },
+            "electricity-and-circuits": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_12_Electricity_and_Circuits/Science_Class6_Assess_QB_12_Electricity_and_Circuits.xlsx",
+              "sha256": "9d185946cdf234c42152e29f82c957f91a172df93150292a50e9bcc3a4123cf2",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/electricity-and-circuits.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:54.224Z"
+            },
+            "fun-with-magnets": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_13_Fun_with_Magnets/Science_Class6_Assess_QB_13_Fun_with_Magnets.xlsx",
+              "sha256": "919a206cc130211697e047919275a642ab9dd46ed1bb92e6ab5cb01bcfad744b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/fun-with-magnets.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:54.331Z"
+            },
+            "water": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_14_Water/Science_Class6_Assess_QB_14_Water.xlsx",
+              "sha256": "79d2f96c578a7704137c69b90abb0ccd3e793d5b650ad2283949ac5f377960c2",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/water.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:54.413Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 4
+              }
+            },
+            "air-around-us": {
+              "sourcePath": "Science/Class6/Final/Science_Class6_Assess_QB_15_Air_Around_Us/Science_Class6_Assess_QB_15_Air_Around_Us.xlsx",
+              "sha256": "195ab7f9a8bad888abce6294cf9b94fa6390472b229d36c2d83f3d73c0b5df2c",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/science/air-around-us.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:54.476Z",
+              "skippedTypes": {
+                "FIB": 4,
+                "TOF": 5
+              }
+            }
+          }
+        },
+        "social-and-political-life": {
+          "name": "Social and Political Life",
+          "topics": {
+            "understanding-diversity": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Asses_QB_01_Understanding_Diversity/SPL_Class6_Asses_QB_01_Understanding_Diversity.xlsx",
+              "sha256": "8cd845265d59e9967a951123ef9c87889725d04e1590603be3b159f080016bf2",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/understanding-diversity.json",
+              "questionCount": 22,
+              "processedAt": "2026-12-05T09:29:57.824Z",
+              "skippedTypes": {
+                "TOF": 5
+              }
+            },
+            "diversity-and-discrimination": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Asses_QB_02_Diversity_and_Discrimination/SPL_Class6_Asses_QB_02_Diversity_and_Discrimination.xlsx",
+              "sha256": "e161845da604710a251036a42ab0c9d00ba607797b91d794980f31f1d47363df",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/diversity-and-discrimination.json",
+              "questionCount": 16,
+              "processedAt": "2026-12-05T09:29:57.929Z",
+              "skippedTypes": {
+                "TOF": 9
+              }
+            },
+            "what-is-government": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Asses_QB_03_What_is_Government/SPL_Class6_Asses_QB_03_What_is_Government.xlsx",
+              "sha256": "b28838eb86cc5b844b48ca68792d4af0151ba1b73c9c66525f0c83dbb839b2c6",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/what-is-government.json",
+              "questionCount": 24,
+              "processedAt": "2026-12-05T09:29:58.015Z",
+              "skippedTypes": {
+                "FIB": 2,
+                "TOF": 5
+              }
+            },
+            "key-elements-of-a-democratic-government": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Assess_QB_04_Key_Elements_of_a_Democratic_Government/SPL_Class6_Assess_QB_04_Key_Elements_of_a_Democratic_Government.xlsx",
+              "sha256": "e96a4ce378f3d944392f26dc80913391f3a19d486770377de33a051684b83d0c",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/key-elements-of-a-democratic-government.json",
+              "questionCount": 13,
+              "processedAt": "2026-12-05T09:29:58.080Z",
+              "skippedTypes": {
+                "FIB": 7,
+                "TOF": 14
+              }
+            },
+            "panchayati-raj": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Assess_QB_05_Panchayati_Raj/SPL_Class6_Assess_QB_05_Panchayati_Raj.xlsx",
+              "sha256": "9d15db15860b4eeb331fa1166d99768bd137b8e1d885e2d62cc0de4dbb3fc1fd",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/panchayati-raj.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:58.143Z",
+              "skippedTypes": {
+                "TOF": 9
+              }
+            },
+            "rural-administration": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Assess_QB_06_Rural_Administration/SPL_Class6_Assess_QB_06_Rural_Administration.xlsx",
+              "sha256": "388700a29594c132b1bcb6646fc8fc237b21cf5a0d012f58ee24fd125951996d",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/rural-administration.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:58.242Z",
+              "skippedTypes": {
+                "TOF": 3
+              }
+            },
+            "urban-administration": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Assess_QB_07_Urban_Administration/SPL_Class6_Assess_QB_07_Urban_Administration.xlsx",
+              "sha256": "60f7c4ae1b8ba1c9cfbbd0e1033601cc6d05271ee6cdaec41505953d3ae85d62",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/urban-administration.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:58.349Z",
+              "skippedTypes": {
+                "FIB": 6,
+                "TOF": 10
+              }
+            },
+            "rural-livelihoods": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Assess_QB_08_Rural_Livelihoods/SPL_Class6_Assess_QB_08_Rural_Livelihoods.xlsx",
+              "sha256": "59ee0def9d14e1b4f253c1f20a809c9490a010096cabfea9aef882d30ccf9063",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/rural-livelihoods.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:58.417Z"
+            },
+            "urban-livelihoods": {
+              "sourcePath": "Social and Political Life/Class6/SPL_Class6_Assess_QB_09_Urban_Livelihoods/SPL_Class6_Assess_QB_09_Urban_Livelihoods.xlsx",
+              "sha256": "24b413a7e0130d1578ef444dbf63eac7801d7a56f9ebcb60ea28a3b25a2f3057",
+              "status": "processed",
+              "output": "unspecified-publisher/class-6/social-and-political-life/urban-livelihoods.json",
+              "questionCount": 25,
+              "processedAt": "2026-12-05T09:29:58.480Z",
+              "skippedTypes": {
+                "TOF": 5
               }
             }
           }
@@ -647,6 +1138,558 @@
               }
             }
           }
+        },
+        "geography": {
+          "name": "Geography",
+          "topics": {
+            "our-changing-earth": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class 7_Assess_QB_03_Our_Changing_Earth/GEO_Class 7_Assess_QB_03_Our_Changing_Earth.xlsx",
+              "sha256": "619c540d1c98303720a75a8ccf78cfad067c1f3f128df30767c9eaba956c2f3c",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/our-changing-earth.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:39.018Z",
+              "skippedTypes": {
+                "FIB": 6
+              }
+            },
+            "air": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class 7_Assess_QB_04_Air/GEO_Class 7_Assess_QB_04_Air.xlsx",
+              "sha256": "57b9d8cb5003aae6937ffc0202c0f313cf431804d4c1ed26eb893921e16ff7ed",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/air.json",
+              "questionCount": 36,
+              "processedAt": "2026-12-05T09:29:39.124Z",
+              "skippedTypes": {
+                "FIB": 10,
+                "TOF": 1
+              }
+            },
+            "environment": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_01_Environment/GEO_Class_7_Assess_QB_01_Our_Environment.xlsx",
+              "sha256": "05abed5d82e0869062d05d2bd7988d98a38c2b873ef09df718cf2bb8735af6c1",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/environment.json",
+              "questionCount": 21,
+              "processedAt": "2026-12-05T09:29:39.203Z"
+            },
+            "inside-our-earth": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_02_Inside_Our_Earth/GEO_Class_7_Assess_QB_02_Inside_Our_Earth.xlsx",
+              "sha256": "b2d1334d6e344a8cd3528b147154b8cfb1b95302af32593bf4ab6bcf34679a2e",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/inside-our-earth.json",
+              "questionCount": 32,
+              "processedAt": "2026-12-05T09:29:39.273Z",
+              "skippedTypes": {
+                "FIB": 6
+              }
+            },
+            "water": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_05_Water/GEO_Class_7_Assess_QB_05_Water.xlsx",
+              "sha256": "0b91e47dc0ab125a19cba6793e1886c9109c6cecf83720034c9b80c6d0d08387",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/water.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:39.336Z",
+              "skippedTypes": {
+                "FIB": 14
+              }
+            },
+            "natural-vegetation-and-wild-life": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_06_Natural_Vegetation_and_Wild_Life/GEO_Class_7_Assess_QB_06_Natural_Vegetation_and_Wild_Life.xlsx",
+              "sha256": "126ddc267bd9f32a7c89a7aa601b6f6768e842f3378480eecb682b97f265f4c4",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/natural-vegetation-and-wild-life.json",
+              "questionCount": 21,
+              "processedAt": "2026-12-05T09:29:39.441Z",
+              "skippedTypes": {
+                "FIB": 14
+              }
+            },
+            "human-environment-settlement-transport-and-communication": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_07_Human_Environemnt_STC/GEO_Class_7_Assess_QB_07_Human_Environemnt_STC.xlsx",
+              "sha256": "d4f63def70a663c0cacce2b1b80fbccfccaedcf5cdc52b25a0fc84c29166f99f",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/human-environment-settlement-transport-and-communication.json",
+              "questionCount": 32,
+              "processedAt": "2026-12-05T09:29:39.553Z"
+            },
+            "human-environment-interactions-the-tropical-and-the-subtropical-region": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_08_Human_Environemnt _Inter_The_Trop/GEO_Class_7_Assess_QB_08_Human_Environemnt _Inter_The_Trop.xlsx",
+              "sha256": "68ac12fce22166d2b3968e8713eba03f5870a4d0d2985c69f1b80110213508a5",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/human-environment-interactions-the-tropical-and-the-subtropical-region.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:39.621Z",
+              "skippedTypes": {
+                "FIB": 10
+              }
+            },
+            "life-in-the-temperate-grasslands": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_09_Life_in_the_Temperate_Grasslands/GEO_Class_7_Assess_QB_09_Life_in_the_Temperate_Grasslands.xlsx",
+              "sha256": "7aa73cf4648572762ca9c0d57d5d83a5ad9bf71ee173f7b8a837a2a9b146a320",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/life-in-the-temperate-grasslands.json",
+              "questionCount": 24,
+              "processedAt": "2026-12-05T09:29:39.684Z",
+              "skippedTypes": {
+                "FIB": 13
+              }
+            },
+            "life-in-the-deserts": {
+              "sourcePath": "Geography/Grade7/Final/GEO_Class_7_Assess_QB_10_Life_in_the_Deserts/GEO_Class_7_Assess_QB_10_Life_in_the_Deserts.xlsx",
+              "sha256": "2d793236cf675d5ab33cf0e20fec194b3f7a05c66af6011dedf75f04de15b8ef",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/geography/life-in-the-deserts.json",
+              "questionCount": 29,
+              "processedAt": "2026-12-05T09:29:39.745Z",
+              "skippedTypes": {
+                "FIB": 13
+              }
+            }
+          }
+        },
+        "history": {
+          "name": "History",
+          "topics": {
+            "tracing-changes-through-a-thousand-years": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_01_Tracing_Changes_Through_A_Thousand_Years/History_Class7_Assess_QB_01_Tracing_Changes_Through_A_Thousand_Years.xlsx",
+              "sha256": "92e31c1ee54fd5ecd19215884ff61bf485c0ffe865ed4d30d43dacb4d77a5b7c",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/tracing-changes-through-a-thousand-years.json",
+              "questionCount": 29,
+              "processedAt": "2026-12-05T09:29:48.490Z",
+              "skippedTypes": {
+                "FIB": 13,
+                "TOF": 6
+              }
+            },
+            "new-kings-and-kingdoms": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_02_ New_Kings_and_Kingdoms/History_Class7_Assess_QB_02_ New_Kings_and_Kingdoms.xlsx",
+              "sha256": "e6cb340c9edabd46aac00d2bd75a0b5aa74edca795ed234aa32f12d0d4c3b464",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/new-kings-and-kingdoms.json",
+              "questionCount": 24,
+              "processedAt": "2026-12-05T09:29:48.595Z",
+              "skippedTypes": {
+                "FIB": 6,
+                "TOF": 16
+              }
+            },
+            "the-delhi-sultans": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_03_ The_Delhi_Sultans/History_Class7_Assess_QB_03_ The_Delhi_Sultans.xlsx",
+              "sha256": "f88875be03358a94e8a48805e1d710ac59937ca7f4af6dadf3a6a63a8209f479",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/the-delhi-sultans.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:48.691Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 11
+              }
+            },
+            "the-creation-of-an-empire-the-mughal-dynasty": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_04_The_Creation_of_an_Empire_The_Mughal_Dynasty/History_Class7_Assess_QB_04_The_Creation_of_an_Empire_The_Mughal_Dynasty.xlsx",
+              "sha256": "931337aef3867c9db947e148364c5982874553141a7095f02b7029a676c9d335",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/the-creation-of-an-empire-the-mughal-dynasty.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:48.759Z",
+              "skippedTypes": {
+                "TOF": 10
+              }
+            },
+            "rulers-and-buildings": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_05_Rulers_and_Buildings/History_Class7_Assess_QB_05_Rulers_and_Buildings.xlsx",
+              "sha256": "016115c478471044677ebd90dd108961b5dc3d6730e1b6528fb845d15fe04508",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/rulers-and-buildings.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:48.816Z",
+              "skippedTypes": {
+                "TOF": 6
+              }
+            },
+            "towns-traders-and-craftspersons": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_06_Towns,_Traders_and_Craftpersons/History_Class7_Assess_QB_06_Towns,_Traders_and_Craftpersons.xlsx",
+              "sha256": "d9978d2950a04c961dd7cfa3676d1309a467cc447664478c7346cb6ab87d8dc7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/towns-traders-and-craftspersons.json",
+              "questionCount": 15,
+              "processedAt": "2026-12-05T09:29:48.872Z",
+              "skippedTypes": {
+                "FIB": 9,
+                "TOF": 4
+              }
+            },
+            "tribes-nomads-and-settled-communities": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_07_Tribes,_Nomads_and_Settled_Communities/History_Class7_Assess_QB_07_Tribes,_Nomads_and_Settled_Communities.xlsx",
+              "sha256": "f5961430c25ca1ab2afc4fb646cfd2c5a7050be0342a3d98b2879df2c77766fb",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/tribes-nomads-and-settled-communities.json",
+              "questionCount": 21,
+              "processedAt": "2026-12-05T09:29:48.967Z",
+              "skippedTypes": {
+                "FIB": 7,
+                "TOF": 4
+              }
+            },
+            "devotional-paths-to-the-divine": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_08_Devotional_Paths_to_the_Divine/History_Class7_Assess_QB_08_Devotional_Paths_to_the_Divinee.xlsx",
+              "sha256": "4a524026d9f8f356cedf7980913a19bb940d5f82fa20ef532eed03a48c3fc465",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/devotional-paths-to-the-divine.json",
+              "questionCount": 23,
+              "processedAt": "2026-12-05T09:29:49.075Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 6
+              }
+            },
+            "the-making-of-regional-cultures": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_09_The_Making_of_Regional_Cultures/History_Class7_Assess_QB_09_The_Making_of_Regional_Cultures.xlsx",
+              "sha256": "d0bee386262b19e42a2fa93bca76c6e03b6415dc7675ffb9869841a4135cd4ce",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/the-making-of-regional-cultures.json",
+              "questionCount": 17,
+              "processedAt": "2026-12-05T09:29:49.148Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 14
+              }
+            },
+            "eighteenth-century-political-formations": {
+              "sourcePath": "History/Class7/Final/History_Class7_Assess_QB_10_Eighteenth-Century_Political_Formations/History_Class7_Assess_QB_10_Eighteenth-Century_Political_Formations.xlsx",
+              "sha256": "6214e144cf6684a4dcb5d68520551c25835dcf68434bbe39e61ab2f1752102cb",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/history/eighteenth-century-political-formations.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:49.206Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 6
+              }
+            }
+          }
+        },
+        "science": {
+          "name": "Science",
+          "topics": {
+            "nutrition-in-animals": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_02_Nutrition_In_Animals/Science_Class7_Assess_QB_02_Nutrition_In_Animals.xlsx",
+              "sha256": "07fb516c5113fe0fee0e18e1f04942b0b20dc6a7fc82098f61e0f0c66a42f74b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/nutrition-in-animals.json",
+              "questionCount": 38,
+              "processedAt": "2026-12-05T09:29:54.540Z",
+              "skippedTypes": {
+                "FIB": 4
+              }
+            },
+            "heat": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_04_Heat/Science_Class7_Assess_QB_04_Heat.xlsx",
+              "sha256": "b5943d29ec5a6d7031d7c4354d4ebd6cb668bad1c92e7b0f806c46af90b60ca6",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/heat.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:54.648Z"
+            },
+            "acids-bases-and-salts": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_05_Acids, Bases,and Salts/Science_Class7_Assess_QB_05_Acids, Bases,and Salts.xlsx",
+              "sha256": "1ac4132a9c44441bfa62bd597d06c69f13af21706984cb492a8591ed86de7827",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/acids-bases-and-salts.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:54.765Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 10
+              }
+            },
+            "physical-and-chemical-changes": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_06_Physical_and_Chemical_Changes/Science_Class7_Assess_QB_06_Physical_and_Chemical_Changes.xlsx",
+              "sha256": "1f4d9f97a8a081d9c5afa8ebf8aa0a63c1522c687456075e5c46c07364d1dc40",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/physical-and-chemical-changes.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:54.863Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            },
+            "winds-storms-and-cyclones": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_08_Winds_Storms_and_Cyclones/Science_Class7_Assess_QB_08_Winds_Storms_and_Cyclones.xlsx",
+              "sha256": "50689440dc7da49d666ce28c1f1c870e1c576e79772c54b1aaf8c7f0d1e9192a",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/winds-storms-and-cyclones.json",
+              "questionCount": 49,
+              "processedAt": "2026-12-05T09:29:55.054Z",
+              "skippedTypes": {
+                "TOF": 1
+              }
+            },
+            "soil": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_09_Soil/Science_Class7_Assess_QB_09_Soil.xlsx",
+              "sha256": "f401e647dff5374a4a917e4f3706053e6d140aeece28d517f6812400cd2348df",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/soil.json",
+              "questionCount": 22,
+              "processedAt": "2026-12-05T09:29:55.117Z",
+              "skippedTypes": {
+                "FIB": 9,
+                "TOF": 7
+              }
+            },
+            "motion-and-time": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_13_Motion_and_Time/Science_Class7_Assess_QB_13_Motion_and_Time_1.xlsx",
+              "sha256": "27bda0ad6d81eacf92df49260197f72932bb9b0d8b2cb0eaac792bd993c189ee",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/motion-and-time.json",
+              "questionCount": 49,
+              "processedAt": "2026-12-05T09:29:55.295Z",
+              "skippedTypes": {
+                "FIB": 1
+              }
+            },
+            "electric-current-and-its-effects": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_14_Electric_Current_and_Its_Effects/Science_Class7_Assess_QB_14_Electric_Current_and_its_Effects.xlsx",
+              "sha256": "387821ade679ff2db20cb3d7c0ba16e9547621b643d2c6f9743b32c14d08194e",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/electric-current-and-its-effects.json",
+              "questionCount": 49,
+              "processedAt": "2026-12-05T09:29:55.413Z",
+              "skippedTypes": {
+                "TOF": 1
+              }
+            },
+            "light": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_15_Light/Science_Class7_Assess_QB_15_Light.xlsx",
+              "sha256": "e2931689f8abbe1d168351831303e2a1a2763f265c49a5ee40fd7756abac8d99",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/light.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:55.523Z"
+            },
+            "water-a-precious-resource": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_16_Water-A Precious_Resource/Science_Class7_Assess_QB_16_Water-A Precious_Resource.xlsx",
+              "sha256": "8698e4b85255cef6708f547dc13812531de076dc6b6a5a8988ebc42ca9602918",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/water-a-precious-resource.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:55.624Z",
+              "skippedTypes": {
+                "FIB": 6,
+                "TOF": 6
+              }
+            },
+            "wastewater-story": {
+              "sourcePath": "Science/Class7/Final/Science_Class7_Assess_QB_18_Wastewater_Story/Science_Class7_Assess_QB_18_Wastewater_Story.xlsx",
+              "sha256": "a45f00bbc62a963c9d84bbb7ad482e81011ef6e6d50f888687f6e23466efaaa0",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/wastewater-story.json",
+              "questionCount": 27,
+              "processedAt": "2026-12-05T09:29:55.689Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 4
+              }
+            },
+            "nutrition-in-plants": {
+              "sourcePath": "Science/Class7/Final/Science_Class_7_Assess_QB_01_Nutrition_in_Plants/Science_Class_7_Assess_QB_01_Nutrition_in_Plants.xlsx",
+              "sha256": "3a99a4139ce6bfdb355d74994ea72cc986900b3e237685487e26943c1548e9cb",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/nutrition-in-plants.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:55.790Z",
+              "skippedTypes": {
+                "FIB": 7
+              }
+            },
+            "fibre-to-fabric": {
+              "sourcePath": "Science/Class7/Final/Science_Class_7_Assess_QB_03_Fibre_to_Fabric/Science_Class_7_Assess_QB_03_Fibre_to_Fabric.xlsx",
+              "sha256": "38305fdc76bd53664972fa334313a6d41da37e385ae88bc915311f30e7487700",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/fibre-to-fabric.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:55.865Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 2
+              }
+            },
+            "weather-climate-and-adaptations-of-animals-to-climate": {
+              "sourcePath": "Science/Class7/Final/Science_Class_7_Assess_QB_07_Weather,_Climate_and_Adaptations_of_Animals_to_Climate/Science_Class_7_Assess_QB_07_Weather,_Climate_and_Adaptations.xlsx",
+              "sha256": "b684f69adf2dc264d95e384bcdf0ccde7f40b980dad86b7ea8a9d4e33c561d20",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/weather-climate-and-adaptations-of-animals-to-climate.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:55.930Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            },
+            "respiration-in-organisms": {
+              "sourcePath": "Science/Class7/Final/Science_Class_7_Assess_QB_10_Respiration_in_Organisms/Science_Class_7_Assess_QB_10_Respiration_in_Organisms.xlsx",
+              "sha256": "16d7877d3eb709c9cf7be5666b3840e6dc59ac76bbff221c1876c9c79e20c5d4",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/respiration-in-organisms.json",
+              "questionCount": 16,
+              "processedAt": "2026-12-05T09:29:55.991Z",
+              "skippedTypes": {
+                "FIB": 5
+              }
+            },
+            "transportation-in-animals-and-plants": {
+              "sourcePath": "Science/Class7/Final/Science_Class_7_Assess_QB_11_Transportation_in_Animals_and_Plants/Science_Class_7_Assess_QB_11_Transportation_in_Animals_and_Plants.xlsx",
+              "sha256": "bc63c54d190b8bd44e5f4f8cec9622548e96ce9818cb568cafe1c4014be4fff2",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/transportation-in-animals-and-plants.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:56.090Z",
+              "skippedTypes": {
+                "TOF": 5
+              }
+            },
+            "reproduction-in-plants": {
+              "sourcePath": "Science/Class7/Final/Science_Class_7_Assess_QB_12_Reproduction_in_Plants/Science_Class_7_Assess_QB_12_Reproduction_in_Plants.xlsx",
+              "sha256": "d45737df4016ec41420c741bf7b6b58d7e9f0c26643cd4ac16b6a984de8d7d72",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/reproduction-in-plants.json",
+              "questionCount": 17,
+              "processedAt": "2026-12-05T09:29:56.193Z",
+              "skippedTypes": {
+                "TOF": 5
+              }
+            },
+            "forests-our-lifeline": {
+              "sourcePath": "Science/Class7/Final/Science_Class_7_Assess_QB_17_Forest-Our_Lifeline/Science_Class_7_Assess_QB_17_Forest-Our_Lifeline.xlsx",
+              "sha256": "35936c1d070e80f55dd3c66ef212688c8bd0693b013540df7dd0594fc2871c5b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/science/forests-our-lifeline.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:56.259Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            }
+          }
+        },
+        "social-and-political-life": {
+          "name": "Social and Political Life",
+          "topics": {
+            "on-equality": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_01_On_Equality/SPL_Class7_Assess_QB_01_On_Equality.xlsx",
+              "sha256": "6d0e51f756ec7f295cd72fd787f538e5e1e6824ddfd31d106860e454325a8ea7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/on-equality.json",
+              "questionCount": 18,
+              "processedAt": "2026-12-05T09:29:58.542Z",
+              "skippedTypes": {
+                "TOF": 10
+              }
+            },
+            "role-of-the-government-in-health": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_02_Role_of_the_Government_in_Health/SPL_Class7_Assess_QB_02_Role_of_the_Government_in_Health.xlsx",
+              "sha256": "3236d66bc43465254ce5ff906e129ee69ad62c938f73290e6decd84c4b2e3d5b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/role-of-the-government-in-health.json",
+              "questionCount": 13,
+              "processedAt": "2026-12-05T09:29:58.599Z",
+              "skippedTypes": {
+                "FIB": 7,
+                "TOF": 5
+              }
+            },
+            "how-the-state-government-works": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_03_ How_the_State_Government_Works/SPL_Class7_Assess_QB_03_How_the_State_Government_Works.xlsx",
+              "sha256": "5af4804593986918bd2e59ff60704c6aaf63d9227b485e4c442f08df04fa748f",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/how-the-state-government-works.json",
+              "questionCount": 15,
+              "processedAt": "2026-12-05T09:29:58.700Z",
+              "skippedTypes": {
+                "FIB": 12
+              }
+            },
+            "growing-up-as-boys-and-girls": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_04_Growing_up_as_Boys_and_Girls/SPL_Class7_Assess_QB_04_Growing_up_as_Boys_and_Girls.xlsx",
+              "sha256": "129a858575c2e29d86430cad25dc3d0411e22131660fecfdd8b13205f5ee8e3a",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/growing-up-as-boys-and-girls.json",
+              "questionCount": 22,
+              "processedAt": "2026-12-05T09:29:58.804Z",
+              "skippedTypes": {
+                "TOF": 16
+              }
+            },
+            "women-change-the-world": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_05_Women_Change_the_World/SPL_Class7_Assess_QB_05_Women_Change_the_World.xlsx",
+              "sha256": "43628930245989a1006afd82da9ffaec10c5fd9dbe3eccf367c5f36f0a5d24c9",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/women-change-the-world.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:58.911Z"
+            },
+            "understanding-media": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_06_Understanding_Media/SPL_Class7_Assess_QB_06_Understanding_Media.xlsx",
+              "sha256": "8936a757aa38fcf40c5b23ccda697e77b3c589ba8e7fbdf3495f758815fd89e3",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/understanding-media.json",
+              "questionCount": 19,
+              "processedAt": "2026-12-05T09:29:58.984Z",
+              "skippedTypes": {
+                "FIB": 2,
+                "TOF": 6
+              }
+            },
+            "understanding-advertising": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_07_Understanding_Advertising/SPL_Class7_Assess_QB_07_Understanding_Advertising.xlsx",
+              "sha256": "a9a0dc3abea188bc16361f44d036cee9badb0339d3ecdfa9104f73ca7d93a101",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/understanding-advertising.json",
+              "questionCount": 11,
+              "processedAt": "2026-12-05T09:29:59.044Z",
+              "skippedTypes": {
+                "FIB": 6,
+                "TOF": 10
+              }
+            },
+            "markets-around-us": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_08_Markets_Around_Us/SPL_Class7_Assess_QB_08_Markets_Around_Us.xlsx.xlsx",
+              "sha256": "afe93a161ce2deede7ad2d52f498e6e6faf5ef84290e55a19dde78b5cef59010",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/markets-around-us.json",
+              "questionCount": 17,
+              "processedAt": "2026-12-05T09:29:59.104Z",
+              "skippedTypes": {
+                "TOF": 10
+              }
+            },
+            "a-shirt-in-the-market": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_09_A_Shirt_in_the_Market/SPL_Class7_Assess_QB_09_A_Shirt_in_the_Market.xlsx",
+              "sha256": "ea3fe83a4c856634b4a5a5662162c73439a4aa720edb4f44a58bedb52b451130",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/a-shirt-in-the-market.json",
+              "questionCount": 7,
+              "processedAt": "2026-12-05T09:29:59.162Z",
+              "skippedTypes": {
+                "FIB": 10,
+                "TOF": 7
+              }
+            },
+            "struggles-for-equality": {
+              "sourcePath": "Social and Political Life/Class7/SPL_Class7_Assess_QB_10_Struggles_for_Equality/SPL_Class7_Assess_QB_10_Struggles_for_Equality.xlsx",
+              "sha256": "d9b792d33528caf7ec42e7a7d1aad9ec7094e722de283c2ab1f2ab658d08ae5a",
+              "status": "processed",
+              "output": "unspecified-publisher/class-7/social-and-political-life/struggles-for-equality.json",
+              "questionCount": 15,
+              "processedAt": "2026-12-05T09:29:59.256Z",
+              "skippedTypes": {
+                "FIB": 6,
+                "TOF": 5
+              }
+            }
+          }
         }
       }
     },
@@ -1035,6 +2078,980 @@
               }
             }
           }
+        },
+        "geography": {
+          "name": "Geography",
+          "topics": {
+            "agriculture": {
+              "sourcePath": "Geography/Grade8/Final/GEO_Class 8_Assess_QB_04_Agriculture/GEO_Class 8_Assess_QB_04_Agriculture.xlsx.xlsx",
+              "sha256": "5990bace33b4350eca6db7365928922330278a3e9d24f7f963fceb6222fc445b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/geography/agriculture.json",
+              "questionCount": 36,
+              "processedAt": "2026-12-05T09:29:39.814Z",
+              "skippedTypes": {
+                "FIB": 14
+              }
+            },
+            "industries": {
+              "sourcePath": "Geography/Grade8/Final/GEO_Class 8_Assess_QB_05_Industries/GEO_Class 8_Assess_QB_05_Industries.xlsx",
+              "sha256": "6dfecef3d2502f20f964ff572576c2042c7a36a875bac80bf885d07ed77390ea",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/geography/industries.json",
+              "questionCount": 36,
+              "processedAt": "2026-12-05T09:29:39.931Z",
+              "skippedTypes": {
+                "FIB": 15
+              }
+            },
+            "human-resources": {
+              "sourcePath": "Geography/Grade8/Final/GEO_Class 8_Assess_QB_06_Human_Resources/GEO_Class 8_Assess_QB_06_Human_Resources.xlsx.xlsx",
+              "sha256": "450870fb02fea4aa4ca51428a470008edab3900130de0cb8437e616cfcfe4506",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/geography/human-resources.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:40.033Z",
+              "skippedTypes": {
+                "FIB": 15
+              }
+            },
+            "resources": {
+              "sourcePath": "Geography/Grade8/Final/GEO_Class_8_Assess_QB_01_Resources/GEO_Class_8_Assess_QB_01_Resources.xlsx",
+              "sha256": "d6937f8230508bae3271c10e458263870c0033d12ad54ff0b6c9586199b567f2",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/geography/resources.json",
+              "questionCount": 25,
+              "processedAt": "2026-12-05T09:29:40.113Z",
+              "skippedTypes": {
+                "FIB": 10
+              }
+            },
+            "land-soil-water-natural-vegetation-and-wildlife-resources": {
+              "sourcePath": "Geography/Grade8/Final/GEO_Class_8_Assess_QB_02_Land_Soil_Water_Vegetation_and_Wildlife/GEO_Class_8_Assess_QB_02_Land_Soil_Water_Vegetation_and_Wildlife.xlsx",
+              "sha256": "9cd993ce160eb6b2ec43fd219c2759bcca27e1d8d58f9d0e56afbdec48ca9559",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/geography/land-soil-water-natural-vegetation-and-wildlife-resources.json",
+              "questionCount": 36,
+              "processedAt": "2026-12-05T09:29:40.184Z",
+              "skippedTypes": {
+                "FIB": 10
+              }
+            },
+            "mineral-and-power-resources": {
+              "sourcePath": "Geography/Grade8/Final/GEO_Class_8_Assess_QB_03_Mineral_and_Power_Resource/GEO_Class_8_Assess_QB_03_Mineral_and_Power_Resource.xlsx",
+              "sha256": "dc08612fddabb8ca5f8d4e9a78b757aa90a6dfda27934341332e227f6986e54e",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/geography/mineral-and-power-resources.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:40.289Z",
+              "skippedTypes": {
+                "FIB": 11
+              }
+            }
+          }
+        },
+        "history": {
+          "name": "History",
+          "topics": {
+            "how-when-and-where": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_ 01_How_When_and_Where/History_Class8_Assess_QB_ 01_How_When_and_Where.xlsx",
+              "sha256": "0894cb14ea2d22aaf42a64817fd4e99938b758208d58a2e513ea1f5bc43158c2",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/how-when-and-where.json",
+              "questionCount": 27,
+              "processedAt": "2026-12-05T09:29:49.266Z",
+              "skippedTypes": {
+                "TOF": 7
+              }
+            },
+            "from-trade-to-territory-the-company-establishes-power": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_ 02_From_Trade_to_Territory/History_Class8_Assess_QB_ 02_From_Trade_to_Territory.xlsx",
+              "sha256": "da67e7a4c88e7ac357817de64cc3b9cd7d74108ec6af290a7a3cbc10b0dd9323",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/from-trade-to-territory-the-company-establishes-power.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:49.326Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 7
+              }
+            },
+            "ruling-the-countryside": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_03_ Ruling_The_Countryside/History_Class8_Assess_QB_03_ Ruling_The_Countryside.xlsx",
+              "sha256": "8b63b476598529a4dcf09d2138b293dd59bba8f44dca9401fbf5035b968d0568",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/ruling-the-countryside.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:49.433Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 7
+              }
+            },
+            "tribals-dikus-and-the-vision-of-a-golden-age": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_04_Tribals,_Dikus_and_the_Vision_Golden_Age/History_Class8_Assess_QB_04_Tribals,_Dikus_and_the_Vision.xlsx",
+              "sha256": "31c2aa004037554f5b36506af4c1f3f7aa56503c179cedcce3f062a36e3d63a4",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/tribals-dikus-and-the-vision-of-a-golden-age.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:49.534Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            },
+            "when-people-rebel-1857-and-after": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_05_When_People_Rebel/History_Class8_Assess_QB_05_When_People_Rebel.xlsx",
+              "sha256": "12329a51dd624b8ab960e9db38a6c2f3bd934bd881a276c4d5885348aac2d862",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/when-people-rebel-1857-and-after.json",
+              "questionCount": 27,
+              "processedAt": "2026-12-05T09:29:49.599Z",
+              "skippedTypes": {
+                "TOF": 7
+              }
+            },
+            "colonialism-and-the-city-the-story-of-an-imperial-capital": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_06_Colonialism_and_the_City/History_Class8_Assess_QB_06_Colonialism_and_the_City.xlsx",
+              "sha256": "aeb3ea4ca1e2226adf0ed644c7d82c10591ea86ad8b605bfeffa36d7447b9784",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/colonialism-and-the-city-the-story-of-an-imperial-capital.json",
+              "questionCount": 21,
+              "processedAt": "2026-12-05T09:29:49.659Z",
+              "skippedTypes": {
+                "FIB": 13,
+                "TOF": 5,
+                "OTHER": 2
+              }
+            },
+            "weavers-iron-smelters-and-factory-owners": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_07_Weavers_Iron_Smelters_and_Factory_Owners/History_Class8_Assess_QB_07_Weavers_Iron_Smelters_and_Factory_Owners.xlsx",
+              "sha256": "a78605010a808e2d70cd57c6270040cd360fa39fb0743476486dbca0e0dcc5eb",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/weavers-iron-smelters-and-factory-owners.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:49.815Z",
+              "skippedTypes": {
+                "TOF": 7
+              }
+            },
+            "women-caste-and-reform": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_09_Women,_Caste_and_Reform/History_Class8_Assess_QB_09_Women,_Caste_and_Reform.xlsx",
+              "sha256": "8139e256a1d867c1138c87e3c5c79e857dfab3573b375d7a598b6d8a401ccba3",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/women-caste-and-reform.json",
+              "questionCount": 18,
+              "processedAt": "2026-12-05T09:29:49.994Z",
+              "skippedTypes": {
+                "TOF": 7
+              }
+            },
+            "the-changing-world-of-visual-arts": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_10_The_Changing_of_Visual_Arts/History_Class8_Assess_QB_10_The_Changing_of_Visual_Arts.xlsx",
+              "sha256": "d8f9e9fb17da80809f5bc043c1ee57b412f0fd46c0a4cb43a59a256328b9cb2d",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/the-changing-world-of-visual-arts.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:50.053Z",
+              "skippedTypes": {
+                "TOF": 13
+              }
+            },
+            "the-making-of-the-national-movement-1870s-1947": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_11_The_Making_of_the_National_Movement/History_Class8_Assess_QB_11_The_Making_of_the_National_Movement.xlsx",
+              "sha256": "e54e705bf4b6229979617945c064bc6c56863c8414e6b4a0161384d8a01dd728",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/the-making-of-the-national-movement-1870s-1947.json",
+              "questionCount": 43,
+              "processedAt": "2026-12-05T09:29:50.116Z",
+              "skippedTypes": {
+                "FIB": 5,
+                "TOF": 5
+              }
+            },
+            "india-after-independence": {
+              "sourcePath": "History/Class8/Final/History_Class8_Assess_QB_12_ India_After_Independence/History_Class8_Assess_QB_12_ India_After_Independence.xlsx",
+              "sha256": "9bde5f29257eec6ac9e078b01d15f7a79fa23a6b53ae69da5c2f8fade9ae6060",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/history/india-after-independence.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:50.225Z",
+              "skippedTypes": {
+                "TOF": 6
+              }
+            }
+          }
+        },
+        "science": {
+          "name": "Science",
+          "topics": {
+            "microorganisms-friend-and-foe": {
+              "sourcePath": "Science/Class8/Final/Science_Class 8_Assess_QB_02_Microorganisms_Friend_and_Foe/Science_Class 8_Assess_QB_02_Microorganisms_Friend and Foe.xlsx",
+              "sha256": "23a5630c848cbee2a141dbb9d88c5316d5934c813c1b1750c18bb869d4acfa29",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/microorganisms-friend-and-foe.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:56.321Z"
+            },
+            "conservation-of-plants-and-animals": {
+              "sourcePath": "Science/Class8/Final/Science_Class 8_Assess_QB_07_Conservation_of_Plants_and_Animals/Science_Class 8_Assess_QB_07_Conservation of Plants and Animals.xlsx",
+              "sha256": "ee25927f4667257776598cfc7ca081c6e22b5f188e4273eaed8db7ecdaa5dbe4",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/conservation-of-plants-and-animals.json",
+              "questionCount": 27,
+              "processedAt": "2026-12-05T09:29:56.380Z",
+              "skippedTypes": {
+                "TOF": 3
+              }
+            },
+            "cell-structure-and-functions": {
+              "sourcePath": "Science/Class8/Final/Science_Class 8_Assess_QB_08_Cell_Structure_and _Functions/Science_Class 8_Assess_QB_08_Cell_Structure_and _Functions.xlsx",
+              "sha256": "9e1e4de5e08c25ddbf39d3c3bc5e91a8b6ec732306a4d5adc6dcce824da3cabd",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/cell-structure-and-functions.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:56.496Z"
+            },
+            "reproduction-in-animals": {
+              "sourcePath": "Science/Class8/Final/Science_Class 8_Assess_QB_09_Reproduction_In_Animals/Science_Class 8_Assess_QB_09_Reproduction_In_Animals.xlsx",
+              "sha256": "66febd33a4854b4c74112dacc051abc6ecfbea51cb96d4d0f8da6e7cf80a98c3",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/reproduction-in-animals.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:56.602Z"
+            },
+            "reaching-the-age-of-adolescence": {
+              "sourcePath": "Science/Class8/Final/Science_Class 8_Assess_QB_10_Reaching_the_Age_of_Adolescence/Science_Class 8_Assess_QB_10_Reaching_the_Age_of_Adolescence.xlsx",
+              "sha256": "a222600d7a2406bfb66f9f93f2201ace5d215c8f2084d686c348359b8d54e0c5",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/reaching-the-age-of-adolescence.json",
+              "questionCount": 29,
+              "processedAt": "2026-12-05T09:29:56.664Z",
+              "skippedTypes": {
+                "TOF": 3
+              }
+            },
+            "synthetic-fibres-and-plastics": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_03_Synthetic_Fibres_and_Plastics/Science_Class8_Assess_QB_03_Synthetic_Fibres_and_Plastics.xlsx",
+              "sha256": "bde7e73b2888e6db8fe15c5e05df00c51a5f1555266ccca8ef96f90a2b519d07",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/synthetic-fibres-and-plastics.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:56.726Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            },
+            "materials-metals-and-non-metals": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_04_Materials_Metals_and_Non-Metals/Science_Class8_Assess_QB_04_Materials_Metals_and_Non-Metals.xlsx",
+              "sha256": "9f8a14aad108e9f36077093b7c7ec3867050d579b464bf890f2d89e32a9f3482",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/materials-metals-and-non-metals.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:56.793Z",
+              "skippedTypes": {
+                "FIB": 6
+              }
+            },
+            "coal-and-petroleum": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_05_Coal_and_Petroleum/Science_Class8_Assess_QB_05_Coal_and_Petroleum.xlsx",
+              "sha256": "fb50ee00ed31e45a878d9ecbcc387852afa14bbcf71a07f0a8ed113fa93a6d78",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/coal-and-petroleum.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:56.853Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            },
+            "combustion-and-flame": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_06_Combustion_and_Flame/Science_Class8_Assess_QB_06_Combustion_and_Flame.xlsx",
+              "sha256": "c6f47a318c87196b61ae619b67e37a608e924798b4d4032b2c3430c128a74b6b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/combustion-and-flame.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:56.956Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            },
+            "force-and-pressure": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_11_Force_and_Pressure/Science_Class8_Assess_QB_11_Force_and_Pressure.xlsx",
+              "sha256": "53404925b97bfbf56e33f92b067e062842186662db5eaeea88f961d18867e3ca",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/force-and-pressure.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:57.081Z"
+            },
+            "friction": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_12_Friction/Science_Class8_Assess_QB_12_Friction.xlsx",
+              "sha256": "19e884f380b5bc59714049930214a8e61e5bca6577cf781b093ab8d16f7e570c",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/friction.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:57.149Z"
+            },
+            "sound": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_13_Sound/Science_Class8_Assess_QB_13_Sound.xlsx",
+              "sha256": "5d3523aa398084cd0e4138eaff8d89635c6f855af9aa62ce599f7ff8b447f3f1",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/sound.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:57.217Z"
+            },
+            "chemical-effects-of-electric-current": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_14_Chemical_Effects_of_Electric_Current/Science_Class8_Assess_QB_14_The_Chemical_Effects_of_an_Electric_Current.xlsx",
+              "sha256": "f11138c98060eb5df83c31912a87450baf9d5c704b39b5e2889a510a70a8335e",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/chemical-effects-of-electric-current.json",
+              "questionCount": 25,
+              "processedAt": "2026-12-05T09:29:57.290Z",
+              "skippedTypes": {
+                "FIB": 9,
+                "TOF": 4
+              }
+            },
+            "some-natural-phenomena": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_15_Some_Natural_Phenomena/Science_Class8_Assess_QB_15_Some_Natural_Phenomena.xlsx",
+              "sha256": "49502d6faa7156c1a3aa39f9894839e4e22d538d3497a612df9f66935263208f",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/some-natural-phenomena.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:57.397Z"
+            },
+            "light": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_16_Light/Science_Class8_Assess_QB_16_Light.xlsx",
+              "sha256": "2fd36af116ed179802cc26a04a0237b55d13376f822d037c6a6ccff1dcd516fd",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/light.json",
+              "questionCount": 50,
+              "processedAt": "2026-12-05T09:29:57.488Z"
+            },
+            "stars-and-the-solar-system": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_17_Stars_and_the_Solar_System/Science_Class8_Assess_QB_17_Stars_and_the_Solar_System.xlsx",
+              "sha256": "c31fad6605a4a7a350bfa2a555774cf64db151d0653b25968f1617e75cf5b7ad",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/stars-and-the-solar-system.json",
+              "questionCount": 49,
+              "processedAt": "2026-12-05T09:29:57.553Z"
+            },
+            "pollution-of-air-and-water": {
+              "sourcePath": "Science/Class8/Final/Science_Class8_Assess_QB_18_Pollution_of_Air_and_Water/Science_Class8_Assess_QB_18_Pollution_of_Air_and_Water.xlsx",
+              "sha256": "499b23db038cae2d1586d3660e2a87fd65bae5a880a3293fc417ee385712d236",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/pollution-of-air-and-water.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:57.616Z",
+              "skippedTypes": {
+                "TOF": 5
+              }
+            },
+            "crop-production-and-management": {
+              "sourcePath": "Science/Class8/Final/Science_Class_8_Assess_QB_01_Crop_Production_and_Management/Science_Class_8_Assess_QB_01_Crop_Production_and_Management.xlsx",
+              "sha256": "8d8eb5820e6b5e6d4c768ebbe0bb0988fabaec20a194bb82834f4a25da679ca7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/science/crop-production-and-management.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:57.721Z"
+            }
+          }
+        },
+        "social-and-political-life": {
+          "name": "Social and Political Life",
+          "topics": {
+            "the-indian-constitution": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_01_The_Indian_Constitution/SPL_Class8_Assess_QB_01_The_Indian_Constitution.xlsx",
+              "sha256": "42a39a43866203b90c00ee3c78af5bdc36024759b61bdc788c806e3b603e0fb5",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/the-indian-constitution.json",
+              "questionCount": 13,
+              "processedAt": "2026-12-05T09:29:59.347Z",
+              "skippedTypes": {
+                "TOF": 9
+              }
+            },
+            "understanding-secularism": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_02_Understanding_Secularism/SPL_Class8_Assess_QB_02_Understanding_Secularism.xlsx",
+              "sha256": "99058e9bedab4cb40cdc05c302e774ddb8a1aea4aa30d629ea06b61cfda92838",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/understanding-secularism.json",
+              "questionCount": 17,
+              "processedAt": "2026-12-05T09:29:59.416Z",
+              "skippedTypes": {
+                "FIB": 6,
+                "TOF": 9
+              }
+            },
+            "why-do-we-need-a-parliament": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_03_Why_Do_We_Need_a_Parliament/SPL_Class8_Assess_QB_03_Why_Do_We_Need_a_Parliament.xlsx",
+              "sha256": "72557b6fb89719a815ab6f04d88b094fa8ff51286cfa414ea7a3710c49c4b773",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/why-do-we-need-a-parliament.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:59.480Z",
+              "skippedTypes": {
+                "TOF": 4
+              }
+            },
+            "understanding-laws": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_04_Understanding_Laws/SPL_Class8_Assess_QB_04_Understanding_Laws.xlsx",
+              "sha256": "981df85e370ec6d4069cd7cc29e93276d9084e39cb6d5e7036043cbdaf377109",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/understanding-laws.json",
+              "questionCount": 16,
+              "processedAt": "2026-12-05T09:29:59.540Z",
+              "skippedTypes": {
+                "FIB": 10,
+                "TOF": 10
+              }
+            },
+            "judiciary": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_05_Judiciary/SPL_Class8_Assess_QB_05_Judiciary.xlsx",
+              "sha256": "ec00189b46ab086167c8f9e9f9f49ed8672290960d84350f1d8485467a4dfbf8",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/judiciary.json",
+              "questionCount": 21,
+              "processedAt": "2026-12-05T09:29:59.599Z",
+              "skippedTypes": {
+                "FIB": 3,
+                "TOF": 5
+              }
+            },
+            "understanding-our-criminal-justice-system": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_06_Understanding_Our_Criminal_Justice_System/SPL_Class8_Assess_QB_06_Understanding_Our_Criminal_Justice_System.xlsx",
+              "sha256": "8e5e75093b49731e3c88a55f278c8a67acd4dd4361e6edbe126ff8a4495b7fbc",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/understanding-our-criminal-justice-system.json",
+              "questionCount": 16,
+              "processedAt": "2026-12-05T09:29:59.657Z",
+              "skippedTypes": {
+                "TOF": 10
+              }
+            },
+            "understanding-marginalisation": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_07_Understanding_Marginalisation/SPL_Class8_Assess_QB_07_Understanding_Marginalisation.xlsx",
+              "sha256": "a484a310bc6521aee317657adf8bad4d1231cbc25bd35b9f69ff0e87dcf44bc3",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/understanding-marginalisation.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:59.754Z",
+              "skippedTypes": {
+                "TOF": 6
+              }
+            },
+            "confronting-marginalisation": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_08_Confronting_Marginalisation/SPL_Class8_Assess_QB_08_Confronting_Marginalisation.xlsx",
+              "sha256": "fecdea6ca1899f3a2bdb7efa076026fd6988da12ca98f6d67584dcf5c750238e",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/confronting-marginalisation.json",
+              "questionCount": 25,
+              "processedAt": "2026-12-05T09:29:59.849Z",
+              "skippedTypes": {
+                "TOF": 9
+              }
+            },
+            "public-facilities": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_09_Public_Facilities/SPL_Class8_Assess_QB_09_Public_Facilities.xlsx",
+              "sha256": "2577f1d943b57753b0ce79cbb6ab4c65fb3ca952e50f6e00c03aa3ccf24b84be",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/public-facilities.json",
+              "questionCount": 20,
+              "processedAt": "2026-12-05T09:29:59.914Z",
+              "skippedTypes": {
+                "TOF": 6
+              }
+            },
+            "law-and-social-justice": {
+              "sourcePath": "Social and Political Life/Class8/SPL_Class8_Assess_QB_10_Law_and_Social_Justice/SPL_Class8_Assess_QB_10_Law_and_Social_Justice.xlsx",
+              "sha256": "0ee30162c4c2a057f093a5bc5bfbfbc896a21e738c8d19b2f672e432dac92cf8",
+              "status": "processed",
+              "output": "unspecified-publisher/class-8/social-and-political-life/law-and-social-justice.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:59.975Z",
+              "skippedTypes": {
+                "TOF": 7
+              }
+            }
+          }
+        }
+      }
+    },
+    "class-9": {
+      "name": "Class 9",
+      "subjects": {
+        "biology": {
+          "name": "Biology",
+          "topics": {
+            "the-fundamental-unit-of-life": {
+              "sourcePath": "Biology/Class9/Final/Bio_Class_9_Assess_QB_01_The_Fundamental_Unit_of_Life/Bio_Class_9_Assess_QB_01_The_Fundamental_Unit_of_Life.xlsx",
+              "sha256": "807f94bb11b43bcb9f396eb7ec8db6c240a17f87f0a102138a9bf0dc654efca9",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/biology/the-fundamental-unit-of-life.json",
+              "questionCount": 57,
+              "processedAt": "2026-12-05T09:29:32.647Z",
+              "skippedTypes": {
+                "FIB": 2,
+                "TOF": 31
+              }
+            },
+            "tissues": {
+              "sourcePath": "Biology/Class9/Final/Bio_Class_9_Assess_QB_02_Tissues/Bio_Class_9_Assess_QB_02_Tissues.xlsx",
+              "sha256": "0695a51770cd885b3afb419e37dc1eb2128b20eea45fd708d2c3601ef739d484",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/biology/tissues.json",
+              "questionCount": 44,
+              "processedAt": "2026-12-05T09:29:32.710Z",
+              "skippedTypes": {
+                "FIB": 2,
+                "TOF": 32,
+                "OTHER": 1
+              }
+            },
+            "diversity-in-living-organisms": {
+              "sourcePath": "Biology/Class9/Final/Bio_Class_9_Assess_QB_03_Diversity_in_Living_Organism/Bio_Class_9_Assess_QB_03_Diversity_in_Living_Organism.xlsx",
+              "sha256": "5bf56c4c5f782489581af9edb867afdf5f7b74d973c30edbff1426f7947a71c7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/biology/diversity-in-living-organisms.json",
+              "questionCount": 63,
+              "processedAt": "2026-12-05T09:29:32.823Z",
+              "skippedTypes": {
+                "FIB": 2,
+                "TOF": 15,
+                "OTHER": 1
+              }
+            },
+            "why-do-we-fall-ill": {
+              "sourcePath": "Biology/Class9/Final/Bio_Class_9_Assess_QB_04_Why_Do_We_Fall_Ill/Bio_Class_9_Assess_QB_04_Why_Do_We_Fall_Ill.xlsx",
+              "sha256": "e974817b78b4cbbeb66b2ea62b9a71fecdae79027285ed952039e42ce5229cdc",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/biology/why-do-we-fall-ill.json",
+              "questionCount": 70,
+              "processedAt": "2026-12-05T09:29:32.938Z",
+              "skippedTypes": {
+                "FIB": 2,
+                "TOF": 11
+              }
+            },
+            "natural-resources": {
+              "sourcePath": "Biology/Class9/Final/Bio_Class_9_Assess_QB_05_Natural_Resources/Bio_Class_9_Assess_QB_05_Natural_Resources.xlsx",
+              "sha256": "3424be9e8cb6873380508a4903a3f0230315420aec604038f6b7302bae97b1c8",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/biology/natural-resources.json",
+              "questionCount": 48,
+              "processedAt": "2026-12-05T09:29:33.021Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            },
+            "improvement-in-food-resources": {
+              "sourcePath": "Biology/Class9/Final/Bio_Class_9_Assess_QB_06_Improvement_in_Food_Resources/Bio_Class_9_Assess_QB_06_Improvement_in_Food_Resources.xlsx",
+              "sha256": "742d52c10243feb5f1b2eff048fe580a61fad3221433c67ec3bfcda9b46c4911",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/biology/improvement-in-food-resources.json",
+              "questionCount": 30,
+              "processedAt": "2026-12-05T09:29:33.088Z",
+              "skippedTypes": {
+                "FIB": 2,
+                "TOF": 34
+              }
+            }
+          }
+        },
+        "chemistry": {
+          "name": "Chemistry",
+          "topics": {
+            "matter-in-our-surroundings": {
+              "sourcePath": "Chemistry/Class9/Final/Chap_02_Matter_in_Our_Surroundings/Chemistry_Class9_Interactive_QB_02_Matter_in_Our_Surroundings.xlsx",
+              "sha256": "b85890a1ca0947168751fed37b1646ac32c38630a76b600fa7504c3dbaf90122",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/chemistry/matter-in-our-surroundings.json",
+              "questionCount": 46,
+              "processedAt": "2026-12-05T09:29:33.582Z",
+              "skippedTypes": {
+                "FIB": 17,
+                "TOF": 23
+              }
+            },
+            "is-matter-around-us-pure": {
+              "sourcePath": "Chemistry/Class9/Final/Chap_03_Is_Matter_Around_Us_Pure/Chemistry_Class9_Interactive_QB_03_Is_Matter_Around_Us_Pure.xlsx",
+              "sha256": "4f1ba44241fd0883aad1b16aa8f290f7daeb8677074031693bfb6232c92cdb5c",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/chemistry/is-matter-around-us-pure.json",
+              "questionCount": 55,
+              "processedAt": "2026-12-05T09:29:33.626Z",
+              "skippedTypes": {
+                "FIB": 18,
+                "TOF": 22
+              }
+            },
+            "atoms-and-molecules": {
+              "sourcePath": "Chemistry/Class9/Final/Chap_09_Atoms_and_Molecules/Chemistry_Class9_Interactive_QB_09_Atoms_and_Molecules.xlsx",
+              "sha256": "892241a88ecd4ee6ff2e0b4d4f3dda1f365dba9884f1714ea3d9acedfb096795",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/chemistry/atoms-and-molecules.json",
+              "questionCount": 44,
+              "processedAt": "2026-12-05T09:29:33.740Z",
+              "skippedTypes": {
+                "FIB": 34,
+                "TOF": 36
+              }
+            },
+            "structure-of-atom": {
+              "sourcePath": "Chemistry/Class9/Final/Chap_10_Structure_of_Atom/Chemistry_Class9_Interactive_QB_10_Structure_of_Atom.xlsx",
+              "sha256": "cf5cb9d6ec445d382d2ccc2e87b4d8393b6a39e13dc9583ade52ec3fbfebb159",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/chemistry/structure-of-atom.json",
+              "questionCount": 45,
+              "processedAt": "2026-12-05T09:29:36.814Z",
+              "skippedTypes": {
+                "FIB": 25,
+                "TOF": 30
+              }
+            }
+          }
+        },
+        "economics": {
+          "name": "Economics",
+          "topics": {
+            "the-story-of-village-palampur": {
+              "sourcePath": "Economics/Class9/Final/Eco_Class_9_Assess_QB_01_The_Story_of_Village_Palampur/Eco_Class_9_Assess_QB_01_The_Story_of_Village_Palampur.xlsx",
+              "sha256": "006617c894c354e2d9a2a71ea7eafe31fad680df9b055ade2abf1c1453d4fad1",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/economics/the-story-of-village-palampur.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:37.430Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "people-as-resource": {
+              "sourcePath": "Economics/Class9/Final/Eco_Class_9_Assess_QB_02_People_as_Resource/Eco_Class_9_Assess_QB_02_People_as_Resource.xlsx",
+              "sha256": "5a00071958f9159d21d2c67d0804eac82cd850d4fbee3ce64d037d4693c944b3",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/economics/people-as-resource.json",
+              "questionCount": 38,
+              "processedAt": "2026-12-05T09:29:37.540Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            },
+            "poverty-as-a-challenge": {
+              "sourcePath": "Economics/Class9/Final/Eco_Class_9_Assess_QB_03_Poverty_as_a_Challenge/Eco_Class_9_Assess_QB_03_Poverty_as_a_Challenge.xlsx",
+              "sha256": "aa62e425e1b36e5245be926359608c90168058737559bab14da3efe0bbabbb39",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/economics/poverty-as-a-challenge.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:37.647Z",
+              "skippedTypes": {
+                "TOF": 10
+              }
+            },
+            "food-security-in-india": {
+              "sourcePath": "Economics/Class9/Final/Eco_Class_9_Assess_QB_04_Food_Security_in_India/Eco_Class_9_Assess_QB_04_Food_Security_in_India.xlsx",
+              "sha256": "97f190be2da18ea7f514f261e982d52f9badb5dc48c0cfe4ca383059087ce419",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/economics/food-security-in-india.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:37.716Z",
+              "skippedTypes": {
+                "TOF": 13
+              }
+            }
+          }
+        },
+        "geography": {
+          "name": "Geography",
+          "topics": {
+            "india-size-and-location": {
+              "sourcePath": "Geography/Grade9/Final/Geo_Class_9_Assess_QB_01_India_Size_and_Location/Geo_Class_9_Assess_QB_01_India_Size_and_Location .xlsx",
+              "sha256": "dcaf1066f2be9801b86718c275d8bd14d43333efd2c05101025c68883dcabac8",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/geography/india-size-and-location.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:40.392Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "physical-features-of-india": {
+              "sourcePath": "Geography/Grade9/Final/Geo_Class_9_Assess_QB_02_Physical_Features_of_India/Geo_Class_9_Assess_QB_02_Physical_Features_of_India .xlsx",
+              "sha256": "d680c9571fe925c2d956629f0fb5f859f1e9d8ed83e943f3839ff1715cb8cc58",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/geography/physical-features-of-india.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:40.462Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "drainage": {
+              "sourcePath": "Geography/Grade9/Final/Geo_Class_9_Assess_QB_03_Drainage/Geo_Class_9_Assess_QB_03_Drainage.xlsx",
+              "sha256": "5cfcdcfc0671ed9e8be106f185ed68b21d80e7d2becc4c0c1001214272587cd1",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/geography/drainage.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:40.526Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "climate": {
+              "sourcePath": "Geography/Grade9/Final/Geo_Class_9_Assess_QB_04_Climate/Geo_Class_9_Assess_QB_04_Climate.xlsx",
+              "sha256": "e6990b0477d27fa7bbe3c373bc3db3aed90baf3e5b61e969fdad2311727663bc",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/geography/climate.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:40.626Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "natural-vegetation-and-wild-life": {
+              "sourcePath": "Geography/Grade9/Final/Geo_Class_9_Assess_QB_05_Natural_Vegetation_and_Wild_Life/Geo_Class_9_Assess_QB_05_Natural_Vegetation_and_Wild_Life.xlsx",
+              "sha256": "d089443b0a106c4e448ac5169781405f561abcfa412edc86d994c6adc3ae22bc",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/geography/natural-vegetation-and-wild-life.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:40.726Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "population": {
+              "sourcePath": "Geography/Grade9/Final/Geo_Class_9_Assess_QB_06_Population/Geo_Class_9_Assess_QB_06_Population.xlsx",
+              "sha256": "fb06dd21ac1a7a3701a8e07b5a71b042563086f300a1fe0c732c80d5360cfc41",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/geography/population.json",
+              "questionCount": 32,
+              "processedAt": "2026-12-05T09:29:40.842Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            }
+          }
+        },
+        "history": {
+          "name": "History",
+          "topics": {
+            "the-french-revolution": {
+              "sourcePath": "History/Class9/Final/Lesson 1_The French Revolution/P-History_Class_9_Assess_QB_01_The_French_Revolution.xlsx",
+              "sha256": "b8a9ee03b4e4df3f1a432aa2d0ce4b24fea6f83ec86a5691710b38523f6b88cb",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/the-french-revolution.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:50.334Z",
+              "skippedTypes": {
+                "TOF": 12
+              }
+            },
+            "socialism-in-europe-and-the-russian-revolution": {
+              "sourcePath": "History/Class9/Final/Lesson 2_Socialism in Europe and the Russian Revolution/History_Class_9_Assess_QB_02_Socialism_in_Europe_and_the_Russian_Revolution.xlsx",
+              "sha256": "ec4d132572bd800ffbeac70db6951488ce73c2b83b6cb455a3132bc4d93e7215",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/socialism-in-europe-and-the-russian-revolution.json",
+              "questionCount": 41,
+              "processedAt": "2026-12-05T09:29:50.413Z",
+              "skippedTypes": {
+                "TOF": 19
+              }
+            },
+            "nazism-and-the-rise-of-hitler": {
+              "sourcePath": "History/Class9/Final/Lesson 3_Nazism and the Rise of Hitler/Fi_History_Class_9_Assess_QB_03_Nazism_and_the_Rise_of_Hitler.xlsx",
+              "sha256": "7adabe3f7b543ce73927046f9f72e30f52e425981d0f626569f7ee99a28e4812",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/nazism-and-the-rise-of-hitler.json",
+              "questionCount": 41,
+              "processedAt": "2026-12-05T09:29:50.487Z",
+              "skippedTypes": {
+                "TOF": 21
+              }
+            },
+            "forest-society-and-colonialism": {
+              "sourcePath": "History/Class9/Final/Lesson 4_Forest_Society_and_Colonialism/History_Class_9_Assess_QB_04_Forest_Society_and_Colonialism.xlsx",
+              "sha256": "382f341d3395ef49724dc20bf19303fcf9df0be9c186511543cf820e70bf2805",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/forest-society-and-colonialism.json",
+              "questionCount": 40,
+              "processedAt": "2026-12-05T09:29:50.557Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "pastoralists-in-the-modern-world": {
+              "sourcePath": "History/Class9/Final/Lesson 5_Pastoralists_in_the_Modern_World/History_Class_9_Assess_QB_05_Pastoralists_in_the_Modern_World.xlsx",
+              "sha256": "a96de4895a9bfaecefd00b4f5c81f005e7b588cc122321a371fb4da749a9e35a",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/pastoralists-in-the-modern-world.json",
+              "questionCount": 39,
+              "processedAt": "2026-12-05T09:29:50.625Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "peasants-and-farmers": {
+              "sourcePath": "History/Class9/Final/Lesson 6_Peasants and Farmers/History_Class_9_Assess_QB_06_Peasants_and_Farmers_New.xlsx",
+              "sha256": "a50587d78e57c4fcf3bd546b83e453600a21b8743aa6279a9f15ab2b1acf8836",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/peasants-and-farmers.json",
+              "questionCount": 39,
+              "processedAt": "2026-12-05T09:29:50.736Z",
+              "skippedTypes": {
+                "TOF": 16
+              }
+            },
+            "history-and-sport-the-story-of-cricket": {
+              "sourcePath": "History/Class9/Final/Lesson 7_History and Sport The Story of Cricket/History_Class_9_Assess_QB_07_History and Sport The Story of Cricket.xlsx",
+              "sha256": "c1a2bc4cb21b252ee64095dd0f1be35aa67a162cf400e92aaeef6321a6154984",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/history-and-sport-the-story-of-cricket.json",
+              "questionCount": 42,
+              "processedAt": "2026-12-05T09:29:50.877Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "clothing-a-social-history": {
+              "sourcePath": "History/Class9/Final/Lesson 8_Clothing A Social History/History_Class_9_Assess_QB_08_Clothing A Social History.xlsx",
+              "sha256": "c9fd34c6afd3771992c6e2030429b0cb2777d3d7d1927ecba5e958ebd91dc224",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/history/clothing-a-social-history.json",
+              "questionCount": 40,
+              "processedAt": "2026-12-05T09:29:50.947Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            }
+          }
+        },
+        "political-science": {
+          "name": "Political Science",
+          "topics": {
+            "democracy-in-the-contemporary-world": {
+              "sourcePath": "Political Science/Class9/Final/Pol_Science_Class_9_Assess_QB_01_Democracy in the Contemporary World/Pol_Science_Class_9_Assess_QB_01.xlsx",
+              "sha256": "8e9c98359c40decbd08bd7d97f3b36e34dc3b5331c844014cbe9c935832df7c9",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/political-science/democracy-in-the-contemporary-world.json",
+              "questionCount": 37,
+              "processedAt": "2026-12-05T09:29:52.764Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "what-is-democracy-why-democracy": {
+              "sourcePath": "Political Science/Class9/Final/Pol_Science_Class_9_Assess_QB_02_What is Democracy Why Democracy/Pol_Science_Class_9_Assess_QB_02_What is Democracy Why Democracy.xlsx",
+              "sha256": "5567283af76406868953188b259bcb26d254b5688fe36292ce4e60d2236df31a",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/political-science/what-is-democracy-why-democracy.json",
+              "questionCount": 32,
+              "processedAt": "2026-12-05T09:29:52.830Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            },
+            "constitutional-design": {
+              "sourcePath": "Political Science/Class9/Final/Pol_Science_Class_9_Assess_QB_03_Constitutional Design/Pol_Sci_Class_9_03_Constitutional Design.xlsx",
+              "sha256": "83ae0bd64c2a8ef67005788ad2879203a4885709a4c59910aef573cc3bfddd14",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/political-science/constitutional-design.json",
+              "questionCount": 39,
+              "processedAt": "2026-12-05T09:29:52.944Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            },
+            "electoral-politics": {
+              "sourcePath": "Political Science/Class9/Final/Pol_Science_Class_9_Assess_QB_04_Electoral Politics/Pol_Sci_Cls_9_QB_04_Electoral Politics.xlsx",
+              "sha256": "b2e37dd27306382dabe252ff93a5acac95925ce261cc8f99a26fbf27cf930493",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/political-science/electoral-politics.json",
+              "questionCount": 26,
+              "processedAt": "2026-12-05T09:29:53.053Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            },
+            "working-of-institutions": {
+              "sourcePath": "Political Science/Class9/Final/Pol_Science_Class_9_Assess_QB_05_Working of Institutions/Pol_Science_Class_9_Assess_QB_05_Working of Institutions.xlsx",
+              "sha256": "1022490db7c063280a1154fe8df00d671b1f82b017a84525c1472e4e8dfc27c5",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/political-science/working-of-institutions.json",
+              "questionCount": 41,
+              "processedAt": "2026-12-05T09:29:53.125Z",
+              "skippedTypes": {
+                "TOF": 21
+              }
+            },
+            "democratic-rights": {
+              "sourcePath": "Political Science/Class9/Final/Pol_Science_Class_9_Assess_QB_06_Democratic Rights/Pol_Sci_Cl_9_Assess_06_Democratic Rights.xlsx",
+              "sha256": "a7bc328d5996d914e1bae5d48285e4d9dca9f5dcfb7e8d4740f560be67631fd9",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/political-science/democratic-rights.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:53.192Z",
+              "skippedTypes": {
+                "TOF": 16
+              }
+            }
+          }
+        },
+        "physics": {
+          "name": "Physics",
+          "topics": {
+            "force-and-laws-of-motion": {
+              "sourcePath": "Physics/Class9/Final/Physcis_Class9_QB_02_Force_and_Laws_of_Motion/Physcis_Class9_QB_02_Force_and_Laws_of_Motion.xlsx",
+              "sha256": "4d1541fd39813b99cc4bbd2aa1f421fbe23ce870187b318c668ee643182450ad",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/physics/force-and-laws-of-motion.json",
+              "questionCount": 40,
+              "processedAt": "2026-12-05T09:29:51.631Z",
+              "skippedTypes": {
+                "TOF": 19
+              }
+            },
+            "motion": {
+              "sourcePath": "Physics/Class9/Final/Physics_Class9_QB_01_Motion/Physics_Class9_QB_01_Motion.xlsx",
+              "sha256": "d3797b06a305cec2678f72bac2b64594948550ac46664826ac6621ce86d7daa4",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/physics/motion.json",
+              "questionCount": 77,
+              "processedAt": "2026-12-05T09:29:51.709Z",
+              "skippedTypes": {
+                "TOF": 19
+              }
+            },
+            "gravitatiion": {
+              "sourcePath": "Physics/Class9/Final/Physics_Class9_QB_03_Gravitation/Physics_Class9_QB_03_Gravitation.xlsx",
+              "sha256": "335a1137f9a4a382f733d53935455bec1aa2924295a2c24dccf4acf1e86dc030",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/physics/gravitatiion.json",
+              "questionCount": 51,
+              "processedAt": "2026-12-05T09:29:51.780Z",
+              "skippedTypes": {
+                "TOF": 24
+              }
+            },
+            "work-and-energy": {
+              "sourcePath": "Physics/Class9/Final/Physics_Class9_QB_04_Work_and_Energy/Physics_Class9_QB_04_Work_and_Energy.xlsx",
+              "sha256": "a964e40fc585a1f4bef1ab0fa17253e85a01957ab7b474eb0661a5a647282d09",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/physics/work-and-energy.json",
+              "questionCount": 45,
+              "processedAt": "2026-12-05T09:29:51.847Z",
+              "skippedTypes": {
+                "TOF": 24
+              }
+            },
+            "sound": {
+              "sourcePath": "Physics/Class9/Final/Physics_Class9_QB_05_Sound/Physics_Class9_QB_05_Sound.xlsx",
+              "sha256": "c8e2ec1738240a20831ce0213cc9f1e60433bbe92403ed6621a50d2f0c7da336",
+              "status": "processed",
+              "output": "unspecified-publisher/class-9/physics/sound.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:51.886Z",
+              "skippedTypes": {
+                "TOF": 41
+              }
+            }
+          }
         }
       }
     },
@@ -1211,18 +3228,533 @@
               }
             }
           }
+        },
+        "biology": {
+          "name": "Biology",
+          "topics": {
+            "life-processes": {
+              "sourcePath": "Biology/Class10/Final/Bio_Class_10_Assess_QB_01_Life_Processes/Bio_Class_10_Assess_QB_01_Life_Processes.xlsx",
+              "sha256": "827b152abff94ecd43944fc7ecf2524796d7bf72d111e9b4eca7cd1318a791fc",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/biology/life-processes.json",
+              "questionCount": 63,
+              "processedAt": "2026-12-05T09:29:32.075Z",
+              "skippedTypes": {
+                "TOF": 34
+              }
+            },
+            "control-and-coordination": {
+              "sourcePath": "Biology/Class10/Final/Bio_Class_10_Assess_QB_02_Control_and_Coordination/Bio_Class_10_Assess_QB_02_Control_and_Coordination.xlsx",
+              "sha256": "9b282250836b2d04442e565e8e5e0b24194c306ef13755fb11cfe9b3e05211e8",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/biology/control-and-coordination.json",
+              "questionCount": 45,
+              "processedAt": "2026-12-05T09:29:32.213Z",
+              "skippedTypes": {
+                "TOF": 32
+              }
+            },
+            "how-do-organisms-reproduce": {
+              "sourcePath": "Biology/Class10/Final/Bio_Class_10_Assess_QB_03_How_do_Organisms_Reproduce/Bio_Class_10_Assess_QB_03_How_do_Organisms_Reproduce.xlsx",
+              "sha256": "466f3c90754b05bf0e4a4ca80424d000fbe62caa7f041cb3bf00b5e85398ef8b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/biology/how-do-organisms-reproduce.json",
+              "questionCount": 42,
+              "processedAt": "2026-12-05T09:29:32.301Z",
+              "skippedTypes": {
+                "TOF": 26
+              }
+            },
+            "heredity-and-evolution": {
+              "sourcePath": "Biology/Class10/Final/Bio_Class_10_Assess_QB_04_Heredity_and_Evolution/Bio_Class_10_Assess_QB_04_Heredity_and_Evolution.xlsx",
+              "sha256": "f6e058c03d1eb6e22a2956b42bcd4e31d2e5b56e5616ddbb0792a68d9edbad7b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/biology/heredity-and-evolution.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:32.425Z",
+              "skippedTypes": {
+                "TOF": 39
+              }
+            },
+            "our-environment": {
+              "sourcePath": "Biology/Class10/Final/Bio_Class_10_Assess_QB_05_Our_Environment/Bio_Class_10_Assess_QB_05_Our_Environment.xlsx",
+              "sha256": "505d5a8053ced922fc9ca73b25a6f5275ac3e5f75285bd4675faa5262f42b154",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/biology/our-environment.json",
+              "questionCount": 65,
+              "processedAt": "2026-12-05T09:29:32.519Z",
+              "skippedTypes": {
+                "TOF": 18
+              }
+            },
+            "management-of-natural-resources": {
+              "sourcePath": "Biology/Class10/Final/Bio_Class_10_Assess_QB_06_Management_of_Natural_Resources/Bio_Class_10_Assess_QB_06_Management_of_Natural_Resources.xlsx",
+              "sha256": "2bb5cf104b764381584c12719540f1d493980d58a04362ed24b118ecfb2a0607",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/biology/management-of-natural-resources.json",
+              "questionCount": 29,
+              "processedAt": "2026-12-05T09:29:32.582Z",
+              "skippedTypes": {
+                "TOF": 8,
+                "OTHER": 1
+              }
+            }
+          }
+        },
+        "chemistry": {
+          "name": "Chemistry",
+          "topics": {
+            "chemical-reactions-and-equations": {
+              "sourcePath": "Chemistry/Class10/Final/Chap_01_Chemical_Reactions_and_Equations/Chemistry_Class10_Interactive_QB_01_Chemical_Reactions_and_Equations.xlsx",
+              "sha256": "04df854e9aab871d32e7cdb09e8dcae4384a753b20ad198a661b096f119a13cc",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/chemistry/chemical-reactions-and-equations.json",
+              "questionCount": 28,
+              "processedAt": "2026-12-05T09:29:33.156Z",
+              "skippedTypes": {
+                "FIB": 12,
+                "TOF": 13
+              }
+            },
+            "acids-bases-and-salts": {
+              "sourcePath": "Chemistry/Class10/Final/Chap_02_Acids_Bases_and_Salts/Chemistry_Class10_Interactive_QB_02_Acids_Bases_and_Salts.xlsx",
+              "sha256": "af1588fe2af95e4cefcf48461b97fe8e66d6e8d26e368e48ffc7804d769331d7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/chemistry/acids-bases-and-salts.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:33.273Z",
+              "skippedTypes": {
+                "FIB": 22,
+                "TOF": 21
+              }
+            },
+            "metals-and-non-metals": {
+              "sourcePath": "Chemistry/Class10/Final/Chap_03_Metals_and_Non_Metals/Chemistry_Class10_Interactive_QB_03_Metals_and_Non_Metals.xlsx",
+              "sha256": "6781004ec1b0ef730f9acf90763d6fd3c8dd022ba2c340ca10464247a78043dd",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/chemistry/metals-and-non-metals.json",
+              "questionCount": 37,
+              "processedAt": "2026-12-05T09:29:33.361Z",
+              "skippedTypes": {
+                "FIB": 11,
+                "TOF": 18
+              }
+            },
+            "carbon-and-its-compounds": {
+              "sourcePath": "Chemistry/Class10/Final/Chap_04_Carbon_and_Its_Compounds/Chemistry_Class10_Interactive_QB_04_Carbon_and_Its_Compounds.xlsx",
+              "sha256": "191d2c4f1d79cca874df4b506df58d2fd7c56a81a636712dbc37b863cb5f3bd5",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/chemistry/carbon-and-its-compounds.json",
+              "questionCount": 39,
+              "processedAt": "2026-12-05T09:29:33.446Z",
+              "skippedTypes": {
+                "FIB": 31,
+                "TOF": 27
+              }
+            },
+            "periodic-classification-of-elements": {
+              "sourcePath": "Chemistry/Class10/Final/Chap_05_Periodic_Classification_of_Elements/Chemistry_Class10_Interactive_QB_05_Periodic_Classification_of_Elements.xlsx",
+              "sha256": "4120d22ffc937c87bf63441ae4fd45c373efadd41f950c035d907dd60b51f5f7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/chemistry/periodic-classification-of-elements.json",
+              "questionCount": 32,
+              "processedAt": "2026-12-05T09:29:33.513Z",
+              "skippedTypes": {
+                "FIB": 19,
+                "TOF": 14
+              }
+            }
+          }
+        },
+        "economics": {
+          "name": "Economics",
+          "topics": {
+            "development": {
+              "sourcePath": "Economics/Class10/Final/Eco_Class_10_Assess_QB_01_Development/Eco_Class_10_Assess_QB_01_Development.xlsx",
+              "sha256": "2a10face191db1c10760a12134c21a8046328aa6ae65b00dd8dff88bc770fcd6",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/economics/development.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:36.888Z",
+              "skippedTypes": {
+                "TOF": 12
+              }
+            },
+            "sectors-of-the-indian-economy": {
+              "sourcePath": "Economics/Class10/Final/Eco_Class_10_Assess_QB_02_Sectors_of_the_Indian_Economy/Eco_Class_10_Assess_QB_02_Sectors_of_the_Indian_Economy.xlsx",
+              "sha256": "7730f7f53cbd9b955541cae343f344d5407537769e5a8aea6513a04ed86130bf",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/economics/sectors-of-the-indian-economy.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:37.008Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "money-and-credit": {
+              "sourcePath": "Economics/Class10/Final/Eco_Class_10_Assess_QB_03_Money_and_Credit/Eco_Class_10_Assess_QB_03_Money_and_Credit.xlsx",
+              "sha256": "6546e3cf60dffb722798e312d5102a8cf355489a100126c2fccc4dab748adee9",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/economics/money-and-credit.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:37.122Z",
+              "skippedTypes": {
+                "TOF": 11
+              }
+            },
+            "globalisation-and-the-indian-economy": {
+              "sourcePath": "Economics/Class10/Final/Eco_Class_10_Assess_QB_04_Globalisation_and_the_Indian_Economy1/Eco_Class_10_Assess_QB_04_Globalisation_and_the_Indian_Economy1.xlsx",
+              "sha256": "8b7203adbe3ac003af35465638b037c988926779f60ff8d9dbf7de06bb7939e1",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/economics/globalisation-and-the-indian-economy.json",
+              "questionCount": 39,
+              "processedAt": "2026-12-05T09:29:37.231Z",
+              "skippedTypes": {
+                "TOF": 16
+              }
+            },
+            "consumer-rights": {
+              "sourcePath": "Economics/Class10/Final/Eco_Class_10_Assess_QB_05_Consumer_Rights/Eco_Class_10_Assess_QB_05_Consumer_Rights.xlsx",
+              "sha256": "a5971ca273a7be77012c0b68af6432ba5452d1efa3bd407406700e6450b63a8d",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/economics/consumer-rights.json",
+              "questionCount": 38,
+              "processedAt": "2026-12-05T09:29:37.307Z",
+              "skippedTypes": {
+                "TOF": 18
+              }
+            }
+          }
+        },
+        "geography": {
+          "name": "Geography",
+          "topics": {
+            "resources-and-development": {
+              "sourcePath": "Geography/Grade10/Final/Geo_Class_10_Assess_QB_01_Resources_and_Development/Geo_Class_10_Assess_QB_01_Resources_and_Development.xlsx",
+              "sha256": "bd9d62eb6f98a8c45c89a85355a3dfb3513af7ffd29b3820977ecdfb57b85fd3",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/geography/resources-and-development.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:37.783Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "forest-and-wildlife-resources": {
+              "sourcePath": "Geography/Grade10/Final/Geo_Class_10_Assess_QB_02_Forest_and_Wildlife_Resources/Geo_Class_10_Assess_QB_02_Forest_and_Wildlife_Resources.xlsx",
+              "sha256": "8174a3d33a286680b0040f920a9b3a7a51cc8365e7e85c6557567e828cae2659",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/geography/forest-and-wildlife-resources.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:37.848Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "water-resources": {
+              "sourcePath": "Geography/Grade10/Final/Geo_Class_10_Assess_QB_03_Water_Resources/Geo_Class_10_Assess_QB_03_Water_Resources (2).xls",
+              "sha256": "66b0435e8967981c56165fcf15eebe1529ab0fe909f08de11250975c6b305f5f",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/geography/water-resources.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:37.916Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "agriculture": {
+              "sourcePath": "Geography/Grade10/Final/Geo_Class_10_Assess_QB_04_Agriculture/Geo_Class_10_Assess_QB_04_Agriculture.xlsx",
+              "sha256": "e69df276ac5e8fefe2fc2deb6f8053bd1501a2fda8edb5914a40e1914333dd5a",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/geography/agriculture.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:38.021Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "minerals-and-energy-resources": {
+              "sourcePath": "Geography/Grade10/Final/Geo_Class_10_Assess_QB_05_Minerals_and_Energy_Resources/Geo_Class_10_Assess_QB_05_Minerals_and_Energy_Resources.xls",
+              "sha256": "75654e094ad9821f137ce3996d00317d3debfa5b43065215aef70e61c1a1aed8",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/geography/minerals-and-energy-resources.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:38.076Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "manufacturing-industries": {
+              "sourcePath": "Geography/Grade10/Final/Geo_Class_10_Assess_QB_06_Manufacturing_Industries/Geo_Class_10_Assess1_QB_06_Manufacturing_Industries.xls",
+              "sha256": "56701ab6ed2db9b3814773f7b020c25d0ad92dd848d6b33d28b99d37caba1e88",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/geography/manufacturing-industries.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:38.137Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "life-lines-of-national-economy": {
+              "sourcePath": "Geography/Grade10/Final/Geo_Class_10_Assess_QB_07_Life_Lines_of_National_Economy/Geo_Class_10_Assess_QB_07_Life_ Lines_of_National_Economy.xlsx",
+              "sha256": "586de4fbf922b492fe0921c48bc8018ee1e8f296f5b5dbb36cc0418451b2d9d6",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/geography/life-lines-of-national-economy.json",
+              "questionCount": 34,
+              "processedAt": "2026-12-05T09:29:38.262Z",
+              "skippedTypes": {
+                "TOF": 12
+              }
+            }
+          }
+        },
+        "history": {
+          "name": "History",
+          "topics": {
+            "the-rise-of-nationalism-in-europe": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_01_The Rise of Nationalism in Europe/His_Class_10_Assess_QB_01_The Rise of Nationalism in Europe.xlsx",
+              "sha256": "15f556e1fd943a12cdf0e5f276332361c5ef9629b01b4e321836783e8871bfcd",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/the-rise-of-nationalism-in-europe.json",
+              "questionCount": 39,
+              "processedAt": "2026-12-05T09:29:46.847Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "the-nationalist-movement-in-indo-china": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_02_The Nationalist Movement in Indo - China/His_Class_10_Assess_QB_02_The_Nationalist_Movement_in_Indo-China.xlsx",
+              "sha256": "460ae8719656286fb0dae238643dae7b4bd5a4654be89ea73d0c73bf7af24a3a",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/the-nationalist-movement-in-indo-china.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:46.974Z",
+              "skippedTypes": {
+                "TOF": 13
+              }
+            },
+            "nationalism-in-india": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_03_Nationalism in India/His_Class_10_Assess_QB_03_Nationalism_in_India.xlsx",
+              "sha256": "61d35b13cc93952d5e5728b41c847c70c9916e5f6871b79254dcd0a8edbf6256",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/nationalism-in-india.json",
+              "questionCount": 40,
+              "processedAt": "2026-12-05T09:29:47.051Z",
+              "skippedTypes": {
+                "TOF": 12
+              }
+            },
+            "the-making-of-a-global-world": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_04_The Making of a Global World/His_Class_10_Assess_QB_04_The Making of a Global World.xlsx",
+              "sha256": "817f856448d900f8f23bd8737a6f99314c96f5262f0ae3f3a41c5ef474eef94d",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/the-making-of-a-global-world.json",
+              "questionCount": 38,
+              "processedAt": "2026-12-05T09:29:47.126Z",
+              "skippedTypes": {
+                "TOF": 13
+              }
+            },
+            "the-age-of-industrialisation": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_05_The Age of Industrialisation/His_Class_10_Assess_QB_05_The Age of Industrialisation.xlsx",
+              "sha256": "784aa20dca05a1579e2e0b40481e3cccf71d780a50512f1b456a3fac0adf4820",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/the-age-of-industrialisation.json",
+              "questionCount": 33,
+              "processedAt": "2026-12-05T09:29:47.195Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            },
+            "work-life-and-leisure": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_06_Work, Life and Leisure/His_Class_10_Assess_QB_06_Work_ Life_and_Leisure.xlsx",
+              "sha256": "1abc7f80e9caa76b5a81e06a178206533ba412c8f276d9709cd785cea4fad64f",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/work-life-and-leisure.json",
+              "questionCount": 37,
+              "processedAt": "2026-12-05T09:29:47.261Z",
+              "skippedTypes": {
+                "TOF": 10
+              }
+            },
+            "print-culture-and-the-modern-world": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_07_Print Culture and the Modern World/His_Class_10_Assess_QB_07_Print Culture and the Modern World.xlsx",
+              "sha256": "c1e8e83a27bd2a3b30841953ba4efe1bf5836acb513604a5bd8c63900cbfd018",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/print-culture-and-the-modern-world.json",
+              "questionCount": 37,
+              "processedAt": "2026-12-05T09:29:47.375Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "novels-society-and-history": {
+              "sourcePath": "History/Class10/Final/His_Class_10_Assess_QB_08_Novels, Society and History/His_Class_10_Assess_QB_08_Novels, Society and History.xlsx",
+              "sha256": "10d01fc88670a23d65c3ef2042c717793a8a2de09448525d5034256e53a60525",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/history/novels-society-and-history.json",
+              "questionCount": 40,
+              "processedAt": "2026-12-05T09:29:47.495Z",
+              "skippedTypes": {
+                "TOF": 12
+              }
+            }
+          }
+        },
+        "physics": {
+          "name": "Physics",
+          "topics": {
+            "light-reflection-and-refraction": {
+              "sourcePath": "Physics/Class10/Final/Physics_Class10_QB_01_Light_Reflection_and_Refraction/Physics_Class10_QB_01_Light_Reflection_and_Refraction.xlsx",
+              "sha256": "0a3da53b4adf2ec81a0937545fc992c870a5108a3cc362f2697bf4a398413802",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/physics/light-reflection-and-refraction.json",
+              "questionCount": 134,
+              "processedAt": "2026-12-05T09:29:51.042Z",
+              "skippedTypes": {
+                "TOF": 31
+              }
+            },
+            "the-human-eye-and-the-colourful-world": {
+              "sourcePath": "Physics/Class10/Final/Physics_Class10_QB_02_Human_Eye_and_Colourful_World/Physics_Class10_QB_02_Human_Eye_and_Colourful_World.xlsx",
+              "sha256": "1b2d7865110d2c581064d6ee816c2d3475add850df2a49640a8de56fb02bf725",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/physics/the-human-eye-and-the-colourful-world.json",
+              "questionCount": 67,
+              "processedAt": "2026-12-05T09:29:51.152Z",
+              "skippedTypes": {
+                "FIB": 1,
+                "TOF": 17
+              }
+            },
+            "electricity": {
+              "sourcePath": "Physics/Class10/Final/Physics_Class10_QB_03_Electricity/Physics_Class10_QB_03_Electricity.xlsx",
+              "sha256": "c68955b0bbcf0ec725ba6d3661166a9a9665460fb6ce13a801c4eeb2b36b97dc",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/physics/electricity.json",
+              "questionCount": 81,
+              "processedAt": "2026-12-05T09:29:51.283Z",
+              "skippedTypes": {
+                "TOF": 26
+              }
+            },
+            "magnetic-effects-of-electric-current": {
+              "sourcePath": "Physics/Class10/Final/Physics_Class10_QB_04_Magnetic_Effects_of_Electric_Current/Physics_Class10_QB_04_Magnetic_Effects_of_Electric_Current.xlsx",
+              "sha256": "0101f34bb1844d8f0a582209aa738e00fb43a6391a8e6b42e1d54170cc2d9bdd",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/physics/magnetic-effects-of-electric-current.json",
+              "questionCount": 79,
+              "processedAt": "2026-12-05T09:29:51.395Z",
+              "skippedTypes": {
+                "TOF": 21
+              }
+            },
+            "sources-of-energy": {
+              "sourcePath": "Physics/Class10/Final/Physics_Class10_QB_05_Sources_of_Energy/Physics_Class10_QB_05_Sources_of_Energy.xlsx",
+              "sha256": "adb26ef8e0dfba737d1b4dc9e7363336a59dde6602833f0013dd7876dea327ee",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/physics/sources-of-energy.json",
+              "questionCount": 88,
+              "processedAt": "2026-12-05T09:29:51.514Z",
+              "skippedTypes": {
+                "TOF": 30
+              }
+            }
+          }
+        },
+        "political-science": {
+          "name": "Political Science",
+          "topics": {
+            "power-sharing": {
+              "sourcePath": "Political Science/Class10/Final/Pol_Science_Class_10_Assess_QB_01_Power Sharing/Pol_Science_Class_10_Assess_QB_01_Power Sharing.xlsx",
+              "sha256": "aea55504e249dbe4bf8601c4363e4b1e7a6315f958744ffdeccc75d5f2ab1a54",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/political-science/power-sharing.json",
+              "questionCount": 39,
+              "processedAt": "2026-12-05T09:29:52.118Z",
+              "skippedTypes": {
+                "TOF": 19
+              }
+            },
+            "federalism": {
+              "sourcePath": "Political Science/Class10/Final/Pol_Science_Class_10_Assess_QB_02_Federalism/Pol_Science_Class_10_Assess_QB_02_Federalism.xlsx",
+              "sha256": "8623c1e0612796b739b3ede3649b323c2c7fe1467dbbea0498d53c8551558fab",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/political-science/federalism.json",
+              "questionCount": 35,
+              "processedAt": "2026-12-05T09:29:52.190Z",
+              "skippedTypes": {
+                "TOF": 17
+              }
+            },
+            "democracy-and-diversity": {
+              "sourcePath": "Political Science/Class10/Final/Pol_Science_Class_10_Assess_QB_03_Democracy and Diversity/Pol_Science_Class_10_Assess_QB_03_Democracy and  Diversity.xlsx",
+              "sha256": "4efc5bac10e397ca4b217e0f696622490fffdcca057172a0ecbe58b7cdddf1c7",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/political-science/democracy-and-diversity.json",
+              "questionCount": 36,
+              "processedAt": "2026-12-05T09:29:52.267Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "gender-religion-and-caste": {
+              "sourcePath": "Political Science/Class10/Final/Pol_Science_Class_10_Assess_QB_04_Gender, Religion and Caste/Pol_Sci_Class_10_Assess_QB_04_Gender, Religion and Caste.xlsx",
+              "sha256": "0295194a6673f18ad798fe0077507e373f263ab5b5705169c9e74f574af22215",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/political-science/gender-religion-and-caste.json",
+              "questionCount": 38,
+              "processedAt": "2026-12-05T09:29:52.337Z",
+              "skippedTypes": {
+                "TOF": 14
+              }
+            },
+            "political-parties": {
+              "sourcePath": "Political Science/Class10/Final/Pol_Science_Class_10_Assess_QB_06_Political Parties/Pol_Sci_Class_10_Assess_QB_06_Political Parties.xlsx",
+              "sha256": "62656cf277dd23acb9439afa84110a7a26a69f15303dcc0091a2f9f9da9bbb05",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/political-science/political-parties.json",
+              "questionCount": 40,
+              "processedAt": "2026-12-05T09:29:52.473Z",
+              "skippedTypes": {
+                "TOF": 13
+              }
+            },
+            "outcomes-of-democracy": {
+              "sourcePath": "Political Science/Class10/Final/Pol_Science_Class_10_Assess_QB_07_Outcomes of Democracy/Pol_Science_Class_10_Assess_QB_07_Outcomes of Democracy.xlsx",
+              "sha256": "8d0972561cb076a51833f8442f01fd2b167a8119e6453b3562350fc4efbaf5de",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/political-science/outcomes-of-democracy.json",
+              "questionCount": 31,
+              "processedAt": "2026-12-05T09:29:52.557Z",
+              "skippedTypes": {
+                "TOF": 15
+              }
+            },
+            "challenges-to-democracy": {
+              "sourcePath": "Political Science/Class10/Final/Pol_Science_Class_10_Assess_QB_08_Challenges to Democracy/Pol_Sci_Class_10_Assess_QB_08_Challenges to  Democracy.xlsx",
+              "sha256": "7dee1ff56bd81d8d72e055c006c6dff7d7b35fa960a542c34214b398876aaf7b",
+              "status": "processed",
+              "output": "unspecified-publisher/class-10/political-science/challenges-to-democracy.json",
+              "questionCount": 40,
+              "processedAt": "2026-12-05T09:29:52.697Z",
+              "skippedTypes": {
+                "TOF": 13
+              }
+            }
+          }
         }
       }
     }
   },
   "summary": {
-    "configuredDirectories": 6,
-    "discoveredFiles": 115,
-    "processedFiles": 111,
+    "configuredDirectories": 16,
+    "discoveredFiles": 413,
+    "processedFiles": 409,
     "unchangedFiles": 0,
-    "mcqCount": 2291,
-    "skippedFIB": 484,
-    "skippedTOF": 716,
+    "mcqCount": 9697,
+    "skippedFIB": 1154,
+    "skippedTOF": 2800,
     "warningFiles": 18,
     "failedFiles": 4
   }
