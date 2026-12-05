@@ -18,7 +18,7 @@
 
             private function preInit():void {
                 AuthenticationManager.ensureAuthenticated(
-                    "Agentic Learning",
+                    "AI Adaptive Learning",
                     initializeAdaptiveLearning
                 );
             }
